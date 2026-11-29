@@ -1,0 +1,230 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-f1dde55e06ccbf1cdb389215",
+            "subject_id": "news-68ff6576c5040a88b8a9795bdaeaf32b",
+            "collected_at": "2026-11-29T07:25:35+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-11-28",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026"
+                }
+            ],
+            "source_sha256": "a2926c54fd0f83ef612198bd5e798a842e17243a42a5bb825e48831d203e2f45",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Safety_of_Road_Traffic._1979_USSR_Postage_stamp.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "b21e1ffcd54cad5ce5ec81fcccccb3a3e2005ab1",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le nombre de décès sur les routes a diminué aux États-Unis au premier semestre 2026, atteignant le taux le plus bas depuis 2014.",
+                "beneficiaries": "Les usagers de la route aux États-Unis, incluant conducteurs, passagers et piétons."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Au cours du premier semestre 2026, les États-Unis ont enregistré une baisse notable du nombre de décès liés aux accidents de la circulation.",
+                    "source_passages": [
+                        "The world is building them to power so many things we use in our day-to-day lives, beyond artificial intelligence, and this shows we can do so in a way that adequately considers people and the planet, too.→ Read more​‍In the first half of 2026, traffic deaths in the US fell to their lowest rate since 2014United States traffic deaths declined in the first half of the year to the lowest rate since 2014, 2026-11-28"
+                    ]
+                },
+                {
+                    "sentence": "Ce recul porte le taux de mortalité routière au plus bas niveau enregistré depuis 2014.",
+                    "source_passages": [
+                        "The world is building them to power so many things we use in our day-to-day lives, beyond artificial intelligence, and this shows we can do so in a way that adequately considers people and the planet, too.→ Read more​‍In the first half of 2026, traffic deaths in the US fell to their lowest rate since 2014United States traffic deaths declined in the first half of the year to the lowest rate since 2014, 2026-11-28"
+                    ]
+                },
+                {
+                    "sentence": "Cette tendance positive bénéficie à l’ensemble des usagers de la route, améliorant la sécurité quotidienne sur les infrastructures routières.",
+                    "source_passages": [
+                        "The world is building them to power so many things we use in our day-to-day lives, beyond artificial intelligence, and this shows we can do so in a way that adequately considers people and the planet, too.→ Read more​‍In the first half of 2026, traffic deaths in the US fell to their lowest rate since 2014United States traffic deaths declined in the first half of the year to the lowest rate since 2014, 2026-11-28"
+                    ]
+                },
+                {
+                    "sentence": "Bien que les chiffres précis de cette diminution ne soient pas détaillés, cette évolution marque un progrès tangible en matière de sécurité routière.",
+                    "source_passages": [
+                        "The world is building them to power so many things we use in our day-to-day lives, beyond artificial intelligence, and this shows we can do so in a way that adequately considers people and the planet, too.→ Read more​‍In the first half of 2026, traffic deaths in the US fell to their lowest rate since 2014United States traffic deaths declined in the first half of the year to the lowest rate since 2014, 2026-11-28"
+                    ]
+                },
+                {
+                    "sentence": "L'image accompagnant cette nouvelle illustre symboliquement la culture de la sécurité routière avec un timbre soviétique de 1979 consacré à ce thème, soulignant l'importance historique et mondiale de la prévention des accidents de la route.",
+                    "source_passages": [
+                        "Traffic deaths hit historic low — and more good news from this week: November 28, 2026Good NewsGood News This WeekYour weekly roundup of the best good news worth celebrating..."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-a626faed2d11ec6c2b303ff9",
+            "subject_id": "news-bfb785c914244e468cb9656d40c4a59b",
+            "collected_at": "2026-11-29T07:26:20+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-11-21",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-21-2026"
+                }
+            ],
+            "source_sha256": "469f988ba3e5371fd5b3306d1decff9ed283bc9986e46e8d5bf660573ebb89b4",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:PFAS_pollution_along_Huron_River.png",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "2b1c8000a274aa1ddd866bd2d47c09dcc53a703b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les niveaux des substances toxiques dites « forever chemicals » (PFOS et PFOA) dans les rivières d'Angleterre ont diminué d'environ un tiers au cours de la dernière décennie.",
+                "beneficiaries": "Les écosystèmes aquatiques et les populations humaines vivant près de ces rivières bénéficient de cette réduction de la pollution chimique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis une dizaine d'années, l'Angleterre a réussi à réduire d'environ un tiers la concentration de deux substances chimiques parmi les plus toxiques et persistantes, les PFOS et PFOA, dans ses cours d'eau.",
+                    "source_passages": [
+                        "While half of mangroves were destroyed globally in the 20th century, new analyses have found they are now expanding faster than they are declining.→ Read more​‍Levels of the most toxic ‘forever chemicals’ in England’s rivers dropped by nearly a thirdAccording to new data, over the past decade, the levels of the two most toxic “forever chemicals,” PFOS and PFOA, have dropped by nearly a third.After evidence continued to show their negative impact on both human health and the environment, England implemented strict restrictions on their use in products.More generally known as PFAS, the chemicals were developed in the U.S.",
+                        "in the 1930s, but the qualities that drove their popularity have meant they take a long time to break down naturally."
+                    ]
+                },
+                {
+                    "sentence": "Ces composés, regroupés sous le terme de PFAS, sont réputés pour leur lente dégradation naturelle.",
+                    "source_passages": [
+                        "in the 1930s, but the qualities that drove their popularity have meant they take a long time to break down naturally."
+                    ]
+                },
+                {
+                    "sentence": "La baisse observée est liée à la mise en place de restrictions strictes sur leur usage, après que leur impact négatif sur la santé humaine et l'environnement ait été démontré.",
+                    "source_passages": [
+                        "While half of mangroves were destroyed globally in the 20th century, new analyses have found they are now expanding faster than they are declining.→ Read more​‍Levels of the most toxic ‘forever chemicals’ in England’s rivers dropped by nearly a thirdAccording to new data, over the past decade, the levels of the two most toxic “forever chemicals,” PFOS and PFOA, have dropped by nearly a third.After evidence continued to show their negative impact on both human health and the environment, England implemented strict restrictions on their use in products.More generally known as PFAS, the chemicals were developed in the U.S."
+                    ]
+                },
+                {
+                    "sentence": "Cette réduction constitue un pas concret vers une meilleure qualité de l'eau et la restauration des milieux aquatiques, tout en diminuant l'exposition des populations à ces polluants.",
+                    "source_passages": [
+                        "While half of mangroves were destroyed globally in the 20th century, new analyses have found they are now expanding faster than they are declining.→ Read more​‍Levels of the most toxic ‘forever chemicals’ in England’s rivers dropped by nearly a thirdAccording to new data, over the past decade, the levels of the two most toxic “forever chemicals,” PFOS and PFOA, have dropped by nearly a third.After evidence continued to show their negative impact on both human health and the environment, England implemented strict restrictions on their use in products.More generally known as PFAS, the chemicals were developed in the U.S."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-36bce7a315260ab3c4d22ebc",
+            "subject_id": "source-ce34e875139ea6a0e86e432f87d06300",
+            "collected_at": "2026-11-29T07:26:42+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What are Christmas tree worms?",
+                    "url": "https://oceanservice.noaa.gov/facts/xmas-tree.html"
+                }
+            ],
+            "source_sha256": "4834ab0d33847a186e39a94b96755ee2f978150c7a231306d27b2c03b02b0995",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Spirobranchus_giganteus_2009,_white_christmas_tree_worm.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "edd0da4ac9d8a9255ca6cdcbf5bf2bfa3aba0f19",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La compréhension accrue du fonctionnement des vers arbres de Noël permet de mieux distinguer leurs appendices respiratoires spécifiques, les radioles, qui servent aussi à la capture de nourriture microscopique.",
+                "beneficiaries": "Les scientifiques et amateurs de la vie marine bénéficient d'une meilleure identification et compréhension de ces vers marins, présents dans les récifs coralliens tropicaux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les vers arbres de Noël, nom commun de Spirobranchus giganteus, sont de petits vers marins vivant sur les récifs coralliens tropicaux.",
+                    "source_passages": [
+                        "\"Christmas tree worm\" is the common name for a marine worm that lives on tropical coral reefs around the world."
+                    ]
+                },
+                {
+                    "sentence": "Leur nom vient de leurs deux « couronnes » colorées en spirale, visibles au-dessus du corail.",
+                    "source_passages": [
+                        "The common name for these worms is derived from their appearance, not their habitat or diet.",
+                        "Each worm has two brightly colored crowns that protrude from its tube-like body."
+                    ]
+                },
+                {
+                    "sentence": "Ces structures, appelées radioles, sont des appendices plumeux qui assurent à la fois la respiration et la capture du phytoplancton pour se nourrir.",
+                    "source_passages": [
+                        "These Christmas tree-like crowns are composed of radioles, or hair-like appendages radiating from the worm’s central spine.",
+                        "These appendages are used for respiration and to catch dinner, which typically consists of microscopic plants, or phytoplankton, floating in the water."
+                    ]
+                },
+                {
+                    "sentence": "Les vers demeurent dans des tubes creusés dans le corail et peuvent se rétracter rapidement en cas de danger.",
+                    "source_passages": [
+                        "These worms are sedentary, meaning that once they find a place they like, they don’t move much.",
+                        "In fact, while the colorful crowns of these worms are visible, most of their bodies are anchored in burrows that they bore into live coral.",
+                        "When startled, Christmas tree worms rapidly retract into their burrows, hiding from would-be predators."
+                    ]
+                },
+                {
+                    "sentence": "La distinction précise des radioles comme organes multifonctions éclaire leur rôle écologique et facilite l'observation de ces vers, qui mesurent en moyenne 3,8 centimètres.",
+                    "source_passages": [
+                        "These Christmas tree-like crowns are composed of radioles, or hair-like appendages radiating from the worm’s central spine.",
+                        "These appendages are used for respiration and to catch dinner, which typically consists of microscopic plants, or phytoplankton, floating in the water.",
+                        "They aren’t very big, averaging about 3.8 centimeters in length."
+                    ]
+                },
+                {
+                    "sentence": "Cette meilleure connaissance aide à étudier la biodiversité des récifs et leurs interactions biologiques.",
+                    "source_passages": [
+                        "\"Christmas tree worm\" is the common name for a marine worm that lives on tropical coral reefs around the world.",
+                        "These appendages are used for respiration and to catch dinner, which typically consists of microscopic plants, or phytoplankton, floating in the water.",
+                        "They are some of the most widely recognized polychaetes, or marine burrowing, segmented worms out there."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-2cdbd4641795b687d1267dc1",
+            "subject_id": "Q6145",
+            "collected_at": "2026-11-29T07:26:51+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Erinaceus europaeus",
+                    "url": "https://fr.wikipedia.org/wiki/Erinaceus_europaeus"
+                }
+            ],
+            "source_sha256": "1c3787a762af567b652ae5682b2c9dfbe27ccb943a9fd317dc9b23ebd9e8c4f3",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_3.JPG",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "54502cfc41d05881b42f842704ebb07260eca06f",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le Hérisson d'Europe est désormais reconnu comme une espèce quasi menacée, signalant une prise de conscience accrue de son déclin dans plusieurs pays d'Europe de l'Ouest.",
+                "beneficiaries": "Le hérisson d'Europe, ainsi que les écosystèmes qui bénéficient de sa présence, sont les principaux concernés par cette nouvelle classification."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le Hérisson commun, Erinaceus europaeus, est un petit mammifère omnivore, autrefois classé comme espèce de préoccupation mineure.",
+                    "source_passages": [
+                        "Le Hérisson commun (Erinaceus europaeus), également nommé Hérisson d'Europe, est une espèce de petits mammifères, omnivore et nocturne, de la famille des Erinaceidae, classée dans l'ordre des Eulipotyphla."
+                    ]
+                },
+                {
+                    "sentence": "Depuis 2024, il figure sur la liste des espèces quasi menacées selon l'UICN.",
+                    "source_passages": [
+                        "En 2024, son statut de vulnérabilité a changé : antérieurement classé en « préoccupation mineure » sur la liste rouge de l'Union internationale pour la conservation de la nature (UICN), cette espèce est désormais classée espèce « quasi menacée »."
+                    ]
+                },
+                {
+                    "sentence": "Ce changement traduit une baisse rapide de ses populations surtout en Europe de l'Ouest, incluant la Norvège, la Belgique ou l'Allemagne.",
+                    "source_passages": [
+                        "Ce changement de statut, annoncé lors de la COP16 sur la biodiversité, reflète un déclin rapide de sa population dans de nombreux pays d’Europe de l’Ouest, notamment au Royaume-Uni, en Norvège, en Suède, au Danemark, en Belgique, aux Pays-Bas, en Allemagne et en Autriche."
+                    ]
+                },
+                {
+                    "sentence": "Protégé en France et par la Convention de Berne, le suivi de ce déclin vise à mieux comprendre les pressions environnementales pesant sur les milieux ruraux et urbains partagés avec ce hérisson.",
+                    "source_passages": [
+                        "Espèce envahissante en Nouvelle-Zélande, où il a été introduit, cet animal est, au contraire, en Europe, une espèce protégée par la Convention de Berne et en France, par l’arrêté du 23 avril 2007."
+                    ]
+                },
+                {
+                    "sentence": "Cette évolution souligne l'importance des habitats diversifiés et des pratiques favorables à la biodiversité pour maintenir les populations de cette espèce.",
+                    "source_passages": [
+                        "Ce changement de statut, annoncé lors de la COP16 sur la biodiversité, reflète un déclin rapide de sa population dans de nombreux pays d’Europe de l’Ouest, notamment au Royaume-Uni, en Norvège, en Suède, au Danemark, en Belgique, aux Pays-Bas, en Allemagne et en Autriche."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "id": "generated-31363c06f73bc7d9d94c",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-f1dde55e06ccbf1cdb389215",
+            "title": "Les décès sur les routes américaines atteignent leur plus bas niveau depuis 2014",
+            "body": "Au cours du premier semestre 2026, les États-Unis ont enregistré une baisse notable du nombre de décès liés aux accidents de la circulation. Ce recul porte le taux de mortalité routière au plus bas niveau enregistré depuis 2014. Cette tendance positive bénéficie à l’ensemble des usagers de la route, améliorant la sécurité quotidienne sur les infrastructures routières. Bien que les chiffres précis de cette diminution ne soient pas détaillés, cette évolution marque un progrès tangible en matière de sécurité routière. L'image accompagnant cette nouvelle illustre symboliquement la culture de la sécurité routière avec un timbre soviétique de 1979 consacré à ce thème, soulignant l'importance historique et mondiale de la prévention des accidents de la route.",
+            "category": "Initiatives positives",
+            "location": "États-Unis",
+            "image_description": "Un timbre de 1979 de l'Union soviétique illustrant la sécurité du trafic routier.",
+            "image_caption": "Illustration documentaire générale sur la sécurité routière, timbre de l'URSS, 1979 — Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/94717319f3ebd98b65b5765d8ab15f1652f0261c49207b12c83bb45f2b7d29cf.jpg",
+            "image_credit": "Post of the Soviet Union, designer E. Aniskin / Почта СССР, художник Е. Анискин · own scan · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Safety_of_Road_Traffic._1979_USSR_Postage_stamp.jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-11-28",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-28-2026"
+                }
+            ],
+            "subject_id": "news-68ff6576c5040a88b8a9795bdaeaf32b",
+            "published_at": "2026-11-29",
+            "country": "Monde",
+            "source_published_at": "2026-11-28"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-a626faed2d11ec6c2b303ff9",
+            "title": "Baisse significative des produits chimiques persistants dans les rivières en Angleterre",
+            "body": "Depuis une dizaine d'années, l'Angleterre a réussi à réduire d'environ un tiers la concentration de deux substances chimiques parmi les plus toxiques et persistantes, les PFOS et PFOA, dans ses cours d'eau. Ces composés, regroupés sous le terme de PFAS, sont réputés pour leur lente dégradation naturelle. La baisse observée est liée à la mise en place de restrictions strictes sur leur usage, après que leur impact négatif sur la santé humaine et l'environnement ait été démontré. Cette réduction constitue un pas concret vers une meilleure qualité de l'eau et la restauration des milieux aquatiques, tout en diminuant l'exposition des populations à ces polluants.",
+            "category": "Initiatives positives",
+            "location": "Angleterre",
+            "image_description": "Mousse contenant des PFAS sur la rive de la rivière Huron dans le Michigan.",
+            "image_caption": "Illustration documentaire générale : mousse formée par des PFAS le long de la rivière Huron (Michigan).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/6f5bacc51bc52ba8db04f443c23986e05650bfe25589240c36095fd99426e0c8.jpg",
+            "image_credit": "MountainFae · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:PFAS_pollution_along_Huron_River.png",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-11-21",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-november-21-2026"
+                }
+            ],
+            "subject_id": "news-bfb785c914244e468cb9656d40c4a59b",
+            "published_at": "2026-11-29",
+            "country": "Monde",
+            "source_published_at": "2026-11-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-36bce7a315260ab3c4d22ebc",
+            "title": "Les vers arbres de Noël : comprendre leurs appendices colorés",
+            "body": "Les vers arbres de Noël, nom commun de Spirobranchus giganteus, sont de petits vers marins vivant sur les récifs coralliens tropicaux. Leur nom vient de leurs deux « couronnes » colorées en spirale, visibles au-dessus du corail. Ces structures, appelées radioles, sont des appendices plumeux qui assurent à la fois la respiration et la capture du phytoplancton pour se nourrir. Les vers demeurent dans des tubes creusés dans le corail et peuvent se rétracter rapidement en cas de danger. La distinction précise des radioles comme organes multifonctions éclaire leur rôle écologique et facilite l'observation de ces vers, qui mesurent en moyenne 3,8 centimètres. Cette meilleure connaissance aide à étudier la biodiversité des récifs et leurs interactions biologiques.",
+            "category": "Nature et animaux",
+            "location": "Récifs coralliens tropicaux dans le monde",
+            "image_description": "Image montrant Spirobranchus giganteus avec ses deux couronnes spirales blanches, caractéristiques ressemblant à des arbres de Noël, fixées sur un corail vivant.",
+            "image_caption": "Illustration documentaire générale : un ver arbre de Noël (Spirobranchus giganteus) exposant ses deux radioles spiralées utilisées pour la respiration et la capture de nourriture, visible sur un corail tropical. Photo Kevin King, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/653caa1cdae875e284bf03d9bc5c024386ff0e8d621e2358dcc8a5c4161d3903.jpg",
+            "image_credit": "Kevin King · originally posted to Flickr as Nekton Rorqual 2009, white christmas tree worm · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Spirobranchus_giganteus_2009,_white_christmas_tree_worm.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What are Christmas tree worms?",
+                    "url": "https://oceanservice.noaa.gov/facts/xmas-tree.html"
+                }
+            ],
+            "subject_id": "source-ce34e875139ea6a0e86e432f87d06300",
+            "published_at": "2026-11-29",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-2cdbd4641795b687d1267dc1",
+            "title": "Le Hérisson d'Europe : un indicateur de la santé des milieux naturels face à son déclin",
+            "body": "Le Hérisson commun, Erinaceus europaeus, est un petit mammifère omnivore, autrefois classé comme espèce de préoccupation mineure. Depuis 2024, il figure sur la liste des espèces quasi menacées selon l'UICN. Ce changement traduit une baisse rapide de ses populations surtout en Europe de l'Ouest, incluant la Norvège, la Belgique ou l'Allemagne. Protégé en France et par la Convention de Berne, le suivi de ce déclin vise à mieux comprendre les pressions environnementales pesant sur les milieux ruraux et urbains partagés avec ce hérisson. Cette évolution souligne l'importance des habitats diversifiés et des pratiques favorables à la biodiversité pour maintenir les populations de cette espèce.",
+            "category": "Nature et animaux",
+            "location": "Europe",
+            "image_description": "Un hérisson d'Europe (Erinaceus europaeus) photographié en Finlande, présentant son pelage épineux distinctif.",
+            "image_caption": "Illustration documentaire générale : un hérisson d'Europe en milieu naturel, Finlande.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/0671b240d943f48e5beeef3eff6ab3567400948ef4be567622e82b140d474e1c.jpg",
+            "image_credit": "kallerna · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Erinaceus_europaeus_3.JPG",
+            "sources": [
+                {
+                    "label": "Wikipédia · Erinaceus europaeus",
+                    "url": "https://fr.wikipedia.org/wiki/Erinaceus_europaeus"
+                }
+            ],
+            "subject_id": "Q6145",
+            "published_at": "2026-11-29",
+            "country": "Monde"
+        }
+    ]
+}
