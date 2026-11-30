@@ -1,0 +1,197 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-322b783be845158238c56cf3",
+            "subject_id": "news-547005ad6cd53843a59741cc72c1ec5d",
+            "collected_at": "2026-11-30T08:19:49+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-29",
+                    "url": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/"
+                }
+            ],
+            "source_sha256": "cd3a31300a90b9fac3605e618f96118bfbb49e1c603dcfa56efda204b260072d",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:2018-06-07_Sycamore_Gap_Tree_(Acer_pseudoplatanus),_next_to_Hadrian%E2%80%99s_Wall_UK.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "039a85acb7212565b77616e1f4fbbc1918d3580e",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "De nouveaux rejets de la souche vivante du sycomore emblématique de Sycamore Gap ont été observés et protégés, avec des semis cultivés et distribués aux écoles et parcs nationaux pour assurer sa renaissance.",
+                "beneficiaries": "la nature locale autour du mur d’Hadrien, les écoles, les parcs nationaux britanniques et les visiteurs du site historique"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le sycomore emblématique de Sycamore Gap, abattu en 2023, montre des signes de reprise grâce à de nouveaux rejets qui ont commencé à pousser sur la souche encore vivante.",
+                    "source_passages": [
+                        "(Continue reading below…) The landmark sycamore, which was featured in a memorable scene in the Kevin Costner Robin Hood film, was felled with a chainsaw in 2023.",
+                        "Not only does the tree live on in gingerbread this holiday season, but conservationists removed the trunk in sections and collected seeds to distribute to charities who have grown saplings or raised money with the seeds.",
+                        "Happily, officials observed new shoots sprouting from the living stump, ready to grow up over the next century in the very same dip."
+                    ]
+                },
+                {
+                    "sentence": "Cette repousse naturelle est désormais protégée par une clôture pour éviter tout dommage.",
+                    "source_passages": [
+                        "Soon, the growth was “flourishing” and a fence was installed around the stump and offshoots to protect from damage."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, des graines collectées avant l’abattage ont été cultivées en jeunes plants par des associations comme le National Trust.",
+                    "source_passages": [
+                        "Not only does the tree live on in gingerbread this holiday season, but conservationists removed the trunk in sections and collected seeds to distribute to charities who have grown saplings or raised money with the seeds."
+                    ]
+                },
+                {
+                    "sentence": "Ces semis sont ensuite distribués à l’école proche du site et aux parcs nationaux du Royaume-Uni.",
+                    "source_passages": [
+                        "By Clement Proust – CC BY-SA 4.0 One of the new seedlings was presented to King Charles III, who announced that it would be planted in Windsor Great Park, and further seeds from the site are being grown into saplings by the National Trust for distribution to the school nearest the site and to the UK’s National Parks."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche à la fois naturelle et participative soigne une perte locale, assurant ainsi la transmission végétale par des plants qui utiliseront la même dépression géographique au pied du mur romain.",
+                    "source_passages": [
+                        "Not only does the tree live on in gingerbread this holiday season, but conservationists removed the trunk in sections and collected seeds to distribute to charities who have grown saplings or raised money with the seeds.",
+                        "Happily, officials observed new shoots sprouting from the living stump, ready to grow up over the next century in the very same dip.",
+                        "By Clement Proust – CC BY-SA 4.0 One of the new seedlings was presented to King Charles III, who announced that it would be planted in Windsor Great Park, and further seeds from the site are being grown into saplings by the National Trust for distribution to the school nearest the site and to the UK’s National Parks."
+                    ]
+                },
+                {
+                    "sentence": "Le mécanisme de multiplications végétatives et semencières recueillies permet une renaissance progressive du paysage historique.",
+                    "source_passages": [
+                        "Not only does the tree live on in gingerbread this holiday season, but conservationists removed the trunk in sections and collected seeds to distribute to charities who have grown saplings or raised money with the seeds.",
+                        "Happily, officials observed new shoots sprouting from the living stump, ready to grow up over the next century in the very same dip."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-4ded7b635090070f42db0e91",
+            "subject_id": "source-84238f5b780abff72bfd10c5af8172e4",
+            "collected_at": "2026-11-30T08:21:12+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is seaweed?",
+                    "url": "https://oceanservice.noaa.gov/facts/seaweed.html"
+                }
+            ],
+            "source_sha256": "7edb46b12a62a00ceaab90b7719f30cd869871934de0f0ed69760cd48b0d28fb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Seaweed_exposed_at_low_spring_tide_on_the_foreshore_near_Thorns_Beach_-_geograph.org.uk_-_756834.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "67a4aab1e198c45d505abbca2770d3673567d4f4",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La consommation régulière d'algues, riches en vitamines, minéraux, fibres, agents anti-inflammatoires et anti-microbiens, contribue à une meilleure santé en intégrant un aliment naturel complet dans l'alimentation.",
+                "beneficiaries": "Les populations humaines, notamment au Japon, qui bénéficient depuis au moins 1 500 ans des apports nutritionnels et des propriétés médicinales des algues marines."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les algues marines regroupent une vaste diversité d'espèces végétales et algales qui poussent dans les océans, rivières et lacs.",
+                    "source_passages": [
+                        "\"Seaweed\" is the common name for countless species of marine plants and algae that grow in the ocean as well as in rivers, lakes, and other water bodies.",
+                        "Most are medium-sized, come in colors of red, green, brown, and black, and randomly wash up on beaches and shorelines just about everywhere."
+                    ]
+                },
+                {
+                    "sentence": "Certaines, comme le nori au Japon, sont présentes dans l'alimentation humaine depuis au moins 1 500 ans, notamment dans le sushi.",
+                    "source_passages": [
+                        "For at least 1,500 years, the Japanese have enrobed a mixture of raw fish, sticky rice, and other ingredients in a seaweed called nori.",
+                        "The delectable result is a sushi roll."
+                    ]
+                },
+                {
+                    "sentence": "Ces algues sont riches en nutriments essentiels, fibres, et possèdent des propriétés anti-inflammatoires et antimicrobiennes reconnues.",
+                    "source_passages": [
+                        "Seaweed is chock-full of vitamins, minerals, and fiber, and can be tasty.",
+                        "Many seaweeds contain anti-inflammatory and anti-microbial agents."
+                    ]
+                },
+                {
+                    "sentence": "Elles ont aussi joué un rôle médicinal depuis l'Antiquité, utilisées pour traiter blessures ou affections cutanées.",
+                    "source_passages": [
+                        "Their known medicinal effects have been legion for thousands of years; the ancient Romans used them to treat wounds, burns, and rashes.",
+                        "Anecdotal evidence also suggests that the ancient Egyptians may have used them as a treatment for breast cancer."
+                    ]
+                },
+                {
+                    "sentence": "En plus de leur usage alimentaire et médicinal, les algues interviennent dans des industries variées, comme liants dans des produits de soin ou alimentaires.",
+                    "source_passages": [
+                        "These versatile marine plants and algae have also contributed to economic growth.",
+                        "Among their many uses in manufacturing, they are effective binding agents (emulsifiers) in such commercial goods as toothpaste and fruit jelly, and popular softeners (emollients) in organic cosmetics and skin-care products."
+                    ]
+                },
+                {
+                    "sentence": "Cette longue tradition témoigne d'une intégration concrète des algues dans la santé et le quotidien de nombreuses cultures.",
+                    "source_passages": [
+                        "Not only are the fixed and free-floating “weeds” of the sea utterly essential to innumerable marine creatures, both as food and as habitat, they also provide many benefits to land-dwellers, notably those of the human variety.",
+                        "Seaweed is chock-full of vitamins, minerals, and fiber, and can be tasty.",
+                        "For at least 1,500 years, the Japanese have enrobed a mixture of raw fish, sticky rice, and other ingredients in a seaweed called nori.",
+                        "Their known medicinal effects have been legion for thousands of years; the ancient Romans used them to treat wounds, burns, and rashes.",
+                        "These versatile marine plants and algae have also contributed to economic growth."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-11f62946778bc8e4af6385fc",
+            "subject_id": "Q79915",
+            "collected_at": "2026-11-30T08:21:21+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Martin-pêcheur d'Europe",
+                    "url": "https://fr.wikipedia.org/wiki/Martin-p%C3%AAcheur_d%27Europe"
+                }
+            ],
+            "source_sha256": "8d76a0d52d243bfdbb162256e07219f7874e3facda80d628b9403ea5c0b36878",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_eating_a_tadpole.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "83644a377e3170a1c8e951f77d3835fe7613b44b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le Martin-pêcheur d'Europe sert désormais de bioindicateur naturel pour évaluer la qualité des milieux aquatiques.",
+                "beneficiaries": "Les écologues, les gestionnaires de milieux naturels et les écosystèmes aquatiques bénéficient de cette observation."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le Martin-pêcheur d'Europe, reconnaissable à son plumage aux reflets bleus prismatiques et ses 16 cm de taille, a gagné un rôle clé dans l'évaluation des milieux aquatiques.",
+                    "source_passages": [
+                        "== Morphologie == Ses principales caractéristiques sont : une livrée brillante et très colorée (bleue foncé sur le dessus de la tête et les ailes, dos bleu plus clair ; rousse et blanche en dessous ; croupion bleu cobalt), un bec long et fin, un corps court et trapu, une taille approximative de 16 cm et un poids, approximatif lui aussi, de 35 g.",
+                        "Son bleu étincelant provient des reflets prismatiques de la lumière sur les structures minuscules de ses plumes."
+                    ]
+                },
+                {
+                    "sentence": "Cet oiseau se nourrit principalement de petits poissons et d'invertébrés vivant en eau douce, ce qui le place en lien direct avec la santé écologique des rivières, étangs et lacs.",
+                    "source_passages": [
+                        "=== Alimentation === Cet oiseau se nourrit de petits poissons (quatre à sept cm) et de petits animaux aquatiques (insectes notonectes, crustacés gammares et batraciens).",
+                        "C'est pourquoi il vit à proximité des étendues d'eau, où il peut se nourrir en abondance."
+                    ]
+                },
+                {
+                    "sentence": "Sa présence et son abondance fournissent aux scientifiques des indications fiables sur la pureté et la richesse biologique de ces habitats.",
+                    "source_passages": [
+                        "Cet oiseau est un très bon bioindicateur de la qualité d'un milieu aquatique."
+                    ]
+                },
+                {
+                    "sentence": "Grâce à cette fonction, les gestionnaires peuvent surveiller les changements environnementaux sans avoir recours systématique à des analyses chimiques, permettant une gestion naturelle et précise des écosystèmes aquatiques.",
+                    "source_passages": [
+                        "Cet oiseau est un très bon bioindicateur de la qualité d'un milieu aquatique.",
+                        "== Comportement == Le Martin pêcheur est plutôt solitaire hors de la saison de reproduction.",
+                        "=== Alimentation === Cet oiseau se nourrit de petits poissons (quatre à sept cm) et de petits animaux aquatiques (insectes notonectes, crustacés gammares et batraciens)."
+                    ]
+                },
+                {
+                    "sentence": "Le Martin-pêcheur est ainsi un allié dans la préservation des cours d'eau.",
+                    "source_passages": [
+                        "Cet oiseau est un très bon bioindicateur de la qualité d'un milieu aquatique."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

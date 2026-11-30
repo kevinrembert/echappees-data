@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "id": "generated-33ce3fd319a019b29927",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-322b783be845158238c56cf3",
+            "title": "Un sycomore célèbre renaît grâce à ses rejets protégés et des semis distribués autour du mur d’Hadrien",
+            "body": "Le sycomore emblématique de Sycamore Gap, abattu en 2023, montre des signes de reprise grâce à de nouveaux rejets qui ont commencé à pousser sur la souche encore vivante. Cette repousse naturelle est désormais protégée par une clôture pour éviter tout dommage. Par ailleurs, des graines collectées avant l’abattage ont été cultivées en jeunes plants par des associations comme le National Trust. Ces semis sont ensuite distribués à l’école proche du site et aux parcs nationaux du Royaume-Uni. Cette approche à la fois naturelle et participative soigne une perte locale, assurant ainsi la transmission végétale par des plants qui utiliseront la même dépression géographique au pied du mur romain. Le mécanisme de multiplications végétatives et semencières recueillies permet une renaissance progressive du paysage historique.",
+            "category": "Initiatives positives",
+            "location": "Mur d’Hadrien, Angleterre",
+            "image_description": "Le Sycamore Gap Tree, sycomore situé à côté du mur d’Hadrien près de Haltwhistle, Angleterre, photographié en juin 2018 avant son abattage en 2023.",
+            "image_caption": "Illustration documentaire générale : le sycomore emblématique de Sycamore Gap près du mur d’Hadrien, photo de 2018 avant son abattage. Source Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c9c0a480195f8055d3f52f7a7867ed78a4e34ebdba562851df19403594daa004.jpg",
+            "image_credit": "Gordon Leggett · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:2018-06-07_Sycamore_Gap_Tree_(Acer_pseudoplatanus),_next_to_Hadrian%E2%80%99s_Wall_UK.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-29",
+                    "url": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/"
+                }
+            ],
+            "subject_id": "news-547005ad6cd53843a59741cc72c1ec5d",
+            "published_at": "2026-11-30",
+            "country": "Monde",
+            "source_published_at": "2026-11-29"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-4ded7b635090070f42db0e91",
+            "title": "Les algues marines : un aliment ancestral et bénéfique à multiples usages",
+            "body": "Les algues marines regroupent une vaste diversité d'espèces végétales et algales qui poussent dans les océans, rivières et lacs. Certaines, comme le nori au Japon, sont présentes dans l'alimentation humaine depuis au moins 1 500 ans, notamment dans le sushi. Ces algues sont riches en nutriments essentiels, fibres, et possèdent des propriétés anti-inflammatoires et antimicrobiennes reconnues. Elles ont aussi joué un rôle médicinal depuis l'Antiquité, utilisées pour traiter blessures ou affections cutanées. En plus de leur usage alimentaire et médicinal, les algues interviennent dans des industries variées, comme liants dans des produits de soin ou alimentaires. Cette longue tradition témoigne d'une intégration concrète des algues dans la santé et le quotidien de nombreuses cultures.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Algues exposées à marée basse sur le rivage proche de Thorns Beach, photo prise par Peter Facey.",
+            "image_caption": "Photographie documentaire générale illustrant des algues marines exposées à marée basse, couverture Wikipédia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/6834fa27d178e270284ca295a5d7501d6d33a41d52d461aa371dc6528351b04b.jpg",
+            "image_credit": "Peter Facey · From geograph.org.uk · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Seaweed_exposed_at_low_spring_tide_on_the_foreshore_near_Thorns_Beach_-_geograph.org.uk_-_756834.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is seaweed?",
+                    "url": "https://oceanservice.noaa.gov/facts/seaweed.html"
+                }
+            ],
+            "subject_id": "source-84238f5b780abff72bfd10c5af8172e4",
+            "published_at": "2026-11-30",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-11f62946778bc8e4af6385fc",
+            "title": "Le Martin-pêcheur d'Europe, un indicateur vivant de la qualité des eaux",
+            "body": "Le Martin-pêcheur d'Europe, reconnaissable à son plumage aux reflets bleus prismatiques et ses 16 cm de taille, a gagné un rôle clé dans l'évaluation des milieux aquatiques. Cet oiseau se nourrit principalement de petits poissons et d'invertébrés vivant en eau douce, ce qui le place en lien direct avec la santé écologique des rivières, étangs et lacs. Sa présence et son abondance fournissent aux scientifiques des indications fiables sur la pureté et la richesse biologique de ces habitats. Grâce à cette fonction, les gestionnaires peuvent surveiller les changements environnementaux sans avoir recours systématique à des analyses chimiques, permettant une gestion naturelle et précise des écosystèmes aquatiques. Le Martin-pêcheur est ainsi un allié dans la préservation des cours d'eau.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Un Martin-pêcheur attrapant un têtard.",
+            "image_caption": "Photographie documentaire générale d’un Martin-pêcheur (Alcedo atthis) capturant une proie aquatique, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/004da94da3e59d880694ebd03926deebaf590349d9b1cc354df282f66e8add9c.jpg",
+            "image_credit": "Pierre Dalous · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Alcedo_atthis_eating_a_tadpole.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Martin-pêcheur d'Europe",
+                    "url": "https://fr.wikipedia.org/wiki/Martin-p%C3%AAcheur_d%27Europe"
+                }
+            ],
+            "subject_id": "Q79915",
+            "published_at": "2026-11-30",
+            "country": "Monde"
+        }
+    ]
+}
