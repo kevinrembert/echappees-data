@@ -1,0 +1,442 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-becee133617c9fe20dfe1c3f",
+            "subject_id": "news-1e3bd5215c7959f05e2548b25a924a3d",
+            "collected_at": "2026-12-01T16:03:09+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-01",
+                    "url": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/"
+                }
+            ],
+            "source_sha256": "1bd2aff73fe75f59b071f330fb4159c8aab0b0ed75d5bc0a34f82249833a3132",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Edinburgh_Corporation_Transport_ancilliary_vehicle_Bedford_TK_tower_truck_USX_604L_Madder_and_White_livery,_Scottish_Vintage_Bus_Museum,_16_May_2010.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "6790010360e6aa446eca00aaaaab1c74c15e226c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le camion de dépannage appartenant autrefois au grand-père décédé a été restitué à sa famille, offrant un lien tangible avec leur passé familial.",
+                "beneficiaries": "La famille de Cole Schmidt, en particulier lui-même et son nouveau-né, qui bénéficient d’un héritage matériel et sentimental restauré."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À Whitehall, un camion de dépannage de 1968, autrefois la propriété du grand-père de Cole Schmidt, a retrouvé sa place auprès de sa famille après plus d’une décennie.",
+                    "source_passages": [
+                        "28-year-old Cole Schmidt had not seen the vintage International Harvester since 2015, when his grandfather Ron Vink sold it while facing mounting medical expenses.",
+                        "Schmidt first saw the faded red truck on Facebook Marketplace and immediately recognized the vehicle he’d grown up riding in."
+                    ]
+                },
+                {
+                    "sentence": "Vendu en 2015 face à des difficultés, le véhicule est apparu par hasard sur une plateforme de vente en ligne, reconnu immédiatement par Cole.",
+                    "source_passages": [
+                        "28-year-old Cole Schmidt had not seen the vintage International Harvester since 2015, when his grandfather Ron Vink sold it while facing mounting medical expenses.",
+                        "Schmidt first saw the faded red truck on Facebook Marketplace and immediately recognized the vehicle he’d grown up riding in."
+                    ]
+                },
+                {
+                    "sentence": "Malgré un budget limité, il a contacté le vendeur, Rob Allor, qui avait acquis le camion pour le restaurer.",
+                    "source_passages": [
+                        "Allor, a retired Army veteran and former diesel mechanic from St.",
+                        "Ignace, had bought the truck in 2024 with plans to restore it."
+                    ]
+                },
+                {
+                    "sentence": "Ce dernier a décliné l’offre financière modeste, préférant offrir l’utilitaire à la famille.",
+                    "source_passages": [
+                        "Cole Schmidt, left, with Rob Allor after Allor delivered a tow truck belonging to Schmidt’s late grandfather – supplied to WA Post as a courtesy of Rob Allor A Michigan man was shocked to see his grandfather’s tow truck after a seller turned down his lowball cash offer in order to give it to him for free.",
+                        "Suddenly 11 years later, it was pulling into Schmidt’s driveway after its owner rejected his lowball cash offer in favor of a higher bid—in truth a compassionate ruse.",
+                        "Who can say why he decided not only to turn down Schmidt’s $1,200 offer, but also to work in concert with Schmidt’s wife, Destiny, and father, Dave, to arrange a surprise delivery?"
+                    ]
+                },
+                {
+                    "sentence": "Allor a organisé la livraison surprise du camion, accompagné de la remise officielle des documents.",
+                    "source_passages": [
+                        "That’s exactly what the veteran did, however, renting a trailer and driving some five hours to the family’s home on October 12th.",
+                        "After handing over the title, Allor stayed to share a meal with the family."
+                    ]
+                },
+                {
+                    "sentence": "Cole Schmidt, lui-même conducteur de dépanneuse, prévoit d’entreprendre sa restauration, notamment la remise en état des freins, et espère pouvoir un jour faire découvrir le véhicule à son fils, perpétuant ainsi un héritage familial concret.",
+                    "source_passages": [
+                        "GREAT GIVING: Buddhist Monks on Peace Walk Receive New Escort Vehicle Following Near Fatal Crash Schmidt is now working on restoring it, starting with the brakes, with hopes of eventually taking his 5-month-old son, Bodhi, out for a ride in the same truck that carried him on so many childhood adventures with his grandfather."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-141e294bbdef8ff994104cec",
+            "subject_id": "news-bf3adea9f16d45b10cd3d51936ffedba",
+            "collected_at": "2026-12-01T16:03:23+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-11-26",
+                    "url": "https://www.cnrs.fr/fr/presse/le-rein-comme-ne-la-jamais-vu-lechographie"
+                }
+            ],
+            "source_sha256": "34bf76843f4cd2b79c75e8cb0f562b6af9bf6abbe7f251eac28c40d8ce7acb5f",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ultrasound_image_of_kidney_110315151544_1522200.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "92751fbe447dc1c502968e0a7cf83ee409f3448c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une nouvelle technique d'échographie a permis, pour la première fois, de visualiser le réseau vasculaire complet et les flux sanguins dans un rein humain entier.",
+                "beneficiaries": "Les patients atteints de maladies rénales liées à des défauts de vascularisation ainsi que les professionnels de santé pour améliorer les diagnostics."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une équipe de chercheurs de l’Inserm à Paris a développé une technique d’échographie capable d’imager intégralement le réseau vasculaire et les flux sanguins dans un rein humain.",
+                    "source_passages": [
+                        "© Alexandre Dizeux, Physics for Medicine /Inserm -A +A Contact(s) Inserm - Bureau de presse CNRS - Service de Presse Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Téléchargez le communiqué de presse (306.95 Ko) Imagerie Le rein comme on ne l’a jamais vu à l’échographie 26 novembre 2026 Vivant -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier.",
+                        "Pour cela, les chercheurs ont utilisé une nouvelle technique d’échographie développée au sein de leur laboratoire précédemment éprouvée chez l’animal, qui pourrait à terme, être étendue à d’autres organes."
+                    ]
+                },
+                {
+                    "sentence": "Cette avancée offre une nouvelle perspective pour mieux comprendre les maladies rénales associées à des anomalies de vascularisation, en permettant un diagnostic plus précis.",
+                    "source_passages": [
+                        "Une première qui ouvre de belles perspectives cliniques : améliorer la connaissance et le diagnostic de maladies rénales liées à des défauts de vascularisation.",
+                        "© Alexandre Dizeux, Physics for Medicine /Inserm -A +A Contact(s) Inserm - Bureau de presse CNRS - Service de Presse Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Téléchargez le communiqué de presse (306.95 Ko) Imagerie Le rein comme on ne l’a jamais vu à l’échographie 26 novembre 2026 Vivant -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Pour la première fois, une équipe de recherche de l’Inserm de l’institut Physique pour la médecine (Inserm/ESPCI Paris-PSL/CNRS) à Paris est parvenue à visualiser chez l’humain, l’ensemble du réseau vasculaire et les flux sanguins, à l’échelle d’un rein entier."
+                    ]
+                },
+                {
+                    "sentence": "La méthode, qui avait déjà montré son efficacité sur des animaux, pourrait à terme être appliquée à d’autres organes.",
+                    "source_passages": [
+                        "Pour cela, les chercheurs ont utilisé une nouvelle technique d’échographie développée au sein de leur laboratoire précédemment éprouvée chez l’animal, qui pourrait à terme, être étendue à d’autres organes."
+                    ]
+                },
+                {
+                    "sentence": "Publiés dans The Lancet Medical Imaging & Theranostics, ces résultats illustrent comment une meilleure connaissance du fonctionnement rénal pourrait soutenir l’évolution des pratiques médicales.",
+                    "source_passages": [
+                        "Les résultats sont publiés dans The Lancet Medical Imaging & Theranostics."
+                    ]
+                },
+                {
+                    "sentence": "La publication de cette technique montre concrètement le potentiel d’amélioration du suivi clinique des patients concernés.",
+                    "source_passages": [
+                        "Une première qui ouvre de belles perspectives cliniques : améliorer la connaissance et le diagnostic de maladies rénales liées à des défauts de vascularisation."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-2a8e29dde260680c8406739d",
+            "subject_id": "news-9c34d1f219e1a7a3824876ba6f653839",
+            "collected_at": "2026-12-01T16:04:28+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-29",
+                    "url": "https://www.goodnewsnetwork.org/events061129/"
+                }
+            ],
+            "source_sha256": "25eb078eb2823264d356362e9b968a8ce174d82d8371bf12f0b2ce3ffe520745",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Hull_City_Football_Club,_KC_Stadium_-_geograph.org.uk_-_3904606.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "2dd0c943fd6076c2a8933c5763a0220a698528e8",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le club de football FC Barcelona est désormais détenu par ses supporters, malgré sa valeur élevée et son succès historique.",
+                "beneficiaries": "Les supporters du FC Barcelona, ainsi que le club lui-même bénéficient de cette structure de propriété qui favorise leur implication."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Fondé il y a 127 ans par des joueurs espagnols, suisses et anglais, le FC Barcelona est devenu l’un des clubs de football les plus reconnus au monde.",
+                    "source_passages": [
+                        "Home This Day In History Good News in History, November 29 127 years ago today, FC Barcelona was founded by a combination of Spanish, Swiss, and English footballers.",
+                        "READ some notable facts about the club… (1899) The club has never not pulled on a shirt of blueish-indigo with claret red stripes, or some variant of this design, for their first kit."
+                    ]
+                },
+                {
+                    "sentence": "Aujourd’hui, malgré sa position parmi les clubs sportifs les plus précieux au niveau mondial, il appartient à ses supporters, un modèle rare dans le sport professionnel.",
+                    "source_passages": [
+                        "The club today is the fourth-most valuable sports club on Earth, but despite the riches is supporter-owned."
+                    ]
+                },
+                {
+                    "sentence": "Ce mode de propriété maintient une relation étroite entre l’équipe et son public, assurant que les décisions importantes bénéficient à la communauté des fans.",
+                    "source_passages": [
+                        "The club today is the fourth-most valuable sports club on Earth, but despite the riches is supporter-owned."
+                    ]
+                },
+                {
+                    "sentence": "Le club affiche un palmarès impressionnant avec 26 titres de champion d’Espagne et 5 Ligue des champions, et a formé des joueurs de légende comme Messi, Iniesta, et Xavi.",
+                    "source_passages": [
+                        "In 2010 three players who came through the club’s youth academy (Lionel Messi, Andrés Iniesta, and Xavi) were chosen as the three best players in the world in the FIFA Ballon d’Or awards, an unprecedented feat for any club in any country in history.",
+                        "No club has enjoyed the services of more Ballon d’Or (world player of the year) winners than Barcelona, which has included the likes of Lionel Messi, Johan Cruyff, Ronaldinho, Rivaldo, Romario, and the Spaniard Luis Suarez.",
+                        "FC Barcelona has won 26 Spanish top division titles, and 5 UEFA Champions League/European Cups."
+                    ]
+                },
+                {
+                    "sentence": "Cette structure originale pérennise le lien entre un héritage sportif et son public.",
+                    "source_passages": [
+                        "The club today is the fourth-most valuable sports club on Earth, but despite the riches is supporter-owned."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b5839650d20b1c9769c887ba",
+            "subject_id": "news-382838187d030ac241250f009f3e1f8c",
+            "collected_at": "2026-12-01T16:04:43+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-30",
+                    "url": "https://www.goodnewsnetwork.org/events061130/"
+                }
+            ],
+            "source_sha256": "4017014276b1e72cc069bd76f6f5f3d892fa5154a82ce46a251f3aa250e8a298",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Voa_chinese_taiwan_death_penalty_abolition_7nov10_480.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "16a2b3e66f9edb81a3c803278b79c79306d45447",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La décision du Grand-Duc Léopold II de Toscane a aboli la peine de mort et la torture, établissant un précédent en droit pénal.",
+                "beneficiaries": "les populations de Toscane et, plus largement, les sociétés civiles soucieuses de réformes pénales humaines"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En 1786, le Grand-Duc Léopold II de Toscane a mis fin à la peine capitale et à la torture dans son duché, une première avancée notable dans l’histoire des droits humains en Europe.",
+                    "source_passages": [
+                        "(2012) 240 years ago today is celebrated as the first known date of the abolition of the death penalty in a Western nation-state.",
+                        "Commemorated today as Cities for Life Day, the decision came in the realm of Grand Duke Leopold II of Tuscany.",
+                        "Pietro Leopoldo would later become Leopold II, the Holy Roman Emperor.",
+                        "So it was that Tuscany was the first civil state in the world to do away with torture and capital punishment."
+                    ]
+                },
+                {
+                    "sentence": "Cette réforme s’appuyait notamment sur les idées du philosophe Cesare Beccaria, qui, dans son ouvrage \"Des délits et des peines\", avait formulé des arguments rigoureux contre la peine de mort et en faveur d’une justice pénale plus juste.",
+                    "source_passages": [
+                        "Grand Duke Leopold II Cesare Beccaria was one of the greatest Italian Enlightenment writers, who was noted for his masterpiece Of Crimes and Punishments (1764), which was later translated into 22 languages.",
+                        "In it, Beccaria put forth some of the first modern arguments against the death penalty.",
+                        "His treatise was also the first full work of penology, advocating reform of the criminal law system."
+                    ]
+                },
+                {
+                    "sentence": "Depuis, diverses villes du monde célèbrent cet héritage en illuminant des monuments emblématiques, à l’image de l’Atomium à Bruxelles et du Colisée à Rome, lors de la Journée internationale des villes pour la vie.",
+                    "source_passages": [
+                        "On this day, participating cities illuminate a symbolic monument, such as the Atomium in Brussels, the Colosseum in Rome, and the Plaza de Santa Ana in Madrid.",
+                        "Participating cities in 2009 include more than 60 capitals worldwide, and over 1,200 cities and towns around the world, such as Rome, Brussels, Madrid, Ottawa, Mexico City, Berlin, Barcelona, Florence, Venice, Buenos Aires, Antwerp, Vienna, Naples, Paris, Copenhagen, Stockholm, Reggio Emilia, Bogotá, Santiago de Chile."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative montre comment un acte concret du XVIIIe siècle continue d’influencer les réflexions contemporaines sur la justice pénale.",
+                    "source_passages": [
+                        "(2012) 240 years ago today is celebrated as the first known date of the abolition of the death penalty in a Western nation-state.",
+                        "Commemorated today as Cities for Life Day, the decision came in the realm of Grand Duke Leopold II of Tuscany."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-d18f90abb67459aa347017db",
+            "subject_id": "news-6b6ba3841e8d912e04bc6f13187987d7",
+            "collected_at": "2026-12-01T16:05:04+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-30",
+                    "url": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/"
+                }
+            ],
+            "source_sha256": "5907889df863f59317822f580d83d73de3fc938cc5ac42c5cf69c70190d41bfb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:View_toward_Power_Plant_from_13th_Floor_of_Turist_Hotel_-_Minsk_-_Belarus_(27525111165).jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "8c7788306579832887fd5b7ca8556e0da81371b2",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La réhabilitation d'une ancienne centrale électrique de Niagara Falls en hôtel cinq étoiles préserve un site industriel historique et crée près de 900 emplois locaux.",
+                "beneficiaries": "les habitants et visiteurs de Niagara Falls, ainsi que le patrimoine architectural industriel de la région"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une ancienne centrale électrique située près des chutes de Niagara, conçue par l'architecte canadien E.J.",
+                    "source_passages": [
+                        "The power station was designed by renowned Canadian architect E.J.",
+                        "Lennox, who designed many of Toronto’s most iconic urban landmarks, including the Old City Hall, the Bank of Toronto building, and the Anglican Church.",
+                        "Together, its turbines were rated at 1 gigawatt of capacity when it began operations in 1906."
+                    ]
+                },
+                {
+                    "sentence": "Lennox et mise en service en 1906, va être réhabilitée en hôtel de luxe.",
+                    "source_passages": [
+                        "Home All News Arts & Leisure Hotel Redevelopment Will Spare Iconic Power Plant on Niagara Falls from Decay A rendering of the Toronto Power Generating Station as a hotel – credit, Pearle Hospitality / Society Developments, released A historic Niagara Falls power station is set to be spared from decay and turned into a luxury hotel with dramatic views of the falls just a few hundred yards away."
+                    ]
+                },
+                {
+                    "sentence": "Ce projet de reconversion, débuté en 2026, vise à préserver cet emblème du patrimoine industriel tout en générant jusqu'à 900 emplois.",
+                    "source_passages": [
+                        "47 years after it was decommissioned in 1974, Ontario’s Niagara Parks launched a 3-stage procurement process to ascertain interest from the private sector for a potential redevelopment of the building.",
+                        "Ontario-based Pearle Hospitality was announced as the winning proponent.",
+                        "The firm entered into a partnership with Society Developments, which is leading the construction of the project, in order to advance their vision for the new power plant hotel.",
+                        "The Toronto Power station on the upper Niagara River in its current state The generator hall – credit, Niagara Parks, released The old generator hall – credit, Niagara Parks, released The consortium has attracted $350 million in private capital for the redevelopment.",
+                        "– credit, Pearle Hospitality / Society Developments, released With substantial completion of the project expected in 2029, the redeveloped Toronto Power Hotel is expected to create up to 900 new jobs in the region and introduce the Niagara Falls’ first 5-star hotel."
+                    ]
+                },
+                {
+                    "sentence": "Les visiteurs pourront profiter d'espaces publics intérieurs et extérieurs avec vue sur les chutes, ainsi que d'installations telles que plusieurs restaurants, un spa et une galerie d'art.",
+                    "source_passages": [
+                        "ONTARIO NEWS: Toronto River Once So Polluted it Caught on Fire Now Is Flush with Fish Planned features include free indoor and outdoor public viewing areas, 4 to 5 restaurants, a spectacular wellness and social spa, multiple event venues, and programming elements including an art gallery and museum—almost all of which, it must be said, will be able to see and hear the roar of the falls just beyond the massive glass windows of the riverside hall."
+                    ]
+                },
+                {
+                    "sentence": "Cette reconversion illustre une tendance à valoriser des bâtiments industriels anciens en lieux culturels et touristiques modernes, tout en contribuant à dynamiser l'économie locale.",
+                    "source_passages": [
+                        "It’s the latest chapter in a delightful story of North America’s industrial heritage sites finding new leases of life as hospitality venues instead of being knocked down."
+                    ]
+                },
+                {
+                    "sentence": "La livraison est attendue pour 2029, assurant ainsi la sauvegarde d'un monument historique tout en adaptant ses fonctions aux besoins actuels.",
+                    "source_passages": [
+                        "– credit, Pearle Hospitality / Society Developments, released With substantial completion of the project expected in 2029, the redeveloped Toronto Power Hotel is expected to create up to 900 new jobs in the region and introduce the Niagara Falls’ first 5-star hotel."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b2ec7689feebca85c41fbf74",
+            "subject_id": "source-20373c6450fff26363662302d7c2e1f0",
+            "collected_at": "2026-12-01T16:05:16+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Are mermaids real?",
+                    "url": "https://oceanservice.noaa.gov/facts/mermaids.html"
+                }
+            ],
+            "source_sha256": "575f571976ed2e59f6d82c14d02e3ca5fc3052240e538bfb247369bfea5ed12f",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Caldas_06-29a,_r%C3%BAa_Real.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "8d76a96e4156e481d2f122585d5c4e91dacb5298",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La croyance ancienne en sirènes, créatures mi-humaines mi-poissons, s’explique par des récits et mythologies présents dans diverses cultures maritimes depuis la Préhistoire.",
+                "beneficiaries": "Les cultures maritimes et les habitants qui ont transmis ces légendes, enrichissant le patrimoine immatériel collectif autour de la mer."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les sirènes, figures mythiques mi-femmes mi-poissons, font partie des traditions orales et artistiques des peuples de mer depuis des millénaires.",
+                    "source_passages": [
+                        "Mermaids — those half-human, half-fish sirens of the sea — are legendary sea creatures chronicled in maritime cultures since time immemorial.",
+                        "The ancient Greek epic poet Homer wrote of them in The Odyssey.",
+                        "The aboriginal people of Australia call mermaids yawkyawks – a name that may refer to their mesmerizing songs.",
+                        "Magical female figures first appear in cave paintings in the late Paleolithic (Stone Age) period some 30,000 years ago, when modern humans gained dominion over the land and, presumably, began to sail the seas."
+                    ]
+                },
+                {
+                    "sentence": "Ces créatures ont été évoquées par Homère dans L’Odyssée et figurent dans des mythologies variées, du monde grec antique aux légendes aborigènes d’Australie où elles sont appelées yawkyawks.",
+                    "source_passages": [
+                        "The ancient Greek epic poet Homer wrote of them in The Odyssey.",
+                        "In the ancient Far East, mermaids were the wives of powerful sea-dragons, and served as trusted messengers between their spouses and the emperors on land.",
+                        "The aboriginal people of Australia call mermaids yawkyawks – a name that may refer to their mesmerizing songs."
+                    ]
+                },
+                {
+                    "sentence": "Leur présence dans de nombreuses cultures maritimes anciennes laisse penser que ces récits sont liés aux premières explorations humaines en mer, dès la fin du Paléolithique.",
+                    "source_passages": [
+                        "Mermaids — those half-human, half-fish sirens of the sea — are legendary sea creatures chronicled in maritime cultures since time immemorial.",
+                        "The belief in mermaids may have arisen at the very dawn of our species.",
+                        "Magical female figures first appear in cave paintings in the late Paleolithic (Stone Age) period some 30,000 years ago, when modern humans gained dominion over the land and, presumably, began to sail the seas."
+                    ]
+                },
+                {
+                    "sentence": "Bien que aucune preuve scientifique de leur existence n’ait été trouvée, les sirènes restent un élément fort du patrimoine culturel, témoignant de la relation des humains avec l’océan.",
+                    "source_passages": [
+                        "No evidence of aquatic humanoids has ever been found.",
+                        "Mermaids — those half-human, half-fish sirens of the sea — are legendary sea creatures chronicled in maritime cultures since time immemorial.",
+                        "That’s a question best left to historians, philosophers, and anthropologists."
+                    ]
+                },
+                {
+                    "sentence": "Ce phénomène est un exemple de comment les croyances et récits façonnent la compréhension collective des milieux naturels.",
+                    "source_passages": [
+                        "That’s a question best left to historians, philosophers, and anthropologists."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-3bc87ece62b09880eb0c6f86",
+            "subject_id": "source-e45334af4b544d7f2b252e32c38f2a5d",
+            "collected_at": "2026-12-01T16:05:26+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What lives in a kelp forest?",
+                    "url": "https://oceanservice.noaa.gov/facts/kelplives.html"
+                }
+            ],
+            "source_sha256": "0362be43f5b18a5edd3e60cd64238bb96508ca83adc3f621dd19dc62c7cc008d",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_Fish_In_Kelp_Forest_(31363169882).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "2deed1ae4370b1e1ca7b71a1c672aa1e7657eb1d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La coexistence d’espèces variées dans les forêts de varech montre un équilibre écologique où chaque acteur participe à la santé de l’écosystème.",
+                "beneficiaries": "les nombreuses espèces marines et aviaires qui trouvent refuge, nourriture et protection dans les forêts de varech."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les forêts de varech accueillent une grande diversité d’animaux marins.",
+                    "source_passages": [
+                        "Home Ocean Facts What lives in a kelp forest What lives in a kelp forest Kelp forests provide habitat for a variety of invertebrates, fish, marine mammals, and birds Many species of fish and marine mammals inhabit kelp forests for protection and food."
+                    ]
+                },
+                {
+                    "sentence": "Parmi les invertébrés, on trouve notamment des vers soyeux, des crevettes, des étoiles fragiles et des oursins qui se nourrissent des algues et apportent un contrôle naturel à la forêt.",
+                    "source_passages": [
+                        "In kelp forests, the most commonly found invertebrates are bristle worms, scud, prawn, snails, and brittle stars.",
+                        "These animals feed on the holdfasts that keep kelp anchored to the bottom of the ocean and algae that are abundant in kelp forests.",
+                        "Sea urchins will often completely remove kelp plants by eating through their holdfasts.",
+                        "Other invertebrates found in kelp forests are sea stars, anemones, crabs, and jellyfish."
+                    ]
+                },
+                {
+                    "sentence": "De nombreux poissons comme les différentes espèces de roche vivent dans ces forêts, attirant pêcheurs et prédateurs.",
+                    "source_passages": [
+                        "A wide range of fish can be found in kelp forests, many of which are important to commercial fishermen.",
+                        "For example, many types of rockfish such as black rockfish, blue rockfish, olive rockfish, and kelp rockfish are found in kelp forests and are important to fishermen.",
+                        "Sea lions and seals feed on the fish that live in kelp forests.",
+                        "Grey whales have also been observed in kelp forests, most likely using the forest as a safe haven from the predatory killer whale."
+                    ]
+                },
+                {
+                    "sentence": "Les mammifères marins, tels que otaries, phoques et loutres de mer, bénéficient aussi de cette zone pour se nourrir et se protéger, les loutres jouant même un rôle vital en consommant les oursins qui menacent la forêt.",
+                    "source_passages": [
+                        "A wide range of marine mammals inhabit kelp forests for protection and food.",
+                        "One of the most important mammals in a kelp forest is the sea otter, who takes refuge from sharks and storms in these forests.",
+                        "The sea otter eats the red sea urchin that can destroy a kelp forest if left to multiply freely.",
+                        "Sea lions and seals feed on the fish that live in kelp forests."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, certaines espèces d’oiseaux trouvent dans le varech aussi nourriture et abri face aux tempêtes.",
+                    "source_passages": [
+                        "Kelp forests are a natural buffet for birds such as crows, warblers, starlings, and black phoebes which feed on flies, maggots, and small crustaceans that are abundant in kelp forests.",
+                        "Gulls, terns, egrets, great blue herons, and cormorants dine on the many fish and invertebrates living in the kelp.",
+                        "Kelp forests also provide birds with a refuge from storms."
+                    ]
+                },
+                {
+                    "sentence": "Cette interaction complexe maintient l’équilibre naturel nécessaire à la pérennité de ces milieux.",
+                    "source_passages": [
+                        "Home Ocean Facts What lives in a kelp forest What lives in a kelp forest Kelp forests provide habitat for a variety of invertebrates, fish, marine mammals, and birds Many species of fish and marine mammals inhabit kelp forests for protection and food.",
+                        "A wide range of marine mammals inhabit kelp forests for protection and food.",
+                        "One of the most important mammals in a kelp forest is the sea otter, who takes refuge from sharks and storms in these forests.",
+                        "The sea otter eats the red sea urchin that can destroy a kelp forest if left to multiply freely."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

@@ -1,0 +1,187 @@
+{
+    "schema_version": 1,
+    "id": "generated-5ac13e14046d6a9cb2f0",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-becee133617c9fe20dfe1c3f",
+            "title": "Un ancien camion de dépannage familial rendu à son propriétaire d’origine après plus de dix ans",
+            "body": "À Whitehall, un camion de dépannage de 1968, autrefois la propriété du grand-père de Cole Schmidt, a retrouvé sa place auprès de sa famille après plus d’une décennie. Vendu en 2015 face à des difficultés, le véhicule est apparu par hasard sur une plateforme de vente en ligne, reconnu immédiatement par Cole. Malgré un budget limité, il a contacté le vendeur, Rob Allor, qui avait acquis le camion pour le restaurer. Ce dernier a décliné l’offre financière modeste, préférant offrir l’utilitaire à la famille. Allor a organisé la livraison surprise du camion, accompagné de la remise officielle des documents. Cole Schmidt, lui-même conducteur de dépanneuse, prévoit d’entreprendre sa restauration, notamment la remise en état des freins, et espère pouvoir un jour faire découvrir le véhicule à son fils, perpétuant ainsi un héritage familial concret.",
+            "category": "Initiatives positives",
+            "location": "Whitehall, États-Unis",
+            "image_description": "Un camion-plateau Bedford TK construit en 1973, exposé au Scottish Vintage Bus Museum, dans la livrée Madder et White de la Edinburgh Corporation Transport.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale d’un camion-plateau Bedford TK similaire à celui rendu à la famille Schmidt, prise au Scottish Vintage Bus Museum.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/2e87c1e3d4d2866d5022ad83c13c02e66a7dc94637f9ada703d226ce68038c1c.jpg",
+            "image_credit": "Craig Murphy from Scotland · P1060118 Uploaded by Ultra7 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Edinburgh_Corporation_Transport_ancilliary_vehicle_Bedford_TK_tower_truck_USX_604L_Madder_and_White_livery,_Scottish_Vintage_Bus_Museum,_16_May_2010.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-01",
+                    "url": "https://www.goodnewsnetwork.org/he-found-his-late-grandfathers-truck-for-sale-the-owner-gave-it-to-him-as-a-surprise/"
+                }
+            ],
+            "subject_id": "news-1e3bd5215c7959f05e2548b25a924a3d",
+            "published_at": "2026-12-01",
+            "country": "Monde",
+            "source_published_at": "2026-12-01"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-141e294bbdef8ff994104cec",
+            "title": "Une échographie inédite révèle le réseau vasculaire complet d’un rein humain",
+            "body": "Une équipe de chercheurs de l’Inserm à Paris a développé une technique d’échographie capable d’imager intégralement le réseau vasculaire et les flux sanguins dans un rein humain. Cette avancée offre une nouvelle perspective pour mieux comprendre les maladies rénales associées à des anomalies de vascularisation, en permettant un diagnostic plus précis. La méthode, qui avait déjà montré son efficacité sur des animaux, pourrait à terme être appliquée à d’autres organes. Publiés dans The Lancet Medical Imaging & Theranostics, ces résultats illustrent comment une meilleure connaissance du fonctionnement rénal pourrait soutenir l’évolution des pratiques médicales. La publication de cette technique montre concrètement le potentiel d’amélioration du suivi clinique des patients concernés.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Représentation d'une échographie montrant un rein humain",
+            "image_caption": "Image d'échographie d'un rein humain, illustration générale documentaire. Crédit : Nevit Dilmen · Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c986f587b0ca9a7873d6400db27e5c18bf7a10163ebf02f53445903a1e7c3023.jpg",
+            "image_credit": "Nevit Dilmen (talk) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ultrasound_image_of_kidney_110315151544_1522200.jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-11-26",
+                    "url": "https://www.cnrs.fr/fr/presse/le-rein-comme-ne-la-jamais-vu-lechographie"
+                }
+            ],
+            "subject_id": "news-bf3adea9f16d45b10cd3d51936ffedba",
+            "published_at": "2026-12-01",
+            "country": "Monde",
+            "source_published_at": "2026-11-26"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-2a8e29dde260680c8406739d",
+            "title": "FC Barcelona, un club emblématique détenu par ses supporters depuis sa fondation",
+            "body": "Fondé il y a 127 ans par des joueurs espagnols, suisses et anglais, le FC Barcelona est devenu l’un des clubs de football les plus reconnus au monde. Aujourd’hui, malgré sa position parmi les clubs sportifs les plus précieux au niveau mondial, il appartient à ses supporters, un modèle rare dans le sport professionnel. Ce mode de propriété maintient une relation étroite entre l’équipe et son public, assurant que les décisions importantes bénéficient à la communauté des fans. Le club affiche un palmarès impressionnant avec 26 titres de champion d’Espagne et 5 Ligue des champions, et a formé des joueurs de légende comme Messi, Iniesta, et Xavi. Cette structure originale pérennise le lien entre un héritage sportif et son public.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Stade de football KC Stadium abritant Hull City Football Club",
+            "image_caption": "Illustration générale d'un stade de football, image documentaire Wikimedia Commons, non liée directement à FC Barcelona.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/309fc84753381d0482242b1e0b3e00adf9677ce1650ffa66899cd58a705fbf3e.jpg",
+            "image_credit": "Bill Henderson · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Hull_City_Football_Club,_KC_Stadium_-_geograph.org.uk_-_3904606.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-29",
+                    "url": "https://www.goodnewsnetwork.org/events061129/"
+                }
+            ],
+            "subject_id": "news-9c34d1f219e1a7a3824876ba6f653839",
+            "published_at": "2026-12-01",
+            "country": "Monde",
+            "source_published_at": "2026-11-29"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-b5839650d20b1c9769c887ba",
+            "title": "La Toscane pionnière dans l’abolition de la peine de mort et de la torture",
+            "body": "En 1786, le Grand-Duc Léopold II de Toscane a mis fin à la peine capitale et à la torture dans son duché, une première avancée notable dans l’histoire des droits humains en Europe. Cette réforme s’appuyait notamment sur les idées du philosophe Cesare Beccaria, qui, dans son ouvrage \"Des délits et des peines\", avait formulé des arguments rigoureux contre la peine de mort et en faveur d’une justice pénale plus juste. Depuis, diverses villes du monde célèbrent cet héritage en illuminant des monuments emblématiques, à l’image de l’Atomium à Bruxelles et du Colisée à Rome, lors de la Journée internationale des villes pour la vie. Cette initiative montre comment un acte concret du XVIIIe siècle continue d’influencer les réflexions contemporaines sur la justice pénale.",
+            "category": "Initiatives positives",
+            "location": "Italie",
+            "image_description": "Un responsable et secrétaire exécutif de l’Alliance de Taiwan pour mettre fin à la peine de mort, lors d’un événement public",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale illustrant une action contemporaine pour l’abolition de la peine de mort, prise par 美国之音黄耀毅, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/bfe452c3061e2a6ab9c7202bf81c4699a730b0e012f6fcb84fc32e2763c080b7.jpg",
+            "image_credit": "美国之音黄耀毅 · http://www.voanews.com/chinese/news/taiwan/20101107_Taiwan_Alliance-106847803.html · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Voa_chinese_taiwan_death_penalty_abolition_7nov10_480.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-30",
+                    "url": "https://www.goodnewsnetwork.org/events061130/"
+                }
+            ],
+            "subject_id": "news-382838187d030ac241250f009f3e1f8c",
+            "published_at": "2026-12-01",
+            "country": "Monde",
+            "source_published_at": "2026-11-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-d18f90abb67459aa347017db",
+            "title": "Une centrale électrique historique de Niagara Falls transformée en hôtel haut de gamme",
+            "body": "Une ancienne centrale électrique située près des chutes de Niagara, conçue par l'architecte canadien E.J. Lennox et mise en service en 1906, va être réhabilitée en hôtel de luxe. Ce projet de reconversion, débuté en 2026, vise à préserver cet emblème du patrimoine industriel tout en générant jusqu'à 900 emplois. Les visiteurs pourront profiter d'espaces publics intérieurs et extérieurs avec vue sur les chutes, ainsi que d'installations telles que plusieurs restaurants, un spa et une galerie d'art. Cette reconversion illustre une tendance à valoriser des bâtiments industriels anciens en lieux culturels et touristiques modernes, tout en contribuant à dynamiser l'économie locale. La livraison est attendue pour 2029, assurant ainsi la sauvegarde d'un monument historique tout en adaptant ses fonctions aux besoins actuels.",
+            "category": "Initiatives positives",
+            "location": "Niagara Falls, Canada",
+            "image_description": "Vue d'une centrale électrique prise depuis le 13e étage d'un hôtel à Minsk, Biélorussie",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire illustrant une centrale électrique vue depuis un hôtel, image Wikimedia Commons, non liée au projet de Niagara Falls",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c75b0d6fa6908b8efea396e74f316964a44884c807d2bc1929894dadadcff5b2.jpg",
+            "image_credit": "Adam Jones from Kelowna, BC, Canada · View toward Power Plant from 13th Floor of Turist Hotel - Minsk - Belarus · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:View_toward_Power_Plant_from_13th_Floor_of_Turist_Hotel_-_Minsk_-_Belarus_(27525111165).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-11-30",
+                    "url": "https://www.goodnewsnetwork.org/historic-niagara-falls-power-station-begins-transformation-into-stunning-hotel-and-gallery/"
+                }
+            ],
+            "subject_id": "news-6b6ba3841e8d912e04bc6f13187987d7",
+            "published_at": "2026-12-01",
+            "country": "Monde",
+            "source_published_at": "2026-11-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-b2ec7689feebca85c41fbf74",
+            "title": "L’origine des légendes de sirènes expliquée par des traditions maritimes anciennes",
+            "body": "Les sirènes, figures mythiques mi-femmes mi-poissons, font partie des traditions orales et artistiques des peuples de mer depuis des millénaires. Ces créatures ont été évoquées par Homère dans L’Odyssée et figurent dans des mythologies variées, du monde grec antique aux légendes aborigènes d’Australie où elles sont appelées yawkyawks. Leur présence dans de nombreuses cultures maritimes anciennes laisse penser que ces récits sont liés aux premières explorations humaines en mer, dès la fin du Paléolithique. Bien que aucune preuve scientifique de leur existence n’ait été trouvée, les sirènes restent un élément fort du patrimoine culturel, témoignant de la relation des humains avec l’océan. Ce phénomène est un exemple de comment les croyances et récits façonnent la compréhension collective des milieux naturels.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Blason sur la rue Real à Caldas de Reis, dans la province de Pontevedra, Espagne",
+            "image_caption": "Photographie illustrative d’un blason sur la rue Real, Caldas de Reis (Pontevedra) – Wikimedia Commons, image documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/47e9deb8c8144b7a9fd41e249e7f6ec4699772028fd909950c811cffb07e4f73.jpg",
+            "image_credit": "Lameiro · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Caldas_06-29a,_r%C3%BAa_Real.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · Are mermaids real?",
+                    "url": "https://oceanservice.noaa.gov/facts/mermaids.html"
+                }
+            ],
+            "subject_id": "source-20373c6450fff26363662302d7c2e1f0",
+            "published_at": "2026-12-01",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-3bc87ece62b09880eb0c6f86",
+            "title": "Les forêts de varech, un habitat multiple entre poissons et mammifères marins",
+            "body": "Les forêts de varech accueillent une grande diversité d’animaux marins. Parmi les invertébrés, on trouve notamment des vers soyeux, des crevettes, des étoiles fragiles et des oursins qui se nourrissent des algues et apportent un contrôle naturel à la forêt. De nombreux poissons comme les différentes espèces de roche vivent dans ces forêts, attirant pêcheurs et prédateurs. Les mammifères marins, tels que otaries, phoques et loutres de mer, bénéficient aussi de cette zone pour se nourrir et se protéger, les loutres jouant même un rôle vital en consommant les oursins qui menacent la forêt. Par ailleurs, certaines espèces d’oiseaux trouvent dans le varech aussi nourriture et abri face aux tempêtes. Cette interaction complexe maintient l’équilibre naturel nécessaire à la pérennité de ces milieux.",
+            "category": "Nature et animaux",
+            "location": "Forêts de varech, Monde",
+            "image_description": "Photographie d’un poisson cabezon dans la forêt de varech au sanctuaire marin de la baie de Monterey.",
+            "image_caption": "Illustration documentaire générale : un cabezon, poisson fréquent dans les forêts de varech du sanctuaire marin de Monterey. Photo auteur Chad King/NOAA, domaine public.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/36a41574449a91b9f169af6cbe74d18acac7c1cafce0b6822d884f131db8845c.jpg",
+            "image_credit": "National Marine Sanctuaries · MBNMS - Fish In Kelp Forest · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_Fish_In_Kelp_Forest_(31363169882).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What lives in a kelp forest?",
+                    "url": "https://oceanservice.noaa.gov/facts/kelplives.html"
+                }
+            ],
+            "subject_id": "source-e45334af4b544d7f2b252e32c38f2a5d",
+            "published_at": "2026-12-01",
+            "country": "Monde"
+        }
+    ]
+}
