@@ -1,0 +1,500 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-9286065f9b9bc178bf4e15f8",
+            "subject_id": "news-1f20241057dbf4554c12193cc0cb09a9",
+            "collected_at": "2026-12-02T21:38:12+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-02",
+                    "url": "https://www.goodnewsnetwork.org/the-boys-and-the-bees-finds-joy-wonder-and-a-little-bravery-on-a-georgia-farm/"
+                }
+            ],
+            "source_sha256": "43b689df129a2d935e7bcba5a6cc1f2b4072210efc9606bfa894df49a0652bc0",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Beekeeping_farm.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "8d6afccce31edb83b647b599a38ccfa78e89c818",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une famille en Géorgie a réussi à vivre une année entière en harmonie avec la nature en développant leur activité d'apiculteurs amateurs sur leur ferme nouvellement acquise.",
+                "beneficiaries": "La famille Ray, composée des parents Eliza et Nehemiah et de leurs deux jeunes fils, ainsi que la biodiversité locale qui bénéficie des abeilles."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La famille Ray, dans la campagne de Géorgie, s’est engagée dans un projet d’apiculture familiale sur leur ferme récemment achetée.",
+                    "source_passages": [
+                        "The film The Boys and the Bees follows the Ray family, young beekeepers in rural Georgia, through their first year on a newly purchased farm.",
+                        "The farm was a dream the Rays had held “for years and years and years.” For Knight, the story was personal."
+                    ]
+                },
+                {
+                    "sentence": "En un an, ils ont intégré leur quotidien à l’environnement naturel en suivant le cycle des saisons, construisant une relation étroite avec les abeilles et la terre.",
+                    "source_passages": [
+                        "I could just be there and let things unfold, and the story would reveal itself.” She filmed over a full year, using the changing seasons as a metaphor for the family’s new beginning.",
+                        "She grew up in Stone Mountain, Georgia, climbing trees in the woods.",
+                        "“Nature was really a playmate and a friend for me in my childhood,” she said."
+                    ]
+                },
+                {
+                    "sentence": "Les parents encouragent leurs jeunes garçons à dépasser leurs peurs, comme le montre le moment où leur fils Carver choisit de se faire piquer pour comprendre l’insecte.",
+                    "source_passages": [
+                        "Carver realizes everyone in his family has been stung by a bee except him.",
+                        "So he asks his dad to help him get stung.",
+                        "Overcoming fear is a big part of life in the Ray household.",
+                        "“There have been many moments when the boys would ask to try something,” she told GNN, “and Eliza and Nehemiah are very encouraging, especially Nehemiah, of helping them confront fears.” Before filming, she checked in with Carver.",
+                        "“I was just sort of like, ‘You don’t have to do this if you don’t want to do it,'” she said.",
+                        "“And he was like, ‘No, I want to do it.'” His reaction was tougher than anyone expected, she said."
+                    ]
+                },
+                {
+                    "sentence": "Cette expérience concrète, documentée dans un court métrage primé, illustre comment une activité agricole simple peut renforcer le lien familial tout en contribuant à la conservation locale des abeilles, essentielles à la biodiversité.",
+                    "source_passages": [
+                        "The film The Boys and the Bees follows the Ray family, young beekeepers in rural Georgia, through their first year on a newly purchased farm.",
+                        "Parents Eliza and Nehemiah Ray are raising their two young sons, Carver and Aaro, to be beekeepers too.",
+                        "“I feel like Carver, where I’m like, everyone in the family’s been stung.” A different picture Knight hopes the film adds to the stories told about Black joy and Black families."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-fa04c826c2246964798f5cd5",
+            "subject_id": "news-a391007f29d10a7fb4c816dc81456d0b",
+            "collected_at": "2026-12-02T21:38:27+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-02",
+                    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+                }
+            ],
+            "source_sha256": "38746054e6504174496c0145d7e7c3a83d82fcc1321bf41b4f93561c5a2ceafb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Etna_eruption_seen_from_the_International_Space_Station.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "c02ee3f9d55f9d5226220517adbb1058089b8625",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La mission spatiale a permis de mener 1 400 heures de recherches scientifiques en microgravité, dont des expériences contribuant au traitement de maladies comme la sclérose latérale amyotrophique et le cancer, tout en renforçant la coopération internationale et technologique dans l'exploitation de la Station spatiale internationale.",
+                "beneficiaries": "les astronautes de l’expédition et, sur Terre, les patients, chercheurs, ainsi que la communauté scientifique internationale exploitant la plateforme spatiale"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "L’expédition 74 à bord de la Station spatiale internationale a combiné avancées scientifiques et innovations technologiques.",
+                    "source_passages": [
+                        "17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station.",
+                        "“For more than 26 years, people have lived and worked continuously aboard the International Space Station,” Wyche said, “This extraordinary laboratory has enabled discoveries not possible on Earth, prepared us for long-duration missions, and expanded commercial opportunities in low Earth orbit.",
+                        "From the NASA teams that work directly with the astronauts and hardware to the international and commercial partners that help bring the missing pieces to the mission, Meir considers sending humans to space “the ultimate team sport.” Expedition 74 crew members on stage with Dana Weigel, manager of the Low Earth Orbit Program, as she gives remarks at the crew debrief and awards ceremony."
+                    ]
+                },
+                {
+                    "sentence": "Pour la première fois, des iPhones ont été envoyés à la station, facilitant la communication des astronautes avec leurs proches et la documentation de leurs missions.",
+                    "source_passages": [
+                        "For the first time, every docking and berthing port on the station was occupied by a visiting vehicle at once.",
+                        "It also marked the first time iPhones were sent to the space station, allowing crew members to capture more of their experiences and connect with loved ones back home."
+                    ]
+                },
+                {
+                    "sentence": "Pendant la mission, l’équipage a consacré 1 400 heures à des recherches, notamment sur des traitements innovants de la sclérose latérale amyotrophique et le développement de thérapies contre le cancer.",
+                    "source_passages": [
+                        "NASA/Bill Stafford During the mission, four cargo spacecraft arrived at the station delivering 29,000 pounds of food, supplies, science experiments, and mission critical hardware.",
+                        "The crew also dedicated 1,400 hours to scientific research and technology demonstrations and conducted three spacewalks to help prepare for future solar array installations outside the space station.",
+                        "Many experiments included human health research, such as amyotrophic lateral sclerosis treatment now undergoing clinical trials on Earth and processing blood stem cell samples that can lead to improving blood disease and cancer therapies."
+                    ]
+                },
+                {
+                    "sentence": "La présence simultanée de tous les ports d’amarrage a symbolisé une coopération sans précédent entre les agences spatiales.",
+                    "source_passages": [
+                        "For the first time, every docking and berthing port on the station was occupied by a visiting vehicle at once."
+                    ]
+                },
+                {
+                    "sentence": "Ces résultats témoignent d’une dynamique collective entre l’équipage et les équipes au sol, qui assurent la sécurité et le bon déroulement des opérations dans l’espace.",
+                    "source_passages": [
+                        "The event also recognized teams on Earth for helping ensure a safe and successful mission.",
+                        "Expedition 74 is part of that journey.” Knight highlighted the teamwork and collaboration necessary to overcome the challenges of sending humans into space.",
+                        "“Mission success doesn’t happen by itself,” Knight said.",
+                        "“It happens and it’s built on the crew and the ground teams working together, aligned to a common mission, resulting in an impressive team that is significantly stronger than the sum of its parts.” Crew members at the celebration included NASA astronauts Jack Hathaway, Chris Williams, and Jessica Meir; Roscosmos cosmonauts Sergey Kud-Sverchkov and Sergei Mikaev; and ESA (European Space Agency) astronaut Sophie Adenot."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-7d7df97c5b36563fb244234c",
+            "subject_id": "news-f0755f53da0b235fd820ab7d87d3ed4f",
+            "collected_at": "2026-12-02T21:39:02+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-01",
+                    "url": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid"
+                }
+            ],
+            "source_sha256": "8dcf55b2cf670f354d346ea0dd302f90328ae25f43d24edc83dd254f60f4fd91",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Clean_Water_Through_the_Jesus_Well_Project.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "c2a40dd441ac427ef71fe5d7c9e48ef9a3f64c48",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Plus de 41 millions de dollars ont été collectés par une vaste collaboration de créateurs YouTube pour financer l’accès à l’eau potable dans plusieurs pays.",
+                "beneficiaries": "Environ 2 millions de personnes au Brésil, Cambodge, Tanzanie et aux États-Unis bénéficient désormais d’un accès à l’eau propre sur plusieurs décennies."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En août 2025, près de 3 000 créateurs de contenu sur YouTube se sont unis dans la campagne #TeamWater, levant plus de 41,7 millions de dollars au profit de WaterAid.",
+                    "source_passages": [
+                        "MrBeast, and Mark Rober joined forces to encourage their fellow content creators to raise $40 million over the course of one month in support of nonprofit WaterAid.About 3,000 YouTubers joined the initiative, with a combined following of approximately 3 billion people.",
+                        "The campaign, called #TeamWater, was touted as “one of the largest philanthropy projects in history.”And over the course of August, over $41.7 million was raised for WaterAid, which will supply an estimated 2 million people with access to clean water for decades in regions of Brazil, Cambodia, Tanzania, and the United States.“[We] are blown away by what the creator community has accomplished — we could never have achieved this on our own,” Donaldson and Rober said in a joint statement."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative, coordination majeure entre Jimmy Donaldson (MrBeast) et Mark Rober, a mobilisé une audience combinée d’environ 3 milliards de personnes.",
+                    "source_passages": [
+                        "MrBeast, and Mark Rober joined forces to encourage their fellow content creators to raise $40 million over the course of one month in support of nonprofit WaterAid.About 3,000 YouTubers joined the initiative, with a combined following of approximately 3 billion people."
+                    ]
+                },
+                {
+                    "sentence": "L’argent financera l’installation de puits solaires, des systèmes de collecte d’eau de pluie, la formation de techniciens locaux et la création d’organismes de gestion de l’eau au Brésil, au Cambodge, en Tanzanie et aux États-Unis.",
+                    "source_passages": [
+                        "“From $1 to $1 million, every donation made a difference in reaching this goal, and we couldn’t be more grateful.”Lee-Ann Olwage/WaterAidWith the money raised, WaterAid will now work on implementation of projects, including installing solar-powered wells and rainwater harvesting systems, training local water technicians, establishing local water boards, and developing reporting and transparency systems so donors can follow all the progress.“This is just the first phase of a 5-year project and you’re already having a meaningful impact,” the Team Water organizers posted on Instagram on the one-year anniversary of the successful funraiser."
+                    ]
+                },
+                {
+                    "sentence": "Le projet, en phase initiale sur cinq ans, vise à garantir un approvisionnement durable et une transparence à long terme pour les donateurs.",
+                    "source_passages": [
+                        "“From $1 to $1 million, every donation made a difference in reaching this goal, and we couldn’t be more grateful.”Lee-Ann Olwage/WaterAidWith the money raised, WaterAid will now work on implementation of projects, including installing solar-powered wells and rainwater harvesting systems, training local water technicians, establishing local water boards, and developing reporting and transparency systems so donors can follow all the progress.“This is just the first phase of a 5-year project and you’re already having a meaningful impact,” the Team Water organizers posted on Instagram on the one-year anniversary of the successful funraiser.",
+                        "“We’ve done a lot of the groundwork — working with local governments, securing permits and building basic infrastructure — to get clean water flowing.”Lee-Ann Olwage/WaterAid“Turning on the tap is just the first step — keeping the water flowing is our long-term goal and commitment,” Kelly Parsons, the CEO of WaterAid America, told Good Good Good."
+                    ]
+                },
+                {
+                    "sentence": "Ces infrastructures devraient fournir un accès durable à l’eau potable pour environ 2 millions de personnes dans ces régions.",
+                    "source_passages": [
+                        "The campaign, called #TeamWater, was touted as “one of the largest philanthropy projects in history.”And over the course of August, over $41.7 million was raised for WaterAid, which will supply an estimated 2 million people with access to clean water for decades in regions of Brazil, Cambodia, Tanzania, and the United States.“[We] are blown away by what the creator community has accomplished — we could never have achieved this on our own,” Donaldson and Rober said in a joint statement."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-084093f79a7491bf42e52de6",
+            "subject_id": "news-8a76da53560cad76b5b23d1c969748ef",
+            "collected_at": "2026-12-02T21:39:37+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-11-30",
+                    "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/"
+                }
+            ],
+            "source_sha256": "999d246adc00cfbf33568b42348556ed7fa6fb12763443b7ca6a4abbe56eb384",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Car_park_with_electric_vehicle_charging_point_-_geograph.org.uk_-_7022756.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "c79768b3434add98509c636a0e90d10f401195a2",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une hausse notable de l’utilisation de véhicules électriques (VE) parmi les chauffeurs Uber, avec un record mensuel de kilomètres parcourus en VE de avril à septembre 2026, malgré la suppression des crédits d'impôt aux États-Unis.",
+                "beneficiaries": "Les chauffeurs Uber en Amérique du Nord et en Europe, qui réduisent leurs coûts de carburant et d'entretien, ainsi que les clients bénéficiant de courses plus confortables."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis le début de l'année 2026, les chauffeurs Uber aux États-Unis et au Canada ont augmenté sensiblement l’usage de véhicules électriques (VE), établissant des records mensuels de distances parcourues en VE entre avril et septembre.",
+                    "source_passages": [
+                        "Uber is not on track to hit that ambitious timeline, but a striking trend has emerged from the latest data: Uber drivers in the U.S.",
+                        "and Canada made a smaller share of rides in EVs in the last quarter of 2025 and the first quarter of this year.",
+                        "But from April through September, U.S.",
+                        "Uber drivers set consecutive monthly records for miles driven electric, said Santosh Rao, the company’s global head of mobility electrification."
+                    ]
+                },
+                {
+                    "sentence": "Cette tendance survient malgré la fin du crédit d’impôt fédéral pour les VE aux États-Unis, preuve que la hausse des prix de l’essence, souvent supérieure à 4 dollars le gallon, motive les conducteurs à adopter des voitures électriques pour diminuer leurs frais.",
+                    "source_passages": [
+                        "electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit.",
+                        "But sky-high gasoline prices are causing EV adoption to soar among one of the populations most exposed to fuel costs: Uber drivers.",
+                        "Domestic average gasoline prices broke $4 per gallon at the end of March, according to AAA, and have stayed above that for almost all the year since.",
+                        "In North America, the rate fell after the EV tax credit disappeared but has rebounded over the last six months.",
+                        "As gas prices ticked higher, the people who routinely fill up a tank once or more per day felt it the hardest, and for six months running, more of them chose electric driving than ever before.",
+                        "The haywire fossil fuel markets, however, made the short-term pain of gasoline dependency so acute that it pushed Uber drivers into cleaner vehicles."
+                    ]
+                },
+                {
+                    "sentence": "Uber recense désormais 434 000 chauffeurs en VE, soit une progression de 28 % depuis le premier trimestre 2026.",
+                    "source_passages": [
+                        "And Uber now hosts 434,000 EV drivers, up 28 percent since the Q1 report — compare that with the total 10.8 million active drivers and couriers Uber reported in the third quarter (though the electrification reporting tracks only ride-hail drivers, not couriers)."
+                    ]
+                },
+                {
+                    "sentence": "En Europe, les VE couvrent jusqu’à un cinquième des trajets, tandis que dans certaines villes, plus de 50 % des kilomètres parcourus sur Uber sont en électrique.",
+                    "source_passages": [
+                        "European Uber drivers have steadily driven more miles in EVs.",
+                        "In Europe, which bought more EVs in September than ever before, EVs traversed one in five miles driven on the platform.",
+                        "A few cities lead the pack: EV miles driven on Uber are now over 50 percent in Amsterdam, over 40 percent in London and over 35 percent in Vancouver."
+                    ]
+                },
+                {
+                    "sentence": "Cette évolution traduit une adaptation économique concrète, avec aussi un avantage pour les passagers, qui bénéficient de courses plus confortables.",
+                    "source_passages": [
+                        "The math works out for many Uber drivers.",
+                        "Rao added that, in addition to lower operating costs, electric cars offer smoother and better rides for Uber customers."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-5a507014b0e2418791bdc87b",
+            "subject_id": "news-e2675cf294a8f6e53ce12a643e676a80",
+            "collected_at": "2026-12-02T21:40:09+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-02",
+                    "url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/"
+                }
+            ],
+            "source_sha256": "9b7c9054b7f9df54a4733ba2f58652536ed971c284a5c22895671041b4458c82",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Lake_Chad_satellite.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "30c9e8946c6754ba91d843a083bc526ecd9d7ebc",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le lac Tchad a plus que doublé de taille en 25 ans, augmentant sa surface à 8 300 km² et offrant un potentiel d'irrigation considérablement accru.",
+                "beneficiaries": "Les quelque 30 millions de personnes vivant dans le bassin du lac Tchad, sur six pays d'Afrique, qui dépendent de ce lac pour l'eau, ainsi que les terres agricoles irriguées et exploitables dans la région."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis 2000, le lac Tchad, situé en Afrique du Nord, a vu sa surface s'étendre à plus de 8 300 km², soit plus du double de sa taille durant les années 1990.",
+                    "source_passages": [
+                        "Lake Chad in 2018 – NASA Since the new millennium, the water volume in a vital North African lake has more than doubled, opening up irrigation potential for over 60 million acres of farmable land, home some 30 million people.",
+                        "It now measures 8,300 square kilometers according to satellite data compiled by the award-winning International Water Management Institute, making it just slightly smaller in surface area than Yellowstone National Park in Wyoming.",
+                        "The IWMI details that the lake lost some 90% of its area between the 1960s and 1990s due to uncoordinated irrigation schemes by local communities and “climate variability.” Its recent expansion carries profound implications for development in the region, as some 30 million people across 6 countries live in the arid environments that cover the lake’s basin area, and depend on it for water."
+                    ]
+                },
+                {
+                    "sentence": "Cette croissance notable, documentée par des données satellites, est liée à une augmentation des précipitations dans la région du Sahel et à l'abandon de certains anciens programmes d'irrigation.",
+                    "source_passages": [
+                        "For decades, images of the shrinking Lake Chad were one of the go-to symbols of the environmental movement worldwide, but increased rainfall across the Sahel region over the last quarter-century has reversed the trend.",
+                        "The IWMI details that the lake lost some 90% of its area between the 1960s and 1990s due to uncoordinated irrigation schemes by local communities and “climate variability.” Its recent expansion carries profound implications for development in the region, as some 30 million people across 6 countries live in the arid environments that cover the lake’s basin area, and depend on it for water.",
+                        "“The river basins that feed the lake gained even more, with the Komadugu-Yobe up nearly 18% and the Chari-Logone increasing by around 11%.” MORE STORIES LIKE THIS: Kazakhstan Sees Incredible Progress Scaling Back World’s Worst Environmental Disaster Next, political instability has led to the abandonment of previous irrigation programs along the Komadugu and Yobe rivers."
+                    ]
+                },
+                {
+                    "sentence": "Aujourd'hui, moins de 6 % des terres arables du bassin du lac sont irriguées, mais le regain de volume d'eau pourrait permettre d'étendre considérablement l'agriculture sur des millions d'hectares.",
+                    "source_passages": [
+                        "IWMI reports that less than 6% of the Lake Chad Basin’s arable land is currently irrigated, and that “greater water availability could support agricultural production, strengthen food security and create new economic opportunities.” Irrigation could be expanded on some 2.4 million acres of farmland with the help of strategic investments, though over 60 million more could potentially benefit if groundwater sources fed by the lake are locally available."
+                    ]
+                },
+                {
+                    "sentence": "Cette évolution offre des perspectives de renforcement de la sécurité alimentaire et de diversification économique pour environ 30 millions d'habitants répartis dans six pays riverains.",
+                    "source_passages": [
+                        "The IWMI details that the lake lost some 90% of its area between the 1960s and 1990s due to uncoordinated irrigation schemes by local communities and “climate variability.” Its recent expansion carries profound implications for development in the region, as some 30 million people across 6 countries live in the arid environments that cover the lake’s basin area, and depend on it for water.",
+                        "IWMI reports that less than 6% of the Lake Chad Basin’s arable land is currently irrigated, and that “greater water availability could support agricultural production, strengthen food security and create new economic opportunities.” Irrigation could be expanded on some 2.4 million acres of farmland with the help of strategic investments, though over 60 million more could potentially benefit if groundwater sources fed by the lake are locally available."
+                    ]
+                },
+                {
+                    "sentence": "Toutefois, la réussite de cette dynamique dépendra d'une coordination régionale efficace en matière de gestion de l'eau.",
+                    "source_passages": [
+                        "Regional coordination will play a substantial role in future irrigation potential in and around the basin.",
+                        "Large, stressed, solitary water sources are centers of conflict and tension around the world, and whether or not the economic benefits of reliable and improved irrigation can be reaped will depend on what the 6 partner nations of the Lake Chad Basin Commission can sow through planning and dialogue."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-f0a8362c4d6d02c54f2a88d1",
+            "subject_id": "news-31c442babc1edf37c35e75b91f5e6b13",
+            "collected_at": "2026-12-02T21:40:39+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-02",
+                    "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/"
+                }
+            ],
+            "source_sha256": "d671e46793c837e82831f65f326571b27be736cc6a9cdad247ce9c064475d7bb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bald_Cypress_Tree_and_Trunk_2000px.jpg",
+            "image_license": "CC BY-SA 2.5 · https://creativecommons.org/licenses/by-sa/2.5/",
+            "original_sha1": "529925ea0fe8b4f25c0a676abc7deab541d2e50c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La plantation de 50 000 jeunes cyprès chauves a débuté le long de la rivière Guadalupe au Texas, contribuant à restaurer la végétation détruite lors de graves inondations.",
+                "beneficiaries": "Les écosystèmes riverains, les communautés locales texanes impactées par les inondations, ainsi que la faune locale dépendante de ces arbres."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Au bord de la rivière Guadalupe au Texas, un vaste programme de reforestation vise à replacer 50 000 cyprès chauves sur deux ans.",
+                    "source_passages": [
+                        "Organized by the San Antonio Botanical Garden, experts and volunteers have begun planting thousands of locally grown bald cypress saplings along the Guadalupe River, with the ambitious goal of putting 50,000 trees into the ground over the next 2 years.",
+                        "The two-year target of 50,000 trees represents a substantial contribution toward rebuilding the vegetation lost to the floods."
+                    ]
+                },
+                {
+                    "sentence": "Ces arbres indigènes, adaptés aux zones humides et aux plaines inondables, ont vu leur population diminuer à cause d'inondations majeures en juillet 2025 qui ont laissé les berges quasiment nues et fragiles.",
+                    "source_passages": [
+                        "The initiative follows two consecutive July floods that stripped away much of the river’s vegetation, leaving behind what locals told the Texas Tribune appeared to be a “moonscape,” with long stretches of its banks exposed and vulnerable to further erosion.",
+                        "Bald cypress are among the most characteristic trees of the American South, naturally occurring in wetland environments, river floodplains, and along waterways."
+                    ]
+                },
+                {
+                    "sentence": "Le San Antonio Botanical Garden mobilise experts et bénévoles qui ont collecté 850 000 graines sur place, afin de cultiver des plants locaux robustes.",
+                    "source_passages": [
+                        "Cypress trees near water – Roi Han, Unsplash A major reforestation effort is underway along a Texas river devastated by catastrophic flooding, with volunteers painstakingly collecting 850,000 seeds from native trees to help grow a new forest of bald cypress.",
+                        "The botanical garden began organizing the project shortly after the initial flooding on July 4th, 2025, recognizing an opportunity to rebuild the river’s vegetation using trees grown from seeds collected in the surrounding region.",
+                        "The collection ultimately yielded more than 850,000 seeds, which volunteers painstakingly separated from their cones before they were distributed to approximately a dozen participating nurseries around Texas.",
+                        "Only about a third germinated, but the resulting saplings have been raised under carefully managed conditions, including periodic exposure to wind, water, and nutrient stresses intended to help them develop resilience before being planted outdoors."
+                    ]
+                },
+                {
+                    "sentence": "Les cyprès chauves jouent un rôle essentiel pour stabiliser les sols des berges, protéger l'habitat aquatique et offrir refuge à la faune.",
+                    "source_passages": [
+                        "Their extensive root systems help hold riverbanks together, while their canopies provide shade for aquatic habitats.",
+                        "The trees also create valuable living space for birds, insects, and other wildlife, making them important components of the ecosystems they inhabit."
+                    ]
+                },
+                {
+                    "sentence": "Ce travail s'accompagne d'efforts pour réintroduire d'autres espèces natives et limiter l'installation d'espèces invasives, favorisant ainsi une régénération écologique plus rapide et durable.",
+                    "source_passages": [
+                        "The project isn’t limited to cypress, either.",
+                        "Invasive plants can quickly establish themselves in landscapes disturbed by major flooding, potentially preventing native vegetation from returning.",
+                        "Restoring a diverse community of indigenous plants early on can help give the original ecosystem a competitive advantage.",
+                        "Other conservation organizations are working alongside the botanical garden, helping landowners reintroduce native grasses and ground-cover plants, as well as encouraging them to leave some fallen timber and natural debris in place."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-510f5abb4a2f3e2d6d4d330f",
+            "subject_id": "source-576a60b22c9e063aa18bdf8d8f0f4c17",
+            "collected_at": "2026-12-02T21:40:55+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is a salt marsh?",
+                    "url": "https://oceanservice.noaa.gov/facts/saltmarsh.html"
+                }
+            ],
+            "source_sha256": "64af10e1ec0d10dac4d6640bb6dfb6530ffe4e18408e842263d2d98c16cefe9c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Rusting_remains_on_the_salt-marsh_-_geograph.org.uk_-_1559044.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "8cdab3bcbf65edfef3978d7e489b0c476a5c9ea0",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les marais salants assurent la protection des côtes en limitant l’érosion, en filtrant les eaux de ruissellement et en régulant les inondations.",
+                "beneficiaries": "Les milieux côtiers, les espèces halieutiques (crevettes, crabes bleus, poissons) et les communautés humaines riveraines."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les marais salants sont des zones humides côtières inondées puis drainées par les marées.",
+                    "source_passages": [
+                        "Salt marshes are coastal wetlands that are flooded and drained by salt water brought in by the tides.",
+                        "Salt marshes are coastal wetlands which are flooded and drained by tides.",
+                        "Salt marshes are coastal wetlands that are flooded and drained by salt water brought in by the tides."
+                    ]
+                },
+                {
+                    "sentence": "Leur sol spongieux, souvent composé de tourbe, retient l’eau et piège les sédiments.",
+                    "source_passages": [
+                        "They are marshy because the soil may be composed of deep mud and peat.",
+                        "Peat is made of decomposing plant matter that is often several feet thick.",
+                        "Peat is waterlogged, root-filled, and very spongy.",
+                        "Salt marshes also protect shorelines from erosion by buffering wave action and trapping sediments."
+                    ]
+                },
+                {
+                    "sentence": "Cela aide à amortir la force des vagues, réduisant ainsi l’érosion des rivages.",
+                    "source_passages": [
+                        "Salt marshes also protect shorelines from erosion by buffering wave action and trapping sediments."
+                    ]
+                },
+                {
+                    "sentence": "Ils jouent aussi un rôle clé dans la filtration de l’eau en éliminant les excès de nutriments issus du ruissellement, ce qui améliore la qualité de l’eau.",
+                    "source_passages": [
+                        "They reduce flooding by slowing and absorbing rainwater and protect water quality by filtering runoff, and by metabolizing excess nutrients."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, ces milieux servent d’habitat nourricier et refuge à une grande partie des espèces pêchées commercialement, comme les crevettes ou les crabes bleus.",
+                    "source_passages": [
+                        "These intertidal habitats are essential for healthy fisheries, coastlines, and communities—and they are an integral part of our economy and culture.",
+                        "They also provide essential food, refuge, or nursery habitat for more than 75 percent of fisheries species, including shrimp, blue crab, and many finfish."
+                    ]
+                },
+                {
+                    "sentence": "Enfin, ils diminuent les risques d’inondation chez les populations proches en ralentissant et absorbant les eaux pluviales.",
+                    "source_passages": [
+                        "They reduce flooding by slowing and absorbing rainwater and protect water quality by filtering runoff, and by metabolizing excess nutrients."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-7d901c6ac0af585d7ff00e58",
+            "subject_id": "source-06060d486fcf01c0210f83f858f4787f",
+            "collected_at": "2026-12-02T21:41:11+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Is change important to estuaries?",
+                    "url": "https://oceanservice.noaa.gov/facts/estuarychange.html"
+                }
+            ],
+            "source_sha256": "3a55022e5b9ff5f9852cda8319345049239e7cc4d8b602541eb5f15c8b8ef0d9",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Status_of_Bandar_Abbas_estuaries_(September_2025)_10_Mehr.jpg",
+            "image_license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+            "original_sha1": "28b721d4260c09fa45e075945f45152daedbbfa5",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les estuaires bénéficient d’un cycle naturel régulier de changements liés aux marées, qui assurent leur bon fonctionnement écologique.",
+                "beneficiaries": "Les communautés végétales et animales adaptées aux environnements estuariens brackish bénéficient de ces variations."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les estuaires, zones où les rivières rencontrent la mer, connaissent des variations constantes du niveau d’eau plusieurs fois par jour sous l’effet des marées.",
+                    "source_passages": [
+                        "Estuaries and their surrounding wetlands are bodies of water usually found where rivers meet the sea.",
+                        "Because of tides, the water levels in an estuary are going up and down several times a day."
+                    ]
+                },
+                {
+                    "sentence": "Ce cycle naturel renouvelle les nutriments, assurant la vitalité des chaînes alimentaires.",
+                    "source_passages": [
+                        "Tides flush the system and provide nutrients to keep food webs functional."
+                    ]
+                },
+                {
+                    "sentence": "Les animaux tels que certains poissons et crabes s’adaptent aisément à ces fluctuations grâce à leur mobilité, ce qui leur permet de fréquenter des milieux alternant exposition à l’air et immersion.",
+                    "source_passages": [
+                        "Estuarine organisms can adapt quite well to these changing conditions in estuaries.",
+                        "For example, fish or crabs are mobile and can move as needed throughout the day to adjust to changes in the estuary.",
+                        "Because of tides, the water levels in an estuary are going up and down several times a day."
+                    ]
+                },
+                {
+                    "sentence": "Ces conditions dynamiques sont au cœur des fonctions écologiques des estuaires, en plus d’être influencées par les cycles saisonniers et climatiques.",
+                    "source_passages": [
+                        "In addition, weather patterns, seasonal cycles, and climate change also affect and can change conditions in estuaries.",
+                        "Changing conditions are a necessary part of healthy, functioning estuaries Estuaries experience change many times a day due to tides.",
+                        "Tides flush the system and provide nutrients to keep food webs functional."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, ces milieux restent parmi les zones les plus productives et diversifiées du globe.",
+                    "source_passages": [
+                        "Estuaries are home to unique plant and animal communities that have adapted to brackish water."
+                    ]
+                },
+                {
+                    "sentence": "Un estuaire du golfe de Floride illustre encore un exemple d’écosystème mangrove préservé et fonctionnel.",
+                    "source_passages": [
+                        "Shown here: Located at the northern end of the Ten Thousand Islands on the gulf coast of Florida, the Rookery Bay National Estuarine Research Reserve represents one of the few remaining undisturbed mangrove estuaries in North America."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

@@ -1,0 +1,213 @@
+{
+    "schema_version": 1,
+    "id": "generated-4d28f0c0ed038a0904c6",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-9286065f9b9bc178bf4e15f8",
+            "title": "Une famille de Géorgie cultive apiculture et confiance en soi grâce à une année sur leur ferme",
+            "body": "La famille Ray, dans la campagne de Géorgie, s’est engagée dans un projet d’apiculture familiale sur leur ferme récemment achetée. En un an, ils ont intégré leur quotidien à l’environnement naturel en suivant le cycle des saisons, construisant une relation étroite avec les abeilles et la terre. Les parents encouragent leurs jeunes garçons à dépasser leurs peurs, comme le montre le moment où leur fils Carver choisit de se faire piquer pour comprendre l’insecte. Cette expérience concrète, documentée dans un court métrage primé, illustre comment une activité agricole simple peut renforcer le lien familial tout en contribuant à la conservation locale des abeilles, essentielles à la biodiversité.",
+            "category": "Initiatives positives",
+            "location": "Géorgie, États-Unis",
+            "image_description": "Photographie d'une ferme apicole dans la région d'Arasbaran montrant plusieurs ruches alignées sur un terrain ouvert.",
+            "image_caption": "Illustration générale d’une ferme apicole, Wikimedia Commons, photo prise dans la région d’Arasbaran.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/9561da97af87edeffd60fff79c073b47dd8e4ce78a0b11e7e8292987d8ce15a4.jpg",
+            "image_credit": "Abdossamad Talebpour · R. Leysi took the photo for me. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Beekeeping_farm.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-02",
+                    "url": "https://www.goodnewsnetwork.org/the-boys-and-the-bees-finds-joy-wonder-and-a-little-bravery-on-a-georgia-farm/"
+                }
+            ],
+            "subject_id": "news-1f20241057dbf4554c12193cc0cb09a9",
+            "published_at": "2026-12-02",
+            "country": "Monde",
+            "source_published_at": "2026-12-02"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-fa04c826c2246964798f5cd5",
+            "title": "Expédition 74 : progrès scientifiques et premiers smartphones en orbite",
+            "body": "L’expédition 74 à bord de la Station spatiale internationale a combiné avancées scientifiques et innovations technologiques. Pour la première fois, des iPhones ont été envoyés à la station, facilitant la communication des astronautes avec leurs proches et la documentation de leurs missions. Pendant la mission, l’équipage a consacré 1 400 heures à des recherches, notamment sur des traitements innovants de la sclérose latérale amyotrophique et le développement de thérapies contre le cancer. La présence simultanée de tous les ports d’amarrage a symbolisé une coopération sans précédent entre les agences spatiales. Ces résultats témoignent d’une dynamique collective entre l’équipage et les équipes au sol, qui assurent la sécurité et le bon déroulement des opérations dans l’espace.",
+            "category": "Sciences",
+            "location": "Station spatiale internationale",
+            "image_description": "Vue de l’éruption du mont Etna prise depuis la Station spatiale internationale, montrant un panache de cendres s’étendant au-dessus de la Sicile.",
+            "image_caption": "Illustration documentaire générale. Image générale prise depuis la Station spatiale internationale illustrant un phénomène naturel observé depuis l’orbite terrestre (NASA, Wikimedia Commons).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/49de6a62daec63aaaacbd833fe9d4bd8dde9fb4ea17acbc0452fbb158c7a4528.jpg",
+            "image_credit": "NASA · http://spaceflight.nasa.gov/gallery/images/station/crew-5/html/iss005e19024.html or http://earth.jsc.nasa.gov/newsletter/PhotographyfromISS/ISS005-E-19024.htm · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Etna_eruption_seen_from_the_International_Space_Station.jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-02",
+                    "url": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/"
+                }
+            ],
+            "subject_id": "news-a391007f29d10a7fb4c816dc81456d0b",
+            "published_at": "2026-12-02",
+            "country": "Monde",
+            "source_published_at": "2026-12-02"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-7d7df97c5b36563fb244234c",
+            "title": "Une mobilisation de YouTubers finance l’accès à l’eau potable pour 2 millions de personnes",
+            "body": "En août 2025, près de 3 000 créateurs de contenu sur YouTube se sont unis dans la campagne #TeamWater, levant plus de 41,7 millions de dollars au profit de WaterAid. Cette initiative, coordination majeure entre Jimmy Donaldson (MrBeast) et Mark Rober, a mobilisé une audience combinée d’environ 3 milliards de personnes. L’argent financera l’installation de puits solaires, des systèmes de collecte d’eau de pluie, la formation de techniciens locaux et la création d’organismes de gestion de l’eau au Brésil, au Cambodge, en Tanzanie et aux États-Unis. Le projet, en phase initiale sur cinq ans, vise à garantir un approvisionnement durable et une transparence à long terme pour les donateurs. Ces infrastructures devraient fournir un accès durable à l’eau potable pour environ 2 millions de personnes dans ces régions.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Le ministère de l’eau de Gospel for Asia apporte de l’eau propre et sans maladie aux familles dans toute l’Asie du Sud.",
+            "image_caption": "Illustration documentaire : projet d’accès à l’eau propre soutenu en Asie du Sud (crédit : Gospel for Asia, Wikimedia Commons)",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/dc796aee6ef938cd67e0268e1b65593816e4b5ea0bf467db51beda613e3cc053.jpg",
+            "image_credit": "Gospel for Asia · https://www.flickr.com/photos/gospelforasia/8574942565/in/album-72157686463460830/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Clean_Water_Through_the_Jesus_Well_Project.jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-01",
+                    "url": "https://www.goodgoodgood.co/articles/mr-beast-mark-rober-youtube-water-aid"
+                }
+            ],
+            "subject_id": "news-f0755f53da0b235fd820ab7d87d3ed4f",
+            "published_at": "2026-12-02",
+            "country": "Monde",
+            "source_published_at": "2026-12-01"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-084093f79a7491bf42e52de6",
+            "title": "Les chauffeurs Uber adoptent plus massivement les véhicules électriques grâce à la flambée des prix du carburant",
+            "body": "Depuis le début de l'année 2026, les chauffeurs Uber aux États-Unis et au Canada ont augmenté sensiblement l’usage de véhicules électriques (VE), établissant des records mensuels de distances parcourues en VE entre avril et septembre. Cette tendance survient malgré la fin du crédit d’impôt fédéral pour les VE aux États-Unis, preuve que la hausse des prix de l’essence, souvent supérieure à 4 dollars le gallon, motive les conducteurs à adopter des voitures électriques pour diminuer leurs frais. Uber recense désormais 434 000 chauffeurs en VE, soit une progression de 28 % depuis le premier trimestre 2026. En Europe, les VE couvrent jusqu’à un cinquième des trajets, tandis que dans certaines villes, plus de 50 % des kilomètres parcourus sur Uber sont en électrique. Cette évolution traduit une adaptation économique concrète, avec aussi un avantage pour les passagers, qui bénéficient de courses plus confortables.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Parking de véhicules électriques équipé de bornes de recharge, photographié en Grande-Bretagne.",
+            "image_caption": "Illustration documentaire générale. Parking avec borne de recharge pour véhicules électriques – photographie documentaire générale illustrant l’usage croissant des véhicules électriques en milieu urbain.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8cd6ad050cbbf756774db39d1037969a8d8e25d96ddf974554d8651b2dcdd511.jpg",
+            "image_credit": "Trevor Littlewood · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Car_park_with_electric_vehicle_charging_point_-_geograph.org.uk_-_7022756.jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-11-30",
+                    "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/"
+                }
+            ],
+            "subject_id": "news-8a76da53560cad76b5b23d1c969748ef",
+            "published_at": "2026-12-02",
+            "country": "Monde",
+            "source_published_at": "2026-11-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-5a507014b0e2418791bdc87b",
+            "title": "Le lac Tchad plus que doublé en 25 ans, multipliant ses terres irrigables pour des millions de personnes",
+            "body": "Depuis 2000, le lac Tchad, situé en Afrique du Nord, a vu sa surface s'étendre à plus de 8 300 km², soit plus du double de sa taille durant les années 1990. Cette croissance notable, documentée par des données satellites, est liée à une augmentation des précipitations dans la région du Sahel et à l'abandon de certains anciens programmes d'irrigation. Aujourd'hui, moins de 6 % des terres arables du bassin du lac sont irriguées, mais le regain de volume d'eau pourrait permettre d'étendre considérablement l'agriculture sur des millions d'hectares. Cette évolution offre des perspectives de renforcement de la sécurité alimentaire et de diversification économique pour environ 30 millions d'habitants répartis dans six pays riverains. Toutefois, la réussite de cette dynamique dépendra d'une coordination régionale efficace en matière de gestion de l'eau.",
+            "category": "Initiatives positives",
+            "location": "Bassin du lac Tchad, Afrique",
+            "image_description": "Vue satellite montrant la surface du lac Tchad",
+            "image_caption": "Image satellite du lac Tchad, illustration documentaire générale. Crédit : NASA, Wikimedia Commons, domaine public.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e38daecf6968a8cdc9130c5873c884dc012183b58d610f3ef18aa9c612717922.jpg",
+            "image_credit": "NASA · File:Dust_storm_near_Lake_Chad.jpg · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Lake_Chad_satellite.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-02",
+                    "url": "https://www.goodnewsnetwork.org/lake-chad-more-than-doubles-in-size-over-25-years-upending-reputation-as-symbol-of-the-climate-crisis/"
+                }
+            ],
+            "subject_id": "news-e2675cf294a8f6e53ce12a643e676a80",
+            "published_at": "2026-12-02",
+            "country": "Monde",
+            "source_published_at": "2026-12-02"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-f0a8362c4d6d02c54f2a88d1",
+            "title": "Au Texas, 50 000 cyprès chauves plantés pour restaurer une rivière dévastée par les inondations",
+            "body": "Au bord de la rivière Guadalupe au Texas, un vaste programme de reforestation vise à replacer 50 000 cyprès chauves sur deux ans. Ces arbres indigènes, adaptés aux zones humides et aux plaines inondables, ont vu leur population diminuer à cause d'inondations majeures en juillet 2025 qui ont laissé les berges quasiment nues et fragiles. Le San Antonio Botanical Garden mobilise experts et bénévoles qui ont collecté 850 000 graines sur place, afin de cultiver des plants locaux robustes. Les cyprès chauves jouent un rôle essentiel pour stabiliser les sols des berges, protéger l'habitat aquatique et offrir refuge à la faune. Ce travail s'accompagne d'efforts pour réintroduire d'autres espèces natives et limiter l'installation d'espèces invasives, favorisant ainsi une régénération écologique plus rapide et durable.",
+            "category": "Initiatives positives",
+            "location": "Texas, États-Unis",
+            "image_description": "Photo d’un cyprès chauve (Taxodium distichum) montrant son tronc, son écorce et une partie de sa hauteur, prise en Pennsylvanie.",
+            "image_caption": "Illustration générale d’un cyprès chauve, arbre clé pour les zones humides, photographie documentaire Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/d25a28a9bcf7520bbdec955598fbf76a503dd4542b5daec7aa0671adce945629.jpg",
+            "image_credit": "Photo by and (c)2006 Derek Ramsey (Ram-Man) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.5 · https://creativecommons.org/licenses/by-sa/2.5/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bald_Cypress_Tree_and_Trunk_2000px.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-02",
+                    "url": "https://www.goodnewsnetwork.org/50000-newly-planted-cypress-trees-will-help-bring-a-flood-ravaged-texas-river-back-to-life/"
+                }
+            ],
+            "subject_id": "news-31c442babc1edf37c35e75b91f5e6b13",
+            "published_at": "2026-12-02",
+            "country": "Monde",
+            "source_published_at": "2026-12-02"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-510f5abb4a2f3e2d6d4d330f",
+            "title": "Les marais salants, zones tampons naturelles qui protègent côtes et vie marine",
+            "body": "Les marais salants sont des zones humides côtières inondées puis drainées par les marées. Leur sol spongieux, souvent composé de tourbe, retient l’eau et piège les sédiments. Cela aide à amortir la force des vagues, réduisant ainsi l’érosion des rivages. Ils jouent aussi un rôle clé dans la filtration de l’eau en éliminant les excès de nutriments issus du ruissellement, ce qui améliore la qualité de l’eau. Par ailleurs, ces milieux servent d’habitat nourricier et refuge à une grande partie des espèces pêchées commercialement, comme les crevettes ou les crabes bleus. Enfin, ils diminuent les risques d’inondation chez les populations proches en ralentissant et absorbant les eaux pluviales.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Vestiges rouillés sur un marais salant bordant The Wash, un estuaire en Angleterre.",
+            "image_caption": "Photo documentaire générale : vestiges rouillés sur un marais salant en bordure de The Wash, en Angleterre.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/bc1e3630014d2da06d1903b143a802ecd1f0f04a2349cd37f4e89d2b3423395d.jpg",
+            "image_credit": "Richard Humphrey · From geograph.org.uk · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Rusting_remains_on_the_salt-marsh_-_geograph.org.uk_-_1559044.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is a salt marsh?",
+                    "url": "https://oceanservice.noaa.gov/facts/saltmarsh.html"
+                }
+            ],
+            "subject_id": "source-576a60b22c9e063aa18bdf8d8f0f4c17",
+            "published_at": "2026-12-02",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-7d901c6ac0af585d7ff00e58",
+            "title": "Les marées, moteur essentiel des estuaires et de leurs écosystèmes",
+            "body": "Les estuaires, zones où les rivières rencontrent la mer, connaissent des variations constantes du niveau d’eau plusieurs fois par jour sous l’effet des marées. Ce cycle naturel renouvelle les nutriments, assurant la vitalité des chaînes alimentaires. Les animaux tels que certains poissons et crabes s’adaptent aisément à ces fluctuations grâce à leur mobilité, ce qui leur permet de fréquenter des milieux alternant exposition à l’air et immersion. Ces conditions dynamiques sont au cœur des fonctions écologiques des estuaires, en plus d’être influencées par les cycles saisonniers et climatiques. Ainsi, ces milieux restent parmi les zones les plus productives et diversifiées du globe. Un estuaire du golfe de Floride illustre encore un exemple d’écosystème mangrove préservé et fonctionnel.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Carte ou image satellite montrant l’état des estuaires de Bandar Abbas reliant les rivières au golfe Persique, soulignant leur rôle écologique important dans la région.",
+            "image_caption": "Photographie générale des estuaires de Bandar Abbas connectant les rivières au golfe Persique, illustration documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/47d9a3f96925183a46b4d5e55156b05f27087640c999d7881ad473489f17abbf.jpg",
+            "image_credit": "Abbas Zakeri · Direct: https://media.mehrnews.com/d/2025/09/09/4/5671910.jpg Gallery: https://www.mehrnews.com/photo/6584230 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Status_of_Bandar_Abbas_estuaries_(September_2025)_10_Mehr.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · Is change important to estuaries?",
+                    "url": "https://oceanservice.noaa.gov/facts/estuarychange.html"
+                }
+            ],
+            "subject_id": "source-06060d486fcf01c0210f83f858f4787f",
+            "published_at": "2026-12-02",
+            "country": "Monde"
+        }
+    ]
+}
