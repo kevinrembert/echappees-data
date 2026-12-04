@@ -1,0 +1,314 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-222d67110d86570132bfd330",
+            "subject_id": "news-a5e193a6440cb93a3e1c9e437b07df66",
+            "collected_at": "2026-12-04T01:04:40+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-03",
+                    "url": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets"
+                }
+            ],
+            "source_sha256": "5d035894cc894e5ea5e022514689de242db8a7f24a43c8aa243e4a2e0e707dfe",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Black-footed_Ferret_(52715768025).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "22ada93340e3734fd911dc00e5cf59a195bafc2d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le tracé d'une ligne haute tension de 180 miles a été modifié pour préserver un site essentiel à la récupération du putois à pieds noirs, une espèce en danger critique d'extinction.",
+                "beneficiaries": "Les putois à pieds noirs et les colonies de chiens de prairie sur le site de Butte Creek au Kansas, ainsi que les écosystèmes de la prairie associée."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Au Kansas, le trajet initial d'une ligne électrique de 180 miles a été complètement modifié afin de protéger l'habitat crucial pour la survie du putois à pieds noirs, une espèce en danger critique.",
+                    "source_passages": [
+                        "Meghan CookSenior Writer at Good Good GoodPublished:December 3, 2026ShareIn October, plans for a 180-mile electric transmission line were entirely re-routed for the sake of a two-foot critter: The black-footed ferret.",
+                        "At the behest of the nonprofit Defenders of Wildlife — and over 700 voices of dissent from Kansas and the wider public — the Kansas Corporate Commission and Sunflower Electric announced they would provide an alternative route to avoid Butte Creek ranches.",
+                        "“The Butte Creek Ranches are home to Kansas’s only ferret recovery site,” Chamois Andersen, senior field representative at Defenders of Wildlife, told Good Good Good.",
+                        "“Butte Creek is one of the top five recovery sites operating under the federal program dedicated to their recovery.",
+                        "2027 marks 20 years of Butte Creek’s private lands serving as a ferret recovery site.”In addition to harming the habitat of black-footed ferrets, which are critically endangered, the original route would cut directly through a host of prairie dog “complexes,” which are intricate underground burrows.",
+                        "“Construction and access roads could have damaged prairie dog burrows and reduced the prairie dog habitat of which ferrets depend on,” Andersen explained, adding that the ranch’s 6,640 acres support countless prairie dog colonies.",
+                        "“Prairie dogs are a keystone species that provide food supply and habitat which ferrets need to survive,” she continued."
+                    ]
+                },
+                {
+                    "sentence": "Ce détour évite une zone connue sous le nom de Butte Creek Ranches, site phare où le putois et ses proies, les chiens de prairie, ont pu retrouver un habitat favorable depuis 20 ans.",
+                    "source_passages": [
+                        "“The Butte Creek Ranches are home to Kansas’s only ferret recovery site,” Chamois Andersen, senior field representative at Defenders of Wildlife, told Good Good Good.",
+                        "“Butte Creek is one of the top five recovery sites operating under the federal program dedicated to their recovery.",
+                        "“Construction and access roads could have damaged prairie dog burrows and reduced the prairie dog habitat of which ferrets depend on,” Andersen explained, adding that the ranch’s 6,640 acres support countless prairie dog colonies.",
+                        "“Prairie dogs are a keystone species that provide food supply and habitat which ferrets need to survive,” she continued.",
+                        "“Of that critically small number, about 10% of the entire population inhabit the prairie dog colonies on the Butte Creek ranches, making it a haven for the species' recovery and long-term success in the Great Plains,” Andersen told Good Good Good."
+                    ]
+                },
+                {
+                    "sentence": "Le projet concernait initialement des constructions qui auraient endommagé ces colonies souterraines vitales pour les putois, lesquels utilisent ces terriers pour élever leurs petits.",
+                    "source_passages": [
+                        "2027 marks 20 years of Butte Creek’s private lands serving as a ferret recovery site.”In addition to harming the habitat of black-footed ferrets, which are critically endangered, the original route would cut directly through a host of prairie dog “complexes,” which are intricate underground burrows.",
+                        "“Construction and access roads could have damaged prairie dog burrows and reduced the prairie dog habitat of which ferrets depend on,” Andersen explained, adding that the ranch’s 6,640 acres support countless prairie dog colonies.",
+                        "“Prairie dogs are a keystone species that provide food supply and habitat which ferrets need to survive,” she continued."
+                    ]
+                },
+                {
+                    "sentence": "Les voix de plus de 700 habitants du Kansas et d'associations comme Defenders of Wildlife ont abouti à cette modification.",
+                    "source_passages": [
+                        "At the behest of the nonprofit Defenders of Wildlife — and over 700 voices of dissent from Kansas and the wider public — the Kansas Corporate Commission and Sunflower Electric announced they would provide an alternative route to avoid Butte Creek ranches."
+                    ]
+                },
+                {
+                    "sentence": "Le site de Butte Creek continue ainsi de soutenir environ 10% des putois sauvages, consolidant leur fragile rétablissement sur les Grandes Plaines.",
+                    "source_passages": [
+                        "“Of that critically small number, about 10% of the entire population inhabit the prairie dog colonies on the Butte Creek ranches, making it a haven for the species' recovery and long-term success in the Great Plains,” Andersen told Good Good Good."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-bf074e80b3f743436a95ffd6",
+            "subject_id": "news-6f83f93e7875dd8e957d1015783b1783",
+            "collected_at": "2026-12-04T01:04:53+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-03",
+                    "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
+                }
+            ],
+            "source_sha256": "9a4e9d6b73f834658d11cde50bef6df2bd93ef40c3674705a41f32eea8605535",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:View_of_Spacecraft_012_Command_Module_during_installation_of_heat_shield.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "3681fb2e38e9b7ca4823a6ea48400e08ff70310c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les données recueillies par le système conçu pour mesurer la radiation thermique lors de la rentrée atmosphérique ont permis d’améliorer la protection thermique du bouclier de la capsule Orion.",
+                "beneficiaries": "Les astronautes participant aux futures missions lunaires Artemis IV et V bénéficient de cette amélioration de sécurité."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Lors de la rentrée atmosphérique historique du vol d’essai Artemis II, une équipe dirigée par Patricia Ortiz a collecté des données sur la radiation thermique pouvant atteindre 3 037 °C à la surface du bouclier thermique de la capsule Orion.",
+                    "source_passages": [
+                        "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield.",
+                        "Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions.",
+                        "“When you saw Orion returning through the atmosphere and appearing as a ball of fire, that’s when our system was collecting its most valuable data,” Ortiz said.",
+                        "“Temperatures reached about 5,500 degrees Fahrenheit.",
+                        "We needed that information to validate our models and improve the heat shield for future missions.” A native of Los Angeles, Ortiz earned a bachelor’s degree in aerospace engineering from the University of California San Diego in La Jolla, California, where she also competed in cross-country and track and field."
+                    ]
+                },
+                {
+                    "sentence": "Ces données ont validé les modèles et permis d’améliorer la conception des protections contre les températures extrêmes pour les prochaines missions Artemis IV et V.",
+                    "source_passages": [
+                        "Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve astronaut safety for future missions.",
+                        "NASA/Carla Escamilla Today, she helps ensure Orion’s heat shield is ready for Artemis IV and V, missions that will support NASA’s long-term exploration goals at the Moon.",
+                        "“When you saw Orion returning through the atmosphere and appearing as a ball of fire, that’s when our system was collecting its most valuable data,” Ortiz said.",
+                        "“Temperatures reached about 5,500 degrees Fahrenheit."
+                    ]
+                },
+                {
+                    "sentence": "Le centre de recherche Armstrong de la NASA à Edwards, Californie, a réalisé de nombreux tests en laboratoire sur des composants du bouclier, simulant ces conditions extrêmes.",
+                    "source_passages": [
+                        "Armstrong is the historic site of more than 50 space shuttle landings and where components of Orion’s capsule and launch abort system were tested.",
+                        "Pieces of the Orion capsule’s heat shield were tested in ovens like these to see how the pieces performed under extreme heat.",
+                        "NASA/Carla Escamilla Today, she helps ensure Orion’s heat shield is ready for Artemis IV and V, missions that will support NASA’s long-term exploration goals at the Moon."
+                    ]
+                },
+                {
+                    "sentence": "Ces avancées concrètes renforcent la sécurité des astronautes en route vers la Lune, participant ainsi aux objectifs d’exploration et d’établissement d’une présence humaine durable sur notre satellite naturel.",
+                    "source_passages": [
+                        "NASA/Carla Escamilla Today, she helps ensure Orion’s heat shield is ready for Artemis IV and V, missions that will support NASA’s long-term exploration goals at the Moon.",
+                        "“The next Artemis missions are not only an opportunity for humans to return to the Moon, but also to establish the foundation for a sustained presence there,” Ortiz said.",
+                        "“The idea that NASA will help lead humanity’s long-term presence on the Moon is incredible to me.",
+                        "I can’t wait to support those future operations.” Through the Artemis program, NASA will send astronauts on increasingly complex missions to explore more of the lunar surface for scientific discovery, economic opportunity, and to establish a long-term human presence at the Moon while preparing for future crewed missions to Mars."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-c625d8256b2271c09444d7f1",
+            "subject_id": "news-89e92030bcbdef1e3c3106bcee82eff7",
+            "collected_at": "2026-12-04T01:05:20+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-01",
+                    "url": "https://www.cnrs.fr/fr/presse/gaia-dr4-66-mois-dobservations-pour-suivre-les-mouvements-et-les-variations-du-ciel"
+                }
+            ],
+            "source_sha256": "077721375886beb2178e8a82c15a5d097c3d1908101516bc6ebf822723516099",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Globular_star_cluster_Omega_Centauri_(NGC_5139,_by_the_Hubble_Space_Telescope).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "7f4cb013a38dc22f0246696ac0996539b8340308",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le catalogue Gaia DR4 rassemble des données inédites sur 2,8 milliards d’objets célestes, dont des mesures précises des positions, luminosités et vitesses radiales pour des centaines de millions d’étoiles, permettant un suivi temporel détaillé de leurs mouvements et variations.",
+                "beneficiaries": "Les astronomes et chercheurs du monde entier qui bénéficient d’un accès libre à ces données, facilitant l’étude approfondie du ciel, des étoiles, des galaxies satellites et des objets du système solaire."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La publication du catalogue Gaia DR4 par l’Agence spatiale européenne rassemble 66 mois d’observations du satellite Gaia.",
+                    "source_passages": [
+                        "Ducros, 2013 -A +A Contact(s) CNRS - Service de Presse Presse Observatoire de Paris - PSL CNES - Bureau de presse Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Téléchargez le communiqué de presse (253.5 Ko) Téléchargez le dossier de presse (5 Mo) Grands instruments Cosmologie Gaia DR4 : 66 mois d’observations pour suivre les mouvements et les variations du ciel 02 décembre 2026 Univers -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Le 2 décembre 2026, l’Agence spatiale européenne (ESA) rend public le quatrième catalogue de la mission Gaia (DR4).",
+                        "Cette première publication majeure de la mission s’appuie sur les 66 premiers mois d’observations du satellite, soit environ la moitié des données recueillies en dix ans et demi.",
+                        "Fruit de plus de six années d’analyse et de traitement par le consortium scientifique européen DPAC, ce catalogue a notamment bénéficié de la contribution des équipes françaises : le CNES a assuré une partie du traitement des données à Toulouse, tandis que celles du CNRS et de l’Observatoire de Paris – PSL ont participé à leur analyse et à l’élaboration du catalogue."
+                    ]
+                },
+                {
+                    "sentence": "Ce catalogue contient des mesures précises des positions et luminosités pour près de deux milliards d’objets célestes, ainsi que les vitesses radiales pour 85 millions d’étoiles, soit une augmentation remarquable par rapport au précédent catalogue.",
+                    "source_passages": [
+                        "Ces chaînes portent plusieurs des apports les plus attendus de DR4.Gaia DR4 rassemble des données sur 2,8 milliards de sources célestes.",
+                        "Pour près de deux milliards d’entre elles, le catalogue fournit des mesures précises de leur position et de leur luminosité.",
+                        "Le nouveau catalogue fournit des mesures fiables de cette vitesse pour 85 millions d’étoiles, contre 34 millions dans le catalogue précédent."
+                    ]
+                },
+                {
+                    "sentence": "Pour la première fois, les données détaillées passage par passage sont accessibles, ce qui permet de suivre l'évolution de la luminosité et des déplacements des astres dans le temps.",
+                    "source_passages": [
+                        "Pour la première fois, le catalogue donne accès aux mesures détaillées de Gaia, passage après passage du satellite.",
+                        "Les astronomes peuvent ainsi suivre les déplacements des astres et les variations de leur luminosité au fil du temps."
+                    ]
+                },
+                {
+                    "sentence": "Parmi les avancées, la carte 3D du Grand Nuage de Magellan révèle comment la Voie lactée influence cette galaxie satellite.",
+                    "source_passages": [
+                        "Parmi les avancées, le catalogue permet pour la première fois de cartographier en trois dimensions le Grand Nuage de Magellan à partir de mesures directes de la distance de ses étoiles.",
+                        "Cette carte révèle comment l’attraction de la Voie lactée déforme cette galaxie satellite."
+                    ]
+                },
+                {
+                    "sentence": "Ces observations ouvrent des perspectives pour l’étude des exoplanètes, des astéroïdes, des trous noirs stellaires et des galaxies voisines.",
+                    "source_passages": [
+                        "Grâce à la précision de ses mesures, Gaia DR4 permet aussi de traquer des trous noirs stellaires qui échappent habituellement aux observations.",
+                        "Il jette également un nouvel éclairage sur les exoplanètes, les astéroïdes, les lunes des planètes, les comètes, ainsi que sur Andromède et la galaxie du Triangle."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-c1f597c669d706e452cce2f2",
+            "subject_id": "source-079993abf94d9a9b8fce859787d4c9f3",
+            "collected_at": "2026-12-04T01:06:00+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Do sharks eat people?",
+                    "url": "https://oceanservice.noaa.gov/facts/sharkseat.html"
+                }
+            ],
+            "source_sha256": "0480f19647ba683b83c81302355094ad53621e06c07b086f97633fc77472da88",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dimsum_dumplings_by_brappy!_in_Gongguan_Market,_Taipei.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "26ba441bae6c3bd558a1e92109d4e352469cdbc6",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La recherche menée par NOAA Fisheries permet de mieux comprendre les habitudes alimentaires et les comportements des requins pour assurer leur protection.",
+                "beneficiaries": "Les populations de requins et, par extension, l'équilibre des écosystèmes marins"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Contrairement à une croyance répandue, la plupart des requins ne représentent pas un danger pour l'homme car celui-ci n'entre pas dans leur régime alimentaire naturel.",
+                    "source_passages": [
+                        "Most sharks are not dangerous to humans — people are not part of their natural diet.",
+                        "Sharks evolved millions of years before humans existed and therefore humans are not part of their normal diets.",
+                        "Sharks are opportunistic feeders, but most sharks primarily feed on smaller fish and invertebrates."
+                    ]
+                },
+                {
+                    "sentence": "Sur plus de 300 espèces connues, seules une douzaine ont été impliquées dans des attaques.",
+                    "source_passages": [
+                        "Only about a dozen of the more than 300 species of sharks have been involved in attacks on humans."
+                    ]
+                },
+                {
+                    "sentence": "Les requins se nourrissent principalement de poissons plus petits, d’invertébrés, ou de mammifères marins comme les phoques.",
+                    "source_passages": [
+                        "Sharks are opportunistic feeders, but most sharks primarily feed on smaller fish and invertebrates.",
+                        "Some of the larger shark species prey on seals, sea lions, and other marine mammals."
+                    ]
+                },
+                {
+                    "sentence": "Ils peuvent approcher les humains par curiosité ou confusion, ce qui explique certains incidents isolés.",
+                    "source_passages": [
+                        "Sharks have been known to attack humans when they are confused or curious.",
+                        "If a shark sees a human splashing in the water, it may try to investigate, leading to an accidental attack."
+                    ]
+                },
+                {
+                    "sentence": "Les recherches de NOAA Fisheries sur leurs habitats et leurs migrations contribuent à mieux protéger ces prédateurs essentiels à la santé des océans.",
+                    "source_passages": [
+                        "Sharks are a valuable part of marine ecosystems, but overfishing threatens some shark populations.",
+                        "NOAA Fisheries conducts research on shark habitats, migratory patterns, and population change in order to understand how to best protect and maintain a stable shark population."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche scientifique aide à stabiliser leurs populations menacées notamment par la surpêche.",
+                    "source_passages": [
+                        "Sharks are a valuable part of marine ecosystems, but overfishing threatens some shark populations.",
+                        "NOAA Fisheries conducts research on shark habitats, migratory patterns, and population change in order to understand how to best protect and maintain a stable shark population."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-1941fab4c6324bc071758802",
+            "subject_id": "source-9b8d5dabb7f8b5eb9eca60b3f4730c4b",
+            "collected_at": "2026-12-04T01:06:12+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is the largest living structure on Earth?",
+                    "url": "https://oceanservice.noaa.gov/facts/gbrlargeststructure.html"
+                }
+            ],
+            "source_sha256": "ed4060e84f1ba6f446f3a0dff806371629d701f7af7c897c0e7a80ee50cced6a",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_(5182094443).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "64731279052f85a7aaa918534624684c69a8dcf1",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La Grande Barrière de Corail est protégée et gérée comme une vaste zone marine, ce qui contribue à la conservation de ses écosystèmes marins variés et complexes.",
+                "beneficiaries": "Les récifs coralliens, la faune marine diversifiée qui y habite, ainsi que les générations futures qui pourront encore profiter de ce patrimoine naturel."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "S’étendant sur plus de 2 300 kilomètres le long de la côte du Queensland en Australie, la Grande Barrière de Corail est le plus grand récif corallien au monde.",
+                    "source_passages": [
+                        "Stretching for 1,429 miles over an area of approximately 133,000 square miles , the Great Barrier Reef is the largest coral reef system in the world.",
+                        "The reef is located off the coast of Queensland, Australia, in the Coral Sea."
+                    ]
+                },
+                {
+                    "sentence": "Cette immense formation, visible depuis l’espace, comprend près de 3 000 récifs individuels répartis sur environ 133 000 km².",
+                    "source_passages": [
+                        "The reef, which is large enough to be visible from space, is made up of nearly 3,000 individual reefs.",
+                        "Satellite photograph of the Great Barrier Reef situated off the northeastern coast of Australia."
+                    ]
+                },
+                {
+                    "sentence": "Depuis plusieurs années, une gestion rigoureuse menée par une autorité dédiée assure la protection de ce site maritime exceptionnel.",
+                    "source_passages": [
+                        "Much of the Great Barrier Reef is a marine protected area, managed by the Great Barrier Reef Marine Park Authority of Australia."
+                    ]
+                },
+                {
+                    "sentence": "Cette organisation encadre les activités humaines pour préserver les récifs et les écosystèmes marins qui en dépendent, contribuant ainsi à maintenir la biodiversité locale.",
+                    "source_passages": [
+                        "Much of the Great Barrier Reef is a marine protected area, managed by the Great Barrier Reef Marine Park Authority of Australia."
+                    ]
+                },
+                {
+                    "sentence": "La protection de cette vaste zone marine est une mesure concrète qui aide à atténuer les pressions sur ce patrimoine naturel unique.",
+                    "source_passages": [
+                        "Much of the Great Barrier Reef is a marine protected area, managed by the Great Barrier Reef Marine Park Authority of Australia."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

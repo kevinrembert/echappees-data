@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-6d1034deef3e84fc5465",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-222d67110d86570132bfd330",
+            "title": "Au Kansas, une ligne électrique détourne sa route pour protéger le putois à pieds noirs",
+            "body": "Au Kansas, le trajet initial d'une ligne électrique de 180 miles a été complètement modifié afin de protéger l'habitat crucial pour la survie du putois à pieds noirs, une espèce en danger critique. Ce détour évite une zone connue sous le nom de Butte Creek Ranches, site phare où le putois et ses proies, les chiens de prairie, ont pu retrouver un habitat favorable depuis 20 ans. Le projet concernait initialement des constructions qui auraient endommagé ces colonies souterraines vitales pour les putois, lesquels utilisent ces terriers pour élever leurs petits. Les voix de plus de 700 habitants du Kansas et d'associations comme Defenders of Wildlife ont abouti à cette modification. Le site de Butte Creek continue ainsi de soutenir environ 10% des putois sauvages, consolidant leur fragile rétablissement sur les Grandes Plaines.",
+            "category": "Initiatives positives",
+            "location": "Kansas, États-Unis",
+            "image_description": "Un putois à pieds noirs photographié lors d'une opération de conservation menée par le Service des pêches et de la faune des États-Unis. L'espèce a été redécouverte en 1981 après avoir été considérée éteinte.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale du putois à pieds noirs, illustrant l'espèce au centre des efforts de conservation au Kansas (source : U.S. Fish and Wildlife Service).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/398d3bc02610ebb49ec588da108dbf4af5933a636b77d434e9be6dc03b389698.jpg",
+            "image_credit": "U.S. Fish and Wildlife Service Headquarters · Black-footed Ferret · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Black-footed_Ferret_(52715768025).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-03",
+                    "url": "https://www.goodgoodgood.co/articles/endangered-species-kansas-black-footed-ferrets"
+                }
+            ],
+            "subject_id": "news-a5e193a6440cb93a3e1c9e437b07df66",
+            "published_at": "2026-12-04",
+            "country": "Monde",
+            "source_published_at": "2026-12-03"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-bf074e80b3f743436a95ffd6",
+            "title": "Mesures innovantes sur le bouclier thermique d'Orion renforcent la sécurité des futures missions lunaires",
+            "body": "Lors de la rentrée atmosphérique historique du vol d’essai Artemis II, une équipe dirigée par Patricia Ortiz a collecté des données sur la radiation thermique pouvant atteindre 3 037 °C à la surface du bouclier thermique de la capsule Orion. Ces données ont validé les modèles et permis d’améliorer la conception des protections contre les températures extrêmes pour les prochaines missions Artemis IV et V. Le centre de recherche Armstrong de la NASA à Edwards, Californie, a réalisé de nombreux tests en laboratoire sur des composants du bouclier, simulant ces conditions extrêmes. Ces avancées concrètes renforcent la sécurité des astronautes en route vers la Lune, participant ainsi aux objectifs d’exploration et d’établissement d’une présence humaine durable sur notre satellite naturel.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Vue aérienne de la capsule spatiale 012 Command Module pendant la préparation de l’installation du bouclier thermique, montrant des techniciens à l’œuvre sur la baie arrière.",
+            "image_caption": "Illustration documentaire générale : préparation au montage du bouclier thermique d’une capsule Orion au centre NASA Armstrong, image prise lors d’une phase antérieure aux missions Artemis.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5d9a7c7df04f81996754bb8b86f7130b5ab7c9dd7794c317064580214d105727.jpg",
+            "image_credit": "NASA/Kipp Teague · NASA Images at the Internet Archive (image link) · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:View_of_Spacecraft_012_Command_Module_during_installation_of_heat_shield.jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-03",
+                    "url": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/"
+                }
+            ],
+            "subject_id": "news-6f83f93e7875dd8e957d1015783b1783",
+            "published_at": "2026-12-04",
+            "country": "Monde",
+            "source_published_at": "2026-12-03"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-c625d8256b2271c09444d7f1",
+            "title": "Le catalogue Gaia DR4 offre une cartographie détaillée des mouvements et variations de 2,8 milliards d’étoiles",
+            "body": "La publication du catalogue Gaia DR4 par l’Agence spatiale européenne rassemble 66 mois d’observations du satellite Gaia. Ce catalogue contient des mesures précises des positions et luminosités pour près de deux milliards d’objets célestes, ainsi que les vitesses radiales pour 85 millions d’étoiles, soit une augmentation remarquable par rapport au précédent catalogue. Pour la première fois, les données détaillées passage par passage sont accessibles, ce qui permet de suivre l'évolution de la luminosité et des déplacements des astres dans le temps. Parmi les avancées, la carte 3D du Grand Nuage de Magellan révèle comment la Voie lactée influence cette galaxie satellite. Ces observations ouvrent des perspectives pour l’étude des exoplanètes, des astéroïdes, des trous noirs stellaires et des galaxies voisines.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Le télescope spatial Hubble a capturé une vue panoramique du coeur dense de l’amas globulaire Omega Centauri, rassemblant environ 100 000 étoiles âgées de 10 à 12 milliards d’années, situé à environ 16 000 années-lumière de la Terre.",
+            "image_caption": "Image documentaire : l’amas globulaire Omega Centauri photographié par le télescope spatial Hubble, illustration générale de l’étude des étoiles dans le ciel profond.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/373cff2d0a5edf17e26beb8c6f01f254fad612eb339a92f6c6c9d11f35cf8895.jpg",
+            "image_credit": "NASA, ESA and the Hubble SM4 ERO Team · http://www.spacetelescope.org/images/heic0910g/ http://www.hubblesite.org/newscenter/archive/releases/2009/25/image/q/ (direct link) · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Globular_star_cluster_Omega_Centauri_(NGC_5139,_by_the_Hubble_Space_Telescope).jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-01",
+                    "url": "https://www.cnrs.fr/fr/presse/gaia-dr4-66-mois-dobservations-pour-suivre-les-mouvements-et-les-variations-du-ciel"
+                }
+            ],
+            "subject_id": "news-89e92030bcbdef1e3c3106bcee82eff7",
+            "published_at": "2026-12-04",
+            "country": "Monde",
+            "source_published_at": "2026-12-01"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-c1f597c669d706e452cce2f2",
+            "title": "Les requins : pourquoi ils ne mangent pas les humains",
+            "body": "Contrairement à une croyance répandue, la plupart des requins ne représentent pas un danger pour l'homme car celui-ci n'entre pas dans leur régime alimentaire naturel. Sur plus de 300 espèces connues, seules une douzaine ont été impliquées dans des attaques. Les requins se nourrissent principalement de poissons plus petits, d’invertébrés, ou de mammifères marins comme les phoques. Ils peuvent approcher les humains par curiosité ou confusion, ce qui explique certains incidents isolés. Les recherches de NOAA Fisheries sur leurs habitats et leurs migrations contribuent à mieux protéger ces prédateurs essentiels à la santé des océans. Cette approche scientifique aide à stabiliser leurs populations menacées notamment par la surpêche.",
+            "category": "Nature et animaux",
+            "location": "Océan mondial",
+            "image_description": "Dumplings dim sum dans un marché de Taipei, image illustrant un aliment et non les requins.",
+            "image_caption": "Photographie illustrative générale montrant des dumplings dim sum dans un marché de Taipei, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/ea7cdd9c5984ec73a0505aa07fe469ecdb9964a69a4044645665bc372df8ed9c.jpg",
+            "image_credit": "brappy! from Gongguan Market in Zhongzheng, Taipei · Flickr · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dimsum_dumplings_by_brappy!_in_Gongguan_Market,_Taipei.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · Do sharks eat people?",
+                    "url": "https://oceanservice.noaa.gov/facts/sharkseat.html"
+                }
+            ],
+            "subject_id": "source-079993abf94d9a9b8fce859787d4c9f3",
+            "published_at": "2026-12-04",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-1941fab4c6324bc071758802",
+            "title": "La Grande Barrière de Corail, la plus grande structure vivante protégée au monde",
+            "body": "S’étendant sur plus de 2 300 kilomètres le long de la côte du Queensland en Australie, la Grande Barrière de Corail est le plus grand récif corallien au monde. Cette immense formation, visible depuis l’espace, comprend près de 3 000 récifs individuels répartis sur environ 133 000 km². Depuis plusieurs années, une gestion rigoureuse menée par une autorité dédiée assure la protection de ce site maritime exceptionnel. Cette organisation encadre les activités humaines pour préserver les récifs et les écosystèmes marins qui en dépendent, contribuant ainsi à maintenir la biodiversité locale. La protection de cette vaste zone marine est une mesure concrète qui aide à atténuer les pressions sur ce patrimoine naturel unique.",
+            "category": "Nature et animaux",
+            "location": "Grande Barrière de Corail, Australie",
+            "image_description": "Photographie satellite de la Grande Barrière de Corail, montrant un ensemble de récifs coralliens formant un motif complexe dans la mer de Corail.",
+            "image_caption": "Vue satellite de la Grande Barrière de Corail en Australie, une structure vivante s’étendant sur plus de 2 300 km. Photo Wikimedia Commons, illustrant le sujet.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5e966d9c65af0d9363d99ffdff319bf73509b459a88f8876a5fa806966955ae9.jpg",
+            "image_credit": "NASA Goddard Space Flight Center from Greenbelt, MD, USA · Great Barrier Reef · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Great_Barrier_Reef_(5182094443).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is the largest living structure on Earth?",
+                    "url": "https://oceanservice.noaa.gov/facts/gbrlargeststructure.html"
+                }
+            ],
+            "subject_id": "source-9b8d5dabb7f8b5eb9eca60b3f4730c4b",
+            "published_at": "2026-12-04",
+            "country": "Monde"
+        }
+    ]
+}
