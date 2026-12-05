@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-67c1535dc9fa1b33e974",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-d188e19d98a134fc7c5bf685",
+            "title": "À Blair (Nebraska), des résolutions municipales concrètes améliorent la ville en deux ans",
+            "body": "Jake Loftis, travailleur jeunesse engagé, a lancé une initiative communautaire à Blair, Nebraska, inspirée du concept de résolutions de Nouvel An, mais destinées à améliorer collectivement la ville. Limités à des actions réalisables en week-end et peu coûteuses, les projets retenus visaient à résoudre des problèmes locaux. En deux ans, cinq sur sept ont été menés à bien, notamment l'installation de trois stations de réparation de vélos, la pose d'une banquette avec porte-vélos artistique, et la création de nouvelles murales dans un espace d'art public. Les tentatives pour planter des arbres ont évolué vers un partenariat avec le service forestier local, permettant la distribution de jeunes plants et la plantation de quatre ormes dans un parc. Ce cadre d'action participative a encouragé un dialogue inédit avec la municipalité et pérennisé les idées dans la communauté.",
+            "category": "Initiatives positives",
+            "location": "Blair, Nebraska, États-Unis",
+            "image_description": "Un abri avec un porte-vélos situé au Delgado Community College à La Nouvelle-Orléans en 2021.",
+            "image_caption": "Illustration documentaire générale : porte-vélos abrité au Delgado Community College, La Nouvelle-Orléans, juillet 2021.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a4993ffd44dcd144dd258b4cd4dcbb9234022dfc0e70e6172457d4460b1c36c1.jpg",
+            "image_credit": "Bart Everson · https://www.flickr.com/photos/editor/53575310750/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sheltered_Bike_Rack_-_Delgado_Community_College,_New_Orleans,_July_2021.jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-04",
+                    "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/"
+                }
+            ],
+            "subject_id": "news-68913942d40998ed2ae7f03056f96f66",
+            "published_at": "2026-12-05",
+            "country": "Monde",
+            "source_published_at": "2026-12-04"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-ba31f895c08d834b71ef07cb",
+            "title": "Le projet HyTEC de la NASA franchit une étape majeure vers des moteurs d’avion hybrides plus économes",
+            "body": "Le projet HyTEC (Hybrid Thermally Efficient Core) conduit par la NASA en partenariat avec Pratt & Whitney et GE Aerospace a abouti à la validation de plusieurs innovations technologiques pour la prochaine génération de moteurs d’avion hybrides. Après cinq ans de développement et une première phase réussie, les tests montrent que ces améliorations pourraient réduire la consommation de carburant d’environ 6,23 % par rapport aux moteurs actuels. Ces avancées portent sur des matériaux résistants aux hautes températures, des compresseurs, turbines et composants électriques hybrides. Ainsi, le secteur aéronautique pourrait à terme bénéficier d’un moteur plus durable et compact, avec des économies substantielles en carburant. Ce travail se poursuit désormais dans le cadre du projet Subsonic Vehicle Technologies de la NASA, visant à démontrer pleinement ce moteur hybride en conditions réelles.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Avion X-14B à décollage et atterrissage verticaux (VTOL) en vol au-dessus d'un terrain de golf à Sunnyvale, un modèle étudié par la NASA Ames Research Center.",
+            "image_caption": "Illustration documentaire générale : le X-14B, utilisé par la NASA Ames Research Center pour ses recherches sur les avions à décollage vertical, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/cae040f2434967427f6b505fba9e7f15b2f7459a486752375419821a2e47a3e4.jpg",
+            "image_credit": "NASA Ames Research Center / Art Melliar · This image or video was catalogued by Ames Research Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: ARC-1974-AC74-4562-13. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:X-14B_NASA-704-_A_Bell_single-place,_open_cockpit,_twin-engine,_jet-lift_VTOL_aircraft_in_flight_over_Sunnyvale_golf_course_(ARC-1974-AC74-4562-13).jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-03",
+                    "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+                }
+            ],
+            "subject_id": "news-900b465420b3d60a205fa693a5274d36",
+            "published_at": "2026-12-05",
+            "country": "Monde",
+            "source_published_at": "2026-12-03"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-0d0cd5f118769ca15b42bb49",
+            "title": "Une journée internationale pour encourager la lutte contre le mariage d’enfants",
+            "body": "Le 27 novembre a marqué la première célébration de la Journée internationale pour l’élimination du mariage d’enfants, adoptée par l’ONU en septembre. Cette reconnaissance officielle souligne l’urgence d’agir contre une pratique encore largement répandue et constitue une étape concrète dans la mobilisation mondiale. Des ONG et des défenseurs des droits de l’enfant voient dans cette date un moyen de renforcer les projets de sensibilisation et d’accélérer la diminution des mariages précoces, malgré un recul progressif au fil des ans. La journée offre ainsi un cadre dédié pour concentrer les actions locales et internationales visant à protéger les enfants concernés, avec un objectif fixé pour 2030 par les Objectifs de développement durable.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Représentation d’une mise en scène de sensibilisation contre le mariage d’enfants dans une ville indienne.",
+            "image_caption": "Illustration documentaire générale : représentation théâtrale en rue contre le mariage d’enfants, ShirurKasar-Beed, Maharashtra (Inde).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/16fe4c0b63042791c34cdca7f466cdf6317858d9a98478111f06a1d4ef626d4e.jpg",
+            "image_credit": "संजीव बोंडे · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Street-Play_for_social_awareness_against_child-marriage,_ShirurKasar-Beed,_Maharashtra,_December_2016.jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-02",
+                    "url": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/"
+                }
+            ],
+            "subject_id": "news-7f5ec29e24640bf6e923a19acebb80fb",
+            "published_at": "2026-12-05",
+            "country": "Monde",
+            "source_published_at": "2026-12-02"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-a90ac67844f35337fae24c60",
+            "title": "Comment les poissons se reposent-ils ?",
+            "body": "Contrairement aux mammifères terrestres, les poissons ne dorment pas de la même manière, mais ils ont des phases de repos essentielles. La recherche montre que la plupart des poissons diminuent leur activité et leur métabolisme tout en restant vigilants face aux dangers. Certaines espèces adoptent des stratégies particulières, comme s’enfouir dans le sable ou se caler dans des recoins sécurisés parmi les coraux. Ces périodes de type « sommeil » participent probablement à la restauration des fonctions vitales, même si leur nature exacte reste à étudier. Cette compréhension renouvelée permet d’enrichir les connaissances sur la diversité des rythmes biologiques aquatiques.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Un homme endormi dans un marché aux poissons à Baltimore, Maryland.",
+            "image_caption": "Photo documentaire générale : un homme dormant dans un marché aux poissons à Baltimore, Maryland (Sheldon Dick, Wikimedia Commons).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a6608dba015ea2bb3aee093ea1fe02be9f88ff0aac51e5cf081233079a70a734.jpg",
+            "image_credit": "Sheldon Dick · This image is available from the United States Library of Congress's Prints and Photographs division under the digital ID fsa.8e11178.This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sheldon_Dick_Man_Sleeping_in_a_Fish_Market.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · Do fish sleep?",
+                    "url": "https://oceanservice.noaa.gov/facts/fish-sleep.html"
+                }
+            ],
+            "subject_id": "source-2b58873f450884012ab1806e4ff90f46",
+            "published_at": "2026-12-05",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-aabe123c8daaa97da90d8284",
+            "title": "Les ailes des pingouins : transformées pour la nage plutôt que le vol",
+            "body": "Les pingouins, oiseaux marins de l'hémisphère sud, ne volent pas malgré la présence d’ailes. Celles-ci se sont adaptées pour devenir des nageoires puissantes, capables de propulser ces oiseaux sous l'eau à des vitesses allant jusqu'à 25 miles par heure. Cette évolution leur permet de passer une grande partie de leur vie immergés, par exemple pour la chasse ou le déplacement. Les manchots papous, fréquents dans les aquariums et dans la nature, témoignent de cette capacité avec leurs ailes rigides et aplaties, totalement optimisées pour la propulsion aquatique. Bien que les pingouins pondent leurs œufs sur la terre ferme, leur morphologie témoigne d’une transformation majeure liée à leur milieu marin.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Un manchot papou nage sous l'eau à l'aquarium de Nagasaki au Japon, portant des bagues d'identification sur ses ailes.",
+            "image_caption": "Manchot papou nageant sous l'eau à l'aquarium de Nagasaki, illustration documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/69116b7f15e60dc274afc50f403bc433307faf8566c754dfe2fabfdfccafaf51.jpg",
+            "image_credit": "Ken FUNAKOSHI · originally posted to Flickr as Penguin can fly · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Pygoscelis_papua_-Nagasaki_Penguin_Aquarium_-swimming_underwater-8a.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · Can penguins fly?",
+                    "url": "https://oceanservice.noaa.gov/facts/penguinsfly.html"
+                }
+            ],
+            "subject_id": "source-f99ab6802c82efcc94a0f04e061754ab",
+            "published_at": "2026-12-05",
+            "country": "Monde"
+        }
+    ]
+}

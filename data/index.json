@@ -1,7 +1,13 @@
 {
     "schema_version": 1,
-    "version": "2026-12-04.6d1034deef3e84fc",
+    "version": "2026-12-05.67c1535dc9fa1b33",
     "batches": [
+        {
+            "id": "generated-67c1535dc9fa1b33e974",
+            "version": "1",
+            "url": "batches/generated-67c1535dc9fa1b33e974.v1.json",
+            "count": 5
+        },
         {
             "id": "generated-6d1034deef3e84fc5465",
             "version": "1",

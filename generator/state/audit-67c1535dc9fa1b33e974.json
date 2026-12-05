@@ -1,0 +1,296 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-d188e19d98a134fc7c5bf685",
+            "subject_id": "news-68913942d40998ed2ae7f03056f96f66",
+            "collected_at": "2026-12-05T07:43:52+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-04",
+                    "url": "https://reasonstobecheerful.world/the-spark-communal-new-years-resolutions/"
+                }
+            ],
+            "source_sha256": "eff27ace5112fe36409895e7d60a5d501a90bc9e99abe7e77463092dad9a8517",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sheltered_Bike_Rack_-_Delgado_Community_College,_New_Orleans,_July_2021.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "03449fee59cf4361f2c576beacaaa5a26a78e040",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Cinq projets locaux ont été réalisés en deux ans, incluant l'installation de stations de réparation de vélos, une banquette avec porte-vélos et de nouvelles murales pour un espace d'art public.",
+                "beneficiaries": "Les habitants de Blair, Nebraska, qui bénéficient d'aménagements urbains améliorant leur cadre de vie et encourageant la mobilité douce."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Jake Loftis, travailleur jeunesse engagé, a lancé une initiative communautaire à Blair, Nebraska, inspirée du concept de résolutions de Nouvel An, mais destinées à améliorer collectivement la ville.",
+                    "source_passages": [
+                        "In this issue 🎆 New Year’s resolutions for the whole town 🎁 Giving back with reverse advent calendars 🎄 Turning old Christmas trees into construction materials Getting in the holiday spirit with communal resolutions For years Jake Loftis, a youth worker for a Christian nonprofit, was looking for ways to improve his home town of Blair, Nebraska.",
+                        "While traveling for work, he came across other small rural towns that felt more pleasant and welcoming, though he couldn’t quite put a finger on why.",
+                        "Courtesy of Strong Towns Blair After stumbling across the nonprofit Strong Towns, Loftis started learning about tactical urbanism and eventually started a local chapter by inviting a handful of people he knew to a local coffee shop.",
+                        "“We just got together and started talking about local things, how we can make changes.” In December 2024, the group decided to embrace the holiday spirit and commit to some New Year’s resolutions."
+                    ]
+                },
+                {
+                    "sentence": "Limités à des actions réalisables en week-end et peu coûteuses, les projets retenus visaient à résoudre des problèmes locaux.",
+                    "source_passages": [
+                        "Instead of focusing on personal health and wealth, as most people do when making plans for the new year, they opted for resolutions designed to improve the community.",
+                        "To keep things realistic, each one had to meaningfully solve a problem, cost less than $2,000 and be doable in one or two weekends."
+                    ]
+                },
+                {
+                    "sentence": "En deux ans, cinq sur sept ont été menés à bien, notamment l'installation de trois stations de réparation de vélos, la pose d'une banquette avec porte-vélos artistique, et la création de nouvelles murales dans un espace d'art public.",
+                    "source_passages": [
+                        "Courtesy of Strong Towns Blair Two years on, the group had completed five of the items on their list.",
+                        "They secured grants to set up three bike repair stations and install a bench with a bike rack created by a local artist, and commissioned new murals for the Art Alley, a public art space created by one of the group members."
+                    ]
+                },
+                {
+                    "sentence": "Les tentatives pour planter des arbres ont évolué vers un partenariat avec le service forestier local, permettant la distribution de jeunes plants et la plantation de quatre ormes dans un parc.",
+                    "source_passages": [
+                        "They had originally hoped to plant trees on three street blocks, since “a tree-lined street intuitively feels comfortable and appealing compared to an exposed street,” says Loftis, citing a host of benefits, from lowering temperatures and supporting biodiversity, to increasing property values and slowing down traffic by making the street look narrower.",
+                        "Instead, they held a tree giveaway in cooperation with the Nebraska Forest Service, teaching people how to plant the saplings on the strip of public land along roads and sidewalks in line with local regulations.",
+                        "In the fall of 2026 they were finally able to work with the city arborist to plant four elm trees along a trail in the local park."
+                    ]
+                },
+                {
+                    "sentence": "Ce cadre d'action participative a encouragé un dialogue inédit avec la municipalité et pérennisé les idées dans la communauté.",
+                    "source_passages": [
+                        "Still, the exercise of coming up with concrete resolutions was enough to plant ideas, says Loftis: “Even if we didn’t consult the list, we kept talking about all these things.” “In a lot of ways, we’re blazing a trail because we’re asking the city questions that no one else is asking,” says Jake Loftis.",
+                        "Courtesy of Strong Towns Blair Two years on, the group had completed five of the items on their list."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-ba31f895c08d834b71ef07cb",
+            "subject_id": "news-900b465420b3d60a205fa693a5274d36",
+            "collected_at": "2026-12-05T07:44:20+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-03",
+                    "url": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/"
+                }
+            ],
+            "source_sha256": "dd24206367029b2657a123e5033e03165802c8952038ffeb9f4fcc72717af43c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:X-14B_NASA-704-_A_Bell_single-place,_open_cockpit,_twin-engine,_jet-lift_VTOL_aircraft_in_flight_over_Sunnyvale_golf_course_(ARC-1974-AC74-4562-13).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "ab9cb9fb1b2468e65c0257f5b51854b65cac0aea",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le projet HyTEC de la NASA a validé de nouvelles technologies pour un moteur d’avion hybride plus performant, permettant une réduction estimée de 6,23 % de la consommation de carburant par rapport aux moteurs actuels.",
+                "beneficiaries": "l’industrie aéronautique mondiale et, par extension, l’environnement grâce à une moindre consommation de carburant"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le projet HyTEC (Hybrid Thermally Efficient Core) conduit par la NASA en partenariat avec Pratt & Whitney et GE Aerospace a abouti à la validation de plusieurs innovations technologiques pour la prochaine génération de moteurs d’avion hybrides.",
+                    "source_passages": [
+                        "Hybrid Thermally Efficient Core (HyTEC) project team members gather for a group photo in front of the hangar at NASA’s Glenn Research Center in Cleveland in 2025.",
+                        "When it launched roughly five years ago, NASA’s Hybrid Thermally Efficient Core (HyTEC) project reflected the agency’s goal of working at the cutting-edge of aviation research to solve technological challenges that industry might not take on without a partner, integrating new technologies into American aerospace as fast as possible.",
+                        "For HyTEC, the agency teamed up with commercial partners Pratt and Whitney and GE Aerospace.",
+                        "The arrangement allowed NASA to combine its expertise and world-class test facilities with its private partners’ innovative approaches and resources to make the next generation of airliner engines more fuel efficient, durable, and compact.",
+                        "“We were able to complete Phase 1 successfully.",
+                        "It’s a very neat opportunity to be able to see both industry’s advances and NASA’s advances.” Together, teams rigorously tested the technologies in industry and university labs as well as NASA facilities, refining designs as they worked to meet aggressive performance metrics."
+                    ]
+                },
+                {
+                    "sentence": "Après cinq ans de développement et une première phase réussie, les tests montrent que ces améliorations pourraient réduire la consommation de carburant d’environ 6,23 % par rapport aux moteurs actuels.",
+                    "source_passages": [
+                        "It showed the designs offer significant benefits.",
+                        "For instance, NASA aims to achieve a 5% to 10% fuel burn reduction at completion of the core demonstration: an aggressive target that could save the airline industry millions over time.",
+                        "The model predicted that an engine using these new technologies would burn 6.23% less fuel compared to current systems."
+                    ]
+                },
+                {
+                    "sentence": "Ces avancées portent sur des matériaux résistants aux hautes températures, des compresseurs, turbines et composants électriques hybrides.",
+                    "source_passages": [
+                        "The efforts from HyTEC drove improvements in a range of jet engine technologies, including advanced materials that tolerate extreme temperatures, compressors and turbines, and hybrid electric components."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, le secteur aéronautique pourrait à terme bénéficier d’un moteur plus durable et compact, avec des économies substantielles en carburant.",
+                    "source_passages": [
+                        "The arrangement allowed NASA to combine its expertise and world-class test facilities with its private partners’ innovative approaches and resources to make the next generation of airliner engines more fuel efficient, durable, and compact.",
+                        "For instance, NASA aims to achieve a 5% to 10% fuel burn reduction at completion of the core demonstration: an aggressive target that could save the airline industry millions over time.",
+                        "The model predicted that an engine using these new technologies would burn 6.23% less fuel compared to current systems."
+                    ]
+                },
+                {
+                    "sentence": "Ce travail se poursuit désormais dans le cadre du projet Subsonic Vehicle Technologies de la NASA, visant à démontrer pleinement ce moteur hybride en conditions réelles.",
+                    "source_passages": [
+                        "Research that had been under HyTEC will continue into the future under NASA’s Subsonic Vehicle Technologies (SVT) project within the Research and Technology Mission Directorate."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-0d0cd5f118769ca15b42bb49",
+            "subject_id": "news-7f5ec29e24640bf6e923a19acebb80fb",
+            "collected_at": "2026-12-05T07:45:12+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-02",
+                    "url": "https://reasonstobecheerful.world/what-were-reading-access-centered-rave/"
+                }
+            ],
+            "source_sha256": "f642c86229eec58bf2bae7174e22411ec603093a2e66586d8d129dc810028fd4",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Street-Play_for_social_awareness_against_child-marriage,_ShirurKasar-Beed,_Maharashtra,_December_2016.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "88c612feac94998a2f889b2eace3f0faa3f8dfd9",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le lancement de la Journée internationale pour l’élimination du mariage d’enfants a permis de reconnaître officiellement ce problème mondial et d’amplifier les efforts pour réduire cette pratique.",
+                "beneficiaries": "Les enfants à risque de mariage précoce à travers le monde, principalement dans les pays où cette pratique reste courante."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le 27 novembre a marqué la première célébration de la Journée internationale pour l’élimination du mariage d’enfants, adoptée par l’ONU en septembre.",
+                    "source_passages": [
+                        "For the children November 27 marked the first-ever International Day for the Elimination of Child, Early and Forced Marriage.",
+                        "passed a resolution declaring the creation of the day in September."
+                    ]
+                },
+                {
+                    "sentence": "Cette reconnaissance officielle souligne l’urgence d’agir contre une pratique encore largement répandue et constitue une étape concrète dans la mobilisation mondiale.",
+                    "source_passages": [
+                        "Though the practice of child marriage is declining around the world, it remains a widespread human rights violation and global progress is much too slow to meet the Sustainable Development Goal of eliminating child marriage by 2030.",
+                        "has recognized the need for a global effort to reduce the incidence of child marriage!"
+                    ]
+                },
+                {
+                    "sentence": "Des ONG et des défenseurs des droits de l’enfant voient dans cette date un moyen de renforcer les projets de sensibilisation et d’accélérer la diminution des mariages précoces, malgré un recul progressif au fil des ans.",
+                    "source_passages": [
+                        "earlier this year, according to a News Laundry article shared by Contributing Editor Geetanjali Krishna.",
+                        "Geetanjali says: It has taken NGOs and children’s rights advocates a long while, but finally the U.N.",
+                        "It is really heartening to see the impact of projects across the globe in raising awareness about this."
+                    ]
+                },
+                {
+                    "sentence": "La journée offre ainsi un cadre dédié pour concentrer les actions locales et internationales visant à protéger les enfants concernés, avec un objectif fixé pour 2030 par les Objectifs de développement durable.",
+                    "source_passages": [
+                        "Though the practice of child marriage is declining around the world, it remains a widespread human rights violation and global progress is much too slow to meet the Sustainable Development Goal of eliminating child marriage by 2030.",
+                        "has recognized the need for a global effort to reduce the incidence of child marriage!"
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-a90ac67844f35337fae24c60",
+            "subject_id": "source-2b58873f450884012ab1806e4ff90f46",
+            "collected_at": "2026-12-05T07:45:38+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Do fish sleep?",
+                    "url": "https://oceanservice.noaa.gov/facts/fish-sleep.html"
+                }
+            ],
+            "source_sha256": "fe6cb4343a1ebe0774d709e6a5fa8ef9062ba11c8c05e38db6fcb8677d710717",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sheldon_Dick_Man_Sleeping_in_a_Fish_Market.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "bf81a8a2453ec92e5bf03e62938fc82ad457c954",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La compréhension des mécanismes de repos chez les poissons a progressé, reconnaissant leur capacité à réduire leur activité et métabolisme tout en restant vigilants, ce qui contribue à une meilleure connaissance de leur biologie.",
+                "beneficiaries": "Les chercheurs en biologie marine et les passionnés de la nature bénéficient de ces avancées qui clarifient le comportement des poissons."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Contrairement aux mammifères terrestres, les poissons ne dorment pas de la même manière, mais ils ont des phases de repos essentielles.",
+                    "source_passages": [
+                        "While fish do not sleep in the same way that land mammals sleep, most fish do rest."
+                    ]
+                },
+                {
+                    "sentence": "La recherche montre que la plupart des poissons diminuent leur activité et leur métabolisme tout en restant vigilants face aux dangers.",
+                    "source_passages": [
+                        "Research shows that fish may reduce their activity and metabolism while remaining alert to danger."
+                    ]
+                },
+                {
+                    "sentence": "Certaines espèces adoptent des stratégies particulières, comme s’enfouir dans le sable ou se caler dans des recoins sécurisés parmi les coraux.",
+                    "source_passages": [
+                        "While most fish rest by reducing their activity and metabolism, fish \"sleep\" is different from that of land mammals A Pacific sand lance, shown here, employs a unique strategy of burrowing into sand to rest and conserve energy, and to avoid predation.",
+                        "Some fish float in place, some wedge themselves into a secure spot in the mud or coral, and some even locate a suitable nest."
+                    ]
+                },
+                {
+                    "sentence": "Ces périodes de type « sommeil » participent probablement à la restauration des fonctions vitales, même si leur nature exacte reste à étudier.",
+                    "source_passages": [
+                        "These periods of \"suspended animation\" may perform the same restorative functions as sleep does in people."
+                    ]
+                },
+                {
+                    "sentence": "Cette compréhension renouvelée permet d’enrichir les connaissances sur la diversité des rythmes biologiques aquatiques.",
+                    "source_passages": [
+                        "The nature of fish \"sleep\" is an area of active research."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-aabe123c8daaa97da90d8284",
+            "subject_id": "source-f99ab6802c82efcc94a0f04e061754ab",
+            "collected_at": "2026-12-05T07:45:48+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Can penguins fly?",
+                    "url": "https://oceanservice.noaa.gov/facts/penguinsfly.html"
+                }
+            ],
+            "source_sha256": "3fa98a68facfbf3f3b58df70bcf857a7ac189f965b12f4435d58f047384eefae",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Pygoscelis_papua_-Nagasaki_Penguin_Aquarium_-swimming_underwater-8a.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "4b1bbf0249f509f3a6c2147283b5aba392e8212b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les pingouins ont développé des ailes adaptées à la nage rapide sous l'eau plutôt qu'au vol, ce qui leur permet de se déplacer efficacement et de chasser dans leur habitat marin.",
+                "beneficiaries": "Les pingouins, notamment les manchots papous, qui utilisent ces adaptations pour leur survie et leur alimentation dans l'océan."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les pingouins, oiseaux marins de l'hémisphère sud, ne volent pas malgré la présence d’ailes.",
+                    "source_passages": [
+                        "No, technically penguins cannot fly.",
+                        "Penguins are birds, so they do have wings."
+                    ]
+                },
+                {
+                    "sentence": "Celles-ci se sont adaptées pour devenir des nageoires puissantes, capables de propulser ces oiseaux sous l'eau à des vitesses allant jusqu'à 25 miles par heure.",
+                    "source_passages": [
+                        "However, the wing structures of penguins are evolved for swimming, rather than flying in the traditional sense.",
+                        "Penguins swim underwater at speeds of up to 15 to 25 miles per hour."
+                    ]
+                },
+                {
+                    "sentence": "Cette évolution leur permet de passer une grande partie de leur vie immergés, par exemple pour la chasse ou le déplacement.",
+                    "source_passages": [
+                        "As adept swimmers, penguins spend a lot of time in the water.",
+                        "Some penguins spend up to 75 percent of their lives in the water."
+                    ]
+                },
+                {
+                    "sentence": "Les manchots papous, fréquents dans les aquariums et dans la nature, témoignent de cette capacité avec leurs ailes rigides et aplaties, totalement optimisées pour la propulsion aquatique.",
+                    "source_passages": [
+                        "No, technically penguins cannot fly.",
+                        "However, the wing structures of penguins are evolved for swimming, rather than flying in the traditional sense."
+                    ]
+                },
+                {
+                    "sentence": "Bien que les pingouins pondent leurs œufs sur la terre ferme, leur morphologie témoigne d’une transformation majeure liée à leur milieu marin.",
+                    "source_passages": [
+                        "Like other birds, penguins do lay eggs and they raise their chicks on land."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
