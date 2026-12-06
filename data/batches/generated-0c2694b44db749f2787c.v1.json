@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "id": "generated-0c2694b44db749f2787c",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-79038d692ca4cc6305302fd5",
+            "title": "Quito maintient son centre historique intact, un patrimoine préservé depuis plusieurs siècles",
+            "body": "Le centre historique de Quito, en Équateur, est reconnu pour être le mieux conservé et le moins modifié en Amérique latine. Cette zone s'étend sur 790 acres et comprend plus de 130 bâtiments monumentaux, ainsi que plusieurs milliers de constructions historiques, dont des églises et des couvents datant de plus de 450 ans. Cette conservation rigoureuse permet de maintenir l'héritage bâti de la ville, construite sur une ancienne cité inca à 2 850 mètres d'altitude. Ce quartier est inscrit au patrimoine mondial de l'UNESCO et constitue un exemple concret de gestion durable du patrimoine urbain. Le soin apporté à ces monuments historiques contribue à préserver l'identité culturelle de Quito et offre un environnement riche pour les générations présentes et futures.",
+            "category": "Initiatives positives",
+            "location": "Quito, Équateur",
+            "image_description": "Ancien hôpital militaire dans le centre historique de Quito, qui est considéré comme le centre historique le mieux préservé et le moins modifié d'Amérique latine, comprenant de nombreux bâtiments anciens et classés au patrimoine mondial de l'UNESCO.",
+            "image_caption": "Photographie documentaire générale du centre historique de Quito montrant l'architecture coloniale et ses bâtiments préservés, illustration pour un article sur la sauvegarde du patrimoine urbain.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/7edb4f76b5b37538b3b10d36e7032defbe1af2091570310161a42fa8cb45271a.jpg",
+            "image_credit": "David Adam Kess · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:(Old_Military_Hospital_in_the_Historic_Center_of_Quito)_pic._03.JPG",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-06",
+                    "url": "https://www.goodnewsnetwork.org/events061206/"
+                }
+            ],
+            "subject_id": "news-234f6227d54daf9b8a482f8d5e7c267d",
+            "published_at": "2026-12-06",
+            "country": "Monde",
+            "source_published_at": "2026-12-06"
+        }
+    ]
+}

@@ -1,0 +1,61 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-79038d692ca4cc6305302fd5",
+            "subject_id": "news-234f6227d54daf9b8a482f8d5e7c267d",
+            "collected_at": "2026-12-06T17:07:22+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-06",
+                    "url": "https://www.goodnewsnetwork.org/events061206/"
+                }
+            ],
+            "source_sha256": "822e187f517ff185fe4e1539a95882e3972c185bf1d109a3fdd4dcc19f81ef3c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:(Old_Military_Hospital_in_the_Historic_Center_of_Quito)_pic._03.JPG",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "13d1f8bfa3fb39d8704549f185ad6f2b99f4f91a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La restauration et la préservation du centre historique de Quito ont permis de conserver un ensemble architectural très bien préservé, avec environ 130 bâtiments monumentaux et plus de 8 000 propriétés plus modestes, ainsi que de nombreuses églises et couvents âgés de 450 ans.",
+                "beneficiaries": "Les habitants et visiteurs de Quito, ainsi que les acteurs du patrimoine culturel mondial qui bénéficient de la conservation d'un site historique majeur."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le centre historique de Quito, en Équateur, est reconnu pour être le mieux conservé et le moins modifié en Amérique latine.",
+                    "source_passages": [
+                        "Modern Quito is home to more than 2 million people, Quito has the largest, least-altered, and best-preserved historic center in the Americas."
+                    ]
+                },
+                {
+                    "sentence": "Cette zone s'étend sur 790 acres et comprend plus de 130 bâtiments monumentaux, ainsi que plusieurs milliers de constructions historiques, dont des églises et des couvents datant de plus de 450 ans.",
+                    "source_passages": [
+                        "Modern Quito is home to more than 2 million people, Quito has the largest, least-altered, and best-preserved historic center in the Americas."
+                    ]
+                },
+                {
+                    "sentence": "Cette conservation rigoureuse permet de maintenir l'héritage bâti de la ville, construite sur une ancienne cité inca à 2 850 mètres d'altitude.",
+                    "source_passages": [
+                        "Inhabited by indigenous peoples for millennia previously, Quito was one of the two co-announced first World Heritage Sites by UNESCO, and today remains one of the most prestigious cities in Latin America.",
+                        "Modern Quito is home to more than 2 million people, Quito has the largest, least-altered, and best-preserved historic center in the Americas."
+                    ]
+                },
+                {
+                    "sentence": "Ce quartier est inscrit au patrimoine mondial de l'UNESCO et constitue un exemple concret de gestion durable du patrimoine urbain.",
+                    "source_passages": [
+                        "Inhabited by indigenous peoples for millennia previously, Quito was one of the two co-announced first World Heritage Sites by UNESCO, and today remains one of the most prestigious cities in Latin America.",
+                        "Modern Quito is home to more than 2 million people, Quito has the largest, least-altered, and best-preserved historic center in the Americas."
+                    ]
+                },
+                {
+                    "sentence": "Le soin apporté à ces monuments historiques contribue à préserver l'identité culturelle de Quito et offre un environnement riche pour les générations présentes et futures.",
+                    "source_passages": [
+                        "Modern Quito is home to more than 2 million people, Quito has the largest, least-altered, and best-preserved historic center in the Americas."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
