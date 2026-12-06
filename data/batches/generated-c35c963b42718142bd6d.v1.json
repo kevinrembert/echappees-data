@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "id": "generated-c35c963b42718142bd6d",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-4a9335b3a47370504e9d73b6",
+            "title": "Des volontaires du monde entier aident la NASA à améliorer le suivi spatial au-delà de l’orbite terrestre",
+            "body": "Lors de la mission Artemis II, 34 groupes bénévoles comprenant des fournisseurs commerciaux, des agences internationales, des universités et des amateurs de radio ont suivi le vaisseau spatial Orion lors de son voyage autour de la Lune. Les données reçues, totalisant plus de 500 heures, ont confirmé que ces organisations pouvaient fournir un suivi fiable, avec 12 groupes atteignant une précision de 80 % par rapport à la trajectoire réelle. Cette collaboration élargit les possibilités de la NASA pour le suivi des missions futures, notamment Artemis IV, en diversifiant les antennes et leur répartition géographique. Une antenne de seulement 6 mètres s’est avérée suffisante pour assurer un suivi constant, montrant que des équipements variés peuvent contribuer à la surveillance des engins spatiaux au-delà de l’orbite terrestre.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Le Mega Moon rocket, le système de lanceur spatial intégré et le vaisseau Orion au Kennedy Space Center de la NASA en mars 2022.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale du Mega Moon rocket et du vaisseau Orion au Kennedy Space Center de la NASA, prise en mars 2022.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/38e674bc6b1ae1253d00598fe56eca96a04d6738df88706426997a9c1ddec867.jpg",
+            "image_credit": "Kim Shiflett · https://www.nasa.gov/press-release/coverage-activities-set-for-first-rollout-of-nasa-s-mega-moon-rocket · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mega_Moon_rocket-_the_integrated_Space_Launch_System_rocket_and_Orion_spacecraft_at_NASA%E2%80%99s_Kennedy_Space_Center,_March_2022.jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-04",
+                    "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+                }
+            ],
+            "subject_id": "news-2f9e04fa91602b943617387683226425",
+            "published_at": "2026-12-06",
+            "country": "Monde",
+            "source_published_at": "2026-12-04"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-e507d3b900ad65734b4b4e96",
+            "title": "La bioluminescence : lumière naturelle et fonctionnelle dans les océans",
+            "body": "La bioluminescence désigne la production de lumière par des organismes vivants, particulièrement répandue dans les milieux marins, des eaux de surface jusqu'aux grands fonds. Cette lumière provient d'une réaction chimique interne chez de nombreuses espèces, qu'il s'agisse de bactéries, de plancton, de poissons ou même de requins. Au-delà de son aspect visuel, la bioluminescence joue un rôle dans la survie : elle sert à avertir ou détourner les prédateurs, à attirer ou repérer des proies, ainsi qu'à communiquer entre individus d'une même espèce. Parallèlement, certains organismes captent puis réémettent la lumière sous une autre couleur, un phénomène appelé biofluorescence. Cette nuance ajoute à la complexité des interactions marines. Ces découvertes enrichissent notre compréhension des écosystèmes sous-marins et des adaptations évolutives.",
+            "category": "Nature et animaux",
+            "location": "Océans du monde",
+            "image_description": "Une grande éponge melon, un crinoïde ondulant dans le courant, et divers débris marins au fond de l'océan Atlantique Nord, avec des marques de courants dans le sable.",
+            "image_caption": "Photographie documentaire générale montrant des organismes marins dont certains peuvent présenter la bioluminescence. Bioluminescence 2009 Expedition, NOAA/OER, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c723b7410e028ccd1ac1f2fd2d7f6098df0bd01e7e31cb51c0d9c7cdf70115b6.jpg",
+            "image_credit": "Bioluminescence 2009 Expedition, NOAA/OER. · NOAA Photo Library: expl2357 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Expl2357_-_Flickr_-_NOAA_Photo_Library.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is bioluminescence?",
+                    "url": "https://oceanservice.noaa.gov/facts/biolum.html"
+                }
+            ],
+            "subject_id": "source-c8fe335be93c86651156e13ac32b8d71",
+            "published_at": "2026-12-06",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-b0a92983f821e60c87a0474e",
+            "title": "Des gestes quotidiens favorisent la préservation des récifs coralliens",
+            "body": "Même éloigné des côtes, chacun peut agir pour la conservation des récifs coralliens, essentiels à la santé des océans. En consommant moins d'eau, on réduit le ruissellement d'eaux usées vers la mer. Participer à des nettoyages de plages ou soutenir la gestion locale des bassins versants minimise la pollution. En voyage, choisir des guides locaux, ne pas prélever de coraux, éviter de toucher la vie marine, et ancrer les bateaux sur des fonds sableux protègent les récifs. Adopter des ampoules à basse consommation aide aussi à limiter le réchauffement, principal facteur de dégradation. Ces gestes concrets soutiennent la biodiversité corallienne, qui peut mettre des décennies à se reconstruire. L’éducation et la diffusion de ces pratiques renforcent leur impact.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Un poisson-globe (Arothron diadematus) dans son habitat naturel, un récif corallien de la mer Rouge en Égypte.",
+            "image_caption": "Poisson-globe (Arothron diadematus) au sein d’un récif corallien en mer Rouge, illustration documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e54f6a828cf872915816a407b2d084405f8a8e805d938b885f19c69a4e788667.jpg",
+            "image_credit": "Diego Delso · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Pez_globo_(Arothron_diadematus),_mar_Rojo,_Egipto,_2023-04-17,_DD_19.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What can I do to protect coral reefs?",
+                    "url": "https://oceanservice.noaa.gov/facts/thingsyoucando.html"
+                }
+            ],
+            "subject_id": "source-0f895cd83446ef6ca914735d0f2400ba",
+            "published_at": "2026-12-06",
+            "country": "Monde"
+        }
+    ]
+}

@@ -1,0 +1,201 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-4a9335b3a47370504e9d73b6",
+            "subject_id": "news-2f9e04fa91602b943617387683226425",
+            "collected_at": "2026-12-06T07:30:49+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-04",
+                    "url": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/"
+                }
+            ],
+            "source_sha256": "bfce0aa04e5a6cf73428b790c4ba8e5233f66db264eccf9e5f405506a9fd1c8b",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mega_Moon_rocket-_the_integrated_Space_Launch_System_rocket_and_Orion_spacecraft_at_NASA%E2%80%99s_Kennedy_Space_Center,_March_2022.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "c7429ac72ebc5a2a975ac8644ea6e15b2d1582fa",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des organisations diverses à travers le monde ont réussi à suivre le vaisseau spatial Orion lors de la mission Artemis II, fournissant à la NASA plus de 500 heures de données de suivi précises.",
+                "beneficiaries": "NASA, équipes de mission Artemis futures, organisations bénévoles de suivi spatial, communauté mondiale intéressée par l'exploration lunaire."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Lors de la mission Artemis II, 34 groupes bénévoles comprenant des fournisseurs commerciaux, des agences internationales, des universités et des amateurs de radio ont suivi le vaisseau spatial Orion lors de son voyage autour de la Lune.",
+                    "source_passages": [
+                        "Prior to the Artemis II launch in April, NASA selected 34 volunteer organizations to passively track the mission’s Orion spacecraft on its journey around the Moon and back.",
+                        "Participants included commercial service providers, international agencies, academic institutions, and amateur radio enthusiasts."
+                    ]
+                },
+                {
+                    "sentence": "Les données reçues, totalisant plus de 500 heures, ont confirmé que ces organisations pouvaient fournir un suivi fiable, avec 12 groupes atteignant une précision de 80 % par rapport à la trajectoire réelle.",
+                    "source_passages": [
+                        "Credit: NASA/Hannah Obremski NASA analysis shows 18 volunteer groups successfully tracked Orion at least once and 12 did so consistently – meaning at least 80% of their data matched the spacecraft’s actual trajectory.",
+                        "The information they generated, including more than 500 hours of accurate tracking data, demonstrates the potential for external organizations to supplement NASA’s existing tracking capabilities during future missions."
+                    ]
+                },
+                {
+                    "sentence": "Cette collaboration élargit les possibilités de la NASA pour le suivi des missions futures, notamment Artemis IV, en diversifiant les antennes et leur répartition géographique.",
+                    "source_passages": [
+                        "An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successfully track crewed spacecraft traveling beyond low Earth orbit, offering insights that could help NASA expand tracking capabilities for Artemis IV and other lunar missions.",
+                        "By expanding the number and geographic distribution of available tracking assets, NASA could gain additional opportunities to monitor spacecraft, improve tracking coverage, and maintain greater flexibility when planning communications and navigation support for missions beyond Earth orbit.",
+                        "NASA’s analysis indicates a broad range of organizations may be able to contribute to these efforts."
+                    ]
+                },
+                {
+                    "sentence": "Une antenne de seulement 6 mètres s’est avérée suffisante pour assurer un suivi constant, montrant que des équipements variés peuvent contribuer à la surveillance des engins spatiaux au-delà de l’orbite terrestre.",
+                    "source_passages": [
+                        "bEN ASHMAN Deputy Program Manager, SCaN Mission and Stakeholder Engagement Analysis showed that antennas as small as about 20 feet (6 meters) could consistently track the spacecraft throughout the mission, including as the crew broke the record for the farthest distance humans have ever traveled from Earth.",
+                        "The performance by these smaller aperture antennas exceeded NASA’s expectation, demonstrating how a breadth of instruments can support lunar missions."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-e507d3b900ad65734b4b4e96",
+            "subject_id": "source-c8fe335be93c86651156e13ac32b8d71",
+            "collected_at": "2026-12-06T07:31:36+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is bioluminescence?",
+                    "url": "https://oceanservice.noaa.gov/facts/biolum.html"
+                }
+            ],
+            "source_sha256": "fbf9d0561052a69ed9d4443fecabcd25190850b88bb82bce5fd8af3142b17964",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Expl2357_-_Flickr_-_NOAA_Photo_Library.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "31c1951516e2192e971e145dbfbc2421e683a3d6",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La découverte et la compréhension approfondie de la bioluminescence chez de nombreux organismes marins ont révélé que cette capacité à produire de la lumière est utilisée pour communiquer, se protéger ou attirer des proies.",
+                "beneficiaries": "Les chercheurs et passionnés de la vie marine bénéficient de cette meilleure connaissance des mécanismes biologiques et écologiques des habitats marins, allant des bactéries aux requins."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La bioluminescence désigne la production de lumière par des organismes vivants, particulièrement répandue dans les milieux marins, des eaux de surface jusqu'aux grands fonds.",
+                    "source_passages": [
+                        "Bioluminescence is the production and emission of light by a living organism.",
+                        "Bioluminescent creatures are found throughout marine habitats, from the ocean surface to the deep seafloor."
+                    ]
+                },
+                {
+                    "sentence": "Cette lumière provient d'une réaction chimique interne chez de nombreuses espèces, qu'il s'agisse de bactéries, de plancton, de poissons ou même de requins.",
+                    "source_passages": [
+                        "The light emitted by a bioluminescent organism is produced by energy released from chemical reactions occurring inside (or ejected by) the organism.",
+                        "In fact, most types of animals, from bacteria to sharks, include some bioluminescent members."
+                    ]
+                },
+                {
+                    "sentence": "Au-delà de son aspect visuel, la bioluminescence joue un rôle dans la survie : elle sert à avertir ou détourner les prédateurs, à attirer ou repérer des proies, ainsi qu'à communiquer entre individus d'une même espèce.",
+                    "source_passages": [
+                        "While the functions of bioluminescence are not known for all animals, typically bioluminescence is used to warn or evade predators), to lure or detect prey, and for communication between members of the same species."
+                    ]
+                },
+                {
+                    "sentence": "Parallèlement, certains organismes captent puis réémettent la lumière sous une autre couleur, un phénomène appelé biofluorescence.",
+                    "source_passages": [
+                        "While some animals in the ocean emit light, some organisms absorb light, transform it, and eject it as a different color.",
+                        "This phenomenon, called bioflourescence, may be used in communication and mating."
+                    ]
+                },
+                {
+                    "sentence": "Cette nuance ajoute à la complexité des interactions marines.",
+                    "source_passages": [
+                        "While some animals in the ocean emit light, some organisms absorb light, transform it, and eject it as a different color.",
+                        "This phenomenon, called bioflourescence, may be used in communication and mating."
+                    ]
+                },
+                {
+                    "sentence": "Ces découvertes enrichissent notre compréhension des écosystèmes sous-marins et des adaptations évolutives.",
+                    "source_passages": [
+                        "While the functions of bioluminescence are not known for all animals, typically bioluminescence is used to warn or evade predators), to lure or detect prey, and for communication between members of the same species."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b0a92983f821e60c87a0474e",
+            "subject_id": "source-0f895cd83446ef6ca914735d0f2400ba",
+            "collected_at": "2026-12-06T07:31:51+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What can I do to protect coral reefs?",
+                    "url": "https://oceanservice.noaa.gov/facts/thingsyoucando.html"
+                }
+            ],
+            "source_sha256": "5fb0d9aeb71dd79a43cf39e65737fbbbff677f3c1e7e138aae5e221827e29018",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Pez_globo_(Arothron_diadematus),_mar_Rojo,_Egipto,_2023-04-17,_DD_19.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "939df59be152ad80eeefd72317f8c9ed7545ae27",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des actions individuelles simples contribuent déjà à limiter la pollution et à préserver la santé des récifs coralliens.",
+                "beneficiaries": "les récifs coralliens et les écosystèmes marins qui en dépendent"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Même éloigné des côtes, chacun peut agir pour la conservation des récifs coralliens, essentiels à la santé des océans.",
+                    "source_passages": [
+                        "Even if you live far from coral reefs, you can have an impact on reef health and conservation.",
+                        "Coral reefs play a vital role in sustaining the health of our oceans and our economy."
+                    ]
+                },
+                {
+                    "sentence": "En consommant moins d'eau, on réduit le ruissellement d'eaux usées vers la mer.",
+                    "source_passages": [
+                        "The less water you use, the less runoff and wastewater that will eventually find its way back into the ocean.",
+                        "The less water you use, the less runoff and wastewater that eventually find their ways back into the ocean."
+                    ]
+                },
+                {
+                    "sentence": "Participer à des nettoyages de plages ou soutenir la gestion locale des bassins versants minimise la pollution.",
+                    "source_passages": [
+                        "Volunteer in local beach or reef cleanups.",
+                        "Volunteer.",
+                        "Volunteer in local beach or reef cleanups.",
+                        "If you don't live near the coast, get involved in protecting your watershed."
+                    ]
+                },
+                {
+                    "sentence": "En voyage, choisir des guides locaux, ne pas prélever de coraux, éviter de toucher la vie marine, et ancrer les bateaux sur des fonds sableux protègent les récifs.",
+                    "source_passages": [
+                        "These include things such as hiring local guides to support the economy, removing all trash from an area, never touching or harassing wildlife in reef areas, and avoiding dropping your boat anchor or chain nearby a coral reef.",
+                        "If you dive, don't touch.",
+                        "Check sunscreen active ingredients.",
+                        "Anchor in sandy areas away from coral and sea grasses so that the anchor and chain do not drag on nearby corals."
+                    ]
+                },
+                {
+                    "sentence": "Adopter des ampoules à basse consommation aide aussi à limiter le réchauffement, principal facteur de dégradation.",
+                    "source_passages": [
+                        "Long-lasting light bulbs are a bright idea.",
+                        "Energy efficient light bulbs reduce greenhouse gas emissions.",
+                        "Climate change is one of the leading threats to coral reef survival."
+                    ]
+                },
+                {
+                    "sentence": "Ces gestes concrets soutiennent la biodiversité corallienne, qui peut mettre des décennies à se reconstruire.",
+                    "source_passages": [
+                        "It takes corals decades or longer to create reef structures, so leave them on the reef.",
+                        "Climate change is one of the leading threats to coral reef survival."
+                    ]
+                },
+                {
+                    "sentence": "L’éducation et la diffusion de ces pratiques renforcent leur impact.",
+                    "source_passages": [
+                        "Finally, stay informed and spread the word!",
+                        "Educate yourself about why healthy coral reefs are valuable to the people, fish, plants, and animals that depend on them.",
+                        "Your excitement will help others get involved."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
