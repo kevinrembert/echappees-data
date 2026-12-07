@@ -1,0 +1,251 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-fac86d273be41dd820c2ec13",
+            "subject_id": "news-a99fb8663d4a076ebb515f7636a93a72",
+            "collected_at": "2026-12-07T08:06:08+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-06",
+                    "url": "https://www.goodnewsnetwork.org/father-joes-villages-launches-124-affordable-homes-in-san-diego/"
+                }
+            ],
+            "source_sha256": "06a8316a0a692cb49e7edf82912399033cff3a710d8f75be14f81062b6222486",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Construction_of_new_affordable_housing_-_geograph.org.uk_-_1883379.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "dc7fa28c3f10661b1baeed8bb086fb3133fa0e85",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La construction de 124 logements abordables a commencé à San Diego grâce à une méthode de construction innovante utilisant le bois massif, réduisant les coûts de développement et accélérant le processus.",
+                "beneficiaries": "Les personnes à faible revenu de San Diego, en particulier les individus et familles gagnant entre 30% et 60% du revenu médian de la ville, bénéficient de ces nouveaux logements abordables."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À San Diego, la construction de 124 logements abordables a débuté en novembre 2026, grâce à Father Joe’s Villages.",
+                    "source_passages": [
+                        "A rendering of the mass timber affordable housing project 16th Street and Island –I mage courtesy of Father Joe’s Villages Officials in November broke ground on a $47 million development that will bring 124 affordable homes to downtown San Diego for lower-income singles and families who are often one rent increase away from losing their housing.",
+                        "Construction began on November 2, with a completion date projected to be March 2028.",
+                        "“Our homelessness crisis is a housing crisis, and the only way through it is to build,” said Deacon Jim Vargas, President and CEO of Father Joe’s Villages, which began serving the needy 75 years ago."
+                    ]
+                },
+                {
+                    "sentence": "Destinée aux personnes et familles à revenus modestes (30 % à 60 % du revenu médian), cette résidence de huit étages utilise une technique innovante de bois massif qui remplace béton et acier.",
+                    "source_passages": [
+                        "The eight-story building is part a pledge from a nonprofit organization, Father Joe’s Villages, to create 2,000 new affordable homes in San Diego.",
+                        "The stylish building at 16th & Island will serve individuals and families earning 30% to 60% of the city’s median income.",
+                        "16th & Island is among the first affordable housing developments in San Diego built with mass timber, a method that uses large engineered wood panels in place of concrete and steel."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode industrielle permet de baisser le coût par logement de 530 000 à 380 000 dollars, accélérant ainsi la livraison de ces logements.",
+                    "source_passages": [
+                        "And because the nonprofit used mass timber and other cost-saving measures it cut development costs by $150,000 per home.",
+                        "Along with diverse material sourcing and efficient contracts, this approach has brought development costs down from $530,000 to $380,000 per home,” according to project partner Arete Development, a San Diego-based affordable housing developer specializing in mass timber construction.",
+                        "By building with mass timber, 16th & Island shows that more homes can be delivered faster and at lower cost, a model the region can repeat as it works to close its housing gap."
+                    ]
+                },
+                {
+                    "sentence": "L’ensemble comptera 68 studios, 55 appartements une chambre, un deux-pièces, ainsi que des espaces communs et des services centrés sur la santé et le bien-être.",
+                    "source_passages": [
+                        "The eight-story building will include 68 studios, 55 one-bedroom apartments and one two-bedroom apartment, along with a community room, on-site laundry room, and resident services focused on health and wellness.",
+                        "“With 16th & Island, 124 more households in San Diego will have a home they can afford—for the cooks, caregivers, retail workers and neighbors who keep our city running.” RELATED: First Nation Innovates Prefabricated Housing System from Locally-Sourced Wood “We are grateful to every partner who helped us get here, and we will keep building until no neighbor has to choose between paying rent and putting food on the table.” Two more Father Joe’s Villages developments are set to break ground over the next year."
+                    ]
+                },
+                {
+                    "sentence": "Ce projet s’inscrit dans une stratégie plus large visant la création de 2 000 logements abordables à San Diego, contribuant à répondre à la pénurie locale.",
+                    "source_passages": [
+                        "The eight-story building is part a pledge from a nonprofit organization, Father Joe’s Villages, to create 2,000 new affordable homes in San Diego.",
+                        "“With 16th & Island, 124 more households in San Diego will have a home they can afford—for the cooks, caregivers, retail workers and neighbors who keep our city running.” RELATED: First Nation Innovates Prefabricated Housing System from Locally-Sourced Wood “We are grateful to every partner who helped us get here, and we will keep building until no neighbor has to choose between paying rent and putting food on the table.” Two more Father Joe’s Villages developments are set to break ground over the next year."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-e3bb0048277d3d27f7b748c1",
+            "subject_id": "news-5dac05e1732bd50cca02c6b57968f328",
+            "collected_at": "2026-12-07T08:07:34+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-05",
+                    "url": "https://www.goodnewsnetwork.org/events061205/"
+                }
+            ],
+            "source_sha256": "b28113b17cd85d5696f09e4b62ac408ecd3bea849565419ca2dc1ffd4082a4ba",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Cessna_aircraft_at_Blackbushe,_1985_-_geograph.org.uk_-_348762.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "22df1852af03017798342ed145fff1b1f0e903f2",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La Cessna Aircraft Company a produit plus de 100 000 avions monomoteurs, contribuant à la démocratisation de l'aviation privée et à la formation de pilotes grâce à son école de vol fondée dès 1917.",
+                "beneficiaries": "Les pilotes civils, les passionnés d'aviation, et l'industrie aéronautique mondiale ont bénéficié des innovations de Clyde Cessna et de sa compagnie."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Clyde Cessna, né il y a 147 ans, a fondé en 1927 la Cessna Aircraft Company, qui est devenue un acteur majeur de l’aviation générale au 20e siècle.",
+                    "source_passages": [
+                        "Home This Day In History Good News in History, December 5 147 years ago today, Clyde Cessna was born.",
+                        "On September 7th, 1927, Cessna founded what would become the Cessna Aircraft Company, and his initial offerings the AW and CW-6 models became internationally valued."
+                    ]
+                },
+                {
+                    "sentence": "Dès 1917, il avait mis en place une usine pour construire ses avions et une école pour former jusqu’à cinq pilotes par an.",
+                    "source_passages": [
+                        "By 1917 he had himself a factory where he could build his advanced airplanes.",
+                        "He also set up a flight school where he could teach 5 pilots per year."
+                    ]
+                },
+                {
+                    "sentence": "La société a produit son 100 000e avion monomoteur en 1975, signe d’une production intense qui a permis à de nombreux pilotes d’accéder à l’aviation privée.",
+                    "source_passages": [
+                        "Cessna produced its 100,000th single-engine airplane in 1975."
+                    ]
+                },
+                {
+                    "sentence": "La compagnie a su traverser les crises économiques, se renforçant même avec sa fusion en 2014.",
+                    "source_passages": [
+                        "The company survived the Great Recession, and in 2014 merged with Textron Aviation."
+                    ]
+                },
+                {
+                    "sentence": "Ce volume de fabrication et cet engagement en formation témoignent d'une amélioration concrète de l'accès au vol civil.",
+                    "source_passages": [
+                        "Founding the Cessna Aircraft Company in the 1920s, the company was one of the highest-volume and most diverse producers of general aviation aircraft in the world during the 20th century.",
+                        "But his perseverance paid off and he became the first man to build and fly a plane in the American heartland."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-3016382e71b74d45b4a67526",
+            "subject_id": "source-715e6b0c2c280b8bd452f0e17d8d3775",
+            "collected_at": "2026-12-07T08:07:53+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Why are aquatic plants so important?",
+                    "url": "https://oceanservice.noaa.gov/facts/underwaterplants.html"
+                }
+            ],
+            "source_sha256": "52b64c0f77d41e32d5923191e717441e478ca854dc89f308f2375a117eb6148e",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Tamara_Johnson,_-ScienceWoman_(16076703133).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "33b4327c6bd8976575d745c6394cf430b423ce88",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les plantes aquatiques sous-marines contribuent à stabiliser les sédiments, augmenter l'oxygène dans l'eau et fournir nourriture ainsi que refuge aux petits invertébrés et poissons divers.",
+                "beneficiaries": "Les petits invertébrés, poissons commerciaux et récréatifs, ainsi que la biodiversité marine dans les milieux côtiers peu profonds bénéficient de la présence de ces plantes aquatiques."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les plantes aquatiques immergées, comme les herbiers de zostères, jouent un rôle clé dans la santé des milieux marins peu profonds.",
+                    "source_passages": [
+                        "Underwater plants provide oxygen, food, and shelter.",
+                        "Seagrasses also stabilize sediments, generate organic material needed by small invertebrates, and add oxygen to the surrounding water.",
+                        "Underwater vegetation in shallow coastal waters also supports a wide diversity of marine creatures by providing spawning, nursery, refuge, and foraging grounds for many species."
+                    ]
+                },
+                {
+                    "sentence": "Elles stabilisent les sédiments, améliorent la qualité de l’eau en y apportant de l’oxygène et servent de nourriture et d’abri à de nombreux petits invertébrés et poissons.",
+                    "source_passages": [
+                        "Seagrasses also stabilize sediments, generate organic material needed by small invertebrates, and add oxygen to the surrounding water."
+                    ]
+                },
+                {
+                    "sentence": "Ces derniers sont eux-mêmes une ressource importante pour les poissons consommés commercialement et par les pêcheurs de loisir.",
+                    "source_passages": [
+                        "These small creatures are a food source for commercial and recreational fish."
+                    ]
+                },
+                {
+                    "sentence": "Les herbiers, présents dans les baies et lagunes, offrent ainsi des zones de reproduction, de nurserie et de refuge qui soutiennent la diversité marine locale.",
+                    "source_passages": [
+                        "Seagrasses in bays and lagoons, for instance, are vital to the success of small invertebrates and fish.",
+                        "Underwater vegetation in shallow coastal waters also supports a wide diversity of marine creatures by providing spawning, nursery, refuge, and foraging grounds for many species."
+                    ]
+                },
+                {
+                    "sentence": "Leur état de santé est un indicateur important de la qualité globale des océans et estuaires.",
+                    "source_passages": [
+                        "The health of submerged aquatic vegetation is an important environmental indicator of overall ocean and estuary health."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-1eae7fbad8b6f1abff3de0eb",
+            "subject_id": "source-7cc63a03ae0d80f3a13d367c47d8bf4a",
+            "collected_at": "2026-12-07T08:08:13+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is the intertidal zone?",
+                    "url": "https://oceanservice.noaa.gov/facts/intertidal-zone.html"
+                }
+            ],
+            "source_sha256": "8260f8401c72c66907a3e0a307cec52fb44e76868c71b32e11976f6858d48efb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bioturbated_sandstone_(Dakota_Sandstone,_Lower_Cretaceous;_Dinosaur_Ridge,_Colorado,_USA)_15.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "564cb6ee4ed63c88854247ac1d982b8fd7469044",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La compréhension du fonctionnement des zones intertidales révèle comment les espèces marines s’adaptent verticalement entre les marées pour survivre et coexister.",
+                "beneficiaries": "Les diverses espèces marines des zones intertidales ainsi que les écosystèmes côtiers qui en dépendent."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La zone intertidale se situe entre la mer et la terre, alternativement immergée et découverte par les marées.",
+                    "source_passages": [
+                        "The intertidal zone is the area where the ocean meets the land between high and low tides."
+                    ]
+                },
+                {
+                    "sentence": "Quatre sous-zones se distinguent : la zone des embruns, la haute, la moyenne et la basse intertidale.",
+                    "source_passages": [
+                        "Four physical divisions, each with distinct characteristics and ecological differences, divide the intertidal zone."
+                    ]
+                },
+                {
+                    "sentence": "Chaque zone présente des caractéristiques physiques et écologiques spécifiques, influençant la répartition des organismes marins.",
+                    "source_passages": [
+                        "Four physical divisions, each with distinct characteristics and ecological differences, divide the intertidal zone."
+                    ]
+                },
+                {
+                    "sentence": "Les espèces s’organisent verticalement selon leur capacité à résister au dessèchement, à la prédation et à la compétition pour l’espace.",
+                    "source_passages": [
+                        "Sea creatures arrange themselves vertically in the intertidal zone depending on their abilities to compete for space, avoid predators from above and below, and resist drying out."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, les habitants des zones les plus hautes peuvent se fermer hermétiquement pour conserver leur humidité ou migrer vers des zones immergées.",
+                    "source_passages": [
+                        "Residents of the higher intertidal zones can either close themselves up in their shells to remain moist and ward off predators, or are mobile enough to retreat to a submerged zone when the tide goes out."
+                    ]
+                },
+                {
+                    "sentence": "Dans les parties basses, la présence quasi permanente d’eau favorise une plus grande diversité végétale et animale.",
+                    "source_passages": [
+                        "Low intertidal zone: virtually always underwater except during the lowest of spring tides.",
+                        "Life is more abundant there because of the protection provided by the water.",
+                        "In the lower parts of the intertidal zone, many plants and animals attach themselves in place and are very sturdy, very flexible, or otherwise well suited to stand up to wave energy."
+                    ]
+                },
+                {
+                    "sentence": "Cette organisation permet un équilibre durable entre les espèces et leur environnement dynamique.",
+                    "source_passages": [
+                        "Sea creatures arrange themselves vertically in the intertidal zone depending on their abilities to compete for space, avoid predators from above and below, and resist drying out.",
+                        "Residents of the higher intertidal zones can either close themselves up in their shells to remain moist and ward off predators, or are mobile enough to retreat to a submerged zone when the tide goes out.",
+                        "In the lower parts of the intertidal zone, many plants and animals attach themselves in place and are very sturdy, very flexible, or otherwise well suited to stand up to wave energy."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
