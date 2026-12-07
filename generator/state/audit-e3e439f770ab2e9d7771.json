@@ -1,0 +1,196 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-78986f75acdf1b13dfb56455",
+            "subject_id": "news-91a80b08fb213785c12175970f6ef6da",
+            "collected_at": "2026-12-07T21:52:17+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-07",
+                    "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna"
+                }
+            ],
+            "source_sha256": "52e2903547439507c41b3a11b21003c0761c3fa9278c6eb82bd98f532fad35e2",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bali_Myna_at_Bali_Bird_Park.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "c7017c03686834a848a533f096f069f91d2ec66b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le zoo de Chester a réussi l’éclosion et l’élevage réussi d’un poussin de Bali myna, une espèce autrefois réduite à une cinquantaine d’individus sauvages, contribuant ainsi à la conservation de cette espèce.",
+                "beneficiaries": "Les Bali mynas menacés et la communauté mondiale de conservation engagée dans la protection de cette espèce."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le zoo de Chester au Royaume-Uni a récemment fêté l’éclosion réussie d’un poussin de Bali myna, oiseau en danger critique d’extinction, dont la population sauvage avait chuté à moins de 50 individus il y a dix ans.",
+                    "source_passages": [
+                        "A decade ago, just 50 of these critically endangered birds remained in the wild.",
+                        "They have done very well.”A decade ago, researchers estimated that fewer than 50 Bali mynas lived in the wilds of Bali."
+                    ]
+                },
+                {
+                    "sentence": "Ce succès en captivité témoigne d’efforts internationaux de conservation, permettant aujourd’hui d’avoir plus de 600 spécimens vivants.",
+                    "source_passages": [
+                        "“Fortunately, they have rebounded thanks to Indonesian conservationists who work with communities to protect the species and keep them in the wild, but they still need help — and we’re part of that push to protect them.”Thanks to those conservation efforts, the new chick at Chester Zoo is one of over 600 Bali mynas alive today."
+                    ]
+                },
+                {
+                    "sentence": "Ce poussin grandit bien, autonome, et ses parents participent à son éducation.",
+                    "source_passages": [
+                        "One zoo’s new hatchling signals hopeGood NewsAnimalsAnimalsGood NewsGood News This WeekAlthough Chester Zoo is over 7,000 miles away from the songbird’s native habitat, the breeding program has proved invaluable to the future of the species.Meghan CookSenior Writer at Good Good GoodPublished:December 7, 2026ShareOn December 4, England’s Chester Zoo celebrated a once-in-a-decade milestone by announcing the successful hatching of a critically endangered species: the Bali myna.According to Andrew Owen, head of birds at Chester Zoo, first-time parents often struggle to rear their first clutch of eggs — but the hatching and fledging process went off without a hitch.“Keepers at Chester Zoo have had to step in with similarly rare species to give them a helping hand, but in this case our input was minimal,” Owen told Good Good Good.",
+                        "“We just provided the right nesting area, did an early check on the hatchling, and then the parents got on with rearing her.",
+                        "In just months, she has already grown from an “ugly-cute” hatchling into a self-assured fledgling.Courtesy of Chester Zoo“She’s very interested in her food — most of the pictures we have of her show her picking up insects — and she’s flying confidently around her habitat,” Owen said.",
+                        "“She’s capable of living independently from her parents now, but we still see them perching nearby."
+                    ]
+                },
+                {
+                    "sentence": "Bien que ce zooparc soit loin de l’habitat indonésien de ces oiseaux, il joue un rôle crucial : sensibiliser le public, préserver un patrimoine génétique fiable et approfondir les connaissances pour améliorer la reproduction de l’espèce.",
+                    "source_passages": [
+                        "Bali mynas are usually monogamous, so the older male and female are bonded.”Although Chester Zoo is over 7,000 miles away from the songbird’s native habitat, Owen said that the breeding program helps the critically endangered species in three critical ways.Courtesy of Chester Zoo“Firstly, many people outside of Indonesia will never have heard of Bali mynas,” he said.",
+                        "“It’s difficult for people to care about an animal they don’t know about, so by looking after Bali mynas, we can educate people about them and the threats they face.”“That knowledge is a lot more meaningful for people who have heard them sing and seen them flit around.",
+                        "They are a living symbol of the importance of protecting their species.”Secondly, Owen said, zoo breeding projects are key to ensuring that healthy Bali myna genetics are transferred to a new generation.“This specific bird may never be released into the wild,” he said, “but should the worst happen, we have a healthy population of Bali mynas that could be reintroduced.”Courtesy of Chester ZooThirdly, the zoo staff at Chester Zoo have “learned a lot” by caring for these songbird 2026-12-07"
+                    ]
+                },
+                {
+                    "sentence": "Ces avancées apportent une pierre concrète à la protection de cet oiseau à la robe blanche marquée de bleu autour des yeux, dont le chant complexe avait conduit à une pression intense due à la capture pour des concours locaux.",
+                    "source_passages": [
+                        "The critically endangered birds are known for their distinct, white plumage and bright blue skin around their eyes.Courtesy of Chester Zoo“As well as looking beautiful, Bali mynas are accomplished singers,” Owen said.",
+                        "“They call to each other during courtship, and they can sing complex songs and mimic other species.",
+                        "In a way, that has been to their detriment, as wild birds have been poached by songbird collectors who use them in songbird competitions.”The tradition of finding and trapping birds for competitive events is a deeply embedded cultural practice largely tied to the Indonesian island of Java, where over 1,000 bird-singing events take place every year.",
+                        "Birds that survive the journey from the wilderness to captivity spend the rest of their lives confined to cages.Courtesy of Chester Zoo“When you hear them, you can understand why people admire their song, but the frequency with which they were being taken from the wild nearly brought them to extinction,” Owen told Good Good Good."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-11703643659478726ee99331",
+            "subject_id": "news-e4b05014ac95e9d38392526dffbc6abb",
+            "collected_at": "2026-12-07T21:52:33+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-07",
+                    "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil"
+                }
+            ],
+            "source_sha256": "13d89d6e6719325e259b4df85d9e7cbc7b2b72cff33ccff7450d8acb18fbf6fc",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Tail_of_Humpback_Whale_Megaptera_novaeangliae_in_Disko_Bay_Greenland_-_Buiobuone_03.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "701030f7813e1a86edcac41dd449871241bbdba5",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La population de baleines à bosse le long de la côte brésilienne est passée d'environ 3 400 à environ 30 000 en 24 ans.",
+                "beneficiaries": "Les baleines à bosse et les milieux marins autour de Rio de Janeiro bénéficient de cette croissance et de la meilleure connaissance de leur migration."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En 24 ans, la population de baleines à bosse au large de Rio de Janeiro est passée de 3 400 à environ 30 000.",
+                    "source_passages": [
+                        "Digital photography and AI help researchers document humpback whales' comeback in RioGood NewsAnimalsAnimalsGood NewsGood News This WeekIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.MongabayMongabay is a nonprofit environmental science and conservation news platformPublished:December 7, 2026ShareIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.Without modern technology this exuberant comeback from the days of commercial whaling would likely remain undiscovered, researchers say.Digital and drone photography, algorhythmic photo analysis and crowdsourced online platforms have eliminated a two-to-three-year delay in assessing monitoring data imposed by earlier methods.Mongabay joined a research excursion to photoidentify humpbacks off the coast of Rio de Janeiro, where the animals have added to the attractions of the so-called “wonderful city.”RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale.She snaps some shots before the tail slips back below the waves."
+                    ]
+                },
+                {
+                    "sentence": "Cette augmentation a été mise en lumière grâce à l'emploi de la photographie numérique et de l'intelligence artificielle combinées à des observations de terrain, permettant d'identifier rapidement les individus grâce à la photo de leur queue, semblable à une empreinte digitale.",
+                    "source_passages": [
+                        "Digital photography and AI help researchers document humpback whales' comeback in RioGood NewsAnimalsAnimalsGood NewsGood News This WeekIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.MongabayMongabay is a nonprofit environmental science and conservation news platformPublished:December 7, 2026ShareIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.Without modern technology this exuberant comeback from the days of commercial whaling would likely remain undiscovered, researchers say.Digital and drone photography, algorhythmic photo analysis and crowdsourced online platforms have eliminated a two-to-three-year delay in assessing monitoring data imposed by earlier methods.Mongabay joined a research excursion to photoidentify humpbacks off the coast of Rio de Janeiro, where the animals have added to the attractions of the so-called “wonderful city.”RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale.She snaps some shots before the tail slips back below the waves.",
+                        "Courtesy of Liliane Lodi/Ilhas do Rio.Such fast assessment is only possible with the use of digital tools, including artificial intelligence, says Lodi, a marine biologist who coordinates cetacean research for Ilhas do Rio, which translates to Islands of Rio, a marine research, environmental education and conservation organization in operation since 2011.“The digitization of photographs transformed the photo-identification of humpback whales,” she says.",
+                        "“Previously, researchers had to organize physical photographs and manually compare fluke characteristics to identify each individual.",
+                        "With digital cameras, it became easier to produce, store, and share large quantities of images.”The hunt for the best photos of humpback whales’ tails has a purpose.",
+                        "The tail is akin to a human fingerprint."
+                    ]
+                },
+                {
+                    "sentence": "Ces techniques ont éliminé les longs délais précédents d'analyse des données et ont révélé un corridor migratoire clé près de la ville.",
+                    "source_passages": [
+                        "Digital photography and AI help researchers document humpback whales' comeback in RioGood NewsAnimalsAnimalsGood NewsGood News This WeekIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.MongabayMongabay is a nonprofit environmental science and conservation news platformPublished:December 7, 2026ShareIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.Without modern technology this exuberant comeback from the days of commercial whaling would likely remain undiscovered, researchers say.Digital and drone photography, algorhythmic photo analysis and crowdsourced online platforms have eliminated a two-to-three-year delay in assessing monitoring data imposed by earlier methods.Mongabay joined a research excursion to photoidentify humpbacks off the coast of Rio de Janeiro, where the animals have added to the attractions of the so-called “wonderful city.”RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale.She snaps some shots before the tail slips back below the waves."
+                    ]
+                },
+                {
+                    "sentence": "Les équipes locales collectent chaque jour des informations précises sur la position, le nombre et le comportement des groupes.",
+                    "source_passages": [
+                        "Digital photography and AI help researchers document humpback whales' comeback in RioGood NewsAnimalsAnimalsGood NewsGood News This WeekIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.MongabayMongabay is a nonprofit environmental science and conservation news platformPublished:December 7, 2026ShareIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.Without modern technology this exuberant comeback from the days of commercial whaling would likely remain undiscovered, researchers say.Digital and drone photography, algorhythmic photo analysis and crowdsourced online platforms have eliminated a two-to-three-year delay in assessing monitoring data imposed by earlier methods.Mongabay joined a research excursion to photoidentify humpbacks off the coast of Rio de Janeiro, where the animals have added to the attractions of the so-called “wonderful city.”RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale.She snaps some shots before the tail slips back below the waves.",
+                        "As soon as they spot a blow, they call out its position relative to the boat’s bow using the clock system.",
+                        "Lodi writes everything down in a notebook: the GPS waypoint, the depth of the water, the number of whales in each group and the number of groups, their distance from the coast and their behavior.The crew times the interval from the whale’s blow and everyone stares at the spot where the animal will likely surface after 4 to 12 minutes — the average time researchers found the cetaceans remain underwater in Rio."
+                    ]
+                },
+                {
+                    "sentence": "La zone marine protégée des îles Cagarras, à quelques kilomètres d'Ipanema, est un lieu privilégié où ces cétacés ont été régulièrement observés récemment.",
+                    "source_passages": [
+                        "Digital photography and AI help researchers document humpback whales' comeback in RioGood NewsAnimalsAnimalsGood NewsGood News This WeekIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.MongabayMongabay is a nonprofit environmental science and conservation news platformPublished:December 7, 2026ShareIn 24 years, the population of humpback whales along the Brazilian coast soared from around 3,400 to around 30,000, with researchers identifying a key migration corridor passing by the city of Rio de Janeiro.Without modern technology this exuberant comeback from the days of commercial whaling would likely remain undiscovered, researchers say.Digital and drone photography, algorhythmic photo analysis and crowdsourced online platforms have eliminated a two-to-three-year delay in assessing monitoring data imposed by earlier methods.Mongabay joined a research excursion to photoidentify humpbacks off the coast of Rio de Janeiro, where the animals have added to the attractions of the so-called “wonderful city.”RIO DE JANEIRO, Brazil — “It fluked, it fluked!,” members of the crew shout while researcher Liliane Lodi chases the “perfect” tail photo of a humpback whale.She snaps some shots before the tail slips back below the waves.",
+                        "Lodi prepares her camera to capture what she calls “the most difficult thing for us to achieve, the tail.”“I think I got it!” Lodi tells Mongabay after snapping several photos close to the Cagarras Islands Natural Monument, Rio’s first fully protected marine conservation unit about 5 kilometers (3 miles) south of the world-famous Ipanema beach."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-92e8c888ceae3bf2def94f1f",
+            "subject_id": "news-292004531ca682de9ded63b1c87a3d8c",
+            "collected_at": "2026-12-07T21:53:01+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-07",
+                    "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/"
+                }
+            ],
+            "source_sha256": "f008bd657a05461284570f0791ac5ea5086b58a5d23fb2dbb0ad56a889456bbd",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Oyster_reef_Hunting_Island_SC.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "d65b0e4b00019c067dccba3a3a157f55c0eeb3ad",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les huîtres natives ont recommencé à se reproduire spontanément dans la baie de Dornoch en Écosse, après avoir disparu localement depuis plus de 100 ans.",
+                "beneficiaries": "La population d’huîtres natives et l’écosystème marin local bénéficient de cette restauration, avec des effets positifs sur la biodiversité marine et la qualité de l’eau."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Après une décennie de restauration débutée en 2017, les huîtres natives recommencent à se reproduire de manière autonome dans la baie de Dornoch, en Écosse.",
+                    "source_passages": [
+                        "Scientists first spotted tiny young oysters in Dornoch, known as spat, last summer, having begun the restoration process in 2017.",
+                        "When they returned this year, they found that the newcomers had grown substantially, with some reaching the size of a quarter.",
+                        "Scientists from the DEEP partner Heriot-Watt University have since verified that the reefs are reproducing successfully without further intervention."
+                    ]
+                },
+                {
+                    "sentence": "Ces mollusques avaient totalement disparu du secteur à cause de récoltes excessives, quittant la région depuis plus de 100 ans.",
+                    "source_passages": [
+                        "The breakthrough marks the first time in more than a century that native oysters have successfully bred in the Dornoch Firth of Eastern Scotland, where the shellfish were once so heavily harvested that they disappeared entirely.",
+                        "Scotland currently has very few remaining natural oyster reefs, with the Loch Ryan fishery being the only significant and self-sustaining native oyster population left in Scottish waters."
+                    ]
+                },
+                {
+                    "sentence": "Le projet mené par l’université Heriot-Watt a permis d’implanter deux récifs où environ 3 000 huîtres adultes sont maintenant établies.",
+                    "source_passages": [
+                        "The Dornoch Environmental Enhancement Project, or DEEP, has organized the rebuilding of the oyster population.",
+                        "Researchers believe around 3,000 mature oysters are now established across the 2 reefs, providing the breeding population needed to produce the next generation."
+                    ]
+                },
+                {
+                    "sentence": "Ces populations produisent des larves qui s’installent naturellement grâce à la présence d’anciens coquillages favorables à leur fixaction.",
+                    "source_passages": [
+                        "Oysters release their young into the water, where the tiny larvae drift among the plankton for several days before settling onto a suitable surface.",
+                        "The presence of adult oysters and old shell material appears to make an especially attractive home for them."
+                    ]
+                },
+                {
+                    "sentence": "En plus d’améliorer la biodiversité locale, ces huîtres filtrent l’eau, contribuant à la qualité et à l’oxygénation marine.",
+                    "source_passages": [
+                        "A single mature oyster can filter some 44 gallons of water per day, removing a variety of unpleasant contaminants.",
+                        "Cleaner water means higher levels of oxygenation and lower risk of algal blooms which can stifle marine life."
+                    ]
+                },
+                {
+                    "sentence": "L’objectif du projet est de multiplier la population jusqu’à 4 millions d’huîtres d’ici 2031 pour renforcer durablement cet écosystème côtier.",
+                    "source_passages": [
+                        "“The oysters here are now reproducing, but we’ll redouble our efforts to add juveniles to reach critical mass – we’re aiming for around four million oysters by 2031 and additional funding to get it done,” Professor Bill Sanderson from Heriot-Watt University said in a statement.",
+                        "The project is now aiming to build the population to around 4 million oysters by 2031, with further releases planned."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

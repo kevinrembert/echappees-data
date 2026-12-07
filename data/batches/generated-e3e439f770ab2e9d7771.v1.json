@@ -1,0 +1,85 @@
+{
+    "schema_version": 1,
+    "id": "generated-e3e439f770ab2e9d7771",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-78986f75acdf1b13dfb56455",
+            "title": "Un poussin de Bali myna né au zoo de Chester, une avancée concrète pour une espèce en danger",
+            "body": "Le zoo de Chester au Royaume-Uni a récemment fêté l’éclosion réussie d’un poussin de Bali myna, oiseau en danger critique d’extinction, dont la population sauvage avait chuté à moins de 50 individus il y a dix ans. Ce succès en captivité témoigne d’efforts internationaux de conservation, permettant aujourd’hui d’avoir plus de 600 spécimens vivants. Ce poussin grandit bien, autonome, et ses parents participent à son éducation. Bien que ce zooparc soit loin de l’habitat indonésien de ces oiseaux, il joue un rôle crucial : sensibiliser le public, préserver un patrimoine génétique fiable et approfondir les connaissances pour améliorer la reproduction de l’espèce. Ces avancées apportent une pierre concrète à la protection de cet oiseau à la robe blanche marquée de bleu autour des yeux, dont le chant complexe avait conduit à une pression intense due à la capture pour des concours locaux.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Un Bali myna au Bali Bird Park, oiseau blanc avec une peau bleue autour des yeux, photographié en Indonésie.",
+            "image_caption": "Photographie documentaire générale d’un Bali myna au Bali Bird Park, illustration du type d’oiseau élevé au zoo de Chester dans le cadre des programmes de conservation.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/b819cd83227383a9092c9025a1cd60599173811c421a2a93e1b668a7ddbfa01d.jpg",
+            "image_credit": "M.akbar.raf · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bali_Myna_at_Bali_Bird_Park.jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-07",
+                    "url": "https://www.goodgoodgood.co/articles/endangered-species-bali-myna"
+                }
+            ],
+            "subject_id": "news-91a80b08fb213785c12175970f6ef6da",
+            "published_at": "2026-12-07",
+            "country": "Monde",
+            "source_published_at": "2026-12-07"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-11703643659478726ee99331",
+            "title": "Le retour remarquable des baleines à bosse près de Rio de Janeiro grâce à la photo numérique et l'IA",
+            "body": "En 24 ans, la population de baleines à bosse au large de Rio de Janeiro est passée de 3 400 à environ 30 000. Cette augmentation a été mise en lumière grâce à l'emploi de la photographie numérique et de l'intelligence artificielle combinées à des observations de terrain, permettant d'identifier rapidement les individus grâce à la photo de leur queue, semblable à une empreinte digitale. Ces techniques ont éliminé les longs délais précédents d'analyse des données et ont révélé un corridor migratoire clé près de la ville. Les équipes locales collectent chaque jour des informations précises sur la position, le nombre et le comportement des groupes. La zone marine protégée des îles Cagarras, à quelques kilomètres d'Ipanema, est un lieu privilégié où ces cétacés ont été régulièrement observés récemment.",
+            "category": "Initiatives positives",
+            "location": "Rio de Janeiro, Brésil",
+            "image_description": "Queue de baleine à bosse (Megaptera novaeangliae) dans la baie de Disko, Groenland",
+            "image_caption": "Une photo documentaire générale montrant la queue caractéristique d’une baleine à bosse, illustration du suivi par photographie numérique et IA des individus le long de la côte brésilienne.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/da599a6f6fb84bca04b577c103ce9b498b353bac9c20b0b605d0a0fdb0ad6f1b.jpg",
+            "image_credit": "Buiobuione · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Tail_of_Humpback_Whale_Megaptera_novaeangliae_in_Disko_Bay_Greenland_-_Buiobuone_03.jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-07",
+                    "url": "https://www.goodgoodgood.co/articles/ai-photography-humpback-whales-rio-brazil"
+                }
+            ],
+            "subject_id": "news-e4b05014ac95e9d38392526dffbc6abb",
+            "published_at": "2026-12-07",
+            "country": "Monde",
+            "source_published_at": "2026-12-07"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-92e8c888ceae3bf2def94f1f",
+            "title": "Le retour spontané des huîtres natives dans la baie de Dornoch, plus d’un siècle après leur extinction locale",
+            "body": "Après une décennie de restauration débutée en 2017, les huîtres natives recommencent à se reproduire de manière autonome dans la baie de Dornoch, en Écosse. Ces mollusques avaient totalement disparu du secteur à cause de récoltes excessives, quittant la région depuis plus de 100 ans. Le projet mené par l’université Heriot-Watt a permis d’implanter deux récifs où environ 3 000 huîtres adultes sont maintenant établies. Ces populations produisent des larves qui s’installent naturellement grâce à la présence d’anciens coquillages favorables à leur fixaction. En plus d’améliorer la biodiversité locale, ces huîtres filtrent l’eau, contribuant à la qualité et à l’oxygénation marine. L’objectif du projet est de multiplier la population jusqu’à 4 millions d’huîtres d’ici 2031 pour renforcer durablement cet écosystème côtier.",
+            "category": "Initiatives positives",
+            "location": "Baie de Dornoch, Highlands, Écosse",
+            "image_description": "Récif d’huîtres à mi-marée, vu depuis une jetée de pêche au Hunting Island State Park, Caroline du Sud",
+            "image_caption": "Illustration documentaire : un récif d’huîtres en Caroline du Sud, similaire aux récifs restaurés en Écosse",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e34f4d7070b7998f6193169b882d4834f906220778c12376a934a6ea5996393b.jpg",
+            "image_credit": "Jstuby at English Wikipedia · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Oyster_reef_Hunting_Island_SC.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-07",
+                    "url": "https://www.goodnewsnetwork.org/oysters-are-making-a-comeack-after-extinction-from-scottish-highlands-over-100-years-ago/"
+                }
+            ],
+            "subject_id": "news-292004531ca682de9ded63b1c87a3d8c",
+            "published_at": "2026-12-07",
+            "country": "Monde",
+            "source_published_at": "2026-12-07"
+        }
+    ]
+}
