@@ -1,0 +1,264 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-579b97eae88937c86ccce41c",
+            "subject_id": "news-0caa07625a85adebf378af61576f8ae8",
+            "collected_at": "2026-12-08T10:55:12+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-08",
+                    "url": "https://www.goodnewsnetwork.org/events061208/"
+                }
+            ],
+            "source_sha256": "61213f7d8e2263691e974a5eb793d98249f47e91915c0fb7d4fd32c2d92c5e99",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Daitoku-Ji_Temple_%26_Gardens,_Kyoto_(2259398598).jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "9425ac11f9d96b80f60286600dbb485e48b092d4",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le temple Daitoku-ji à Kyoto a vu son rôle patrimonial et culturel consolidé grâce à la préservation de ses œuvres d'art zen et à la mise en valeur de son lien historique avec la cérémonie japonaise du thé et des figures majeures comme Sen no Rikyu et Oda Nobunaga.",
+                "beneficiaries": "Les visiteurs, chercheurs et passionnés d'histoire et d'art zen bénéficient de la conservation et de l'accès à ce site historique majeur."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le temple Daitoku-ji, achevé il y a environ 800 ans à Kyoto, est un ensemble de 23 temples reconnus Trésor National du Japon.",
+                    "source_passages": [
+                        "Home This Day In History Good News in History, December 8 800 years ago today, construction of the Daitoku-ji Buddhist temple was completed in Kyoto.",
+                        "This collection of 23 temples, as well as being enshrined as a National Treasure of Japan, played an important role in the country’s religious and political past."
+                    ]
+                },
+                {
+                    "sentence": "Ce lieu est notable pour son importance religieuse et historique, intégrant des œuvres du moine-peintre chinois Mu Qi, figures majeures de la cérémonie du thé comme Sen no Rikyu et marquant la sépulture du puissant seigneur Oda Nobunaga.",
+                    "source_passages": [
+                        "This collection of 23 temples, as well as being enshrined as a National Treasure of Japan, played an important role in the country’s religious and political past.",
+                        "It hosted a grandmaster of the Japanese tea ceremony, and is the final resting place of the powerful warlord Oda Nobunaga.",
+                        "663highland Daitoku-ji became closely linked to Sen no Rikyu, the man credited with having the largest influence in all national history on the tea ceremony.",
+                        "In 1582, Toyotomi Hideyoshi buried his predecessor, Oda Nobunaga, at Daitoku-ji."
+                    ]
+                },
+                {
+                    "sentence": "Il attire chercheurs et visiteurs intéressés par l’histoire zen, la culture japonaise et les arts.",
+                    "source_passages": [
+                        "This collection of 23 temples, as well as being enshrined as a National Treasure of Japan, played an important role in the country’s religious and political past.",
+                        "It hosted a grandmaster of the Japanese tea ceremony, and is the final resting place of the powerful warlord Oda Nobunaga."
+                    ]
+                },
+                {
+                    "sentence": "Ce patrimoine est maintenu grâce à une restauration et une gestion qui préservent le temple et ses jardins, garantissant ainsi sa transmission et son accessibilité.",
+                    "source_passages": [
+                        "Home This Day In History Good News in History, December 8 800 years ago today, construction of the Daitoku-ji Buddhist temple was completed in Kyoto.",
+                        "This collection of 23 temples, as well as being enshrined as a National Treasure of Japan, played an important role in the country’s religious and political past."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-84f7fa78111dc0dca066bd39",
+            "subject_id": "news-7ba013d06f9ab082585346018f96b314",
+            "collected_at": "2026-12-08T10:55:44+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-03",
+                    "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods"
+                }
+            ],
+            "source_sha256": "a731f9b1c080febf53241b90c106b0284cfbe96d960df8014ec61b425c30d005",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Limb-girdle_muscular_dystrophy_molecules.png",
+            "image_license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+            "original_sha1": "63e3bf6b8a3f867b91f90261eacbf4d5fbadd6aa",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L'agence américaine FDA a autorisé le premier traitement destiné à lutter contre la dystrophie musculaire des ceintures de type 2I/R9.",
+                "beneficiaries": "Les personnes atteintes de la dystrophie musculaire des ceintures, dont Lacey Woods, une patiente vivant avec cette maladie depuis ses 16 ans."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis 2026, un nouveau traitement nommé Welgemda offre une option médicale concrète aux patients atteints de la dystrophie musculaire des ceintures de type 2I/R9, une maladie génétique rare entraînant une faiblesse progressive des muscles.",
+                    "source_passages": [
+                        "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophyGood NewsPeopleHealthDisabilityGood NewsGood News This WeekOn November 23, the FDA approved the first-ever treatment for any form of limb-girdle muscular dystrophy.Meghan CookSenior Writer at Good Good GoodPublished:December 3, 2026ShareLimb-girdle muscular dystrophy is a group of rare genetic muscle diseases that can cause progressive weakness to the point of atrophy.For three decades, Lacey Woods has lived with LGMD type 2I/R9, a type of muscular dystrophy that interferes with the body’s ability to protect and stabilize muscle cells.",
+                        "There wasn’t the internet, just the library, which didn’t have much information.”“I was told what this disease would take from me,” she added, “and nobody talked about hope.”Despite being the fourth most common genetic cause of muscle weakness in the world, there was no approved path for care — until November 23, 2026, when the U.S.",
+                        "Food and Drug Administration greenlit Welgemda, previously known as BBP-418.",
+                        "Qi Long Lu and his team at the McColl-Lockwood Laboratory for Muscular Dystrophy Research."
+                    ]
+                },
+                {
+                    "sentence": "Cette thérapie, développée par une équipe de recherche américaine, a été approuvée par la FDA, marquant une première mondiale pour ce type de pathologie.",
+                    "source_passages": [
+                        "There wasn’t the internet, just the library, which didn’t have much information.”“I was told what this disease would take from me,” she added, “and nobody talked about hope.”Despite being the fourth most common genetic cause of muscle weakness in the world, there was no approved path for care — until November 23, 2026, when the U.S.",
+                        "Food and Drug Administration greenlit Welgemda, previously known as BBP-418.",
+                        "Qi Long Lu and his team at the McColl-Lockwood Laboratory for Muscular Dystrophy Research."
+                    ]
+                },
+                {
+                    "sentence": "Lacey Woods, diagnostiquée adolescente avec cette dystrophie, témoigne de ce progrès qui change l'espoir pour les malades.",
+                    "source_passages": [
+                        "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophyGood NewsPeopleHealthDisabilityGood NewsGood News This WeekOn November 23, the FDA approved the first-ever treatment for any form of limb-girdle muscular dystrophy.Meghan CookSenior Writer at Good Good GoodPublished:December 3, 2026ShareLimb-girdle muscular dystrophy is a group of rare genetic muscle diseases that can cause progressive weakness to the point of atrophy.For three decades, Lacey Woods has lived with LGMD type 2I/R9, a type of muscular dystrophy that interferes with the body’s ability to protect and stabilize muscle cells.",
+                        "“There was no hope offered, just a diagnosis that felt like my life would slowly be ending,” Woods told Good Good Good.",
+                        "It is the first-ever treatment for LGMD type 2I/R9, and the first approved therapy for any form of LGMD.“I was sitting at my desk, alone, working on Facebook, when I saw the [news],” Woods said.",
+                        "They grew up with this disease as part of our family’s life, and I wanted them to hear it from me.”Woods lives with her husband in Washington State, where they raised six children together, including Savanna Woods, who competed on season 20 of “The Voice.” Courtesy of Lacey WoodsIn addition to working in real estate and as a trauma coach, she serves as an ambassador for the Muscular Dystrophy Association, the nation’s leading voluntary health organization for people living with muscular dystrophy, ALS, and over 300 other neuromuscular conditions.",
+                        "“For almost 30 years, this disease has been slowly taking things from me,” she told Good Good Good."
+                    ]
+                },
+                {
+                    "sentence": "Elle souligne toutefois que ce traitement ne compense pas les pertes déjà subies mais représente une avancée pour les futures prises en charge.",
+                    "source_passages": [
+                        "“For almost 30 years, this disease has been slowly taking things from me,” she told Good Good Good.",
+                        "It took cooking dinner for my family and baking for the holidays; the everyday ways I showed love.” “Every loss came slowly and quietly; you learn to grieve each one and try to keep going.",
+                        "A treatment doesn’t give those things back."
+                    ]
+                },
+                {
+                    "sentence": "Ce médicament est actuellement disponible aux États-Unis et la mobilisation continue pour qu'il soit accessible internationalement.",
+                    "source_passages": [
+                        "So, with the joy, there's grief for what was lost while we waited, for me and for some in our community who didn’t live to see this day.”Courtesy of Lacey WoodsCurrently, the treatment has only been approved in the U.S., but Woods will not stop fighting until everyone has the same access to care.",
+                        "“There are people in our community all over the world who are still waiting,” she said."
+                    ]
+                },
+                {
+                    "sentence": "Un détail précis : la remise officielle de l'autorisation date du 23 novembre 2026.",
+                    "source_passages": [
+                        "Mother of 6 finds new hope as FDA approves first treatment for rare muscular dystrophyGood NewsPeopleHealthDisabilityGood NewsGood News This WeekOn November 23, the FDA approved the first-ever treatment for any form of limb-girdle muscular dystrophy.Meghan CookSenior Writer at Good Good GoodPublished:December 3, 2026ShareLimb-girdle muscular dystrophy is a group of rare genetic muscle diseases that can cause progressive weakness to the point of atrophy.For three decades, Lacey Woods has lived with LGMD type 2I/R9, a type of muscular dystrophy that interferes with the body’s ability to protect and stabilize muscle cells.",
+                        "There wasn’t the internet, just the library, which didn’t have much information.”“I was told what this disease would take from me,” she added, “and nobody talked about hope.”Despite being the fourth most common genetic cause of muscle weakness in the world, there was no approved path for care — until November 23, 2026, when the U.S."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-50f41933bad18450ee1dda0f",
+            "subject_id": "source-210be60226f15638c68ec0015279acbc",
+            "collected_at": "2026-12-08T10:56:49+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is sea foam?",
+                    "url": "https://oceanservice.noaa.gov/facts/seafoam.html"
+                }
+            ],
+            "source_sha256": "9b8ae04d415aca385b22670bb5cf347bc45ffc885f4ae16dd79f5975d0f38aa4",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:What_a_nice_break_from_shoveling_snow!_(8034637272).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "0ef61d403aa36cefcfbefaa675d4893622b1de3a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La formation naturelle d’écume de mer, visible sur de nombreuses côtes, indique la richesse organique de l’océan, un signe d’un écosystème productif.",
+                "beneficiaries": "les écosystèmes marins proches des côtes et les personnes fréquentant ces plages"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "L’écume que l’on observe sur le bord des plages résulte de la concentration et de l’agitation en mer de matières organiques dissoutes comme des algues ou des protéines.",
+                    "source_passages": [
+                        "Seawater contains dissolved salts, proteins, fats, dead algae, detergents and other pollutants, and a bunch of other bits and pieces of organic and artificial matter.",
+                        "Foam forms as this organic matter is churned up by the surf."
+                    ]
+                },
+                {
+                    "sentence": "Son apparition est provoquée par le mouvement des vagues qui fait mousser ces éléments.",
+                    "source_passages": [
+                        "Sea foam forms in this way - but on a much grander scale - when the ocean is agitated by wind and waves."
+                    ]
+                },
+                {
+                    "sentence": "Cette écume est souvent naturelle et reflète la vitalité de l’écosystème océanique local.",
+                    "source_passages": [
+                        "Most sea foam is not harmful to humans and is often an indication of a productive ocean ecosystem."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, les dégradations saisonnières de larges proliférations d’algues produisent des quantités importantes de cette mousse.",
+                    "source_passages": [
+                        "Algal blooms are one common source of thick sea foams.",
+                        "When large blooms of algae decay offshore, great amounts of decaying algal matter often wash ashore."
+                    ]
+                },
+                {
+                    "sentence": "En revanche, certaines mousses issues de fleurs algales toxiques peuvent diffuser des substances irritantes dans l’air.",
+                    "source_passages": [
+                        "But when large harmful algal blooms decay near shore, there are potential for impacts to human health and the environment.",
+                        "Along Gulf coast beaches during blooms of Karenia brevis, for example, popping sea foam bubbles are one way that algal toxins become airborne."
+                    ]
+                },
+                {
+                    "sentence": "En conditions normales, cette écume reste un indicateur utile de la vie sous-marine proche des littoraux.",
+                    "source_passages": [
+                        "Most sea foam is not harmful to humans and is often an indication of a productive ocean ecosystem."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-6be2484bd876f92055ae7b48",
+            "subject_id": "source-10f4abeb525df862511c4f780ea7f350",
+            "collected_at": "2026-12-08T10:57:01+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is an estuary?",
+                    "url": "https://oceanservice.noaa.gov/facts/estuary.html"
+                }
+            ],
+            "source_sha256": "85c9b0ca9aaf95ac635ed24bb85a617b8d81a9365dc47a02ffb7fc3719016d5f",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Conwy_Estuary_from_Llansanffraid_-_geograph.org.uk_-_32654.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "d1cd913d6bbb6a55192ee6611c8258bafc939175",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des zones de vasières et marais littoraux protégées par le National Estuarine Research Reserve System offrent un habitat conservé pour la faune et un terrain d'étude scientifique.",
+                "beneficiaries": "Les écosystèmes estuariens, les espèces animales qui y naissent ou s'arrêtent lors de leurs migrations, les scientifiques et les étudiants bénéficient directement de ces espaces protégés."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Un estuaire est une zone où l'eau douce des rivières rencontre l'eau salée de la mer, formant un milieu particulier appelé eau saumâtre.",
+                    "source_passages": [
+                        "The Estuary—where fresh and saltwater mix.",
+                        "Transcript Estuaries and their surrounding wetlands are bodies of water usually found where rivers meet the sea.",
+                        "Estuaries are home to unique plant and animal communities that have adapted to brackish water—a mixture of fresh water draining from the land and salty seawater.",
+                        "Where freshwater rivers meet the salty open sea."
+                    ]
+                },
+                {
+                    "sentence": "Ces régions abritent des communautés végétales et animales adaptées à ces conditions mixtes.",
+                    "source_passages": [
+                        "Estuaries are home to unique plant and animal communities that have adapted to brackish water—a mixture of fresh water draining from the land and salty seawater.",
+                        "However, there are also several types of entirely freshwater ecosystems that have many similar characteristics to the traditional brackish estuaries."
+                    ]
+                },
+                {
+                    "sentence": "Aux États-Unis, plus d'un million d'acres d'estuaires sont protégés par un réseau national de réserves appelé National Estuarine Research Reserve System.",
+                    "source_passages": [
+                        "Congress created the National Estuarine Research Reserve System to protect more than one million acres of estuarine land and water.",
+                        "NOAA works closely with coastal states to manage the National Estuarine Research Reserve System of 28 protected areas along the nation’s coasts.",
+                        "The Chesapeake Bay, the ACE Basin in South Carolina, and San Francisco Bay in California, are just a few of the 28 reserves that can be found near you ."
+                    ]
+                },
+                {
+                    "sentence": "Ces réserves jouent un rôle crucial en servant d'habitat naturel à la faune, en protégeant les côtes contre les tempêtes et en proposant des sites d'observation pour scientifiques et étudiants.",
+                    "source_passages": [
+                        "Congress created the National Estuarine Research Reserve System to protect more than one million acres of estuarine land and water.",
+                        "These estuarine reserves provide essential habitat for wildlife, offer educational opportunities for students, and serve as living laboratories for scientists.",
+                        "NOAA works closely with coastal states to manage the National Estuarine Research Reserve System of 28 protected areas along the nation’s coasts.",
+                        "These valuable reserves are living laboratories for scientists and exciting, hands-on classrooms for students and teachers."
+                    ]
+                },
+                {
+                    "sentence": "Parmi ces zones protégées figurent des lieux comme la baie de Chesapeake ou la baie de San Francisco, qui combinent intérêt écologique et pédagogique.",
+                    "source_passages": [
+                        "The Chesapeake Bay, the ACE Basin in South Carolina, and San Francisco Bay in California, are just a few of the 28 reserves that can be found near you ."
+                    ]
+                },
+                {
+                    "sentence": "L'eau filtrée par les marais et herbiers présents joue aussi un rôle naturel de nettoyage, contribuant à la qualité de l'eau dans ces régions.",
+                    "source_passages": [
+                        "Estuaries are lined with marshes and sea grasses that filter water flowing to the ocean and act as a buffer protecting us from coastal storms."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "id": "generated-784c510f6ff22ab35fef",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-579b97eae88937c86ccce41c",
+            "title": "Le temple Daitoku-ji à Kyoto, un site conservé au riche passé culturel et artistique",
+            "body": "Le temple Daitoku-ji, achevé il y a environ 800 ans à Kyoto, est un ensemble de 23 temples reconnus Trésor National du Japon. Ce lieu est notable pour son importance religieuse et historique, intégrant des œuvres du moine-peintre chinois Mu Qi, figures majeures de la cérémonie du thé comme Sen no Rikyu et marquant la sépulture du puissant seigneur Oda Nobunaga. Il attire chercheurs et visiteurs intéressés par l’histoire zen, la culture japonaise et les arts. Ce patrimoine est maintenu grâce à une restauration et une gestion qui préservent le temple et ses jardins, garantissant ainsi sa transmission et son accessibilité.",
+            "category": "Histoire et patrimoine",
+            "location": "Kyoto, Japon",
+            "image_description": "Photographie du temple Daitoku-Ji et de ses jardins à Kyoto, montrant une vue extérieure du complexe traditionnel japonais.",
+            "image_caption": "Illustration documentaire générale du temple Daitoku-Ji et de ses jardins à Kyoto, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/7684045515afa58cbf508ef4a65278c8bb0d9e440729c9eba8d377b2eeb3b0c5.jpg",
+            "image_credit": "Rory Hyde · Daitoku-Ji Temple & Gardens, Kyoto · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Daitoku-Ji_Temple_%26_Gardens,_Kyoto_(2259398598).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-08",
+                    "url": "https://www.goodnewsnetwork.org/events061208/"
+                }
+            ],
+            "subject_id": "news-0caa07625a85adebf378af61576f8ae8",
+            "published_at": "2026-12-08",
+            "country": "Monde",
+            "source_published_at": "2026-12-08"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-84f7fa78111dc0dca066bd39",
+            "title": "Premier traitement approuvé pour une forme rare de dystrophie musculaire",
+            "body": "Depuis 2026, un nouveau traitement nommé Welgemda offre une option médicale concrète aux patients atteints de la dystrophie musculaire des ceintures de type 2I/R9, une maladie génétique rare entraînant une faiblesse progressive des muscles. Cette thérapie, développée par une équipe de recherche américaine, a été approuvée par la FDA, marquant une première mondiale pour ce type de pathologie. Lacey Woods, diagnostiquée adolescente avec cette dystrophie, témoigne de ce progrès qui change l'espoir pour les malades. Elle souligne toutefois que ce traitement ne compense pas les pertes déjà subies mais représente une avancée pour les futures prises en charge. Ce médicament est actuellement disponible aux États-Unis et la mobilisation continue pour qu'il soit accessible internationalement. Un détail précis : la remise officielle de l'autorisation date du 23 novembre 2026.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Représentation schématique des différentes molécules impliquées dans la fonction musculaire et associées à la dystrophie des ceintures.",
+            "image_caption": "Illustration documentaire générale sur les molécules liées à la dystrophie musculaire des ceintures (Wikimedia Commons, sous licence CC BY 4.0).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8bb4beeec94a11edb6fdc445c582f1f056bef0a15c8ca8f86e48f51dd7091c31.jpg",
+            "image_credit": "Barton, E.R., Pacak, C.A., Stoppel, W.L. et al. · The ties that bind: functional clusters in limb-girdle muscular dystrophy. Skeletal Muscle 10, 22 (2020). https://doi.org/10.1186/s13395-020-00240-7 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Limb-girdle_muscular_dystrophy_molecules.png",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-03",
+                    "url": "https://www.goodgoodgood.co/articles/rare-muscular-dystrophy-breakthrough-treatment-woods"
+                }
+            ],
+            "subject_id": "news-7ba013d06f9ab082585346018f96b314",
+            "published_at": "2026-12-08",
+            "country": "Monde",
+            "source_published_at": "2026-12-03"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-50f41933bad18450ee1dda0f",
+            "title": "L’écume marine, marqueur visible de l’activité organique des océans",
+            "body": "L’écume que l’on observe sur le bord des plages résulte de la concentration et de l’agitation en mer de matières organiques dissoutes comme des algues ou des protéines. Son apparition est provoquée par le mouvement des vagues qui fait mousser ces éléments. Cette écume est souvent naturelle et reflète la vitalité de l’écosystème océanique local. Par exemple, les dégradations saisonnières de larges proliférations d’algues produisent des quantités importantes de cette mousse. En revanche, certaines mousses issues de fleurs algales toxiques peuvent diffuser des substances irritantes dans l’air. En conditions normales, cette écume reste un indicateur utile de la vie sous-marine proche des littoraux.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Vue d’une étendue de plage où la mer fait mousse blanche sur le rivage, illustrant le phénomène d’écume marine.",
+            "image_caption": "Illustration générale du phénomène naturel d’écume marine, souvent visible sur les côtes, montrant les bulles formées par les matières organiques agitées par les vagues.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/9d3a1d2bacf881b1b6fdae5080dac71c675495fa66b65f9b9cfbf000f6c9ca98.jpg",
+            "image_credit": "Frank Kovalchek from Anchorage, Alaska, USA · What a nice break from shoveling snow! · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:What_a_nice_break_from_shoveling_snow!_(8034637272).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is sea foam?",
+                    "url": "https://oceanservice.noaa.gov/facts/seafoam.html"
+                }
+            ],
+            "subject_id": "source-210be60226f15638c68ec0015279acbc",
+            "published_at": "2026-12-08",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-6be2484bd876f92055ae7b48",
+            "title": "Les estuaires : milieux mixtes essentiels protégés et étudiés",
+            "body": "Un estuaire est une zone où l'eau douce des rivières rencontre l'eau salée de la mer, formant un milieu particulier appelé eau saumâtre. Ces régions abritent des communautés végétales et animales adaptées à ces conditions mixtes. Aux États-Unis, plus d'un million d'acres d'estuaires sont protégés par un réseau national de réserves appelé National Estuarine Research Reserve System. Ces réserves jouent un rôle crucial en servant d'habitat naturel à la faune, en protégeant les côtes contre les tempêtes et en proposant des sites d'observation pour scientifiques et étudiants. Parmi ces zones protégées figurent des lieux comme la baie de Chesapeake ou la baie de San Francisco, qui combinent intérêt écologique et pédagogique. L'eau filtrée par les marais et herbiers présents joue aussi un rôle naturel de nettoyage, contribuant à la qualité de l'eau dans ces régions.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Photo de l'estuaire de Conwy depuis Llansanffraid, montrant une étendue d'eau entre terres marécageuses et zones urbaines.",
+            "image_caption": "Illustration documentaire générale : estuaire de Conwy, Royaume-Uni, avec vue sur eau, marais et ponts ferroviaires.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/6ca4e3d017f0ab39b5d796633f8236a7893fea0255b8f5593a7323eb49ead6ed.jpg",
+            "image_credit": "John Radcliffe · From geograph.org.uk · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Conwy_Estuary_from_Llansanffraid_-_geograph.org.uk_-_32654.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is an estuary?",
+                    "url": "https://oceanservice.noaa.gov/facts/estuary.html"
+                }
+            ],
+            "subject_id": "source-10f4abeb525df862511c4f780ea7f350",
+            "published_at": "2026-12-08",
+            "country": "Monde"
+        }
+    ]
+}
