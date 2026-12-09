@@ -1,0 +1,57 @@
+{
+    "schema_version": 1,
+    "id": "generated-e6be0d1a467f2caae7ed",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-4bba4d27bc4f0f900fd01d4f",
+            "title": "Définition claire des villages et leur rôle dans les territoires ruraux",
+            "body": "Un village se définit comme une agglomération rurale avec un habitat souvent concentré, incluant des services essentiels et favorisant la vie communautaire. Cette distinction est importante face à d'autres notions administratives et territoriales, par exemple au Québec et au Maroc, où un village peut être rattaché à des municipalités ou communes rurales. L'origine du terme vient du latin villa rustica, soulignant son lien ancestral avec le domaine rural. Comprendre cette définition aide à préciser l'organisation des espaces ruraux et leurs modes de vie traditionnels, ainsi qu'à encadrer les services de proximité. Cette clarification est utile pour les habitants et les acteurs locaux dans la gestion des territoires.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Photographie d'une route principale dans le village de Betley, avec un vélo de facteur posé, donnant un aperçu de l'habitat rural concentré.",
+            "image_caption": "Vue générale de la route principale dans le village de Betley, photo documentaire Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e8ff90099280a7ad4ecf00173ad4507fcf6eb41b9578ec43ae549da443bad41f.jpg",
+            "image_credit": "Philip Coops · From geograph.org.uk · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Betley-_The_main_road,_looking_north,_the_postmans_bike_at_rest_-_geograph.org.uk_-_147874.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village",
+                    "url": "https://fr.wikipedia.org/wiki/Village"
+                }
+            ],
+            "subject_id": "Q532",
+            "published_at": "2026-12-09",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-58b7c87d771a1c013d0366bb",
+            "title": "Pourquoi et comment les noms des quartiers de New York changent avec le temps",
+            "body": "À New York, les noms des quartiers ne sont pas figés. Ils évoluent souvent sous l'effet des promoteurs immobiliers, des autorités locales ou des décisions des habitants eux-mêmes. Ces appellations modifient leur réalité en fonction de leurs usages et acceptations dans le temps. Un nom ne change que si une majorité de résidents l'adopte collectivement, un processus souvent long qui s’apparente à une constitution coutumière informelle. Par exemple, Greenwich Village a été appelé Washington Square au XIXe siècle, et l’East Village, parfois associé à Greenwich Village, porte un ancien nom encore parfois utilisé, Bowery ou Lower East Side. Ce mécanisme illustre comment la vie urbaine se transforme aussi par ses termes.",
+            "category": "Villages et villes",
+            "location": "New York, États-Unis",
+            "image_description": "Photo d’une rue résidentielle typique à Greenwich Village, New York, montrant l’architecture caractéristique du quartier.",
+            "image_caption": "Vue de Gay Street à Greenwich Village, New York – illustration documentaire générale du quartier",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/743e542cedf941224c6ea25adde7681f81e54c87efdbe4a6ec4019b64ee3e673.jpg",
+            "image_credit": "Jean-Christophe BENOIST · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NYC_-_Greenwich_Village_-_Gay_Street.JPG",
+            "sources": [
+                {
+                    "label": "Wikipédia · Greenwich Village",
+                    "url": "https://fr.wikipedia.org/wiki/Greenwich_Village"
+                }
+            ],
+            "subject_id": "Q205380",
+            "published_at": "2026-12-09",
+            "country": "Monde"
+        }
+    ]
+}

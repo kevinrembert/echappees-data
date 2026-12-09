@@ -1,0 +1,125 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-4bba4d27bc4f0f900fd01d4f",
+            "subject_id": "Q532",
+            "collected_at": "2026-12-09T11:19:55+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village",
+                    "url": "https://fr.wikipedia.org/wiki/Village"
+                }
+            ],
+            "source_sha256": "d41ee33d5f3e08417a1f1f5ffdae9c14840ebda58ea8cc399b074345173f09f5",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Betley-_The_main_road,_looking_north,_the_postmans_bike_at_rest_-_geograph.org.uk_-_147874.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "78f06c3b38ea2c1e3ffe2a1a44afa8ec816f261f",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La définition précise du village permet de mieux distinguer les types d'agglomérations rurales et leur organisation communautaire.",
+                "beneficiaries": "Les habitants des zones rurales et les professionnels de l'aménagement du territoire bénéficient d'une meilleure compréhension des villages."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Un village se définit comme une agglomération rurale avec un habitat souvent concentré, incluant des services essentiels et favorisant la vie communautaire.",
+                    "source_passages": [
+                        "Un village est une « agglomération rurale caractérisée par un habitat plus ou moins concentré, possédant des services de première nécessité et offrant une forme de vie communautaire »."
+                    ]
+                },
+                {
+                    "sentence": "Cette distinction est importante face à d'autres notions administratives et territoriales, par exemple au Québec et au Maroc, où un village peut être rattaché à des municipalités ou communes rurales.",
+                    "source_passages": [
+                        "Au Québec, le terme ne doit pas être confondu avec « municipalité de village », qui est une notion administrative, et au Maroc, avec « commune rurale », qui est une collectivité territoriale (un village y étant rattaché et pouvant porter le même nom)."
+                    ]
+                },
+                {
+                    "sentence": "L'origine du terme vient du latin villa rustica, soulignant son lien ancestral avec le domaine rural.",
+                    "source_passages": [
+                        "== Étymologie == Le terme de village dérive de l'ancien français vil(l)e « ferme, propriété rurale, agglomération » issu du gallo romain VILLA « domaine rural », du latin villa rustica « grand domaine rural » avec un suffixe -age.",
+                        "Il est attesté sous la forme latinisée villagium « groupe d'habitations rurales » en latin médiéval dès le XIe siècle, mais rare avant le XIIIe siècle et uniquement d'un emploi savant.",
+                        "Il permet de faire la distinction avec ville, mot qui pouvait avoir soit le sens de « domaine rural », soit celui de « village, agglomération », avant de prendre celui, unique, d'« agglomération urbaine » qu'on lui connaît aujourd’hui."
+                    ]
+                },
+                {
+                    "sentence": "Comprendre cette définition aide à préciser l'organisation des espaces ruraux et leurs modes de vie traditionnels, ainsi qu'à encadrer les services de proximité.",
+                    "source_passages": [
+                        "Un village est une « agglomération rurale caractérisée par un habitat plus ou moins concentré, possédant des services de première nécessité et offrant une forme de vie communautaire »."
+                    ]
+                },
+                {
+                    "sentence": "Cette clarification est utile pour les habitants et les acteurs locaux dans la gestion des territoires.",
+                    "source_passages": [
+                        "Un village est une « agglomération rurale caractérisée par un habitat plus ou moins concentré, possédant des services de première nécessité et offrant une forme de vie communautaire »."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-58b7c87d771a1c013d0366bb",
+            "subject_id": "Q205380",
+            "collected_at": "2026-12-09T11:20:19+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Greenwich Village",
+                    "url": "https://fr.wikipedia.org/wiki/Greenwich_Village"
+                }
+            ],
+            "source_sha256": "ce8e7e64b627a164b5aea093d210e919aa445ffb2fa9b4c6fb7040d74649153d",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NYC_-_Greenwich_Village_-_Gay_Street.JPG",
+            "image_license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
+            "original_sha1": "4ea3d506e9b0573bd6a8b5035dc3b669d775ffdc",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L'usage collectif et consensuel des habitants permet aux noms de quartiers à New York d'évoluer et d'être adoptés officiellement sur la durée.",
+                "beneficiaries": "Les résidents de New York et les quartiers urbains concernés par ces changements de nom."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À New York, les noms des quartiers ne sont pas figés.",
+                    "source_passages": [
+                        "Le nom des lieux à New York change, en raison de l'influence des promoteurs immobiliers, des autorités locales, ou tout simplement parce que l’un d’eux ne convient plus à ses habitants.",
+                        "Un nom ne change qu'à la condition que les résidents de la ville l'adoptent collectivement, ce qui prend des années lorsque, par un processus informel d'acceptation consensuelle si l'usage est admis, comme dans le cas des constitutions coutumières par exemple, le terme devient nécessaire..."
+                    ]
+                },
+                {
+                    "sentence": "Ils évoluent souvent sous l'effet des promoteurs immobiliers, des autorités locales ou des décisions des habitants eux-mêmes.",
+                    "source_passages": [
+                        "Le nom des lieux à New York change, en raison de l'influence des promoteurs immobiliers, des autorités locales, ou tout simplement parce que l’un d’eux ne convient plus à ses habitants."
+                    ]
+                },
+                {
+                    "sentence": "Ces appellations modifient leur réalité en fonction de leurs usages et acceptations dans le temps.",
+                    "source_passages": [
+                        "Le nom des lieux à New York change, en raison de l'influence des promoteurs immobiliers, des autorités locales, ou tout simplement parce que l’un d’eux ne convient plus à ses habitants.",
+                        "Un nom ne change qu'à la condition que les résidents de la ville l'adoptent collectivement, ce qui prend des années lorsque, par un processus informel d'acceptation consensuelle si l'usage est admis, comme dans le cas des constitutions coutumières par exemple, le terme devient nécessaire..."
+                    ]
+                },
+                {
+                    "sentence": "Un nom ne change que si une majorité de résidents l'adopte collectivement, un processus souvent long qui s’apparente à une constitution coutumière informelle.",
+                    "source_passages": [
+                        "Le nom des lieux à New York change, en raison de l'influence des promoteurs immobiliers, des autorités locales, ou tout simplement parce que l’un d’eux ne convient plus à ses habitants.",
+                        "Un nom ne change qu'à la condition que les résidents de la ville l'adoptent collectivement, ce qui prend des années lorsque, par un processus informel d'acceptation consensuelle si l'usage est admis, comme dans le cas des constitutions coutumières par exemple, le terme devient nécessaire..."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, Greenwich Village a été appelé Washington Square au XIXe siècle, et l’East Village, parfois associé à Greenwich Village, porte un ancien nom encore parfois utilisé, Bowery ou Lower East Side.",
+                    "source_passages": [
+                        "Le village de Greenwich était mieux connu sous le nom de Washington Square au XIXe siècle, et East Village, qui était autrefois connu sous le nom Bowery ou Lower East Side, est de temps en temps mentionné comme faisant partie de Greenwich Village."
+                    ]
+                },
+                {
+                    "sentence": "Ce mécanisme illustre comment la vie urbaine se transforme aussi par ses termes.",
+                    "source_passages": [
+                        "Le nom des lieux à New York change, en raison de l'influence des promoteurs immobiliers, des autorités locales, ou tout simplement parce que l’un d’eux ne convient plus à ses habitants.",
+                        "Un nom ne change qu'à la condition que les résidents de la ville l'adoptent collectivement, ce qui prend des années lorsque, par un processus informel d'acceptation consensuelle si l'usage est admis, comme dans le cas des constitutions coutumières par exemple, le terme devient nécessaire..."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
