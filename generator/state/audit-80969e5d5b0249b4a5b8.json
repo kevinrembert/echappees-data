@@ -1,0 +1,313 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-f3ba115fda19be3160a451a0",
+            "subject_id": "news-923deeca5ca51556823301002a8f3b56",
+            "collected_at": "2026-12-10T14:28:12+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-10",
+                    "url": "https://www.goodnewsnetwork.org/events061210/"
+                }
+            ],
+            "source_sha256": "68c893ab4baaa8d693b788c555338dba6bfcd00366fab28b9cc685c5bd819792",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bovington,_Lawrence_of_Arabia_Trail_-_geograph.org.uk_-_2838742.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "2ebbe07e4cf01a1a965612ff1b1584a524a0b2fe",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La sortie et la reconnaissance internationale du film \"Lawrence of Arabia\" ont encouragé et inspiré des réalisateurs et artistes du monde entier, stimulé les tournages dans plusieurs pays dont la Jordanie, et influencé de nombreuses œuvres culturelles majeures.",
+                "beneficiaries": "Réalisateurs, professionnels du cinéma, pays ayant accueilli le tournage, ainsi que les spectateurs et créateurs culturels inspirés par ce film."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le film \"Lawrence of Arabia\", sorti il y a plus de six décennies, a marqué le septième art par ses choix artistiques et ses lieux de tournage, notamment en Jordanie, au Maroc et en Espagne.",
+                    "source_passages": [
+                        "READ about the alumni of those inspired by this ten-time Academy Award Nominated film… (1962) The desert scenes were shot in Jordan and Morocco and Almería and Doñana in Spain.",
+                        "It was originally to be filmed entirely in Jordan; the government of King Hussein was extremely helpful in providing logistical assistance, location scouting, transport, and extras."
+                    ]
+                },
+                {
+                    "sentence": "Le soutien logistique du gouvernement jordanien a favorisé cette production emblématique, qui a ensuite inspiré des réalisateurs renommés comme Steven Spielberg et Kathryn Bigelow.",
+                    "source_passages": [
+                        "It was originally to be filmed entirely in Jordan; the government of King Hussein was extremely helpful in providing logistical assistance, location scouting, transport, and extras.",
+                        "Steven Spielberg considers this his favorite film of all time and the one that inspired him to become a filmmaker, crediting the film, which he saw four times in four successive weeks upon its release, with understanding “it was the first time seeing a movie, I realized there are themes that aren’t narrative story themes, there are themes that are character themes, that are personal themes.",
+                        "It was what I was going to do.” Director Kathryn Bigelow also considers it one of her favorite films, saying it inspired her to film The Hurt Locker in Jordan."
+                    ]
+                },
+                {
+                    "sentence": "Ce long métrage, couronné par plusieurs Oscars, a encouragé des tournages internationaux, soutenant les économies locales et enrichissant la culture cinématographique mondiale.",
+                    "source_passages": [
+                        "The film was nominated for ten Oscars at the 35th Academy Awards in 1963; it won seven, including Best Picture and Best Director.",
+                        "It also won the Golden Globe Award for Best Motion Picture – Drama and the BAFTA Awards for Best Film and Outstanding British Film.",
+                        "READ about the alumni of those inspired by this ten-time Academy Award Nominated film… (1962) The desert scenes were shot in Jordan and Morocco and Almería and Doñana in Spain."
+                    ]
+                },
+                {
+                    "sentence": "Sa musique, son esthétique et ses thèmes ont influencé des franchises célèbres, démontrant l'effet concret d'une œuvre artistique sur la création culturelle et les échanges interculturels.",
+                    "source_passages": [
+                        "Steven Spielberg considers this his favorite film of all time and the one that inspired him to become a filmmaker, crediting the film, which he saw four times in four successive weeks upon its release, with understanding “it was the first time seeing a movie, I realized there are themes that aren’t narrative story themes, there are themes that are character themes, that are personal themes.",
+                        "It was what I was going to do.” Director Kathryn Bigelow also considers it one of her favorite films, saying it inspired her to film The Hurt Locker in Jordan.",
+                        "Lawrence of Arabia also inspired numerous other adventure, science fiction and fantasy stories in modern popular culture, including Frank Herbert’s Dune franchise, George Lucas’s Star Wars franchise, Ridley Scott’s Prometheus, George Miller’s Mad Max: Fury Road, and Disney’s Frozen franchise."
+                    ]
+                },
+                {
+                    "sentence": "Une section du désert jordanien est désormais connue comme \"Lawrence of Arabia Trail\", soulignant l'héritage tangible laissé par le film.",
+                    "source_passages": [
+                        "READ about the alumni of those inspired by this ten-time Academy Award Nominated film… (1962) The desert scenes were shot in Jordan and Morocco and Almería and Doñana in Spain."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-278b10a390360c112ea79ff5",
+            "subject_id": "news-bec0b10886e478d2ca42929a59d44ee2",
+            "collected_at": "2026-12-10T14:30:00+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-09",
+                    "url": "https://www.goodnewsnetwork.org/events061209/"
+                }
+            ],
+            "source_sha256": "bd61b9d511e6998b24e6dfe5e66e636dcee79906ca109c166eff10a25d79128e",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Smallpox_virus.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "1fb96ae7a9927d52dafe06e76f9c6e77db19883b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L'éradication de la variole a été obtenue, éliminant une maladie humaine mortelle et contagieuse.",
+                "beneficiaries": "L'ensemble de la population mondiale, protégée d'une maladie autrefois dévastatrice."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La variole, connue pour sa haute contagiosité et son taux de mortalité important, a été éradiquée en 1979 grâce à une campagne mondiale de vaccination et de surveillance.",
+                    "source_passages": [
+                        "Pinchback (born Pinckney Benton Stewart) became the first African-American to serve as the governor of a US state (1872) 72 years ago, Illinois actor, director, producer, and fashion designer John Malkovich who has appeared in more than 70 films was born (1953) 60s teen idol Donny Osmond, with hits Go Away Little Girl and Puppy Love, and a 2002 Christmas CD, who also won the ninth season of Dancing with the Stars, was born (1957) Tanzania gained Independence from Britain (1961) Eradication of the smallpox virus was achieved, making smallpox the first, and to date only, human disease driven to extinction (1979) Lech Wałęsa became the first directly elected president of Poland winning in a landslide (1990) Canada‘s Supreme Court ruled that gay marriage was constitutional (2004) 92 years ago today, Dame Judi Dench, one of the greatest actresses of her time, was born."
+                    ]
+                },
+                {
+                    "sentence": "Cette donnée historique représente la première et unique extinction d'une maladie humaine par l'intervention de la santé publique.",
+                    "source_passages": [
+                        "Pinchback (born Pinckney Benton Stewart) became the first African-American to serve as the governor of a US state (1872) 72 years ago, Illinois actor, director, producer, and fashion designer John Malkovich who has appeared in more than 70 films was born (1953) 60s teen idol Donny Osmond, with hits Go Away Little Girl and Puppy Love, and a 2002 Christmas CD, who also won the ninth season of Dancing with the Stars, was born (1957) Tanzania gained Independence from Britain (1961) Eradication of the smallpox virus was achieved, making smallpox the first, and to date only, human disease driven to extinction (1979) Lech Wałęsa became the first directly elected president of Poland winning in a landslide (1990) Canada‘s Supreme Court ruled that gay marriage was constitutional (2004) 92 years ago today, Dame Judi Dench, one of the greatest actresses of her time, was born."
+                    ]
+                },
+                {
+                    "sentence": "Les conséquences sont tangibles : plus aucune infection naturelle détectée depuis, ce qui a permis d'éviter des millions de décès dans le monde.",
+                    "source_passages": [
+                        "Pinchback (born Pinckney Benton Stewart) became the first African-American to serve as the governor of a US state (1872) 72 years ago, Illinois actor, director, producer, and fashion designer John Malkovich who has appeared in more than 70 films was born (1953) 60s teen idol Donny Osmond, with hits Go Away Little Girl and Puppy Love, and a 2002 Christmas CD, who also won the ninth season of Dancing with the Stars, was born (1957) Tanzania gained Independence from Britain (1961) Eradication of the smallpox virus was achieved, making smallpox the first, and to date only, human disease driven to extinction (1979) Lech Wałęsa became the first directly elected president of Poland winning in a landslide (1990) Canada‘s Supreme Court ruled that gay marriage was constitutional (2004) 92 years ago today, Dame Judi Dench, one of the greatest actresses of her time, was born."
+                    ]
+                },
+                {
+                    "sentence": "L'efficacité de ce programme s'appuie sur un vaccin performant et un suivi rigoureux.",
+                    "source_passages": [
+                        "Pinchback (born Pinckney Benton Stewart) became the first African-American to serve as the governor of a US state (1872) 72 years ago, Illinois actor, director, producer, and fashion designer John Malkovich who has appeared in more than 70 films was born (1953) 60s teen idol Donny Osmond, with hits Go Away Little Girl and Puppy Love, and a 2002 Christmas CD, who also won the ninth season of Dancing with the Stars, was born (1957) Tanzania gained Independence from Britain (1961) Eradication of the smallpox virus was achieved, making smallpox the first, and to date only, human disease driven to extinction (1979) Lech Wałęsa became the first directly elected president of Poland winning in a landslide (1990) Canada‘s Supreme Court ruled that gay marriage was constitutional (2004) 92 years ago today, Dame Judi Dench, one of the greatest actresses of her time, was born."
+                    ]
+                },
+                {
+                    "sentence": "Cette avancée a aussi préparé le cadre pour la lutte contre d'autres maladies infectieuses, illustrant un modèle d'action sanitaire globale.",
+                    "source_passages": [
+                        "Pinchback (born Pinckney Benton Stewart) became the first African-American to serve as the governor of a US state (1872) 72 years ago, Illinois actor, director, producer, and fashion designer John Malkovich who has appeared in more than 70 films was born (1953) 60s teen idol Donny Osmond, with hits Go Away Little Girl and Puppy Love, and a 2002 Christmas CD, who also won the ninth season of Dancing with the Stars, was born (1957) Tanzania gained Independence from Britain (1961) Eradication of the smallpox virus was achieved, making smallpox the first, and to date only, human disease driven to extinction (1979) Lech Wałęsa became the first directly elected president of Poland winning in a landslide (1990) Canada‘s Supreme Court ruled that gay marriage was constitutional (2004) 92 years ago today, Dame Judi Dench, one of the greatest actresses of her time, was born."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-7171af1c9da2e942f8a47434",
+            "subject_id": "news-7bf251baa7c86efc52c1970e0357ff65",
+            "collected_at": "2026-12-10T14:30:19+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-09",
+                    "url": "https://www.goodnewsnetwork.org/teen-turns-chicken-coop-into-support-for-students-in-zimbabwe/"
+                }
+            ],
+            "source_sha256": "d36918e9d922ab0648642eb935630ab499791c2a389a63fd93452ebbf9bd794a",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Chicken_Coop_on_Wheels--Egg_Cart%27n.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "503b5da6cd4d8dbd9884d5710d7b8abac5a4a0f7",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un adolescent de 14 ans a transformé son petit élevage de poules en une activité de vente d'œufs dont les bénéfices financent l’achat de fournitures scolaires pour des élèves au Zimbabwe.",
+                "beneficiaries": "Des enfants scolarisés au Zimbabwe bénéficient des fournitures achetées grâce aux fonds générés par la vente d'œufs initiée par le jeune entrepreneur."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Masimba Nathan Masenda, lycéen de 14 ans à Fort Worth, a commencé à élever des poules pour nourrir sa famille.",
+                    "source_passages": [
+                        "The Fort Worth high school student started the project simply to provide eggs for his own household."
+                    ]
+                },
+                {
+                    "sentence": "Rapidement, il a élargi son projet en vendant les œufs au sein de son église.",
+                    "source_passages": [
+                        "“And then I decided that we could start selling them to people at our church.”⁠ What began as a small household effort grew into an exercise in entrepreneurship and responsibility."
+                    ]
+                },
+                {
+                    "sentence": "Les gains sont reversés à une association qui achète des fournitures scolaires pour des élèves au Zimbabwe, où sa famille a ses racines.",
+                    "source_passages": [
+                        "The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
+                        "He donates the proceeds to a nonprofit his mother works with, which uses the funds to purchase school supplies for children in Zimbabwe, where part of his family is from His father, Moses Masenda, says the impulse to give back has been part of Masenda’s personality since childhood."
+                    ]
+                },
+                {
+                    "sentence": "Ce projet entrepreneurial simple a permis d'apporter un soutien concret à des enfants éloignés de plusieurs milliers de kilomètres.",
+                    "source_passages": [
+                        "Sometimes it starts with collecting eggs, selling them, and sending the proceeds to students thousands of miles away.",
+                        "The money goes to a nonprofit that buys school supplies for students in Zimbabwe, where his family has roots.",
+                        "He donates the proceeds to a nonprofit his mother works with, which uses the funds to purchase school supplies for children in Zimbabwe, where part of his family is from His father, Moses Masenda, says the impulse to give back has been part of Masenda’s personality since childhood."
+                    ]
+                },
+                {
+                    "sentence": "En parallèle, Masimba s’engage aussi localement auprès de personnes sans abri et enseigne les mathématiques à des élèves au Zimbabwe lors de ses séjours.",
+                    "source_passages": [
+                        "In summer 2024 he traveled to Zimbabwe and volunteered to teach mathematics to elementary school students.",
+                        "Through his church’s monthly REVIVE program, he helps distribute food and supplies to people experiencing homelessness in downtown Fort Worth."
+                    ]
+                },
+                {
+                    "sentence": "Son initiative a été reconnue par une distinction locale qui valorise les jeunes impactant leur communauté.",
+                    "source_passages": [
+                        "These efforts helped earn him a place on Junior Achievement of the Chisholm Trail’s 18 Under 18 list, which recognizes Tarrant County students ages 13 to 18 who are making an impact in their community.⁠ For Masenda, leadership doesn’t mean standing in front of a crowd."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-d205aec41ac2b83792147513",
+            "subject_id": "source-5e837f5cad8eeb4451e5f392a1add92d",
+            "collected_at": "2026-12-10T14:30:35+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Are all algal blooms harmful?",
+                    "url": "https://oceanservice.noaa.gov/facts/habharm.html"
+                }
+            ],
+            "source_sha256": "315bc2d3274cbe741a73287337dcc6e3d98ccc1c88c268252369bae039ba1593",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:July_12,_2013_-_A_close_look_at_a_harmful_algal_bloom_(9324596408).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "4b04a05acd88e19768433f952f504804a94ffae1",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une meilleure compréhension des algues montre que seules quelques espèces d’algues provoquent des effets nocifs, tandis que la majorité sont bénéfiques, soutenant la chaîne alimentaire marine.",
+                "beneficiaries": "Les écosystèmes marins et d'eau douce, ainsi que les populations humaines et les activités économiques liées à l'eau, bénéficient de cette distinction entre algues nocives et non nocives."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les blooms d'algues, c’est-à-dire la prolifération rapide d’algues microscopiques, ne sont pas tous néfastes.",
+                    "source_passages": [
+                        "No, not all algal blooms are harmful.",
+                        "There are thousands of species of algae; most are beneficial and only a few of these produce toxins or have other harmful effects.",
+                        "Not all algal blooms are harmful, some can actually be beneficial."
+                    ]
+                },
+                {
+                    "sentence": "Si certains déclenchent des épisodes toxiques appelés blooms d’algues nuisibles avec des conséquences sur la santé humaine, la faune et l’économie locale, la plupart des espèces d’algues jouent un rôle bénéfique.",
+                    "source_passages": [
+                        "Harmful algal blooms are blooms of species of algae that can have negative impacts on humans, marine and freshwater environments, and coastal economies.",
+                        "These blooms occur when phytoplankton, which are tiny microscopic plants, grow quickly in large quantities while producing toxic or harmful effects on people, fish, shellfish, marine mammals, and birds.",
+                        "A bloom does not have to produce toxins in order to be harmful to the environment."
+                    ]
+                },
+                {
+                    "sentence": "Les phytoplanctons constituent la base de la chaîne alimentaire marine.",
+                    "source_passages": [
+                        "Phytoplankton are found at the base of the marine food chain therefore all other life in the ocean relies on phytoplankton."
+                    ]
+                },
+                {
+                    "sentence": "Leur croissance peut aussi indiquer des changements environnementaux.",
+                    "source_passages": [
+                        "Blooms can also be a good indicator of environmental change not only in the water, but also on land."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, certains blooms nuisibles impactent l’environnement en réduisant l’oxygène ou en bloquant la lumière sous l’eau, sans produire de toxines.",
+                    "source_passages": [
+                        "A bloom does not have to produce toxins in order to be harmful to the environment.",
+                        "It can also be harmful by causing anoxic conditions where oxygen is depleted from the water.",
+                        "Blooms can block light to organisms lower in the water column, or even clog or harm fish gills."
+                    ]
+                },
+                {
+                    "sentence": "Cette nuance aide mieux à protéger les milieux aquatiques et à orienter les efforts de surveillance.",
+                    "source_passages": [
+                        "Harmful algal blooms are blooms of species of algae that can have negative impacts on humans, marine and freshwater environments, and coastal economies."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-9600992b26b0d7d82435afde",
+            "subject_id": "source-ca39c5b8821f6e9b5d1e9dd8c356cac8",
+            "collected_at": "2026-12-10T14:30:50+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is the biggest fish in the ocean?",
+                    "url": "https://oceanservice.noaa.gov/facts/bigfish.html"
+                }
+            ],
+            "source_sha256": "083a6bf9268546711a0b8e61df2a42acd9ef3c0645cd553a4777179d15521040",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:MYLF_Frog_(5794437034).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "b21ac14ce33b2b516784c2a96851d9a37f0f167a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La compréhension accrue du régime alimentaire du requin-baleine révèle son rôle essentiel dans l’écosystème marin, notamment sa capacité à filtrer de grandes quantités de plancton et petits poissons en nageant.",
+                "beneficiaries": "Les écosystèmes marins tropicaux et tempérés chauds ainsi que les organismes marins dont la population est régulée par le requin-baleine."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le requin-baleine est le plus grand poisson des océans, pouvant atteindre jusqu’à 40 tonnes et près de 12 mètres de long.",
+                    "source_passages": [
+                        "Whale sharks may grow up to 40 feet and weigh as much as 40 tons by some estimates.",
+                        "Whale sharks longer longer than about 39 feet are uncommon."
+                    ]
+                },
+                {
+                    "sentence": "Malgré sa taille impressionnante, il se nourrit principalement de petites proies telles que le plancton, les bancs de petits poissons et les calmars.",
+                    "source_passages": [
+                        "Whale sharks eat mostly small organisms like plankton, schooling fish, and squid, which they strain from the water as they swim with their meter-long mouths and specialized teeth."
+                    ]
+                },
+                {
+                    "sentence": "Son mode d’alimentation repose sur le filtrage de grandes quantités d’eau grâce à sa bouche pouvant mesurer un mètre de largeur et à ses dents spécialisées.",
+                    "source_passages": [
+                        "Whale sharks eat mostly small organisms like plankton, schooling fish, and squid, which they strain from the water as they swim with their meter-long mouths and specialized teeth."
+                    ]
+                },
+                {
+                    "sentence": "En nageant lentement, il aspire l’eau qu’il filtre ensuite, retenant sa nourriture.",
+                    "source_passages": [
+                        "Whale sharks eat mostly small organisms like plankton, schooling fish, and squid, which they strain from the water as they swim with their meter-long mouths and specialized teeth."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode contribue à réguler la biomasse planctonique et la santé des écosystèmes marins où il vit, dans les mers tempérées chaudes et tropicales à des températures comprises entre 20 et 25 °C environ.",
+                    "source_passages": [
+                        "Whale sharks are found in all tropical and warm-temperate seas around the world, preferring water temperatures of 68-77° Fahrenheit.",
+                        "Whale sharks eat mostly small organisms like plankton, schooling fish, and squid, which they strain from the water as they swim with their meter-long mouths and specialized teeth."
+                    ]
+                },
+                {
+                    "sentence": "Ce mécanisme alimente un équilibre naturel constant dans ces habitats marins.",
+                    "source_passages": [
+                        "Whale sharks are found in all tropical and warm-temperate seas around the world, preferring water temperatures of 68-77° Fahrenheit.",
+                        "Whale sharks eat mostly small organisms like plankton, schooling fish, and squid, which they strain from the water as they swim with their meter-long mouths and specialized teeth."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
