@@ -1,0 +1,239 @@
+{
+    "schema_version": 1,
+    "id": "generated-c9cca5c53557909616d2",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-538b2c165f91d40294f131bc",
+            "title": "Des plateformes de streaming musical limitent la musique générée par intelligence artificielle pour préserver les artistes",
+            "body": "Face à une importante prolifération de chansons produites intégralement par intelligence artificielle (IA) — jusqu’à 43 % des créations soumises récemment — certaines plateformes de streaming ont pris des mesures pour limiter leur diffusion. Tidal a identifié environ 27 millions de morceaux entièrement générés par IA dans son catalogue, soit plus de 6 %. Elle supprime ces titres et refuse désormais les nouvelles soumissions purement automatiques. Pour cela, elle utilise un logiciel qui repère les caractéristiques spécifiques des musiques créées par IA en analysant la forme d’onde audio. YouTube a choisi une autre approche en réservant les revenus d’abonnements aux contenus non intégralement générés par IA, tout en développant des outils pour détecter l’imitation des voix d’artistes par IA. Ces mesures visent à faire la distinction entre l'usage de l’IA comme outil d’aide et la substitution complète de la créativité humaine, préservant ainsi la place des musiciens dans l’offre musicale.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Graphique montrant la relation entre l'utilisation des plateformes de streaming musical et les taux de piraterie musicale aux États-Unis, basé sur un rapport de 2018.",
+            "image_caption": "Illustration documentaire : évolution de l’usage du streaming et baisse du piratage musical aux États-Unis (source : Wikimedia Commons).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/4cf818454e1a34d3b7244460f25a407de736633e0dec5ef3d2566dd4879b4682.jpg",
+            "image_credit": "Blendersuh19 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Music_streaming_platform_use_vs_music_piracy_rates_in_U.S.png",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-11",
+                    "url": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/"
+                }
+            ],
+            "subject_id": "news-52b9a055518136296264423e78351acf",
+            "published_at": "2026-12-11",
+            "country": "Monde",
+            "source_published_at": "2026-12-11"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-fd023a8e6ddcd7dfbd945c76",
+            "title": "Une animation explicative montre comment brûle la poudre des moteurs-fusées modèles",
+            "body": "Une nouvelle ressource éducative illustre en animation la combustion dans les moteurs de fusées modèles. Cette animation montre le front de flamme qui progresse dans le propulseur solide, expliquant comment la surface de combustion évolue, modifiant la poussée pendant le vol. Par exemple, dans un moteur type C6-4, la poussée augmente rapidement lorsque la conicité s’agrandit, puis diminue avant de se stabiliser jusqu’à la fin de la combustion. Ce détail concret aide à visualiser les phases de propulsion, notamment la transition entre combustion et coasting. Ce support apporte un enseignement pratique sur les forces qui agissent durant un vol de fusée, utile pour les élèves et hobbyistes. L’image prise d’un moteur réduit illustre un moteur-fusée type.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Moteur-fusée modèle photographié, montrant son emboîtement cylindrique et les composants visibles.",
+            "image_caption": "Photo illustrative d’un moteur-fusée modèle classique, Wikimedia Commons, illustration documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/450ba475b0491c52a6f5cc15ab5a0a81f8766bc2a76e9ef3358832c6ee0561a8.jpg",
+            "image_credit": "风之清扬 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Rockets_Engine_Model.JPG",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-11",
+                    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-performance-animated/"
+                }
+            ],
+            "subject_id": "news-8f859d312cfdace976417f056babb268",
+            "published_at": "2026-12-11",
+            "country": "Monde",
+            "source_published_at": "2026-12-11"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-2fbfdfa2d85086c6154809d9",
+            "title": "Des studios radio animés par des enfants pour adoucir leur séjour à l’hôpital",
+            "body": "Dans 14 hôpitaux intégrés au réseau Starlight Children’s Foundation, des studios radio permettent aux enfants malades de prendre l’antenne et d’animer des émissions. Ces espaces équipés de matériel professionnel sont gérés par les jeunes patients qui y organisent jeux, interviews et émissions diffusées à travers tout l’hôpital. Ces studios s’insèrent dans une approche globale des spécialistes de la vie hospitalière (child life team) qui utilisent aussi des jouets, des déguisements et des animations pour réduire le stress et favoriser l’engagement des enfants dans leurs soins. Les familles rapportent que ces moments créatifs restent des souvenirs forts, aident à diminuer l’anxiété et encouragent la confiance en soi des enfants durant leurs séjours médicaux.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Photographie en noir et blanc montrant un poste de radio dans une salle d’hôpital, issue de la collection National Photo Company au sein de la Bibliothèque du Congrès des États-Unis.",
+            "image_caption": "Illustration générale d'un poste radio en hôpital, Wikimedia Commons, image documentaire.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/aafc0aec7509badff0da8b85faf2117d80d7975b6f3cf25f1464e6aaacaad71c.jpg",
+            "image_credit": "National Photo Company Collection · Library of Congress Catalog: https://www.loc.gov/pictures/item/2016838272 Original url: https://hdl.loc.gov/loc.pnp/npcc.12003 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Radio_at_Children%27s_Hospital_LOC_npcc.12003.jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-10",
+                    "url": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital"
+                }
+            ],
+            "subject_id": "news-2213ef947e3414b39b90bc82d64d3f57",
+            "published_at": "2026-12-11",
+            "country": "Monde",
+            "source_published_at": "2026-12-10"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-81fbc35ef33fe0af2e24084e",
+            "title": "Les oiseaux des jardins aussi exposés aux pesticides que ceux des champs, mais l'agriculture biologique limite la contamination",
+            "body": "Une étude menée au Centre d’études biologiques de Chizé a mesuré la contamination aux pesticides chez 217 oiseaux appartenant à 11 espèces, vivant aussi bien dans les jardins que le long des haies agricoles. Les analyses révèlent que les oiseaux des jardins sont contaminés autant que ceux des champs conventionnels. En revanche, la concentration de pesticides diminue lorsque la proportion d’agriculture biologique augmente dans le paysage et que les oiseaux sont plus éloignés des champs traités. Ces résultats soulignent le rôle positif d’une organisation paysagère intégrant l’agriculture biologique pour limiter l’exposition des oiseaux aux pesticides dans les zones rurales et périurbaines.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Champ d'agriculture biologique offrant un habitat favorable aux insectes et aux oiseaux sauvages.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale montrant une ferme en agriculture biologique, illustrant un paysage agricole favorable aux oiseaux (Wikimedia Commons).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/dad96bc64b2d1f65f1a4365e60c6759fafae4a598f3182e0ad83937ed7ab2a51.jpg",
+            "image_credit": "John Stephen · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Organic_farming,_food_for_insects_and_wild_birds_-_geograph.org.uk_-_5907941.jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-09",
+                    "url": "https://www.cnrs.fr/fr/presse/pesticides-des-oiseaux-autant-contamines-dans-les-jardins-que-dans-les-champs"
+                }
+            ],
+            "subject_id": "news-c0ccd43806ccfc0f223026ed72fe7ad1",
+            "published_at": "2026-12-11",
+            "country": "Monde",
+            "source_published_at": "2026-12-09"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-4a442e0f2ae34e3d5d709c4a",
+            "title": "La forêt centenaire de Balbieriškis protégée grâce à une levée de fonds éclair en Lituanie",
+            "body": "En Lituanie, la forêt ancienne de Balbieriškis, riche en chênes de 130 à 140 ans, a été acquise pour moins de 40 acres via une campagne de financement participatif qui a réuni 150 000 € en un mois. Cette initiative lancée par le Primeval Forests Fund assure la préservation d’un écosystème où vivent des espèces protégées, notamment la chouette de l'Oural, le grand tétras et le pic à tête grise. La forêt abrite aussi diverses essences comme l’épicéa et le bouleau, des traces de vie fongique et animale essentielles à la biodiversité. En Lituanie, où seulement 0,009 % des arbres ont plus de 200 ans et où la coupe touche souvent des arbres jeunes, ce geste protège un patrimoine naturel et historique important. Depuis 2020, cette association a ainsi conservé plus de 1 100 acres de forêt ancienne répartis sur plusieurs sites.",
+            "category": "Initiatives positives",
+            "location": "Lituanie",
+            "image_description": "Remnant old-growth oak tree in Dover Township, Fulton County, Ohio",
+            "image_caption": "Illustration générale : un chêne ancien dans le comté de Fulton, Ohio, États-Unis – Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/6aa9446dd884a95aae4927bdc9e27162bf720bcddec4a835767bdc741d0d33e8.jpg",
+            "image_credit": "Threeowls · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Remnant_Old-growth_Oak_Tree_Dover_Township,_Fulton_County,_Ohio.JPG",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-10",
+                    "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/"
+                }
+            ],
+            "subject_id": "news-cafcdc0cf23c627c64e50d056bb9b244",
+            "published_at": "2026-12-11",
+            "country": "Monde",
+            "source_published_at": "2026-12-10"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-a27e5733caab7c87eb863faa",
+            "title": "L'Union européenne en passe de troquer la voiture essence contre l’électrique",
+            "body": "Au cours de l’année écoulée, les véhicules entièrement électriques ont franchi une étape importante en Europe. Ils représentent désormais 23 % des nouvelles immatriculations dans l’Union européenne, contre 22 % pour les voitures à essence seules. Cette progression est portée par une vingtaine de pays européens où l’électrique dépasse déjà le thermique, notamment grâce à l’apparition de modèles plus abordables et à des aides gouvernementales renforcées, comme en Allemagne et en France. Par ailleurs, la hausse des prix du carburant a contribué à orienter les consommateurs vers ces alternatives. Bien que les hybrides dominent encore avec 45 % du marché, leur croissance plafonne alors que les véhicules électriques continuent de progresser. Ainsi, d’ici un an, les voitures électriques pourraient devenir majoritaires sur les ventes neuves dans l’ensemble de l’UE.",
+            "category": "Initiatives positives",
+            "location": "Union européenne",
+            "image_description": "Une station de recharge pour véhicules électriques, infrastructure destinée à alimenter en électricité les voitures rechargeables.",
+            "image_caption": "Illustration générale d’une station de recharge électrique utilisée par des véhicules électriques dans toute l’Europe.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5531b9d34eda6a8987084192e8f9c98759d79a06ae1c0a831f23fb954e1c558f.jpg",
+            "image_credit": "Tommaso.sansone91 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:E-charging_station_(ECS)_-_electric_vehicle_(EV)_recharging_point_-_supply_equipment_(EVSE)_-_colonnina_di_ricarica_elettrica_icon.png",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-10",
+                    "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe"
+                }
+            ],
+            "subject_id": "news-813f77a905b7dba6a1b39158a09b130b",
+            "published_at": "2026-12-11",
+            "country": "Monde",
+            "source_published_at": "2026-12-10"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-79540bd461ab93e9eca3e771",
+            "title": "Une chanson métal finance la préservation d’un vaste territoire naturel en Californie",
+            "body": "Le groupe Savage Lands, cofondé par le batteur de Megadeth Dirk Verbeuren, consacre les recettes de ses morceaux à la conservation. Leur dernier single, \"Blind Architects\", finance la sauvegarde de 13 500 acres au sein de la propriété Adanac Ranch en Californie. Ce site comprend forêts, prairies et plus de 60 kilomètres de cours d’eau, abritant plus de 200 espèces sauvages. Cette action illustre comment la musique peut générer des fonds pour la nature en associant culture et environnement. La forêt, les cours d’eau et la biodiversité bénéficient d’une protection à long terme grâce à ce modèle de financement original, soutenu aussi bien en Europe qu’aux États-Unis.",
+            "category": "Initiatives positives",
+            "location": "Californie, États-Unis",
+            "image_description": "Jeunes participants au Youth Conservation Corps travaillant sur des terres fédérales aux États-Unis pour des actions de conservation estivales.",
+            "image_caption": "Illustration documentaire générale : jeunes engagés dans un programme d’entretien et de restauration des espaces naturels américains (Youth Conservation Corps).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/b6d3274a09bcf103ffb799d1c5b3b617246ae48c3ff524f4b5cab8d79e17f8f5.jpg",
+            "image_credit": "vastateparksstaff · https://www.flickr.com/photos/vastateparksstaff/27651967733/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Youth_Conservation_Corps_(YCC)_is_a_summer_youth_work_program_in_federally_managed_lands._The_National_Park_Service,_US_Forest_Service,_US_Fish_and_Wildlife_Service_and_Bureau_of_Land_Management_(27651967733).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-10",
+                    "url": "https://www.goodgoodgood.co/articles/megadeth-savage-lands-nonprofit-new-song"
+                }
+            ],
+            "subject_id": "news-69841d95ae0ef1161522137dc744471e",
+            "published_at": "2026-12-11",
+            "country": "Monde",
+            "source_published_at": "2026-12-10"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-fbfdc47990704a7826e58be0",
+            "title": "Les dauphins sont des mammifères, pas des poissons",
+            "body": "Les dauphins, bien qu'ils vivent toute leur vie en mer, sont des mammifères et non des poissons. Contrairement aux poissons qui respirent à travers des branchies, les dauphins utilisent des poumons et doivent régulièrement remonter à la surface pour respirer par leur évent. Ils donnent naissance à des petits vivants et les nourrissent de lait maternel, caractéristiques propres aux mammifères. De plus, ils possèdent un peu de poils autour de leur évent, tandis que les poissons ont des écailles. Cette distinction est importante pour mieux comprendre la biologie marine et la classification des espèces marines. La famille des cétacés comprend ainsi 75 espèces de dauphins, baleines et marsouins, seules mammifères à vivre exclusivement en milieu aquatique en dehors des lamantins.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Sculptures centrales de dauphins sur le pont Dworcowy à Trzebiatów en Pologne.",
+            "image_caption": "Illustration documentaire générale : sculptures de dauphins sur le pont Dworcowy à Trzebiatów, Pologne. Crédit : JDavid, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/6a3291de9d56e2ed1443623fce274dfce929d8303d1598f6301630891b4f12b8.jpg",
+            "image_credit": "JDavid · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Trzebiatow_Dworcowy_Bridge_central_dolphins_2009-07.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · Are dolphins fish?",
+                    "url": "https://oceanservice.noaa.gov/facts/dolphin.html"
+                }
+            ],
+            "subject_id": "source-3e55ef954b09044555cd07fb30d43799",
+            "published_at": "2026-12-11",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-aaaecdb3b6feb5e4dc8dfbce",
+            "title": "Le rôle du spat dans le développement des récifs d’huîtres et la qualité de l’eau",
+            "body": "Les larves d'huîtres, une fois fixées durablement sur une surface comme d'autres coquilles ou des carreaux céramiques, deviennent ce qu'on appelle des spat. Ces spat grandissent en formant des regroupements denses connus sous le nom de récifs d'huîtres. Ces structures filtrent l'eau, réduisant la pollution et favorisant la croissance des herbiers aquatiques comme le céleri sauvage. Ces herbiers sont des habitats essentiels pour différentes espèces marines, dont des poissons et des crabes, qui y trouvent nourriture et protection. La culture d'huîtres utilise souvent des supports artificiels pour faciliter la fixation des spat, contribuant ainsi à des écosystèmes plus sains et plus diversifiés.",
+            "category": "Nature et animaux",
+            "location": "Milieux côtiers du monde",
+            "image_description": "Zone sale derrière une plaque de cuisson, montrant des résidus accumulés avec le temps et illustrant le terme \"spat\" au sens domestique, prise à Winschoten aux Pays-Bas.",
+            "image_caption": "Illustration documentaire générale : accumulation d'impuretés (appelées \"spats\" en anglais) derrière une plaque de cuisson à Winschoten, démontrant le terme en contexte domestique.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/35aa67ffe48207513726bf2591174a88edb97170bf82ef9de367af329fbcd258.jpg",
+            "image_credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 19:19, 8 June 2023 (UTC) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Uncleaned_area_behind_an_oven,_Winschoten_(2023)_02.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is spat?",
+                    "url": "https://oceanservice.noaa.gov/facts/spat.html"
+                }
+            ],
+            "subject_id": "source-24ffba4dc742bfadd90228e8c3833944",
+            "published_at": "2026-12-11",
+            "country": "Monde"
+        }
+    ]
+}

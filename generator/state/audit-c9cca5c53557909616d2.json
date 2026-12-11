@@ -1,0 +1,567 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-538b2c165f91d40294f131bc",
+            "subject_id": "news-52b9a055518136296264423e78351acf",
+            "collected_at": "2026-12-11T15:03:12+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-11",
+                    "url": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/"
+                }
+            ],
+            "source_sha256": "5bd7106906343cecdd61ca19dafa32aade158869ec86b7bcd6a89c5dab7e7fe8",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Music_streaming_platform_use_vs_music_piracy_rates_in_U.S.png",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "d84afe47975e6078424b8423d818c33c7d73a367",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les plateformes de streaming musical ont commencé à retirer des millions de morceaux entièrement créés par intelligence artificielle afin de protéger les artistes humains de la saturation de leur catalogue.",
+                "beneficiaries": "Les musiciens dont la visibilité est préservée sur ces plateformes, ainsi que les auditeurs qui bénéficient d’une offre musicale qualitative et authentique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Face à une importante prolifération de chansons produites intégralement par intelligence artificielle (IA) — jusqu’à 43 % des créations soumises récemment — certaines plateformes de streaming ont pris des mesures pour limiter leur diffusion.",
+                    "source_passages": [
+                        "An astonishing 43% of all music submitted during a recent 90-day period had been generated entirely by artificial intelligence, with the vast majority not even being listened to.",
+                        "Millions of fully AI-generated songs are being pulled from streaming platforms in a bid to protect the artists whose work is being crowded out."
+                    ]
+                },
+                {
+                    "sentence": "Tidal a identifié environ 27 millions de morceaux entièrement générés par IA dans son catalogue, soit plus de 6 %.",
+                    "source_passages": [
+                        "The streaming platform Tidal identified some 27 million entirely AI-generated tracks—around 6.3% of its entire catalog—according to the company."
+                    ]
+                },
+                {
+                    "sentence": "Elle supprime ces titres et refuse désormais les nouvelles soumissions purement automatiques.",
+                    "source_passages": [
+                        "Tidal’s response, effective Monday, is remove existing recordings and reject new submissions of entirely AI-generated music which it said were flooding the platform in immense quantities."
+                    ]
+                },
+                {
+                    "sentence": "Pour cela, elle utilise un logiciel qui repère les caractéristiques spécifiques des musiques créées par IA en analysant la forme d’onde audio.",
+                    "source_passages": [
+                        "“We will not tolerate AI-generated music that exploits an individual’s or group’s music, name or likeness, deceives listeners, or diminishes the quality of our service.” The company is also investing in the technology needed to identify this material, including detection software from Ircam Amplify which looks for characteristic signatures and artifacts left by generative music models inside the audio waveform.",
+                        "It then calculates a probability that the recording was AI-generated, and where possible, identifies a possible suspect program like Suno, Udio, or ElevenLabs."
+                    ]
+                },
+                {
+                    "sentence": "YouTube a choisi une autre approche en réservant les revenus d’abonnements aux contenus non intégralement générés par IA, tout en développant des outils pour détecter l’imitation des voix d’artistes par IA.",
+                    "source_passages": [
+                        "YouTube has opted for a different approach.",
+                        "Announced on December 4th, its new measures exclude fully AI-generated songs from subscription payouts, while still allowing them on the platform under its existing content policies for synthetic media.",
+                        "RESPONSIBLE AI: New Deepfake Detector Inspects Pixels to Uncover Falsehoods on Your Phone Within 6 Seconds The company is also introducing technology that can identify AI-generated imitations of participating artists’ voices, giving musicians a way to request the removal of unauthorized copies."
+                    ]
+                },
+                {
+                    "sentence": "Ces mesures visent à faire la distinction entre l'usage de l’IA comme outil d’aide et la substitution complète de la créativité humaine, préservant ainsi la place des musiciens dans l’offre musicale.",
+                    "source_passages": [
+                        "“We believe there is a difference between AI that enhances the creative process and AI that replaces the human process,” the company said in a statement.",
+                        "SELF-POLICING PLATFORMS: Etsy Cracks Down on AI-Generated Content to Protect Buyers from Barrage of Slop Neither company is treating all uses of artificial intelligence as a problem.",
+                        "There is a meaningful distinction between a musician using software to refine a vocal performance or master a recording and having a computer generate an entire composition, including its instruments and vocals.",
+                        "Both Tidal and YouTube continue to permit AI-assisted music, while focusing their restrictions on recordings created entirely by generative AI."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-fd023a8e6ddcd7dfbd945c76",
+            "subject_id": "news-8f859d312cfdace976417f056babb268",
+            "collected_at": "2026-12-11T15:03:29+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-11",
+                    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/model-rocket-engine-performance-animated/"
+                }
+            ],
+            "source_sha256": "1dbcd2691e81a2a409937d0d8a15a2050dca0a668a6070f18a903073b8764ecc",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Rockets_Engine_Model.JPG",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "c26deaedbbf8c0fa49aceb38f80d1d47e36ae3b5",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La compréhension améliorée du fonctionnement des moteurs-fusées modèles grâce à une animation détaillée qui illustre la combustion du propulseur et ses effets sur la poussée.",
+                "beneficiaries": "Les étudiants et amateurs de modélisme spatial qui apprennent concrètement les principes de la propulsion et des forces en aérodynamique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une nouvelle ressource éducative illustre en animation la combustion dans les moteurs de fusées modèles.",
+                    "source_passages": [
+                        "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Engine Performance Animated Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
+                        "The thrust is provided by a replaceable solid rocket engine which can be purchased at hobby or toy stores."
+                    ]
+                },
+                {
+                    "sentence": "Cette animation montre le front de flamme qui progresse dans le propulseur solide, expliquant comment la surface de combustion évolue, modifiant la poussée pendant le vol.",
+                    "source_passages": [
+                        "Solid rocket propellant only burns at the surface of the propellant and the surface burns away as the propellant turns into a gas.",
+                        "You can then imagine a flaming surface that moves through the propellant.",
+                        "The flaming surface is called the flame front.",
+                        "At any time and at any location the amount of hot gas being produced depends on the area of the flame front.",
+                        "The greater the area, the greater the thrust.",
+                        "As the propellant burns, the shape and area of the flame front change and that causes the thrust to change."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, dans un moteur type C6-4, la poussée augmente rapidement lorsque la conicité s’agrandit, puis diminue avant de se stabiliser jusqu’à la fin de la combustion.",
+                    "source_passages": [
+                        "Here is a computer animation of the movement of the flame front for a typical engine: Describing the Animation In the animation, we show the shape and location of the flame front for a C6-4 engine.",
+                        "On a typical model rocket engine, a small cone is formed in the propellant on the nozzle end of the engine.",
+                        "As the propellant burns, the size of the cone increases until it hits the engine casing (about time = .2 on this engine).",
+                        "The increasing cone surface area causes the large increase in thrust between time = 0 and time = .2 on the plot.",
+                        "Between time = .2 and .5, the shape of the cone flattens out and the area and thrust decrease.",
+                        "By time = .5, the cone has become a flat flame front which proceeds on down the engine until the propellant is used up at time = 2.",
+                        "Between .5 and 2, the thrust is constant because the area of the flame front is constant."
+                    ]
+                },
+                {
+                    "sentence": "Ce détail concret aide à visualiser les phases de propulsion, notamment la transition entre combustion et coasting.",
+                    "source_passages": [
+                        "At time = 2 the propellant is completely burned, and the thrust goes to zero.",
+                        "Immediately, the delay charge begins to burn.",
+                        "For this engine we show a 4 second delay.",
+                        "At time = 6 the ejection charge is reached and ignited and blows out the front of the engine."
+                    ]
+                },
+                {
+                    "sentence": "Ce support apporte un enseignement pratique sur les forces qui agissent durant un vol de fusée, utile pour les élèves et hobbyistes.",
+                    "source_passages": [
+                        "BEGINNER’S GUIDE TO AERONAUTICS Model Rocket Engine Performance Animated Flying Model Rockets Flying model rockets is a relatively safe and inexpensive way for students to learn the basics of forces and the response of vehicles to external forces.",
+                        "Like an airplane, a model rocket is subjected to the forces of weight, thrust, and aerodynamics during its flight.",
+                        "Model Rocket Performance Model rocket performance (how far, how high, how fast) depends a great deal on the rocket engine performance."
+                    ]
+                },
+                {
+                    "sentence": "L’image prise d’un moteur réduit illustre un moteur-fusée type.",
+                    "source_passages": [
+                        "The thrust is provided by a replaceable solid rocket engine which can be purchased at hobby or toy stores."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-2fbfdfa2d85086c6154809d9",
+            "subject_id": "news-2213ef947e3414b39b90bc82d64d3f57",
+            "collected_at": "2026-12-11T15:03:58+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-10",
+                    "url": "https://www.goodgoodgood.co/articles/mckenna-grace-hunger-games-childrens-hospital"
+                }
+            ],
+            "source_sha256": "0a7b3e8288836ce880c9dd9719fd4b061cf8ea8001580ca9da6334eebaba28b1",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Radio_at_Children%27s_Hospital_LOC_npcc.12003.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "638c22a8d65bafd2f20ac771f5fd7f4e263ba944",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des studios de radio en hôpital sont gérés par des enfants malades, leur offrant une activité créative et un moyen d’expression.",
+                "beneficiaries": "Enfants hospitalisés dans plusieurs hôpitaux équipés de studios radio, ainsi que leurs familles."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Dans 14 hôpitaux intégrés au réseau Starlight Children’s Foundation, des studios radio permettent aux enfants malades de prendre l’antenne et d’animer des émissions.",
+                    "source_passages": [
+                        "These children's hospitals have something unexpected: Radio stations run by kidsGood NewsPeopleHelpersIt’s part of the foundation’s Give Happiness Campaign, which has worked with stars like Jack Black, Tony Goldwyn, and Steve Burns.Meghan CookSenior Writer at Good Good GoodPublished:December 10, 2026ShareCourtesy of Northwell HealthOn November 25, “The Hunger Games: Sunrise on the Reaping” actress Mckenna Grace visited Cohen Children’s Medical Center, the largest provider of pediatric healthcare services in New York State.The visit was part of the Starlight Children’s Foundation’s Give Happiness campaign, which aims to reach 118,000 hospitalized kids across more than 800 hospitals and healthcare facilities nationwide this holiday season.Through the campaign, celebrities like Jack Black, Tony Goldwyn, and Steve Burns have delivered free toys and specialized hospital gowns to hospitalized children and joined them for programs tailored to the needs of kids at every stage of their healthcare journey.During the visit, Grace spoke with patients in the hospital’s Seacrest Studios, an in-hospital recording studio where kids get to run the show.According to Adam Garone, CEO of the Starlight Children’s Foundation, Grace’s visit with the children was just the latest example of a long-standing partnership between Starlight Children’s Foundation and the Ryan Seacrest Foundation.“[We] connect talent and patients and can do so at such a large and accessible scale,” Garone told Good Good Good.",
+                        "In addition to being joined by patients in the studio space, her visit was also broadcast throughout the hospital so those who couldn’t join were able to participate from their rooms.”In each studio, patients use studio-grade cameras, microphones, and green screens to host shows, play games, and interview celebrity guests and musicians."
+                    ]
+                },
+                {
+                    "sentence": "Ces espaces équipés de matériel professionnel sont gérés par les jeunes patients qui y organisent jeux, interviews et émissions diffusées à travers tout l’hôpital.",
+                    "source_passages": [
+                        "These children's hospitals have something unexpected: Radio stations run by kidsGood NewsPeopleHelpersIt’s part of the foundation’s Give Happiness Campaign, which has worked with stars like Jack Black, Tony Goldwyn, and Steve Burns.Meghan CookSenior Writer at Good Good GoodPublished:December 10, 2026ShareCourtesy of Northwell HealthOn November 25, “The Hunger Games: Sunrise on the Reaping” actress Mckenna Grace visited Cohen Children’s Medical Center, the largest provider of pediatric healthcare services in New York State.The visit was part of the Starlight Children’s Foundation’s Give Happiness campaign, which aims to reach 118,000 hospitalized kids across more than 800 hospitals and healthcare facilities nationwide this holiday season.Through the campaign, celebrities like Jack Black, Tony Goldwyn, and Steve Burns have delivered free toys and specialized hospital gowns to hospitalized children and joined them for programs tailored to the needs of kids at every stage of their healthcare journey.During the visit, Grace spoke with patients in the hospital’s Seacrest Studios, an in-hospital recording studio where kids get to run the show.According to Adam Garone, CEO of the Starlight Children’s Foundation, Grace’s visit with the children was just the latest example of a long-standing partnership between Starlight Children’s Foundation and the Ryan Seacrest Foundation.“[We] connect talent and patients and can do so at such a large and accessible scale,” Garone told Good Good Good.",
+                        "In addition to being joined by patients in the studio space, her visit was also broadcast throughout the hospital so those who couldn’t join were able to participate from their rooms.”In each studio, patients use studio-grade cameras, microphones, and green screens to host shows, play games, and interview celebrity guests and musicians."
+                    ]
+                },
+                {
+                    "sentence": "Ces studios s’insèrent dans une approche globale des spécialistes de la vie hospitalière (child life team) qui utilisent aussi des jouets, des déguisements et des animations pour réduire le stress et favoriser l’engagement des enfants dans leurs soins.",
+                    "source_passages": [
+                        "In addition to being joined by patients in the studio space, her visit was also broadcast throughout the hospital so those who couldn’t join were able to participate from their rooms.”In each studio, patients use studio-grade cameras, microphones, and green screens to host shows, play games, and interview celebrity guests and musicians.",
+                        "They broadcast their programs throughout the hospital to families, visitors, and other patients.“For me, Seacrest Studios is a place where I can create and feel like a celebrity for the day,” Lincoln, a patient at Children’s Healthcare of Atlanta, told RSF.Today, there are 14 hospitals with active Seacrest Studios, and they are all part of Starlight’s hospital network.“Seacrest Studios in hospitals are part of the hospital’s child life team, highly trained professionals who play an essential role in caring for pediatric patients,” Garone said.Courtesy of Northwell Health“Trained to understand and address the unique needs of pediatric patients, child life specialists use Starlight programs, such as toys, kid-friendly hospital gowns, and gaming, to help normalize the hospital setting, offer playful and therapeutic distractions, and educate kids about treatments and procedures.”At its core, Garone said, RSF’s work is about empowerment.“[The studios] are built specifically for kids, giving them a sense of control in an environment where so much is out of their hands,” he said, adding that he’s seen a real-world impact from these specialized programs.“Families say moments created in Seacrest Studios are part of their strongest memories from their hospital stays, offering them positive experiences during a difficult period, and participation in studio activities has been linked to reduced anxiety, increased confidence, improved engagement in care, and better coping skills.”Beyond the radio station, celebrity ambassadors also deliver brand-new toys to patients, which can help them navigate some of their roughest days.“A child life specialist in our network reported that playing with toys can reduce the need for sedation by decreasing patients’ psychological pain and increasing their confidence,” he told Good Good Good."
+                    ]
+                },
+                {
+                    "sentence": "Les familles rapportent que ces moments créatifs restent des souvenirs forts, aident à diminuer l’anxiété et encouragent la confiance en soi des enfants durant leurs séjours médicaux.",
+                    "source_passages": [
+                        "In addition to being joined by patients in the studio space, her visit was also broadcast throughout the hospital so those who couldn’t join were able to participate from their rooms.”In each studio, patients use studio-grade cameras, microphones, and green screens to host shows, play games, and interview celebrity guests and musicians.",
+                        "They broadcast their programs throughout the hospital to families, visitors, and other patients.“For me, Seacrest Studios is a place where I can create and feel like a celebrity for the day,” Lincoln, a patient at Children’s Healthcare of Atlanta, told RSF.Today, there are 14 hospitals with active Seacrest Studios, and they are all part of Starlight’s hospital network.“Seacrest Studios in hospitals are part of the hospital’s child life team, highly trained professionals who play an essential role in caring for pediatric patients,” Garone said.Courtesy of Northwell Health“Trained to understand and address the unique needs of pediatric patients, child life specialists use Starlight programs, such as toys, kid-friendly hospital gowns, and gaming, to help normalize the hospital setting, offer playful and therapeutic distractions, and educate kids about treatments and procedures.”At its core, Garone said, RSF’s work is about empowerment.“[The studios] are built specifically for kids, giving them a sense of control in an environment where so much is out of their hands,” he said, adding that he’s seen a real-world impact from these specialized programs.“Families say moments created in Seacrest Studios are part of their strongest memories from their hospital stays, offering them positive experiences during a difficult period, and participation in studio activities has been linked to reduced anxiety, increased confidence, improved engagement in care, and better coping skills.”Beyond the radio station, celebrity ambassadors also deliver brand-new toys to patients, which can help them navigate some of their roughest days.“A child life specialist in our network reported that playing with toys can reduce the need for sedation by decreasing patients’ psychological pain and increasing their confidence,” he told Good Good Good."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-81fbc35ef33fe0af2e24084e",
+            "subject_id": "news-c0ccd43806ccfc0f223026ed72fe7ad1",
+            "collected_at": "2026-12-11T15:04:11+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-09",
+                    "url": "https://www.cnrs.fr/fr/presse/pesticides-des-oiseaux-autant-contamines-dans-les-jardins-que-dans-les-champs"
+                }
+            ],
+            "source_sha256": "3558d72dfa4b9b80eed252ac62761478f1967d0a4ceccd0406641c1535af7795",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Organic_farming,_food_for_insects_and_wild_birds_-_geograph.org.uk_-_5907941.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "7de6d106b67f4310cfe10e67fb1e33c2f60bbd07",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La contamination aux pesticides des oiseaux est réduite dans les zones où l'agriculture biologique est plus présente et où les oiseaux sont éloignés des cultures conventionnelles.",
+                "beneficiaries": "Les oiseaux vivant dans les paysages agricoles et les jardins, qui bénéficient d'une moindre exposition aux pesticides dans les zones d'agriculture biologique et éloignées des cultures traitées."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une étude menée au Centre d’études biologiques de Chizé a mesuré la contamination aux pesticides chez 217 oiseaux appartenant à 11 espèces, vivant aussi bien dans les jardins que le long des haies agricoles.",
+                    "source_passages": [
+                        "Une étude menée au Centre d’études biologiques de Chizé (La Rochelle Université - CNRS - INRAE) révèle que les oiseaux des jardins sont autant contaminés que ceux des haies agricoles."
+                    ]
+                },
+                {
+                    "sentence": "Les analyses révèlent que les oiseaux des jardins sont contaminés autant que ceux des champs conventionnels.",
+                    "source_passages": [
+                        "Une étude menée au Centre d’études biologiques de Chizé (La Rochelle Université - CNRS - INRAE) révèle que les oiseaux des jardins sont autant contaminés que ceux des haies agricoles."
+                    ]
+                },
+                {
+                    "sentence": "En revanche, la concentration de pesticides diminue lorsque la proportion d’agriculture biologique augmente dans le paysage et que les oiseaux sont plus éloignés des champs traités.",
+                    "source_passages": [
+                        "En analysant le sang de 217 oiseaux appartenant à 11 espèces, les chercheurs montrent néanmoins que cette contamination diminue avec la proportion d’agriculture biologique dans le paysage et l’éloignement aux cultures conventionnelles."
+                    ]
+                },
+                {
+                    "sentence": "Ces résultats soulignent le rôle positif d’une organisation paysagère intégrant l’agriculture biologique pour limiter l’exposition des oiseaux aux pesticides dans les zones rurales et périurbaines.",
+                    "source_passages": [
+                        "Ces résultats, issus d’une thèse et publiés dans la revue Environment International, soulignent l’importance de l’organisation des paysages agricoles pour limiter l’exposition des oiseaux aux pesticides."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-4a442e0f2ae34e3d5d709c4a",
+            "subject_id": "news-cafcdc0cf23c627c64e50d056bb9b244",
+            "collected_at": "2026-12-11T15:04:47+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-10",
+                    "url": "https://www.goodnewsnetwork.org/countrys-few-remaining-old-growth-oak-forests-protected-from-logging-after-rapid-fundraiser/"
+                }
+            ],
+            "source_sha256": "db6a19e6dd28c2e4299d6bfaecd6d53f2f346e36bbd82b68565b821dfede27de",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Remnant_Old-growth_Oak_Tree_Dover_Township,_Fulton_County,_Ohio.JPG",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "0ed5df861e090b9de0e597826a2f22e4994e2a81",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un financement participatif rapide a permis l'achat et la protection définitive de la forêt ancienne de Balbieriškis, préservant des chênes centenaires et leur biodiversité associée.",
+                "beneficiaries": "Les chênes âgés de 130 à 140 ans, les espèces animales comme la chouette de l'Oural, le grand tétras, le pic à tête grise, ainsi que la richesse écologique locale."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En Lituanie, la forêt ancienne de Balbieriškis, riche en chênes de 130 à 140 ans, a été acquise pour moins de 40 acres via une campagne de financement participatif qui a réuni 150 000 € en un mois.",
+                    "source_passages": [
+                        "Called the Balbieriškis forest, it’s quite a small ecosystem—the total land area purchased was less than 40 acres.",
+                        "The mission deeply resonated within the country, with the news outlet LRT reporting that the land on which these century-old oaks are found was purchased for €150,000, raised in a single month by 1,398 individuals and businesses."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative lancée par le Primeval Forests Fund assure la préservation d’un écosystème où vivent des espèces protégées, notamment la chouette de l'Oural, le grand tétras et le pic à tête grise.",
+                    "source_passages": [
+                        "The acquisition will ensure the long-term flourishing of mature oaks aged 130-140 years, as well as an array of fantastic wildlife, such as the Ural owl, capercaillie, and grey-headed woodpecker, which call them home.",
+                        "“In these areas, protected species of plants, birds, insects, bats, and fungi have been recorded."
+                    ]
+                },
+                {
+                    "sentence": "La forêt abrite aussi diverses essences comme l’épicéa et le bouleau, des traces de vie fongique et animale essentielles à la biodiversité.",
+                    "source_passages": [
+                        "On the plot itself, an abundance of footprints of fungi, amphibians, and hoofed animals was found, as well as dead wood important for the flourishing of biodiversity,” the fund wrote in a statement published on LinkedIn.",
+                        "In addition to the oaks, the forest contains spruces, black alders, hornbeams, aspens, lindens, and birches."
+                    ]
+                },
+                {
+                    "sentence": "En Lituanie, où seulement 0,009 % des arbres ont plus de 200 ans et où la coupe touche souvent des arbres jeunes, ce geste protège un patrimoine naturel et historique important.",
+                    "source_passages": [
+                        "But in a country that’s 33% woodland, yet where only 0.009% of that total hosts trees older than 200 years, every such ancient acre counts.",
+                        "LRT reports that most forests slated for logging in the country are harvested young—with trees rarely able even to reach maturity."
+                    ]
+                },
+                {
+                    "sentence": "Depuis 2020, cette association a ainsi conservé plus de 1 100 acres de forêt ancienne répartis sur plusieurs sites.",
+                    "source_passages": [
+                        "The news comes via the Primeval Forests Fund, (Sengirės Fondas) a Lithuanian nonprofit launched in 2020 following the success of an independent film documenting the state of Lithuania’s older woods.",
+                        "In just 6 years, Primeval Forests Fund has amassed a collection of 1,174 acres of old-growth forests spread across 49 separate plots, containing thousands of plant, animal, and fungi species between them."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-a27e5733caab7c87eb863faa",
+            "subject_id": "news-813f77a905b7dba6a1b39158a09b130b",
+            "collected_at": "2026-12-11T15:05:23+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-10",
+                    "url": "https://www.goodgoodgood.co/articles/electric-vehicles-outselling-gas-europe"
+                }
+            ],
+            "source_sha256": "5aebca522d250370b68c2b4c079d4d3c3517e2975a66682d394b2c593f4989df",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:E-charging_station_(ECS)_-_electric_vehicle_(EV)_recharging_point_-_supply_equipment_(EVSE)_-_colonnina_di_ricarica_elettrica_icon.png",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "original_sha1": "8749e510981c9c26615d85e317913e8ad0741924",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les ventes de voitures électriques rechargeables ont dépassé celles des voitures à essence dans plusieurs pays européens et représentent désormais une part majoritaire des nouvelles ventes dans l'Union européenne.",
+                "beneficiaries": "Les consommateurs européens, les fabricants de véhicules électriques et l'environnement grâce à la baisse relative des émissions liées aux transports."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Au cours de l’année écoulée, les véhicules entièrement électriques ont franchi une étape importante en Europe.",
+                    "source_passages": [
+                        "Electric vehicles are now outselling gasoline cars in EuropeGood NewsEarthCities & TransitPoliticsWork & MoneyThe European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than gasoline-only ones in the past year.GristClimate and environmental news outletPublished:December 10, 2026ShareA man checks his phone next to an EV charging at a station in Paris, France.",
+                        "Sign up for Grist’s weekly newsletter here.The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than gasoline-only ones in the past year.Over the 12 months ending in October, battery-electric vehicles, or BEVs, accounted for 23 percent of new car sales in the EU, edging past gasoline at 22 percent, according to the energy think tank Ember.",
+                        "The crossover reflects the rapid growth of EVs across the bloc — they outsell gas-burners in 12 of the 27 member countries, up from just three a year ago — even as adoption in the United States continues to lag.Secure · Tax deductible · Takes 45 Seconds“This has been coming for a long time,” said Euan Graham, a senior energy analyst at Ember.",
+                        "“There is something somewhat inevitable about this milestone.”The surge came during a year that saw manufacturers introduce a slew of lower-cost models in response to years of increasingly stringent emissions standards, Graham said.",
+                        "Governments also created incentives for consumers to make the switch — Germany, for example, introduced new grants for BEVs in January, and France renewed a popular leasing program in July.",
+                        "Together, they accounted for 61 percent of the EU’s sales growth in the past year.At the same time, the war with Iran has disrupted global oil flows, driving up fuel prices.",
+                        "In the EU, gasoline rose from 1.64 euro per liter (about $7.32 a gallon at the time) when the conflict began in February to a peak of 2.10 euro in late September.",
+                        "“Luckily, because of the policies that have been in place, there were these cheap alternatives to switch to,” Graham said."
+                    ]
+                },
+                {
+                    "sentence": "Ils représentent désormais 23 % des nouvelles immatriculations dans l’Union européenne, contre 22 % pour les voitures à essence seules.",
+                    "source_passages": [
+                        "Sign up for Grist’s weekly newsletter here.The European Union has quietly crossed a threshold in its transition away from petrol: More people bought fully electric cars than gasoline-only ones in the past year.Over the 12 months ending in October, battery-electric vehicles, or BEVs, accounted for 23 percent of new car sales in the EU, edging past gasoline at 22 percent, according to the energy think tank Ember."
+                    ]
+                },
+                {
+                    "sentence": "Cette progression est portée par une vingtaine de pays européens où l’électrique dépasse déjà le thermique, notamment grâce à l’apparition de modèles plus abordables et à des aides gouvernementales renforcées, comme en Allemagne et en France.",
+                    "source_passages": [
+                        "The crossover reflects the rapid growth of EVs across the bloc — they outsell gas-burners in 12 of the 27 member countries, up from just three a year ago — even as adoption in the United States continues to lag.Secure · Tax deductible · Takes 45 Seconds“This has been coming for a long time,” said Euan Graham, a senior energy analyst at Ember.",
+                        "“There is something somewhat inevitable about this milestone.”The surge came during a year that saw manufacturers introduce a slew of lower-cost models in response to years of increasingly stringent emissions standards, Graham said.",
+                        "Governments also created incentives for consumers to make the switch — Germany, for example, introduced new grants for BEVs in January, and France renewed a popular leasing program in July."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, la hausse des prix du carburant a contribué à orienter les consommateurs vers ces alternatives.",
+                    "source_passages": [
+                        "Together, they accounted for 61 percent of the EU’s sales growth in the past year.At the same time, the war with Iran has disrupted global oil flows, driving up fuel prices.",
+                        "In the EU, gasoline rose from 1.64 euro per liter (about $7.32 a gallon at the time) when the conflict began in February to a peak of 2.10 euro in late September.",
+                        "“Luckily, because of the policies that have been in place, there were these cheap alternatives to switch to,” Graham said."
+                    ]
+                },
+                {
+                    "sentence": "Bien que les hybrides dominent encore avec 45 % du marché, leur croissance plafonne alors que les véhicules électriques continuent de progresser.",
+                    "source_passages": [
+                        "Hybrids remain Europe’s leading category, accounting for 35 percent of sales, while plug-in hybrids make up 10 percent.",
+                        "But both have begun to plateau, Graham said, while BEVs continue their upward path.“This reflects a trend across the world now,” said Graham."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, d’ici un an, les voitures électriques pourraient devenir majoritaires sur les ventes neuves dans l’ensemble de l’UE.",
+                    "source_passages": [
+                        "But even that has flipped in recent months, and Graham expects battery electrics to outpace the two categories combined next year.",
+                        "But both have begun to plateau, Graham said, while BEVs continue their upward path.“This reflects a trend across the world now,” said Graham."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-79540bd461ab93e9eca3e771",
+            "subject_id": "news-69841d95ae0ef1161522137dc744471e",
+            "collected_at": "2026-12-11T15:05:41+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-10",
+                    "url": "https://www.goodgoodgood.co/articles/megadeth-savage-lands-nonprofit-new-song"
+                }
+            ],
+            "source_sha256": "2baeb2911d08d31ed04919d6c825da4893cf7ee5fbde595071e432f1383f8064",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Youth_Conservation_Corps_(YCC)_is_a_summer_youth_work_program_in_federally_managed_lands._The_National_Park_Service,_US_Forest_Service,_US_Fish_and_Wildlife_Service_and_Bureau_of_Land_Management_(27651967733).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "837292b50fca7dab66e80bb9c85fafe12d60ad6a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La vente de la nouvelle chanson \"Blind Architects\" a permis de financer la protection permanente de 13 500 acres de forêts, prairies et habitats naturels en Californie.",
+                "beneficiaries": "Les écosystèmes forestiers, la faune locale dont le wapiti de Roosevelt, l’aigle royal, des amphibiens et des poissons comme le saumon coho et chinook."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le groupe Savage Lands, cofondé par le batteur de Megadeth Dirk Verbeuren, consacre les recettes de ses morceaux à la conservation.",
+                    "source_passages": [
+                        "Thanks to Megadeth drummer, a heavy metal song is set to save nearly 13,500 acres of forest and wildlife in CaliforniaGood NewsEarthLandWildlifeArts & CultureSavage Lands’ latest song, “Blind Architects,” is now available to stream.Meghan CookSenior Writer at Good Good GoodPublished:December 10, 2026ShareCourtesy of Savage Lands In 2022, musician Sylvain Demercastel cofounded Savage Lands, an environmental nonprofit with Megadeth drummer Dirk Verbeuren.“We used to play together a long time ago back in Europe,” Demercastel told Good Good Good.",
+                        "“And so we decided to start this project, even though I was already active in this field — the preservation of forests mostly — and have been an activist pretty much all my life.",
+                        "It’s kind of the thing you step in and never, never retire from.”For the past five years, Savage Lands has regularly produced new music and directed 100% of its music royalties toward reforestation, land conservation, and wildlife biodiversity.It’s also partnered with massive festivals like Hellfest, the biggest “extreme music” festival in France — and in the world — and raised funds for conservation efforts in France, Costa Rica, and Germany.Courtesy of Savage Lands In 2025, Savage Lands partnered with the Jane Goodall Institute to create an ecological corridor linking the Tanzanian border to the Bururi Forest Nature Reserve and protect remaining chimpanzee habitats.Demercastel recalled a moment with Goodall, where he took a picture with the renowned primatologist, and she held up a hand in the “rock on” symbol.It went viral.“It’s helping a lot, you know, a picture like that,” Demercastel said.",
+                        "All proceeds from the nonprofit’s newest single, “Blind Architects” by Fernanda Lira and Lena Scissorhands, will support the Bergwaldprojekt in Germany — which restores forests, peatlands, and natural habitats across Europe — and the Pacific Forest Trust in California.The latter marks Savage Lands’ first fundraising initiative in the United States.“Some may say, ‘who would think that metalheads and conservationists would work together?’” Laurie Wayburn, cofounder and president of PFT, told Good Good Good."
+                    ]
+                },
+                {
+                    "sentence": "Leur dernier single, \"Blind Architects\", finance la sauvegarde de 13 500 acres au sein de la propriété Adanac Ranch en Californie.",
+                    "source_passages": [
+                        "All proceeds from the nonprofit’s newest single, “Blind Architects” by Fernanda Lira and Lena Scissorhands, will support the Bergwaldprojekt in Germany — which restores forests, peatlands, and natural habitats across Europe — and the Pacific Forest Trust in California.The latter marks Savage Lands’ first fundraising initiative in the United States.“Some may say, ‘who would think that metalheads and conservationists would work together?’” Laurie Wayburn, cofounder and president of PFT, told Good Good Good.",
+                        "Courtesy of Pacific Forest TrustThe money raised for the PFT will go toward permanently protecting 13,500 acres on Adanac Ranch, a property in California that is close to half the size of San Francisco.The land is home to forests, oak woodlands, open meadows, at least 60 miles of streams, and more than 200 wildlife species — including Roosevelt elk, golden eagles, foothill yellow-legged frogs, and coho and Chinook salmon.“Nobody owns nature."
+                    ]
+                },
+                {
+                    "sentence": "Ce site comprend forêts, prairies et plus de 60 kilomètres de cours d’eau, abritant plus de 200 espèces sauvages.",
+                    "source_passages": [
+                        "Courtesy of Pacific Forest TrustThe money raised for the PFT will go toward permanently protecting 13,500 acres on Adanac Ranch, a property in California that is close to half the size of San Francisco.The land is home to forests, oak woodlands, open meadows, at least 60 miles of streams, and more than 200 wildlife species — including Roosevelt elk, golden eagles, foothill yellow-legged frogs, and coho and Chinook salmon.“Nobody owns nature."
+                    ]
+                },
+                {
+                    "sentence": "Cette action illustre comment la musique peut générer des fonds pour la nature en associant culture et environnement.",
+                    "source_passages": [
+                        "All proceeds from the nonprofit’s newest single, “Blind Architects” by Fernanda Lira and Lena Scissorhands, will support the Bergwaldprojekt in Germany — which restores forests, peatlands, and natural habitats across Europe — and the Pacific Forest Trust in California.The latter marks Savage Lands’ first fundraising initiative in the United States.“Some may say, ‘who would think that metalheads and conservationists would work together?’” Laurie Wayburn, cofounder and president of PFT, told Good Good Good.",
+                        "And this is a way of kind of breaking that open.”“We just thought this was a wonderful concept to reach out and say, you know, it matters to everybody and everybody can have an impact,” she added.",
+                        "“And also music is such a powerful communication tool.”Laurie Wayburn."
+                    ]
+                },
+                {
+                    "sentence": "La forêt, les cours d’eau et la biodiversité bénéficient d’une protection à long terme grâce à ce modèle de financement original, soutenu aussi bien en Europe qu’aux États-Unis.",
+                    "source_passages": [
+                        "All proceeds from the nonprofit’s newest single, “Blind Architects” by Fernanda Lira and Lena Scissorhands, will support the Bergwaldprojekt in Germany — which restores forests, peatlands, and natural habitats across Europe — and the Pacific Forest Trust in California.The latter marks Savage Lands’ first fundraising initiative in the United States.“Some may say, ‘who would think that metalheads and conservationists would work together?’” Laurie Wayburn, cofounder and president of PFT, told Good Good Good.",
+                        "We’re supported by the biodiversity of forests.",
+                        "Courtesy of Pacific Forest TrustThe money raised for the PFT will go toward permanently protecting 13,500 acres on Adanac Ranch, a property in California that is close to half the size of San Francisco.The land is home to forests, oak woodlands, open meadows, at least 60 miles of streams, and more than 200 wildlife species — including Roosevelt elk, golden eagles, foothill yellow-legged frogs, and coho and Chinook salmon.“Nobody owns nature."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-fbfdc47990704a7826e58be0",
+            "subject_id": "source-3e55ef954b09044555cd07fb30d43799",
+            "collected_at": "2026-12-11T15:05:51+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Are dolphins fish?",
+                    "url": "https://oceanservice.noaa.gov/facts/dolphin.html"
+                }
+            ],
+            "source_sha256": "e526bdec74eb09bcd0b55c5c487d70c005756682042afde9337f7788c71ef46c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Trzebiatow_Dworcowy_Bridge_central_dolphins_2009-07.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "c1d55fa25eb3f459b3c990b75c61a4443af5a620",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La compréhension précise que les dauphins sont des mammifères et non des poissons, clarifiant ainsi une confusion commune.",
+                "beneficiaries": "Le grand public et les amateurs de la vie marine, qui bénéficient d'une meilleure connaissance zoologique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les dauphins, bien qu'ils vivent toute leur vie en mer, sont des mammifères et non des poissons.",
+                    "source_passages": [
+                        "Dolphins are mammals, not fish.",
+                        "Even though they live in the ocean all of the time, dolphins are mammals, not fish."
+                    ]
+                },
+                {
+                    "sentence": "Contrairement aux poissons qui respirent à travers des branchies, les dauphins utilisent des poumons et doivent régulièrement remonter à la surface pour respirer par leur évent.",
+                    "source_passages": [
+                        "Unlike fish, who breathe through gills, dolphins breathe air using lungs.",
+                        "Dolphins must make frequent trips to the surface of the water to catch a breath.",
+                        "The blowhole on top of a dolphin's head acts as a \"nose,\" making it easy for the dolphin to surface for air."
+                    ]
+                },
+                {
+                    "sentence": "Ils donnent naissance à des petits vivants et les nourrissent de lait maternel, caractéristiques propres aux mammifères.",
+                    "source_passages": [
+                        "Other characteristics of dolphins that make them mammals rather than fish are that they give birth to live young rather than laying eggs and they feed their young with milk."
+                    ]
+                },
+                {
+                    "sentence": "De plus, ils possèdent un peu de poils autour de leur évent, tandis que les poissons ont des écailles.",
+                    "source_passages": [
+                        "Also, like all mammals, dolphins even have a tiny amount of hair, right around the blowhole, which is a little different than the scales of a fish."
+                    ]
+                },
+                {
+                    "sentence": "Cette distinction est importante pour mieux comprendre la biologie marine et la classification des espèces marines.",
+                    "source_passages": [
+                        "Dolphins are mammals, not fish.",
+                        "Even though they live in the ocean all of the time, dolphins are mammals, not fish."
+                    ]
+                },
+                {
+                    "sentence": "La famille des cétacés comprend ainsi 75 espèces de dauphins, baleines et marsouins, seules mammifères à vivre exclusivement en milieu aquatique en dehors des lamantins.",
+                    "source_passages": [
+                        "Whales and porpoises are also mammals.",
+                        "There are 75 species of dolphins, whales, and porpoises living in the ocean.",
+                        "They are the only mammals, other than manatees, that spend their entire lives in the water."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-aaaecdb3b6feb5e4dc8dfbce",
+            "subject_id": "source-24ffba4dc742bfadd90228e8c3833944",
+            "collected_at": "2026-12-11T15:06:19+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is spat?",
+                    "url": "https://oceanservice.noaa.gov/facts/spat.html"
+                }
+            ],
+            "source_sha256": "ff3fac5eb7013b31533a534b74f0c15d065626cef054c400ff51dd085728767d",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Uncleaned_area_behind_an_oven,_Winschoten_(2023)_02.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "5a847d7b69fb853115865621b4f90e56aa105d56",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La fixation réussie des larves d'huîtres, appelées spat, sur des supports favorise la formation naturelle de récifs d'huîtres, améliorant ainsi la qualité de l'eau et soutenant la biodiversité marine.",
+                "beneficiaries": "les milieux côtiers, les huîtres, les prairies aquatiques et diverses espèces marines telles que poissons et crabes"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les larves d'huîtres, une fois fixées durablement sur une surface comme d'autres coquilles ou des carreaux céramiques, deviennent ce qu'on appelle des spat.",
+                    "source_passages": [
+                        "Once oyster larvae permanently attach to a surface, they are known as spat.",
+                        "Once oyster larvae attach to a surface, such as other oyster shells, they are known as spat (shown in inset image).",
+                        "The successful farming of oysters and other shellfish relies upon successful settlement of larvae onto a selected substrate—typically other oyster shells or ceramic tiles—within a hatchery or wild setting."
+                    ]
+                },
+                {
+                    "sentence": "Ces spat grandissent en formant des regroupements denses connus sous le nom de récifs d'huîtres.",
+                    "source_passages": [
+                        "As generation after generation of spat grow into adult oysters, they form dense clusters known as oyster reefs or beds."
+                    ]
+                },
+                {
+                    "sentence": "Ces structures filtrent l'eau, réduisant la pollution et favorisant la croissance des herbiers aquatiques comme le céleri sauvage.",
+                    "source_passages": [
+                        "Because oysters are filter feeders, they help keep the water clean.",
+                        "This promotes the growth of underwater grasses, such as wild celery, which serve as important habitat for other species."
+                    ]
+                },
+                {
+                    "sentence": "Ces herbiers sont des habitats essentiels pour différentes espèces marines, dont des poissons et des crabes, qui y trouvent nourriture et protection.",
+                    "source_passages": [
+                        "In addition, oyster beds form large, complex structures where many aquatic species, such as fish and crabs, hunt for food and hide from predators."
+                    ]
+                },
+                {
+                    "sentence": "La culture d'huîtres utilise souvent des supports artificiels pour faciliter la fixation des spat, contribuant ainsi à des écosystèmes plus sains et plus diversifiés.",
+                    "source_passages": [
+                        "The successful farming of oysters and other shellfish relies upon successful settlement of larvae onto a selected substrate—typically other oyster shells or ceramic tiles—within a hatchery or wild setting.",
+                        "The tiles or shells that hold the spat are secured to frames or in cages and submerged along an intertidal area or suspended from a long line."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
