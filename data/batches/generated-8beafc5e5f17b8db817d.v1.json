@@ -1,0 +1,161 @@
+{
+    "schema_version": 1,
+    "id": "generated-8beafc5e5f17b8db817d",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-927d520326035be40fe52376",
+            "title": "À Ladakh, des maisons chauffées naturellement grâce au soleil et à l’architecture passive",
+            "body": "Dans la région ensoleillée de Ladakh, en haute altitude, des architectes ont développé des bâtiments se chauffant passivement grâce au soleil. Ils conçoivent des murs sud avec double vitrage qui absorbent la chaleur solaire durant la journée et la restituent lentement la nuit. Ces maisons conservent ainsi une température intérieure d’environ 20°C alors qu’il fait souvent bien en dessous de zéro dehors. L’isolation des toits et des planchers vient compléter l’effet thermique. Ce système ne recourt ni à l’électricité ni à des combustibles, ce qui diminue la charge liée à la collecte de bois et l’exposition à la fumée des feux traditionnels. Cette technique, fondée sur des principes anciens, s’adapte ici aux styles architecturaux locaux pour être acceptée et durable.",
+            "category": "Initiatives positives",
+            "location": "Ladakh, Inde",
+            "image_description": "Mur sud avec double vitrage pour le chauffage solaire passif, Lyman, Wyoming",
+            "image_caption": "Illustration documentaire générale : mur à double vitrage utilisé pour le chauffage solaire passif sur une aire de repos aux États-Unis",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8affb0775af46350173954bd35c99ffe45738c52077ab304c537c8afa11bbbb9.jpg",
+            "image_credit": "Tony Webster · Passive Solar Heating - I-80 Rest Stop Lyman Wyoming · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Passive_Solar_Heating_-_I-80_Rest_Stop_Lyman_Wyoming_(53839198256).jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-11",
+                    "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/"
+                }
+            ],
+            "subject_id": "news-7068cafddba80a2605f1be2ec110cdf8",
+            "published_at": "2026-12-12",
+            "country": "Monde",
+            "source_published_at": "2026-12-11"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-155f46d54ef95c732eceb40a",
+            "title": "Comment les parties mobiles des ailes améliorent le vol des avions modernes",
+            "body": "Les ailes des avions ne sont pas rigides ; elles intègrent plusieurs parties mobiles qui modifient leur forme et leurs forces en vol. Les volets, situés près du fuselage, se déploient lors du décollage et de l'atterrissage pour augmenter la portance, ce qui permet de voler à basse vitesse sans perdre d'altitude. Les ailerons, placés sur les extrémités des ailes, permettent de contrôler l'inclinaison de l'avion, facilitant les virages. Les spoilers, quant à eux, réduisent la portance en perturbant le flux d'air, aidant à ralentir l'appareil notamment à l'atterrissage. L'emploi combiné de ces surfaces mobiles, associé aux moteurs qui fournissent la poussée nécessaire, contribue à un pilotage précis et sûr. Cette conception évoluée est un résultat concret d’observations et essais dans l’aviation moderne.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Photographie historique montrant la fabrication de pièces d'avion dans une usine américaine, mettant en lumière le travail industriel sur les composants aérospatiaux.",
+            "image_caption": "Fabrication d’éléments mécaniques pour moteurs aéronautiques aux États-Unis, photo d’archive illustrant la production d’avions (illustration documentaire générale).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8bcca8228893f3e9e9a776382c7d4244baae4434e575b4b59873c411a3a2d5a9.jpg",
+            "image_credit": "Unknown authorUnknown author or not provided · U.S. National Archives and Records Administration · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Airplanes_-_Parts_-_Manufacturing_Berling_Magnetos_for_U.S._Government;_Erickson_Manufacturing_Co.,_Buffalo,_N.Y._Machining_frame_for_type_D-81_Berling_magneto_used_on_aeronautical_motors_-_NARA_-_17340879.jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-11",
+                    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/"
+                }
+            ],
+            "subject_id": "news-44b467047ef621f4b5d13ef681ce63ae",
+            "published_at": "2026-12-12",
+            "country": "Monde",
+            "source_published_at": "2026-12-11"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-db52e51d9468c1c1c737f801",
+            "title": "Les grandes chaînes alimentaires américaines réduisent l’élevage en cage",
+            "body": "Aux États-Unis, la proportion de poules élevées en cage a diminué notablement ces quinze dernières années. En effet, alors que 95 % des poules étaient enfermées dans des cages il y a quinze ans, près de la moitié des poules sont aujourd’hui élevées en plein air ou sans cage, notamment grâce à des engagements de grandes entreprises comme McDonald’s, désormais en cage-free intégral, et Costco en progression. Cette évolution a été possible par la mobilisation des consommateurs qui ont fait pression sur ces groupes pour améliorer le bien-être animal. Par ailleurs, des alternatives se développent, comme des solutions qui évitent la mise à mort des poussins mâles à leur naissance ou l’interdiction des cages de gestation dans certains pays.",
+            "category": "Initiatives positives",
+            "location": "États-Unis - Monde",
+            "image_description": "Des poules élevées en plein air dans une ferme",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale illustrant des poules élevées en plein air (Wikimedia Commons)",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c943bc9cd677eb776be6c342178fa8649985563b97b99558c64d3d5e0c2c1d83.jpg",
+            "image_credit": "Richard Humphrey · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Free_range_chickens_-_geograph.org.uk_-_1911974.jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-09",
+                    "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/"
+                }
+            ],
+            "subject_id": "news-a3f76bde446cd2c4943aab944a36baa8",
+            "published_at": "2026-12-12",
+            "country": "Monde",
+            "source_published_at": "2026-12-09"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-43ab776f7cad2ba3f6d06f0f",
+            "title": "Dans le Montana, des formations courtes facilitent l’accès rapide à des emplois recherchés",
+            "body": "Dans le Montana, un nouveau dispositif permet aux résidents ruraux d’obtenir rapidement des certifications pour des métiers en demande, notamment la soudure et les soins infirmiers. En fractionnant les diplômes existants en modules courts de quelques semaines, les étudiants peuvent décrocher une qualification professionnelle en quelques mois seulement. Ce programme, appelé Year-to-Career, a déjà formé 83 étudiants dont certains, comme une mère de famille qui a obtenu un emploi dans la soudure un mois après sa formation, bénéficient de salaires plus élevés et de meilleures conditions. Les formations non créditées peuvent ensuite être validées en crédits universitaires si le parcours se poursuit, rendant l’approche flexible. En favorisant une montée en compétence rapide dans les secteurs porteurs, ce dispositif répond au défi d’une population dispersée et d’un marché du travail exigeant dans les zones rurales du Montana.",
+            "category": "Initiatives positives",
+            "location": "Montana, États-Unis",
+            "image_description": "Apprentis soudeurs en formation dans une école spécialisée à Klein Aub, photo prise par Martin Hipangwa.",
+            "image_caption": "Illustration documentaire : apprentis artisans en soudure lors d’une séance de formation en atelier à Klein Aub (photo Wikimedia).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/b0b16748c39874a352bd678b4db668b55b47f56c36c108c5fc0d71b32106c5c3.jpg",
+            "image_credit": "Martin Hipangwa · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Preparing_future_artisans_Welding_artisans_in_training_at_Klein_Aub_Special_School_03.jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-10",
+                    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/"
+                }
+            ],
+            "subject_id": "news-cb678b5497190e887f94c43c37d8bcdf",
+            "published_at": "2026-12-12",
+            "country": "Monde",
+            "source_published_at": "2026-12-10"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-b66730e04e02430f734c6efa",
+            "title": "Les alligators : des animaux d’eau douce, pas marins",
+            "body": "Les alligators vivent principalement dans des environnements d’eau douce tels que les marais, les rivières, les lacs et les étangs. Bien qu’ils puissent tolérer l’eau salée pendant quelques heures à plusieurs jours, ces reptiles ne résident pas dans l’océan. Cette distinction est importante pour mieux comprendre leur biologie et gérer les interactions entre humains et faune sauvage. Elle évite notamment les confusions lors des activités aquatiques en milieu marin, où la présence d’alligators est très improbable. Cette précision est aussi utile pour la conservation des habitats adaptés à ces espèces. Ainsi, savoir que les alligators restent proches des eaux douces permet de mieux protéger leurs milieux de vie naturels.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Photographie montrant un exercice naval au large dans l’océan Atlantique avec un navire de transport amphibie USS San Antonio.",
+            "image_caption": "Photo documentaire générale : exercice militaire en mer avec le navire USS San Antonio, illustration visuelle sans rapport direct avec les alligators. (Crédit : U.S. Department of Defense Current Photos)",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/0b0f9bed2ad56cc6c57817a0a5b40505040bb20b379890aba1b8a5ee702cf7d8.jpg",
+            "image_credit": "U.S. Department of Defense Current Photos · 120201-M-NM369-043 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:120201-M-NM369-043_(6851846529).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · Do alligators live in the ocean?",
+                    "url": "https://oceanservice.noaa.gov/facts/alligator.html"
+                }
+            ],
+            "subject_id": "source-33d0c3437301a18b42300239adfe76cb",
+            "published_at": "2026-12-12",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-a98fec6a65130229757268bd",
+            "title": "La reproduction synchronisée des coraux, un mécanisme naturel de survie",
+            "body": "Chaque année, les coraux durs libèrent simultanément des gamètes (œufs et spermatozoïdes) dans l'océan, un phénomène qui ressemble à une neige colorée sous-marine. Cette synchronisation, influencée par la lune et la température de l'eau, est essentielle car les gamètes ne restent viables que quelques heures. En libérant leurs cellules reproductrices en masse, les coraux maximisent leurs chances de fécondation, malgré leur incapacité à se déplacer. Les embryons formés dérivent ensuite, parfois pendant des semaines, avant de s'ancrer au fond marin pour former de nouvelles colonies. Cette diversité génétique issue de la reproduction collective contribue à la résilience des récifs face aux stress environnementaux tels que le réchauffement et l'acidification des océans.",
+            "category": "Nature et animaux",
+            "location": "Océans du monde",
+            "image_description": "Photo montrant une étoile fragile (ruby brittle star) près d'un corail boulder dans la Flower Garden Banks National Marine Sanctuary, ce crustacé profite du phénomène de ponte des coraux.",
+            "image_caption": "Illustration documentaire générale : étoile fragile observée lors de la ponte de coraux dans une réserve marine. Crédit : Emma Hickerson/NOAA, Wikimedia Commons, domaine public.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/bb5f40f8d923bd9cfb32d75a9c3297ec9288894bf0a71c06e90070c49f0314fd.jpg",
+            "image_credit": "National Marine Sanctuaries · FGBNMS - Spawning Coral Brittle Star · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:FGBNMS_-_Spawning_Coral_Brittle_Star_(27226603653).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is coral spawning?",
+                    "url": "https://oceanservice.noaa.gov/facts/coral-spawning.html"
+                }
+            ],
+            "subject_id": "source-64b482ba427d1d6cae244fd2acb8f495",
+            "published_at": "2026-12-12",
+            "country": "Monde"
+        }
+    ]
+}

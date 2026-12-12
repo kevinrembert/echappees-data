@@ -1,0 +1,397 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-927d520326035be40fe52376",
+            "subject_id": "news-7068cafddba80a2605f1be2ec110cdf8",
+            "collected_at": "2026-12-12T14:47:32+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-11",
+                    "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/"
+                }
+            ],
+            "source_sha256": "368459a268388d1bfcb45ecb444d098bcb22dd79434b3ed6aec268c4c9e208b5",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Passive_Solar_Heating_-_I-80_Rest_Stop_Lyman_Wyoming_(53839198256).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "1160fb3f71e0f5b5f7b1e9e94fb86f46fe40c10f",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des maisons à Ladakh maintiennent une température intérieure confortable autour de 20°C en hiver, sans utiliser d'électricité, de panneaux solaires actifs ni de combustibles fossiles.",
+                "beneficiaries": "Les habitants de Ladakh vivant dans des zones froides en haute altitude, confrontés à des hivers intenses et coûteux en chauffage traditionnel."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Dans la région ensoleillée de Ladakh, en haute altitude, des architectes ont développé des bâtiments se chauffant passivement grâce au soleil.",
+                    "source_passages": [
+                        "How Himalayan Homes Stay Toasty Without Heaters Thanks to passive solar heating, buildings in cold, sunny Ladakh absorb heat by day and stay cozy through the night.",
+                        "Ray is using passive solar heating (PSH), a deceptively simple approach that uses the outer shell of the building — its walls, roof and windows — to absorb the sun’s heat during the day and prevent it from escaping after sunset.",
+                        "The technology has particular promise in a region that has around 325 sunny days a year, with solar radiation between 5.5 to 7.5 kilowatt-hours per square meter per day."
+                    ]
+                },
+                {
+                    "sentence": "Ils conçoivent des murs sud avec double vitrage qui absorbent la chaleur solaire durant la journée et la restituent lentement la nuit.",
+                    "source_passages": [
+                        "By: Geetanjali Krishna December 11, 2026 6 min read Cities + Towns The south-facing double-glazed wall of Sonam Wangchuk's house.",
+                        "Ray is using passive solar heating (PSH), a deceptively simple approach that uses the outer shell of the building — its walls, roof and windows — to absorb the sun’s heat during the day and prevent it from escaping after sunset.",
+                        "Wangchuk and his colleagues designed outer walls with glazed windows, thick inner walls that absorbed and stored heat, and well-insulated roofs and floors."
+                    ]
+                },
+                {
+                    "sentence": "Ces maisons conservent ainsi une température intérieure d’environ 20°C alors qu’il fait souvent bien en dessous de zéro dehors.",
+                    "source_passages": [
+                        "In this high-altitude region of India, he describes his creations as “magic.” “Without using electricity, solar panels or even burning fossil fuels, the buildings I’m building will maintain an indoor temperature of around 68°F when it is snowing and below 10°F outside,” he says.",
+                        "Ray is using passive solar heating (PSH), a deceptively simple approach that uses the outer shell of the building — its walls, roof and windows — to absorb the sun’s heat during the day and prevent it from escaping after sunset.",
+                        "Wangchuk and his colleagues designed outer walls with glazed windows, thick inner walls that absorbed and stored heat, and well-insulated roofs and floors."
+                    ]
+                },
+                {
+                    "sentence": "L’isolation des toits et des planchers vient compléter l’effet thermique.",
+                    "source_passages": [
+                        "Wangchuk and his colleagues designed outer walls with glazed windows, thick inner walls that absorbed and stored heat, and well-insulated roofs and floors.",
+                        "“Just like a good jacket, hat and boots!” quips architect Amey Mahakalkar, who designed and built PSH structures in HIAL for three years before he left in the summer of 2026."
+                    ]
+                },
+                {
+                    "sentence": "Ce système ne recourt ni à l’électricité ni à des combustibles, ce qui diminue la charge liée à la collecte de bois et l’exposition à la fumée des feux traditionnels.",
+                    "source_passages": [
+                        "Credit: Geetanjali Krishna In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money.",
+                        "It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce.",
+                        "In this high-altitude region of India, he describes his creations as “magic.” “Without using electricity, solar panels or even burning fossil fuels, the buildings I’m building will maintain an indoor temperature of around 68°F when it is snowing and below 10°F outside,” he says.",
+                        "Ray is using passive solar heating (PSH), a deceptively simple approach that uses the outer shell of the building — its walls, roof and windows — to absorb the sun’s heat during the day and prevent it from escaping after sunset.",
+                        "Wangchuk and his colleagues designed outer walls with glazed windows, thick inner walls that absorbed and stored heat, and well-insulated roofs and floors."
+                    ]
+                },
+                {
+                    "sentence": "Cette technique, fondée sur des principes anciens, s’adapte ici aux styles architecturaux locaux pour être acceptée et durable.",
+                    "source_passages": [
+                        "Scientist and inventor Sonam Wangchuk, who adapted passive solar heating to Indian conditions and local architectural styles at the Himalayan Institute of Alternatives, Ladakh (HIAL) in the 1990s, believes the approach could transform how the region builds for the cold, and reduce the state’s dependence on electricity and fossil fuels.",
+                        "“We observed that soon after these houses were built, usually subsidized or fully financed by some international NGOs, people would knock down the black outer wall,” Wangchuk says.",
+                        "The lesson was that the designs had to be not just energy efficient, but also capable of being seamlessly integrated into the local architectural idiom."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-155f46d54ef95c732eceb40a",
+            "subject_id": "news-44b467047ef621f4b5d13ef681ce63ae",
+            "collected_at": "2026-12-12T14:47:51+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-11",
+                    "url": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/"
+                }
+            ],
+            "source_sha256": "77bfb6601c773c9b8c958ec2c81b77c782ffced125a6f9a0b671f567429a3939",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Airplanes_-_Parts_-_Manufacturing_Berling_Magnetos_for_U.S._Government;_Erickson_Manufacturing_Co.,_Buffalo,_N.Y._Machining_frame_for_type_D-81_Berling_magneto_used_on_aeronautical_motors_-_NARA_-_17340879.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "4b1918266ee7570bb06ebd149aed2e06735943da",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les avions modernes utilisent des dispositifs aérodynamiques mobiles comme les ailerons, les volets, et les spoilers pour modifier la portance et la résistance à l'air, améliorant la sécurité et l'efficacité des phases de décollage, vol et atterrissage.",
+                "beneficiaries": "Les passagers, l'équipage, et les compagnies aériennes bénéficient de ces innovations qui rendent les vols plus sûrs et plus économiques."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les ailes des avions ne sont pas rigides ; elles intègrent plusieurs parties mobiles qui modifient leur forme et leurs forces en vol.",
+                    "source_passages": [
+                        "Flaps and Spoilers The wings have additional hinged, rear sections near the body that are called flaps.",
+                        "Flaps are deployed downward on takeoff and landing to increase the amount of force produced by the wing.",
+                        "On some aircraft, the front part of the wing will also deflect.",
+                        "Slats are used at takeoff and landing to produce additional force."
+                    ]
+                },
+                {
+                    "sentence": "Les volets, situés près du fuselage, se déploient lors du décollage et de l'atterrissage pour augmenter la portance, ce qui permet de voler à basse vitesse sans perdre d'altitude.",
+                    "source_passages": [
+                        "Flaps and Spoilers The wings have additional hinged, rear sections near the body that are called flaps.",
+                        "Flaps are deployed downward on takeoff and landing to increase the amount of force produced by the wing."
+                    ]
+                },
+                {
+                    "sentence": "Les ailerons, placés sur les extrémités des ailes, permettent de contrôler l'inclinaison de l'avion, facilitant les virages.",
+                    "source_passages": [
+                        "The outboard hinged part of the wing is called the aileron; it is used to roll the wings from side to side."
+                    ]
+                },
+                {
+                    "sentence": "Les spoilers, quant à eux, réduisent la portance en perturbant le flux d'air, aidant à ralentir l'appareil notamment à l'atterrissage.",
+                    "source_passages": [
+                        "Spoilers are small plates that are used to disrupt the flow over the wing and to change the amount of force by decreasing the lift when the spoiler is deployed.",
+                        "The spoilers are also used during landing to slow the plane down and to counteract the flaps when the aircraft is on the ground."
+                    ]
+                },
+                {
+                    "sentence": "L'emploi combiné de ces surfaces mobiles, associé aux moteurs qui fournissent la poussée nécessaire, contribue à un pilotage précis et sûr.",
+                    "source_passages": [
+                        "The turbine engines, which are located beneath the wings, provide the thrust to overcome drag and push the airplane forward through the air.",
+                        "The outboard hinged part of the wing is called the aileron; it is used to roll the wings from side to side.",
+                        "Spoilers are small plates that are used to disrupt the flow over the wing and to change the amount of force by decreasing the lift when the spoiler is deployed.",
+                        "The spoilers are also used during landing to slow the plane down and to counteract the flaps when the aircraft is on the ground."
+                    ]
+                },
+                {
+                    "sentence": "Cette conception évoluée est un résultat concret d’observations et essais dans l’aviation moderne.",
+                    "source_passages": [
+                        "Individual aircraft may be configured quite differently from this airliner."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-db52e51d9468c1c1c737f801",
+            "subject_id": "news-a3f76bde446cd2c4943aab944a36baa8",
+            "collected_at": "2026-12-12T14:49:02+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-09",
+                    "url": "https://reasonstobecheerful.world/what-were-reading-future-without-factory-farms/"
+                }
+            ],
+            "source_sha256": "fc3cdaf4ca00c44353c5e72dbf32ea82c3bfda3006affbd13afb42095aec1835",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Free_range_chickens_-_geograph.org.uk_-_1911974.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "745814d6f0997ac2413959982b7fe725c2a5ff2a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La réduction significative de l'élevage en cage aux États-Unis, avec près de 50 % de poules élevées en plein air, grâce à la mobilisation des consommateurs et l'engagement des grandes chaînes alimentaires comme McDonald's.",
+                "beneficiaries": "Les poules et autres animaux d'élevage concernés par de meilleures conditions de vie, ainsi que les consommateurs sensibilisés à l'éthique animale."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Aux États-Unis, la proportion de poules élevées en cage a diminué notablement ces quinze dernières années.",
+                    "source_passages": [
+                        "Bollard points out that major progress has been made: Fifteen years ago, 95 percent of hens in the U.S.",
+                        "were kept in cages."
+                    ]
+                },
+                {
+                    "sentence": "En effet, alors que 95 % des poules étaient enfermées dans des cages il y a quinze ans, près de la moitié des poules sont aujourd’hui élevées en plein air ou sans cage, notamment grâce à des engagements de grandes entreprises comme McDonald’s, désormais en cage-free intégral, et Costco en progression.",
+                    "source_passages": [
+                        "“Then advocates went to the biggest food companies — to Costco, to McDonald’s — and mobilized their consumers to get them to make pledges to go cage-free,” explains Bollard.",
+                        "Today, McDonald’s in the U.S.",
+                        "is completely cage-free, and Costco is on its way — and the U.S.",
+                        "as a whole is nearly 50 percent cage-free."
+                    ]
+                },
+                {
+                    "sentence": "Cette évolution a été possible par la mobilisation des consommateurs qui ont fait pression sur ces groupes pour améliorer le bien-être animal.",
+                    "source_passages": [
+                        "“Then advocates went to the biggest food companies — to Costco, to McDonald’s — and mobilized their consumers to get them to make pledges to go cage-free,” explains Bollard.",
+                        "Michaela says: This interview about animal welfare is encouraging.",
+                        "Bollard is laying out solutions for minimizing suffering.",
+                        "I’ve stopped eating meat after reporting on factory farming, but Bollard is realistic in saying most people won’t go vegan, yet most people agree that pigs in gestation cages and chicken in cages are cruel."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, des alternatives se développent, comme des solutions qui évitent la mise à mort des poussins mâles à leur naissance ou l’interdiction des cages de gestation dans certains pays.",
+                    "source_passages": [
+                        "Awareness campaigns have actually been successful.",
+                        "For instance, there are now solutions for not killing male chicks the first day they are born and some countries are banning gestation cages."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-43ab776f7cad2ba3f6d06f0f",
+            "subject_id": "news-cb678b5497190e887f94c43c37d8bcdf",
+            "collected_at": "2026-12-12T14:49:22+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-10",
+                    "url": "https://reasonstobecheerful.world/montana-college-microcredentials/"
+                }
+            ],
+            "source_sha256": "f490b199f9546a989e87b12e64be56bb6a50fd6b608799c5f7827e52f3375404",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Preparing_future_artisans_Welding_artisans_in_training_at_Klein_Aub_Special_School_03.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "211af3ab9c8532847b1679c7bd7a13ef118eb2da",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un programme universitaire intensif réduit de moitié la durée de formation nécessaire pour accéder à des métiers en forte demande comme la soudure ou l’aide-soignant en milieu rural.",
+                "beneficiaries": "Les habitants des zones rurales du Montana qui cherchent une reconversion professionnelle rapide vers des emplois qualifiés."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Dans le Montana, un nouveau dispositif permet aux résidents ruraux d’obtenir rapidement des certifications pour des métiers en demande, notamment la soudure et les soins infirmiers.",
+                    "source_passages": [
+                        "Montana’s Speedy New Path to In-Demand Jobs With short, intensive college classes, rural residents can get certified right away to work in fields from nursing to welding.",
+                        "Or click here to choose exactly which ones you want While the category of microcredentials has existed for the last 15 years, and job training programs much longer than that, Montana’s attempt is a big swing to fix a perennial problem: how to get a workforce ready to fill in-demand careers in a rural state, where great distances can lead to difficulty matching workers’ skills with in-demand jobs.",
+                        "“It’s low stakes” because students get to “test the waters” by taking a short class to see if they like the type of work, said Quincie Jones, the executive director of career and technical education at Great Falls College.",
+                        "Most students don’t pay for class out of pocket, getting a grant or employer to cover the costs, she added."
+                    ]
+                },
+                {
+                    "sentence": "En fractionnant les diplômes existants en modules courts de quelques semaines, les étudiants peuvent décrocher une qualification professionnelle en quelques mois seulement.",
+                    "source_passages": [
+                        "“We take associate degree programs that already exist and chop them in half” to get students ready for entry-level jobs in fields that can become careers, said Minzi A.",
+                        "The shortened college classes, ranging from nursing to construction trades to education, are noncredit but can become credit-bearing if students continue their education.",
+                        "Most students don’t pay for class out of pocket, getting a grant or employer to cover the costs, she added.",
+                        "If a student wants to continue their education after one course, the college will turn their experience into college credits through its policy for prior learning.",
+                        "The Year-to-Career program breaks the path into segments."
+                    ]
+                },
+                {
+                    "sentence": "Ce programme, appelé Year-to-Career, a déjà formé 83 étudiants dont certains, comme une mère de famille qui a obtenu un emploi dans la soudure un mois après sa formation, bénéficient de salaires plus élevés et de meilleures conditions.",
+                    "source_passages": [
+                        "McCann is one of 83 students in the first year of the Montana Year-to-Career Initiative, an effort that aims to train students for in-demand jobs and get them into the workforce quickly.",
+                        "The 35-year-old former stay-at-home mom was newly divorced and working a low-paying job in health care when she learned about a seven-week welding program offered by Great Falls College.",
+                        "This is my career path.” Just a month after finishing her class and earning a certificate in structural welding, McCann got a full-time job as a welder’s helper with WMK & Co., a steel fabrication, erection and design company based in Great Falls.",
+                        "She’s now getting full benefits and making more than the $20 an hour she earned as a health aide."
+                    ]
+                },
+                {
+                    "sentence": "Les formations non créditées peuvent ensuite être validées en crédits universitaires si le parcours se poursuit, rendant l’approche flexible.",
+                    "source_passages": [
+                        "The shortened college classes, ranging from nursing to construction trades to education, are noncredit but can become credit-bearing if students continue their education.",
+                        "If a student wants to continue their education after one course, the college will turn their experience into college credits through its policy for prior learning."
+                    ]
+                },
+                {
+                    "sentence": "En favorisant une montée en compétence rapide dans les secteurs porteurs, ce dispositif répond au défi d’une population dispersée et d’un marché du travail exigeant dans les zones rurales du Montana.",
+                    "source_passages": [
+                        "Or click here to choose exactly which ones you want While the category of microcredentials has existed for the last 15 years, and job training programs much longer than that, Montana’s attempt is a big swing to fix a perennial problem: how to get a workforce ready to fill in-demand careers in a rural state, where great distances can lead to difficulty matching workers’ skills with in-demand jobs."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b66730e04e02430f734c6efa",
+            "subject_id": "source-33d0c3437301a18b42300239adfe76cb",
+            "collected_at": "2026-12-12T14:49:41+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · Do alligators live in the ocean?",
+                    "url": "https://oceanservice.noaa.gov/facts/alligator.html"
+                }
+            ],
+            "source_sha256": "0bab624137ddd4edc70c0a832c86a2b2dcfca2bbabd7e7f314e4252b481c975f",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:120201-M-NM369-043_(6851846529).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "5cd4f465c6af2332189d88b6667cb0c6a5215fbf",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La compréhension claire que les alligators sont des animaux d'eau douce qui ne vivent pas en milieu marin aide à mieux situer leur habitat naturel et à éviter les confusions.",
+                "beneficiaries": "les amateurs de nature, les baigneurs, les gestionnaires d'espaces naturels, ainsi que les écosystèmes d'eau douce"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les alligators vivent principalement dans des environnements d’eau douce tels que les marais, les rivières, les lacs et les étangs.",
+                    "source_passages": [
+                        "Alligators are primarily freshwater animals and they do not live in the ocean.",
+                        "While alligators can tolerate salt water for a few hours or even days, they are primarily freshwater animals, living in swampy areas, rivers, streams, lakes, and ponds."
+                    ]
+                },
+                {
+                    "sentence": "Bien qu’ils puissent tolérer l’eau salée pendant quelques heures à plusieurs jours, ces reptiles ne résident pas dans l’océan.",
+                    "source_passages": [
+                        "Alligators are primarily freshwater animals and they do not live in the ocean.",
+                        "While alligators can tolerate salt water for a few hours or even days, they are primarily freshwater animals, living in swampy areas, rivers, streams, lakes, and ponds."
+                    ]
+                },
+                {
+                    "sentence": "Cette distinction est importante pour mieux comprendre leur biologie et gérer les interactions entre humains et faune sauvage.",
+                    "source_passages": [
+                        "Alligators are primarily freshwater animals and they do not live in the ocean.",
+                        "While alligators can tolerate salt water for a few hours or even days, they are primarily freshwater animals, living in swampy areas, rivers, streams, lakes, and ponds."
+                    ]
+                },
+                {
+                    "sentence": "Elle évite notamment les confusions lors des activités aquatiques en milieu marin, où la présence d’alligators est très improbable.",
+                    "source_passages": [
+                        "Alligators are primarily freshwater animals and they do not live in the ocean.",
+                        "While alligators can tolerate salt water for a few hours or even days, they are primarily freshwater animals, living in swampy areas, rivers, streams, lakes, and ponds."
+                    ]
+                },
+                {
+                    "sentence": "Cette précision est aussi utile pour la conservation des habitats adaptés à ces espèces.",
+                    "source_passages": [
+                        "Alligators are primarily freshwater animals and they do not live in the ocean.",
+                        "While alligators can tolerate salt water for a few hours or even days, they are primarily freshwater animals, living in swampy areas, rivers, streams, lakes, and ponds."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, savoir que les alligators restent proches des eaux douces permet de mieux protéger leurs milieux de vie naturels.",
+                    "source_passages": [
+                        "Alligators are primarily freshwater animals and they do not live in the ocean.",
+                        "While alligators can tolerate salt water for a few hours or even days, they are primarily freshwater animals, living in swampy areas, rivers, streams, lakes, and ponds."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-a98fec6a65130229757268bd",
+            "subject_id": "source-64b482ba427d1d6cae244fd2acb8f495",
+            "collected_at": "2026-12-12T14:49:52+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is coral spawning?",
+                    "url": "https://oceanservice.noaa.gov/facts/coral-spawning.html"
+                }
+            ],
+            "source_sha256": "ba8b0d949f0128c43333271df5ca67df60a650b198cc78c63ee6d7b06bb3c830",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:FGBNMS_-_Spawning_Coral_Brittle_Star_(27226603653).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "c430424592fcbacd069763c26ad04a809d1de9e7",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les colonies de coraux réussissent à se reproduire grâce à la synchronisation du lâcher massif de leurs œufs et spermatozoïdes dans l'eau, ce qui augmente les chances de fertilisation malgré la mobilité limitée de ces animaux.",
+                "beneficiaries": "Les coraux eux-mêmes bénéficient de cette reproduction synchronisée qui favorise la diversité génétique et la survie face à des conditions environnementales changeantes."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Chaque année, les coraux durs libèrent simultanément des gamètes (œufs et spermatozoïdes) dans l'océan, un phénomène qui ressemble à une neige colorée sous-marine.",
+                    "source_passages": [
+                        "Transcript Once a year, on cues from the lunar cycle and the water temperature, entire colonies of coral reefs simultaneously release their tiny eggs and sperm, called gametes, into the ocean.",
+                        "The phenomenon brings to mind an underwater blizzard with billions of colorful flakes cascading in white, yellow, red, and orange."
+                    ]
+                },
+                {
+                    "sentence": "Cette synchronisation, influencée par la lune et la température de l'eau, est essentielle car les gamètes ne restent viables que quelques heures.",
+                    "source_passages": [
+                        "Transcript Once a year, on cues from the lunar cycle and the water temperature, entire colonies of coral reefs simultaneously release their tiny eggs and sperm, called gametes, into the ocean.",
+                        "In ways that scientists still do not fully understand, mature corals release their gametes all at the same time.",
+                        "This synchrony is crucial, because the gametes of most coral species are viable for only a few hours."
+                    ]
+                },
+                {
+                    "sentence": "En libérant leurs cellules reproductrices en masse, les coraux maximisent leurs chances de fécondation, malgré leur incapacité à se déplacer.",
+                    "source_passages": [
+                        "But they can't move around the ocean floor.",
+                        "So, how, exactly, do they find mates?",
+                        "But they can’t move around the ocean floor - so, how, exactly, do they find mates?",
+                        "Reef-building corals, also known as “stony” or “hard” corals, reproduce in several ways - one of the most common of which is broadcast spawning.",
+                        "This bizarre and beautiful phenomenon starts when male and female corals release reproductive cells, called gametes, into the water."
+                    ]
+                },
+                {
+                    "sentence": "Les embryons formés dérivent ensuite, parfois pendant des semaines, avant de s'ancrer au fond marin pour former de nouvelles colonies.",
+                    "source_passages": [
+                        "When a coral egg and sperm join together as an embryo, they develop into a coral larva, called a planula.",
+                        "Planulae float in the ocean, some for days and some for weeks, before dropping to the ocean floor."
+                    ]
+                },
+                {
+                    "sentence": "Cette diversité génétique issue de la reproduction collective contribue à la résilience des récifs face aux stress environnementaux tels que le réchauffement et l'acidification des océans.",
+                    "source_passages": [
+                        "With all the corals on a reef releasing gametes at the same time, there’s a better chance of escaping hungry predators and a greater possibility that many different genetic combinations may form.",
+                        "More genetic diversity means there’s a better chance that at least some of the new corals have gene combinations that will help them survive extreme temperatures or diseases.",
+                        "And with rising ocean temperatures and increasing acidification, it’s important for corals to be as resilient as possible."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
