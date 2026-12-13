@@ -1,0 +1,57 @@
+{
+    "schema_version": 1,
+    "id": "generated-e16f1fed449c5feee2cc",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-2ff42313c6c0a0a402fa6972",
+            "title": "L’ornithorynque, un mammifère à l’alimentation adaptée grâce à ses électrorécepteurs",
+            "body": "L’ornithorynque est un mammifère australien qui allie plusieurs caractéristiques étonnantes, comme son bec en forme de canard et sa queue rappelant le castor. Parmi ses adaptations, il possède des électrorécepteurs dans son bec qui lui permettent de détecter les faibles impulsions électriques émises par ses proies, telles que les insectes, mollusques et vers, alors qu'il chasse sous l'eau. Durant sa plongée, l’ornithorynque ferme ses narines pour rester immergé jusqu’à deux minutes. Ne possédant pas de dents, il stocke ses proies dans des poches situées dans ses joues. Une fois à la surface, il utilise du gravier avalé pour écraser sa nourriture avant de l’avaler. Ce mécanisme précis améliore son efficacité alimentaire dans ses habitats d’eau douce et estuaires australiens.",
+            "category": "Nature et animaux",
+            "location": "Australie",
+            "image_description": "Mary Martin, biologiste spécialisée en faune aquatique, photographiée dans un contexte professionnel lié à la conservation.",
+            "image_caption": "Photo documentaire générale de Mary Martin, biologiste spécialiste de la faune, illustrant les professionnels impliqués dans l’étude de l’ornithorynque.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/da8db16bb8afb7250cb965c387ff7d2f4d5bf6553fbf6dc008e4c9256043964c.jpg",
+            "image_credit": "Pacific Southwest Region USFWS from Sacramento, US · Mary Martin · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mary_Martin_(33039792432).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is a platypus?",
+                    "url": "https://oceanservice.noaa.gov/facts/platypus.html"
+                }
+            ],
+            "subject_id": "source-1bf2ecae43f2f3a21f101af255da8828",
+            "published_at": "2026-12-13",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-bbc9b1f1e1433070c199a738",
+            "title": "Comment se forme le sable : un lent processus naturel entre roche et vie marine",
+            "body": "Le sable est le résultat d’une décomposition étalée sur des milliers voire millions d’années, combinant la désagrégation des roches et la contribution d’organismes marins. Les minéraux comme le quartz subissent une fragmentation progressive en descendant des montagnes vers la mer, via rivières et courants, puis sous l’effet des vagues. Parallèlement, certains êtres vivants jouent un rôle actif, comme le poisson-perroquet qui broie du corail mort pour excréter du sable blanc. Ce mélange de sources géologiques et biologiques crée la diversité des plages, du sable tan typique aux plages volcaniques noires, ou encore aux teintes rosées liées aux foraminifères marins. Ce processus illustre les interactions complexes qui façonnent les littoraux et soutiennent leurs écosystèmes.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Avalanche de sable et ondulations sur une dune du parc national des Great Sand Dunes, montrant les mouvements lents et les formes portées par le vent.",
+            "image_caption": "Illustration documentaire générale : un pan de dune dans le parc national des Great Sand Dunes, Colorado, États-Unis, avec avalanches lentes et rides de sable. Photo NPS/Andrew Valdez, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/66d8ceb2860d16e705985a0b56542169671bf3430956b984d2fea3c70a57808a.jpg",
+            "image_credit": "Great Sand Dunes National Park and Preserve · Sand Avalanche and Ripples · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sand_Avalanche_and_Ripples_(39428290505).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · How does sand form?",
+                    "url": "https://oceanservice.noaa.gov/facts/sand.html"
+                }
+            ],
+            "subject_id": "source-30a21a8c556b72f4e272a64924264ee7",
+            "published_at": "2026-12-13",
+            "country": "Monde"
+        }
+    ]
+}

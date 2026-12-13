@@ -1596,17 +1596,18 @@
             "month": "2026-12",
             "date": "2026-12-13",
             "mode": "daily",
-            "status": "reserved",
+            "status": "completed",
             "quota_date": "2026-12-13",
             "quota_timezone": "Europe/Paris",
             "count": 10,
             "max_calls": 60,
-            "calls": 0,
-            "charged_usd": 0,
-            "reserved_usd": 0.847105,
-            "input_tokens": 0,
-            "output_tokens": 0,
-            "config_sha256": "6af6f4057128b4243d2830d8457a55a4cd1c435926105394315853b8fb13c2a2"
+            "calls": 29,
+            "charged_usd": 0.022623200000000017,
+            "reserved_usd": 0.022624,
+            "input_tokens": 45290,
+            "output_tokens": 2817,
+            "config_sha256": "6af6f4057128b4243d2830d8457a55a4cd1c435926105394315853b8fb13c2a2",
+            "published_count": 2
         }
     }
 }
