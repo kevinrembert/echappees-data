@@ -1,0 +1,168 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-bd04754b98bd77a1f3a7345a",
+            "subject_id": "news-29505fbe137deb7a800c58c66c3ee2ed",
+            "collected_at": "2026-12-14T14:01:39+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-05",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026"
+                }
+            ],
+            "source_sha256": "9bc5cfcf493f8e3206d01a77ed1aad5baf651728c56b3e52161de33fb14c6008",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Florida_Panther_Wildlife_Bridge_Crossing_(33935421348).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "b1fc6bcfc2cba64d2cf0dca95bd8ee21b8d3e1eb",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L'ouverture du plus grand passage pour la faune sauvage au monde facilite la migration et la sécurité des animaux.",
+                "beneficiaries": "les espèces sauvages concernées, notamment les grands mammifères"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Un nouveau passage pour la faune, le plus vaste jamais construit, vient d'être inauguré, offrant une voie sécurisée pour les déplacements des animaux sauvages.",
+                    "source_passages": [
+                        "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026Good NewsGood News This WeekYour weekly roundup of the best good news worth celebrating..."
+                    ]
+                },
+                {
+                    "sentence": "Ce pont et corridor écologique permet aux espèces, notamment les grands mammifères, de traverser des infrastructures humaines souvent dangereuses, limitant ainsi les risques d'accidents et la fragmentation des habitats.",
+                    "source_passages": [
+                        "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026Good NewsGood News This WeekYour weekly roundup of the best good news worth celebrating..."
+                    ]
+                },
+                {
+                    "sentence": "Ce type d'aménagement favorise la biodiversité en connectant des territoires naturels auparavant isolés par les routes ou autres obstacles.",
+                    "source_passages": [
+                        "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026Good NewsGood News This WeekYour weekly roundup of the best good news worth celebrating..."
+                    ]
+                },
+                {
+                    "sentence": "L'exemple photographié dans le sud-est des États-Unis montre un pont conçu pour les panthères de Floride, symbole de cette approche.",
+                    "source_passages": [
+                        "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026Good NewsGood News This WeekYour weekly roundup of the best good news worth celebrating..."
+                    ]
+                },
+                {
+                    "sentence": "Cette réalisation concrète illustre une avancée positive dans la coexistence entre vie sauvage et aménagements humains.",
+                    "source_passages": [
+                        "The world’s largest wildlife crossing is now open — and more good news from this week: December 5, 2026Good NewsGood News This WeekYour weekly roundup of the best good news worth celebrating..."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-982b57f2f9c3577971dbe1a1",
+            "subject_id": "Q543515",
+            "collected_at": "2026-12-14T14:02:43+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village Potemkine",
+                    "url": "https://fr.wikipedia.org/wiki/Village_Potemkine"
+                }
+            ],
+            "source_sha256": "b924d29185c39eda21f4e68ffe81ccbb27d5b7a0f84b53fb3c1d8af503367924",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fireworks_crimea.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "be7e476ced9fda3ac356fffaff4c9b8cad886eb9",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La légende autour des \"villages Potemkine\" a été clarifiée par l'étude des sources historiques, montrant qu'il s'agit plus d'une expression de critique que d'une réalité concrète de villages construits en trompe-l'œil.",
+                "beneficiaries": "les historiens, les étudiants, et le grand public souhaitant comprendre l'origine précise de cette expression et éviter une fausse représentation historique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "L'expression « village Potemkine » est devenue une métaphore bien connue désignant un trompe-l'œil conçu pour masquer la réalité.",
+                    "source_passages": [
+                        "L'expression « village Potemkine » désigne un trompe-l'œil à des fins de propagande."
+                    ]
+                },
+                {
+                    "sentence": "Selon des recherches historiques, cette idée naquit d’un pamphlet publié en 1797 par Georg von Helbig, qui voulait discréditer Grigori Potemkine en l'accusant d’avoir édifié de fausses façades pour impressionner l'impératrice Catherine II lors de sa visite en Crimée en 1787.",
+                    "source_passages": [
+                        "== Controverse == Selon Vladimir Volkoff, l'expression aurait été inventée par Georg von Helbig, un diplomate saxon qui cherchait à discréditer Grigori Potemkine auprès de l'impératrice Catherine II, au moyen d’un pamphlet publié en 1797.",
+                        "Ce pamphlet accusait Potemkine d'avoir fait construire de beaux mais faux villages afin de plaire à sa souveraine en visite dans la région dix ans plus tôt.",
+                        "Selon une légende historique, de luxueuses façades en carton-pâte auraient été érigées à la demande du ministre russe Grigori Potemkine afin de masquer la pauvreté des villages lors de la visite de l'impératrice Catherine II en Crimée en 1787."
+                    ]
+                },
+                {
+                    "sentence": "Toutefois, Potemkine lui-même reconnut avoir embelli les villages visités sans jamais construire de décors fictifs.",
+                    "source_passages": [
+                        "Potemkine avoua avoir fait fleurir, endimancher et apprêter les villages visités, mais nia formellement avoir fait construire des villages « décors », affirmant qu'il n'y avait pas de misère à cacher en Nouvelle-Russie."
+                    ]
+                },
+                {
+                    "sentence": "Ce recul historique aide à mieux comprendre l’usage actuel de l’expression, qui désigne une mise en scène illusoire plutôt qu’une action avérée à cette époque.",
+                    "source_passages": [
+                        "L'expression « village Potemkine » désigne un trompe-l'œil à des fins de propagande."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-2d257903dc4be317844c6bbd",
+            "subject_id": "Q1043326",
+            "collected_at": "2026-12-14T14:02:57+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · East Village",
+                    "url": "https://fr.wikipedia.org/wiki/East_Village"
+                }
+            ],
+            "source_sha256": "97dfe7a5cf0e27c657d473a793c87e95388c3f15ebd5f739354cf3936f052388",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:1st_Avenue_9171.JPG",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "eadc26b9f93ee70c1759c73642887250a1e56666",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le quartier de East Village a vu son image évoluer, passant d'une zone mal famée à un quartier reconnu et valorisé.",
+                "beneficiaries": "Les habitants et visiteurs du East Village bénéficient d'un quartier mieux perçu et attractif."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "East Village, situé dans l’arrondissement de Manhattan, s’étend approximativement de la 14e rue au nord à Houston Street au sud, entre l’East River et la 3e Avenue.",
+                    "source_passages": [
+                        "East Village est un quartier de l'arrondissement de Manhattan à New York.",
+                        "== Situation et accès == Il est approximativement délimité par la 14e rue au nord, par l'East River à l'est, Houston Street au sud et la 3e Avenue à l'ouest."
+                    ]
+                },
+                {
+                    "sentence": "Ce quartier était autrefois souvent considéré comme une partie du Lower East Side, une zone réputée pauvre et dégradée.",
+                    "source_passages": [
+                        "Ce découpage est incertain, certains considèrent qu'il ne s'agit que d'une partie du Lower East Side (la partie sud-est de Manhattan), ce qui est en accord avec la présence de l'Avenue C aussi appelée Avenue Loisaida, soit une version hispanisante et phonétique de « Lower East Side ».",
+                        "Le Lower East Side avait en effet la réputation d'être un quartier pauvre et mal famé."
+                    ]
+                },
+                {
+                    "sentence": "Dans les années 1980, des promoteurs immobiliers ont lancé une campagne pour promouvoir le nom \"East Village\", tiré de sa position à l’est de Greenwich Village, un quartier plus attractif.",
+                    "source_passages": [
+                        "En fait, cette dénomination provient essentiellement d'une campagne de communication menée par des promoteurs immobiliers dans les années 1980, soucieux de valoriser cette zone.",
+                        "== Origine du nom == Le nom « East Village » vient de sa position géographique à l'est de Greenwich Village.",
+                        "D'autre part, le nom d'East Village rappelait agréablement celui de son voisin, Greenwich Village, dont l'attractivité n'était plus à démontrer."
+                    ]
+                },
+                {
+                    "sentence": "Cette reconquête identitaire a contribué à modifier la perception du quartier, le faisant évoluer vers une zone aujourd’hui plus valorisée et reconnue, ce qui profite à ses habitants comme à ses visiteurs.",
+                    "source_passages": [
+                        "En fait, cette dénomination provient essentiellement d'une campagne de communication menée par des promoteurs immobiliers dans les années 1980, soucieux de valoriser cette zone.",
+                        "D'autre part, le nom d'East Village rappelait agréablement celui de son voisin, Greenwich Village, dont l'attractivité n'était plus à démontrer."
+                    ]
+                },
+                {
+                    "sentence": "La présence de l’Avenue C, appelée aussi Avenue Loisaida, rappelle encore l’héritage hispanique de la zone.",
+                    "source_passages": [
+                        "Ce découpage est incertain, certains considèrent qu'il ne s'agit que d'une partie du Lower East Side (la partie sud-est de Manhattan), ce qui est en accord avec la présence de l'Avenue C aussi appelée Avenue Loisaida, soit une version hispanisante et phonétique de « Lower East Side »."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

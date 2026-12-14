@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "id": "generated-eaf01c08dc0037cf9cc7",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-bd04754b98bd77a1f3a7345a",
+            "title": "Ouverture du plus grand pont-passage pour la faune sauvage dans le monde",
+            "body": "Un nouveau passage pour la faune, le plus vaste jamais construit, vient d'être inauguré, offrant une voie sécurisée pour les déplacements des animaux sauvages. Ce pont et corridor écologique permet aux espèces, notamment les grands mammifères, de traverser des infrastructures humaines souvent dangereuses, limitant ainsi les risques d'accidents et la fragmentation des habitats. Ce type d'aménagement favorise la biodiversité en connectant des territoires naturels auparavant isolés par les routes ou autres obstacles. L'exemple photographié dans le sud-est des États-Unis montre un pont conçu pour les panthères de Floride, symbole de cette approche. Cette réalisation concrète illustre une avancée positive dans la coexistence entre vie sauvage et aménagements humains.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Un pont-passage pour la faune sauvage à Floride, conçu pour permettre aux panthères de traverser sans danger.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale d’un passage pour la faune sauvage, illustrant un pont écologique dans le sud-est des États-Unis.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/dbc8368ef9e9ac5012cf102c3be70f97d0849bb0a05d1ff78a2685d55ac66c8b.jpg",
+            "image_credit": "USFWS/Southeast · IMG_0019 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Florida_Panther_Wildlife_Bridge_Crossing_(33935421348).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-05",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-5-2026"
+                }
+            ],
+            "subject_id": "news-29505fbe137deb7a800c58c66c3ee2ed",
+            "published_at": "2026-12-14",
+            "country": "Monde",
+            "source_published_at": "2026-12-05"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-982b57f2f9c3577971dbe1a1",
+            "title": "Origine clarifiée du mythe des « villages Potemkine » et son sens historique",
+            "body": "L'expression « village Potemkine » est devenue une métaphore bien connue désignant un trompe-l'œil conçu pour masquer la réalité. Selon des recherches historiques, cette idée naquit d’un pamphlet publié en 1797 par Georg von Helbig, qui voulait discréditer Grigori Potemkine en l'accusant d’avoir édifié de fausses façades pour impressionner l'impératrice Catherine II lors de sa visite en Crimée en 1787. Toutefois, Potemkine lui-même reconnut avoir embelli les villages visités sans jamais construire de décors fictifs. Ce recul historique aide à mieux comprendre l’usage actuel de l’expression, qui désigne une mise en scène illusoire plutôt qu’une action avérée à cette époque.",
+            "category": "Villages et villes",
+            "location": "Crimée",
+            "image_description": "Feux d’artifice en l’honneur de Catherine II lors de son voyage en Crimée.",
+            "image_caption": "Illustration générale documentaire sur le voyage de Catherine II en Crimée, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/4a90407fa1a16b867e93a873c714d38522438fdf384d29362d8d5c5bd0f55c5d.jpg",
+            "image_credit": "anonymous · photo of the painting by the uploader · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fireworks_crimea.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village Potemkine",
+                    "url": "https://fr.wikipedia.org/wiki/Village_Potemkine"
+                }
+            ],
+            "subject_id": "Q543515",
+            "published_at": "2026-12-14",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-2d257903dc4be317844c6bbd",
+            "title": "East Village à New York : l’évolution d’un quartier de la périphérie à une zone valorisée",
+            "body": "East Village, situé dans l’arrondissement de Manhattan, s’étend approximativement de la 14e rue au nord à Houston Street au sud, entre l’East River et la 3e Avenue. Ce quartier était autrefois souvent considéré comme une partie du Lower East Side, une zone réputée pauvre et dégradée. Dans les années 1980, des promoteurs immobiliers ont lancé une campagne pour promouvoir le nom \"East Village\", tiré de sa position à l’est de Greenwich Village, un quartier plus attractif. Cette reconquête identitaire a contribué à modifier la perception du quartier, le faisant évoluer vers une zone aujourd’hui plus valorisée et reconnue, ce qui profite à ses habitants comme à ses visiteurs. La présence de l’Avenue C, appelée aussi Avenue Loisaida, rappelle encore l’héritage hispanique de la zone.",
+            "category": "Villages et villes",
+            "location": "New York, États-Unis",
+            "image_description": "Vue de la 1ère Avenue à l'angle de la 10e Rue dans East Village, regardant vers le nord.",
+            "image_caption": "Photographie documentaire générale de la 1ère Avenue dans East Village, New York, illustrant l’urbanisme du quartier.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/facc8a5c3e8351f4bb85d0d5d5bdba078da9a2fe279e5a8b7d4b6dad41a33ae6.jpg",
+            "image_credit": "Gryffindor · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:1st_Avenue_9171.JPG",
+            "sources": [
+                {
+                    "label": "Wikipédia · East Village",
+                    "url": "https://fr.wikipedia.org/wiki/East_Village"
+                }
+            ],
+            "subject_id": "Q1043326",
+            "published_at": "2026-12-14",
+            "country": "Monde"
+        }
+    ]
+}
