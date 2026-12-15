@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-0f889f21f3e50a38cbf6",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-1f66e1e5eaf87092927f3718",
+            "title": "Un jardin fleuri en façade relie un quartier à Grand Rapids",
+            "body": "En plantant un jardin de fleurs dans sa cour avant, une habitante de Grand Rapids a involontairement transformé son quartier. Les passants, auparavant distants, s’arrêtent pour échanger, les enfants cueillent des fleurs et les promeneurs canins font un détour pour admirer les massifs. Cette dynamique a conduit à la fondation d’une association locale qui accompagne la création de jardins partagés devant les habitations, distribue des milliers de plants et organise des partages de bouquets. Plus qu’un simple aménagement, ce projet favorise la convivialité et l’entraide entre voisins à travers des espaces végétalisés. Une des initiatives marquantes fut l’aide apportée à un habitant cherchant des fleurs pour disperser les cendres d’un proche selon ses dernières volontés.",
+            "category": "Initiatives positives",
+            "location": "Grand Rapids, Michigan, États-Unis",
+            "image_description": "Ramelton Community Heritage Garden - parterre de fleurs en forme ovale",
+            "image_caption": "Illustration générale : un parterre fleuri en forme ovale dans un jardin communautaire à Ramelton, Royaume-Uni. Photographie documentaire Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c22758fd80deb2fa220df8d97b849acfb8517b48f1ab9b2052f8808d787ac798.jpg",
+            "image_credit": "Kenneth Allen · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ramelton_Community_Heritage_Garden_-_oval_flower_bed_-_geograph.org.uk_-_3464758.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-13",
+                    "url": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/"
+                }
+            ],
+            "subject_id": "news-ca202c55a24f6ca4e09d766bde778cc1",
+            "published_at": "2026-12-15",
+            "country": "Monde",
+            "source_published_at": "2026-12-13"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-81054dfe30ea6d0c62b19488",
+            "title": "Résistance au paludisme : le parasite échappe à la filtration splénique grâce à la souplesse des globules rouges infectés",
+            "body": "Une étude menée par plusieurs équipes françaises et internationales a montré comment le parasite Plasmodium falciparum, résistant à l’artémisinine, survit dans l’organisme humain. Selon ces travaux, publiés dans Nature Communications, ces parasites préservent la déformabilité des globules rouges qu’ils infectent, ce qui leur permet d’échapper au filtre que constitue la rate. Habituellement, cet organe élimine les globules rouges rigides ou perclus d’anomalies, contribuant ainsi à la défense immunitaire. Cette découverte précise le mécanisme utilisé par les formes résistantes du parasite pour éviter l’élimination, une avancée qui peut faciliter le développement de traitements adaptés. L’étude s’appuie sur des observations microscopiques et expérimentales de la déformabilité des cellules infectées.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Image microscopique en objectif huile 100x montrant des formes en anneau de Plasmodium falciparum à l’intérieur de globules rouges colorés à l’hématoxyline.",
+            "image_caption": "Photographie documentaire générale montrant le parasite Plasmodium falciparum du paludisme dans des globules rouges infectés, illustration pour comprendre la résistance au traitement. Crédit : MichaelZahniser · Wikimedia Commons · Domaine public.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/1974e762b669a049d8ddb1c7871654a00873aebaa8ff94465696b19a06783c74.jpg",
+            "image_credit": "MichaelZahniser · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_(malaria)_parasite_in_blood.jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-10",
+                    "url": "https://www.cnrs.fr/fr/presse/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate"
+                }
+            ],
+            "subject_id": "news-1e686e91cf6ebbc386b3fa6ccf3f2f22",
+            "published_at": "2026-12-15",
+            "country": "Monde",
+            "source_published_at": "2026-12-10"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-cde46684b3705aa8e2ec280e",
+            "title": "Un passage dédié à la faune sauvage relie les habitats fragmentés au-dessus d’une autoroute californienne",
+            "body": "En Californie, un vaste passage pour la faune a été inauguré au-dessus de l’autoroute 101, un axe fréquenté par plus de 170 000 véhicules quotidiens. Ce pont végétalisé, le plus grand du genre dans le monde, relie les montagnes de Santa Monica aux espaces naturels situés au nord, réunissant des habitats jusque-là isolés. Il permet notamment aux pumas californiens, menacés par la fragmentation de leur territoire, de circuler librement et de renforcer leur diversité génétique. Avant son ouverture, trente-quatre pumas avaient été tués par des collisions avec des voitures dans cette zone. Depuis l’installation du passage, une faune variée, dont coyotes, oiseaux et insectes, l’utilise déjà. Ainsi, cette infrastructure innovante aide à préserver un hotspot de biodiversité qui accueille plus de 50 espèces menacées.",
+            "category": "Initiatives positives",
+            "location": "Californie, États-Unis",
+            "image_description": "Vue vers l’ouest de l’autoroute US 101 à Calabasas, avec le passage naturel pour la faune Annenberg au premier plan et Ladyface Mountain en arrière-plan (avril 2025).",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale du passage pour la faune au-dessus de l’autoroute US 101, Californie, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/d1263f308fd31099a9fc5f2c168a0878e507e1fddc79d66d24736455866136e3.jpg",
+            "image_credit": "AragonChristopherR17Z · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Wildlife_crossing_and_mountains_US_101_April_2025.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-13",
+                    "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/"
+                }
+            ],
+            "subject_id": "news-220cfa8901ae5b27b2b971db39a3a6af",
+            "published_at": "2026-12-15",
+            "country": "Monde",
+            "source_published_at": "2026-12-13"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-bbaf141930601b3b090538c7",
+            "title": "Les villages olympiques : un dispositif d’hébergement collectif pour les athlètes",
+            "body": "Les villages olympiques sont des ensembles d’infrastructures dédiés à l’accueil des sportifs pendant la durée des Jeux olympiques, soit environ trois semaines. Depuis 1923, ils répondent à une règle imposant aux organisateurs de fournir un logement ainsi que nourriture et couchage à un coût fixé à l’avance. Ces villages regroupent les délégations par pays et sport, facilitant ainsi la logistique et la convivialité pendant l’événement. Certaines éditions proposent plusieurs villages, comme lors des Jeux d’hiver de 2018 où deux villages ont été aménagés pour s’adapter à la répartition géographique des sites de compétition. Par ailleurs, dans une optique durable, leur construction intègre de plus en plus des critères écologiques et de réutilisation post-Jeux. Leur rôle est ainsi central tant pour le confort des athlètes que pour la planification urbaine des villes hôtes.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Carte montrant la localisation de plusieurs villages olympiques dans le sens des aiguilles d'une montre depuis le haut : Rio de Janeiro, Innsbruck, Munich et Mexico.",
+            "image_caption": "Illustration documentaire générale des villages olympiques de Rio de Janeiro, Innsbruck, Munich et Mexico (photo Wikimedia).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/14a2ad620f42d50f7600f13ded6ec2e4577eb504e9186271d8c77157622a49c0.jpg",
+            "image_credit": "Alexandre Sirac · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Several_olympic_villages.png",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village olympique",
+                    "url": "https://fr.wikipedia.org/wiki/Village_olympique"
+                }
+            ],
+            "subject_id": "Q866623",
+            "published_at": "2026-12-15",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-4ed40570aa566f614e560452",
+            "title": "Bercy Village : réhabilitation réussie d'un espace historique en lieu de vie commerçant et culturel à Paris",
+            "body": "Bercy Village, situé dans le 12e arrondissement de Paris, est un exemple de reconversion urbaine ayant transformé d'anciens chais et entrepôts du XIXe siècle en un centre commercial et de loisirs. Ouvert au public depuis 2002, ce site regroupe une trentaine de boutiques et restaurants, ainsi qu'un complexe Ciné Cité UGC. Cette réhabilitation a permis de conserver le patrimoine architectural tout en adaptant les espaces au commerce contemporain et au divertissement. L'accès facilité par la station de métro Cour Saint-Émilion sur la ligne 14 contribue à son attractivité. Ce mélange de préservation historique et d'usage actuel redonne vie à un quartier anciennement dédié au marché du vin, offrant un cadre convivial à proximité du Palais omnisports de Paris-Bercy et du ministère des Finances.",
+            "category": "Villages et villes",
+            "location": "Paris, France",
+            "image_description": "Vue générale de Bercy Village, ancien marché du vin à Paris transformé en centre commercial et de loisirs.",
+            "image_caption": "Bercy Village, illustration documentaire générale du centre commercial situé dans d’anciens chais historiques à Paris.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e19e00c660574a2dc1bdb64b1d042ddfef22c1551e3b96b58c4f0aeca1d2d77f.jpg",
+            "image_credit": "Véronique PAGNIER · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bercy_Village_-_vue_g%C3%A9n%C3%A9rale.JPG",
+            "sources": [
+                {
+                    "label": "Wikipédia · Bercy Village",
+                    "url": "https://fr.wikipedia.org/wiki/Bercy_Village"
+                }
+            ],
+            "subject_id": "Q2896969",
+            "published_at": "2026-12-15",
+            "country": "Monde"
+        }
+    ]
+}

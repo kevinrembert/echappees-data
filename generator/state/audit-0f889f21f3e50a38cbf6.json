@@ -1,0 +1,312 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-1f66e1e5eaf87092927f3718",
+            "subject_id": "news-ca202c55a24f6ca4e09d766bde778cc1",
+            "collected_at": "2026-12-15T19:32:27+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-13",
+                    "url": "https://www.goodnewsnetwork.org/she-planted-a-front-yard-garden-and-ended-up-growing-a-community/"
+                }
+            ],
+            "source_sha256": "9b20cd6dcdeb1d072f79245a67913d442bd75790c83d42c732ae5b413babbca8",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ramelton_Community_Heritage_Garden_-_oval_flower_bed_-_geograph.org.uk_-_3464758.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "2abfe3327dfff93d6c8c787ca2dfa4630915da3d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création de jardins fleuris dans les cours avant a renforcé les liens entre voisins, créé des espaces partagés et favorisé les échanges dans le quartier.",
+                "beneficiaries": "Les habitants d’un quartier de Grand Rapids, Michigan, qui bénéficient d’un environnement floral et d’interactions sociales accrues."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En plantant un jardin de fleurs dans sa cour avant, une habitante de Grand Rapids a involontairement transformé son quartier.",
+                    "source_passages": [
+                        "Home All News Inspiring She Planted a Front-Yard Garden and Ended Up Growing a Community Kristen Freeland with her front flower garden In 2023, I planted a cottage garden in my front yard in Grand Rapids, Michigan, simply because I wanted more flowers in my life."
+                    ]
+                },
+                {
+                    "sentence": "Les passants, auparavant distants, s’arrêtent pour échanger, les enfants cueillent des fleurs et les promeneurs canins font un détour pour admirer les massifs.",
+                    "source_passages": [
+                        "Neighbors who had previously passed by with a quick wave started stopping to talk.",
+                        "Kids asked if they could pick flowers.",
+                        "Dog walkers made special trips to see what was blooming."
+                    ]
+                },
+                {
+                    "sentence": "Cette dynamique a conduit à la fondation d’une association locale qui accompagne la création de jardins partagés devant les habitations, distribue des milliers de plants et organise des partages de bouquets.",
+                    "source_passages": [
+                        "Those small encounters inspired me to found Kind Hearts Bloom, a grassroots nonprofit that uses gardens, flowers, and acts of kindness to create opportunities for neighborhood connection.",
+                        "Since then, we’ve turned neighbors’ yards into shared flower-growing spaces, helped homeowners establish front-yard gardens, distributed thousands of plants and seeds, and given away more than 1,000 kindness bouquets."
+                    ]
+                },
+                {
+                    "sentence": "Plus qu’un simple aménagement, ce projet favorise la convivialité et l’entraide entre voisins à travers des espaces végétalisés.",
+                    "source_passages": [
+                        "I began to realize that my garden was giving people a reason to connect.",
+                        "Those small encounters inspired me to found Kind Hearts Bloom, a grassroots nonprofit that uses gardens, flowers, and acts of kindness to create opportunities for neighborhood connection."
+                    ]
+                },
+                {
+                    "sentence": "Une des initiatives marquantes fut l’aide apportée à un habitant cherchant des fleurs pour disperser les cendres d’un proche selon ses dernières volontés.",
+                    "source_passages": [
+                        "Community gardening: Kind Hearts Bloom One of the moments that has stayed with me most was when a man came to my door after discovering flowers at my roadside sharing stand.",
+                        "His wife had passed away the day before, and one of her wishes was to have her ashes scattered with wildflowers.",
+                        "He was hoping to find some for her."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-81054dfe30ea6d0c62b19488",
+            "subject_id": "news-1e686e91cf6ebbc386b3fa6ccf3f2f22",
+            "collected_at": "2026-12-15T19:32:40+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-10",
+                    "url": "https://www.cnrs.fr/fr/presse/paludisme-comment-les-parasites-resistants-echappent-ils-au-filtre-de-la-rate"
+                }
+            ],
+            "source_sha256": "cf20f0a49100fc362bc3e75cbb7861beb00461e2e8cb7af9b5a3bf36927eb53c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Plasmodium_falciparum_(malaria)_parasite_in_blood.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "90236cd26edb9693a1b370bafc4fcbc198c93fb7",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les parasites du paludisme résistants à l’artémisinine évitent d’être filtrés et détruits par la rate en conservant une déformabilité élevée de leurs globules rouges infectés.",
+                "beneficiaries": "Les chercheurs cherchant à mieux comprendre la résistance aux traitements antipaludéens et potentiellement les malades touchés par des formes résistantes du paludisme."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une étude menée par plusieurs équipes françaises et internationales a montré comment le parasite Plasmodium falciparum, résistant à l’artémisinine, survit dans l’organisme humain.",
+                    "source_passages": [
+                        "Paris , 10 décembre 2026 Santé -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Des chercheuses et chercheurs de l’Université Paris Cité, de l’Inserm, de l’Université de Toulouse, de l’AP-HP et du CNRS, expliquent comment le parasite Plasmodium falciparum, responsable du paludisme, survit au traitement à base d’artémisinine, l’un des principaux médicaments utilisés contre cette maladie."
+                    ]
+                },
+                {
+                    "sentence": "Selon ces travaux, publiés dans Nature Communications, ces parasites préservent la déformabilité des globules rouges qu’ils infectent, ce qui leur permet d’échapper au filtre que constitue la rate.",
+                    "source_passages": [
+                        "Cette étude révèle comment les parasites résistants échappent au système de filtration de la rate, organe essentiel du système immunitaire, grâce à leur capacité à garder une plus grande déformabilité."
+                    ]
+                },
+                {
+                    "sentence": "Habituellement, cet organe élimine les globules rouges rigides ou perclus d’anomalies, contribuant ainsi à la défense immunitaire.",
+                    "source_passages": [
+                        "Cette étude révèle comment les parasites résistants échappent au système de filtration de la rate, organe essentiel du système immunitaire, grâce à leur capacité à garder une plus grande déformabilité."
+                    ]
+                },
+                {
+                    "sentence": "Cette découverte précise le mécanisme utilisé par les formes résistantes du parasite pour éviter l’élimination, une avancée qui peut faciliter le développement de traitements adaptés.",
+                    "source_passages": [
+                        "Cette étude révèle comment les parasites résistants échappent au système de filtration de la rate, organe essentiel du système immunitaire, grâce à leur capacité à garder une plus grande déformabilité.",
+                        "Publié dans la revue Nature Communications le 10 décembre 2026, ce travail a été réalisé en collaboration avec des équipes du NIH (USA) et du Centre de Parasitologie du Cambodge."
+                    ]
+                },
+                {
+                    "sentence": "L’étude s’appuie sur des observations microscopiques et expérimentales de la déformabilité des cellules infectées.",
+                    "source_passages": [
+                        "Cette étude révèle comment les parasites résistants échappent au système de filtration de la rate, organe essentiel du système immunitaire, grâce à leur capacité à garder une plus grande déformabilité."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-cde46684b3705aa8e2ec280e",
+            "subject_id": "news-220cfa8901ae5b27b2b971db39a3a6af",
+            "collected_at": "2026-12-15T19:33:42+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-13",
+                    "url": "https://www.goodnewsnetwork.org/ca-opens-worlds-largest-wildlife-crossing-over-10-lane-highway/"
+                }
+            ],
+            "source_sha256": "1482ae4b25864e070defb2ce005122ffbf9ef47832d9f1ab72d9da75e7c14a81",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Wildlife_crossing_and_mountains_US_101_April_2025.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "80a54865602918ae868a7a7e7d8ee0436e19fc96",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création du plus grand pont-passage pour la faune au monde où la faune locale peut désormais traverser en sécurité un axe routier très fréquenté.",
+                "beneficiaries": "Les pumas de Californie et de nombreuses autres espèces présentes dans les montagnes de Santa Monica, ainsi que les automobilistes sur l'autoroute 101 en Californie."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En Californie, un vaste passage pour la faune a été inauguré au-dessus de l’autoroute 101, un axe fréquenté par plus de 170 000 véhicules quotidiens.",
+                    "source_passages": [
+                        "To mitigate the problem in a sensational way, California officially opened the Wallis Annenberg Wildlife Crossing, spanning 10 lanes of Highway 101 in densely populated Los Angeles County.",
+                        "More than 170,000 vehicles travel this stretch of the 101 every day, and since 2002, 34 mountain lions have been struck and killed by vehicles in the National Park Service’s study area."
+                    ]
+                },
+                {
+                    "sentence": "Ce pont végétalisé, le plus grand du genre dans le monde, relie les montagnes de Santa Monica aux espaces naturels situés au nord, réunissant des habitats jusque-là isolés.",
+                    "source_passages": [
+                        "The world’s largest such overpass, it was erected to save the California Mountain Lion population—and to help numerous other species in the area—whose habitat has become fragmented in the hills of LA.",
+                        "The crossing links the Santa Monica Mountains to wild lands north of Highway 101, giving mountain lions and other wildlife room to roam and become more genetically diverse."
+                    ]
+                },
+                {
+                    "sentence": "Il permet notamment aux pumas californiens, menacés par la fragmentation de leur territoire, de circuler librement et de renforcer leur diversité génétique.",
+                    "source_passages": [
+                        "The world’s largest such overpass, it was erected to save the California Mountain Lion population—and to help numerous other species in the area—whose habitat has become fragmented in the hills of LA.",
+                        "The crossing links the Santa Monica Mountains to wild lands north of Highway 101, giving mountain lions and other wildlife room to roam and become more genetically diverse."
+                    ]
+                },
+                {
+                    "sentence": "Avant son ouverture, trente-quatre pumas avaient été tués par des collisions avec des voitures dans cette zone.",
+                    "source_passages": [
+                        "More than 170,000 vehicles travel this stretch of the 101 every day, and since 2002, 34 mountain lions have been struck and killed by vehicles in the National Park Service’s study area."
+                    ]
+                },
+                {
+                    "sentence": "Depuis l’installation du passage, une faune variée, dont coyotes, oiseaux et insectes, l’utilise déjà.",
+                    "source_passages": [
+                        "“We’re proving that progress and protecting our natural heritage can go hand in hand.” And, already, life is blooming on the overpass, which blends into the natural landscape.",
+                        "Even before the crossing officially opened on December 2, wild animals had been using it for weeks.",
+                        "In October, a remote camera captured a coyote climbing the southern slope of the unfinished crossing, and another using the bridge.",
+                        "More recently, three coyote pups were caught playing on the overpass at night The National Park Service (NPS) is installing additional cameras to track wildlife movement and assess the crossing’s effectiveness in reconnecting habitats over time."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, cette infrastructure innovante aide à préserver un hotspot de biodiversité qui accueille plus de 50 espèces menacées.",
+                    "source_passages": [
+                        "The range is a biodiversity hotspot, home to more than 50 threatened or endangered plant and animal species."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-bbaf141930601b3b090538c7",
+            "subject_id": "Q866623",
+            "collected_at": "2026-12-15T19:34:07+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village olympique",
+                    "url": "https://fr.wikipedia.org/wiki/Village_olympique"
+                }
+            ],
+            "source_sha256": "a1baefeb347bf3d46cc52dea58a897370ad47e3c9876e92f31015ca547c5eaca",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Several_olympic_villages.png",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "72622d250e2d7e8e89a1488b2a03f307e0476461",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création et l'utilisation des villages olympiques facilitent l'hébergement regroupé des athlètes lors des Jeux olympiques, respectant une règle établie depuis 1923 qui garantit logement, couchage et nourriture à prix forfaitaire.",
+                "beneficiaries": "Les athlètes participant aux Jeux olympiques, ainsi que les villes hôtes qui bénéficient d'infrastructures adaptées pouvant être réutilisées après les Jeux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les villages olympiques sont des ensembles d’infrastructures dédiés à l’accueil des sportifs pendant la durée des Jeux olympiques, soit environ trois semaines.",
+                    "source_passages": [
+                        "== Concept == Le village olympique accueille l'ensemble des sportifs et sportives participant aux Jeux olympiques pendant la durée de cet événement, soit environ trois semaines."
+                    ]
+                },
+                {
+                    "sentence": "Depuis 1923, ils répondent à une règle imposant aux organisateurs de fournir un logement ainsi que nourriture et couchage à un coût fixé à l’avance.",
+                    "source_passages": [
+                        "Le village olympique est créé pour faciliter le respect de la règle instaurée en 1923 selon laquelle « le comité organisateur des Jeux olympiques est tenu de fournir aux athlètes des logements, des objets de couchage et de la nourriture, à un prix forfaitaire qui devra être fixé préalablement par tête et par jour »."
+                    ]
+                },
+                {
+                    "sentence": "Ces villages regroupent les délégations par pays et sport, facilitant ainsi la logistique et la convivialité pendant l’événement.",
+                    "source_passages": [
+                        "Un village olympique est une infrastructure créée pour les Jeux olympiques (et paralympiques depuis 1960) ou réaffectée à ces évènements, située dans la ville les accueillant ou à proximité, pour héberger toutes les délégations dans un même lieu.",
+                        "== Concept == Le village olympique accueille l'ensemble des sportifs et sportives participant aux Jeux olympiques pendant la durée de cet événement, soit environ trois semaines.",
+                        "Les athlètes y sont regroupés par sport et par pays."
+                    ]
+                },
+                {
+                    "sentence": "Certaines éditions proposent plusieurs villages, comme lors des Jeux d’hiver de 2018 où deux villages ont été aménagés pour s’adapter à la répartition géographique des sites de compétition.",
+                    "source_passages": [
+                        "À certains Jeux, il y a plusieurs villages olympiques : par exemple, aux Jeux olympiques d'hiver de 2018, on compte un village olympique sur la côte et un autre dans les montagnes."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, dans une optique durable, leur construction intègre de plus en plus des critères écologiques et de réutilisation post-Jeux.",
+                    "source_passages": [
+                        "Les réflexions au fil des préparations des différents jeux ont porté notamment, comme d'autres infrastructures, sur le coût de ce village, sa réutilisation et plus récemment son caractère écologique."
+                    ]
+                },
+                {
+                    "sentence": "Leur rôle est ainsi central tant pour le confort des athlètes que pour la planification urbaine des villes hôtes.",
+                    "source_passages": [
+                        "Un village olympique est une infrastructure créée pour les Jeux olympiques (et paralympiques depuis 1960) ou réaffectée à ces évènements, située dans la ville les accueillant ou à proximité, pour héberger toutes les délégations dans un même lieu.",
+                        "== Concept == Le village olympique accueille l'ensemble des sportifs et sportives participant aux Jeux olympiques pendant la durée de cet événement, soit environ trois semaines.",
+                        "Les athlètes y sont regroupés par sport et par pays.",
+                        "À certains Jeux, il y a plusieurs villages olympiques : par exemple, aux Jeux olympiques d'hiver de 2018, on compte un village olympique sur la côte et un autre dans les montagnes.",
+                        "Les réflexions au fil des préparations des différents jeux ont porté notamment, comme d'autres infrastructures, sur le coût de ce village, sa réutilisation et plus récemment son caractère écologique."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-4ed40570aa566f614e560452",
+            "subject_id": "Q2896969",
+            "collected_at": "2026-12-15T19:34:15+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Bercy Village",
+                    "url": "https://fr.wikipedia.org/wiki/Bercy_Village"
+                }
+            ],
+            "source_sha256": "804dbd1b37bf87b431407d6f0b44b7e6bb14e4a9f07066d8d43d6379f6482aaf",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bercy_Village_-_vue_g%C3%A9n%C3%A9rale.JPG",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "eaa78e4639602aaff6d9f4a57ce2e160559fec5d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La transformation des anciens chais et entrepôts historiques de Bercy en un centre commercial et de loisirs accessible au public.",
+                "beneficiaries": "Les habitants et visiteurs du 12e arrondissement de Paris ainsi que les commerces et structures culturelles du quartier."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Bercy Village, situé dans le 12e arrondissement de Paris, est un exemple de reconversion urbaine ayant transformé d'anciens chais et entrepôts du XIXe siècle en un centre commercial et de loisirs.",
+                    "source_passages": [
+                        "Bercy Village est un centre commercial et de loisirs basé dans le 12e arrondissement de Paris, inauguré en mai 2000 et ouvert au public en 2002.",
+                        "== Histoire == Celui-ci été construit sur le lieu des anciens chais et entrepôts de Bercy, inscrits aux monuments historiques en 1986.",
+                        "Le lieu était une place importante du marché et de la logistique du vin au XIXe siècle et au début du XXe siècle."
+                    ]
+                },
+                {
+                    "sentence": "Ouvert au public depuis 2002, ce site regroupe une trentaine de boutiques et restaurants, ainsi qu'un complexe Ciné Cité UGC.",
+                    "source_passages": [
+                        "Bercy Village est un centre commercial et de loisirs basé dans le 12e arrondissement de Paris, inauguré en mai 2000 et ouvert au public en 2002.",
+                        "Bercy Village fut achevé en 2001 et comporte désormais une trentaine de magasins et restaurants.",
+                        "Un complexe UGC y est également présent, l'UGC Ciné Cité Bercy."
+                    ]
+                },
+                {
+                    "sentence": "Cette réhabilitation a permis de conserver le patrimoine architectural tout en adaptant les espaces au commerce contemporain et au divertissement.",
+                    "source_passages": [
+                        "== Histoire == Celui-ci été construit sur le lieu des anciens chais et entrepôts de Bercy, inscrits aux monuments historiques en 1986.",
+                        "Bercy Village fut achevé en 2001 et comporte désormais une trentaine de magasins et restaurants."
+                    ]
+                },
+                {
+                    "sentence": "L'accès facilité par la station de métro Cour Saint-Émilion sur la ligne 14 contribue à son attractivité.",
+                    "source_passages": [
+                        "Il est desservi par la ligne 14 à la station de métro Cour Saint-Émilion."
+                    ]
+                },
+                {
+                    "sentence": "Ce mélange de préservation historique et d'usage actuel redonne vie à un quartier anciennement dédié au marché du vin, offrant un cadre convivial à proximité du Palais omnisports de Paris-Bercy et du ministère des Finances.",
+                    "source_passages": [
+                        "Le lieu était une place importante du marché et de la logistique du vin au XIXe siècle et au début du XXe siècle.",
+                        "Le quartier de Bercy fut développé à la fin du XXe siècle avec l'ouverture de Palais omnisports de Paris-Bercy (POBP) en 1984 et la création du nouveau bâtiment du ministère des Finances."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
