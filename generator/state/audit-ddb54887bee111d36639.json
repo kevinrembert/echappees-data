@@ -1,0 +1,450 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-e049ac4078f1ca16798f4358",
+            "subject_id": "news-a2acc034816a8cc83f4034c5e6e591fa",
+            "collected_at": "2026-12-16T11:44:42+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-14",
+                    "url": "https://www.goodnewsnetwork.org/244772-2/"
+                }
+            ],
+            "source_sha256": "d214a7dfedbe5e331a9132bed9692203bfeb314dbcf955b4e804a85c75602064",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Phil_Slattery,_wildlife_photography,_2002.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "45bef04bd4d0f7578cf4c5e89fde0199166417a7",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La photo primée capture un instant de nature animalier surprenant, sensibilisant à la diversité de la faune sauvage tout en soutenant concrètement la conservation.",
+                "beneficiaries": "Photographes, animaux sauvages et projets de conservation soutenus par les fonds récoltés."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Lors des Comedy Wildlife Photography Awards 2026, une photo a saisi le moment exact où un écureuil a surpris un jeune hibou grand-duc de 7 mois en pleine nature.",
+                    "source_passages": [
+                        "Kevin Lohman/Nikon Comedy Wildlife Awards 2026 A 7-month-old great horned owl fledgling was knocked from its perch by a squirrel—and a photographer won the Comedy Wildlife Photography Awards for capturing an unbelievable still of the moment.",
+                        "“I had been visiting a local park twice a day for a couple of weeks, observing two young great-horned owls that had recently left their nest and started branching,” winning photographer Kevin Lohman said."
+                    ]
+                },
+                {
+                    "sentence": "Le photographe Kevin Lohman, après plusieurs visites dans un parc local, a capturé cette interaction inattendue entre deux espèces.",
+                    "source_passages": [
+                        "“I had been visiting a local park twice a day for a couple of weeks, observing two young great-horned owls that had recently left their nest and started branching,” winning photographer Kevin Lohman said."
+                    ]
+                },
+                {
+                    "sentence": "Ce concours, soutenu par Nikon, utilise l’humour autour d’images d’animaux pour mobiliser des fonds et sensibiliser à la protection des habitats et des espèces menacées.",
+                    "source_passages": [
+                        "“I had no idea the squirrel was there until it suddenly jumped into the frame!” Broken into several categories, the Nikon-sponsored competition has been going for years, leveraging comedy to help support conservation."
+                    ]
+                },
+                {
+                    "sentence": "Les sommes récoltées sont dirigées vers l’ONG Born Free, qui agit sur le terrain pour la conservation.",
+                    "source_passages": [
+                        "As well as offering readers a bit of delight, the competition’s parent organization Comedy Wildlife uses it to channel funds and attention towards Born Free, a charity working to protect the animals and landscapes captured in the photographs."
+                    ]
+                },
+                {
+                    "sentence": "Cette association favorise ainsi la préservation concrète des paysages et animaux figurant dans les clichés primés.",
+                    "source_passages": [
+                        "As well as offering readers a bit of delight, the competition’s parent organization Comedy Wildlife uses it to channel funds and attention towards Born Free, a charity working to protect the animals and landscapes captured in the photographs."
+                    ]
+                },
+                {
+                    "sentence": "La reconnaissance des photographies montre aussi l’engagement des amateurs de nature dans la défense des milieux naturels.",
+                    "source_passages": [
+                        "LAST YEAR’S AWARDS: Comedy Wildlife Contest Unveils Wonderful Photo Finalists to Make Everyone Smile The collaboration has two main goals, according to Comedy Wildlife: first to raise awareness of the global threats facing wildlife, from habitat loss and poaching to exploitation and trafficking, and second, to channel the energy and enthusiasm of photographers and wildlife lovers into raising funds that directly support frontline conservation projects and animal welfare initiatives around the world."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-be0a02151b7d4f98b793bd92",
+            "subject_id": "news-502675bf07ba511491b1da9854a5b2fa",
+            "collected_at": "2026-12-16T11:44:52+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-16",
+                    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+                }
+            ],
+            "source_sha256": "cbbed4048b310014a365625dcae58623f6af614b9f80867161b4c6a7f1c90b47",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:National_Aeronautics_and_Space_Administration_(NASA)_internships_announcement_in_New_Zealand_on_6_May_2024_-_03.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "e5692332e956b8bcf2a44eeb5248fd0e6acd6cf7",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des stagiaires de la NASA ont réalisé des avancées concrètes dans des projets liés aux missions Artemis, comme l'amélioration des tests de sécurité des parachutes du module Orion et la modélisation des trajectoires lunaires, contribuant ainsi directement à la préparation de vols spatiaux.",
+                "beneficiaries": "Les équipes en charge des programmes spatiaux Artemis, les missions lunaires à venir, et plus largement la recherche spatiale qui bénéficie de compétences nouvelles et opérationnelles."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Au centre spatial Johnson de la NASA, des stagiaires d'été 2026 se sont distingués par leurs contributions techniques concrètes.",
+                    "source_passages": [
+                        "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.",
+                        "The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who dedicate their time to developing the next generation of NASA talent."
+                    ]
+                },
+                {
+                    "sentence": "Parmi eux, Ty Hatler a mené avec succès les tests de choc pour les dispositifs de parachutes du module Orion, assurant leur fiabilité pour Artemis III.",
+                    "source_passages": [
+                        "Intern Impact Award Ty Hatler | Orion Pyrotechnics Mentor: Scott Hacker NASA intern Ty Hatler analyzes data from the Orion Pilot Mortar Assembly shock test at NASA’s Johnson Space Center in Houston.",
+                        "Hatler led shock testing of Orion’s pilot mortar assemblies, which deploy the pilot parachutes that pull out the spacecraft’s main parachutes for a safe splashdown.",
+                        "He developed test plans and procedures, prepared test fixtures, led a team of technicians and a quality assurance inspector, and analyzed data to verify that the hardware could withstand forces expected during flight.",
+                        "He completed the project ahead of schedule while meeting all technical requirements, helping advance hardware toward flight certification for Artemis III and beyond."
+                    ]
+                },
+                {
+                    "sentence": "Simultanément, Britney Phan a développé des codes pour analyser une procédure d'abandon en orbite lunaire, informations qui ont éclairé les décisions des équipes Artemis IV.",
+                    "source_passages": [
+                        "Britney Phan | Flight Mechanics and Trajectory Design Mentor: Gavin Brown Phan developed, implemented, and tested code and trajectory files used by the Artemis IV mission design team to assess an abort posture from a new lunar orbit.",
+                        "Her findings informed discussions across multiple Artemis program teams and working groups.",
+                        "“Her analysis has been presented at several forums leading to the top of the Artemis program, and her findings are shaping the mission design for Artemis IV and beyond,” Brown said."
+                    ]
+                },
+                {
+                    "sentence": "D'autres stagiaires ont travaillé sur la simulation de trajectoires et l'amélioration de systèmes thermiques, montrant une intégration rapide dans des projets complexes.",
+                    "source_passages": [
+                        "LaDonna Reid | Thermal Systems Mentor: Priscilla Ho Reid supported critical thermal performance testing of the Spacesuit Water Membrane Evaporator and conducted market research to identify opportunities to improve cartridge manufacturing and mitigate risks.",
+                        "She researched materials, consulted manufacturers and a subject matter expert, and presented her findings to the team.",
+                        "“She consistently goes out of her way to find additional tasks, takes the initiative to get the training she needs, and works independently to figure things out.” Bella Grayson | Flight Mechanics and Trajectory Design Mentors: Daniel Matz and Bharat Mahajan NASA intern Bella Grayson poses in front of the Saturn V rocket at Rocket Park.",
+                        "Grayson integrated a powered descent guidance algorithm for Blue Origin’s lunar lander into Copernicus, a software NASA uses to help with mission design, to improve the fidelity of trajectory simulations.",
+                        "She completed the project ahead of schedule while learning new software, programming, and optimization techniques.",
+                        "Her work is already supporting trajectory analyses for human landing systems."
+                    ]
+                },
+                {
+                    "sentence": "Ces actions illustrent une transmission effective des compétences et un soutien opérationnel à la préparation des futures missions lunaires.",
+                    "source_passages": [
+                        "The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who dedicate their time to developing the next generation of NASA talent."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-7225778fa2153930a0deb3ad",
+            "subject_id": "news-b5d0d4dbf570e4085377c43801ad890c",
+            "collected_at": "2026-12-16T11:45:15+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-15",
+                    "url": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards"
+                }
+            ],
+            "source_sha256": "adb702ab5276f6922390b7ec7aa1c89852e6d179708c3560d9edb3a83618f8fb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Text-to-speech.png",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "ff207131249d78194bb835c3c7f7789549951d9a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une application mobile fournit désormais des sous-titres en temps réel pour aider les personnes malentendantes à suivre les conversations, notamment dans les environnements bruyants ou professionnels.",
+                "beneficiaries": "Les personnes ayant une perte auditive, particulièrement celles rencontrant des difficultés dans des cadres de travail en présentiel comme les salles de réunion."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À Portland, Oregon, une équipe a développé \"Hearing Buddy\", une application qui transcrit en temps réel les paroles en sous-titres discrets sur smartphone.",
+                    "source_passages": [
+                        "So I think Hearing Buddy started as a way to make just my job more accessible to me.”Courtesy of Lilly Seay and Scott KragerAnd Seay knew she wasn’t alone.“I thought, you know, if I’m struggling with this in my full-time job and right now the trend is pulling everyone back into the office, then I know other people with hearing loss are probably struggling right now at work.”Krager and Seay are both coders based in Portland, Oregon.",
+                        "While Krager handles more of the “technical side” of the app, Seay is responsible for the user interface, which is designed to be discreet.“I think a lot of live caption apps that I tested before Hearing Buddy look like recording tools,” Seay said.",
+                        "“And some of them have really big red record buttons.",
+                        "So I actually would feel pretty anxious pulling it out, especially like in public to a cashier, like someone that I don’t know at all.”Courtesy of Lilly Seay and Scott Krager“So when I was designing Hearing Buddy, I was like, first off, it has to have no big red record buttons."
+                    ]
+                },
+                {
+                    "sentence": "L’idée est née d’une expérience personnelle : Lilly Seay, atteinte de perte auditive modérée, doit souvent demander aux autres de répéter leurs paroles.",
+                    "source_passages": [
+                        "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing lossGood NewsPeopleHelpersDisabilityLily Seay and Scott Krager were six months into dating when a shared passion sparked the idea of a new app.Meghan CookSenior Writer at Good Good GoodPublished:December 15, 2026ShareCourtesy of Lilly Seay and Scott KragerLong before “Hearing Buddy” was an award-winning app, it was a phrase that Lilly Seay used to describe someone who helped her navigate her hearing loss by relaying conversations she may be missing in loud, crowded rooms.“I’ve been using the term ‘hearing buddy’ for about a decade to describe a safe person that helps me hear without judgment,” Seay told Good Good Good.For the last several years, her boyfriend Scott Krager has been that person.“He’ll relay names, questions that someone asked me, and he’s always summarizing the conversation around me so that I can stay in the know of what’s going on,” she explained.In 2025, six months into their relationship, Apple unveiled a new, improved speech-to-text technology powered by machine learning at a developer’s conference.“I was like, okay, like I want to play around with this, and maybe I can make something to kind of like impress her when she came home,” Krager told Good Good Good.",
+                        "“So she came home, I showed her like the first version of the app, and then about six months later, she left her full-time job to start working on it with me.”For Seay, it’s an app that has been a long time coming.“I have moderate hearing loss, so I’m not fully deaf, but I really can’t hear people from more than a few feet away, and I’m always asking people to repeat themselves in conversation,” Seay said.The issues compounded in 2023, after she got an in-office job as an engineering manager.“I was in charge of training all of the new engineers,” she said.",
+                        "My stress skyrocketed because this job was really hard for me to hear correctly and be a great engineering manager in these really large conference rooms.",
+                        "So I think Hearing Buddy started as a way to make just my job more accessible to me.”Courtesy of Lilly Seay and Scott KragerAnd Seay knew she wasn’t alone.“I thought, you know, if I’m struggling with this in my full-time job and right now the trend is pulling everyone back into the office, then I know other people with hearing loss are probably struggling right now at work.”Krager and Seay are both coders based in Portland, Oregon."
+                    ]
+                },
+                {
+                    "sentence": "Son partenaire Scott Krager a exploité une technologie de reconnaissance vocale pour créer une interface minimaliste, sans boutons encombrants, permettant aux utilisateurs de suivre les échanges en milieu bruyant ou lors de réunions.",
+                    "source_passages": [
+                        "This Apple Award-winning app creates ‘real-life subtitles.’ The inventor was inspired by her own hearing lossGood NewsPeopleHelpersDisabilityLily Seay and Scott Krager were six months into dating when a shared passion sparked the idea of a new app.Meghan CookSenior Writer at Good Good GoodPublished:December 15, 2026ShareCourtesy of Lilly Seay and Scott KragerLong before “Hearing Buddy” was an award-winning app, it was a phrase that Lilly Seay used to describe someone who helped her navigate her hearing loss by relaying conversations she may be missing in loud, crowded rooms.“I’ve been using the term ‘hearing buddy’ for about a decade to describe a safe person that helps me hear without judgment,” Seay told Good Good Good.For the last several years, her boyfriend Scott Krager has been that person.“He’ll relay names, questions that someone asked me, and he’s always summarizing the conversation around me so that I can stay in the know of what’s going on,” she explained.In 2025, six months into their relationship, Apple unveiled a new, improved speech-to-text technology powered by machine learning at a developer’s conference.“I was like, okay, like I want to play around with this, and maybe I can make something to kind of like impress her when she came home,” Krager told Good Good Good.",
+                        "“So she came home, I showed her like the first version of the app, and then about six months later, she left her full-time job to start working on it with me.”For Seay, it’s an app that has been a long time coming.“I have moderate hearing loss, so I’m not fully deaf, but I really can’t hear people from more than a few feet away, and I’m always asking people to repeat themselves in conversation,” Seay said.The issues compounded in 2023, after she got an in-office job as an engineering manager.“I was in charge of training all of the new engineers,” she said.",
+                        "While Krager handles more of the “technical side” of the app, Seay is responsible for the user interface, which is designed to be discreet.“I think a lot of live caption apps that I tested before Hearing Buddy look like recording tools,” Seay said.",
+                        "“And some of them have really big red record buttons.",
+                        "So I actually would feel pretty anxious pulling it out, especially like in public to a cashier, like someone that I don’t know at all.”Courtesy of Lilly Seay and Scott Krager“So when I was designing Hearing Buddy, I was like, first off, it has to have no big red record buttons."
+                    ]
+                },
+                {
+                    "sentence": "L’application propose différents personnages animés, symbolisant des profils variés de personnes malentendantes, pour renforcer le sentiment d’accompagnement.",
+                    "source_passages": [
+                        "So I really wanted to embody that level of support and trust and feeling safe with someone in the app.”Currently, the app offers 18 different personality types for the “buddies,” which are represented as anthropomorphic dolphins.",
+                        "There’s Celeste, a flower-crowned dolphin who’s “Deaf, and proud of it,” and Ethel, an elderly “lip-reading lore dolphin.”“They each represent a different lived experience or identity of someone in the hearing loss community,” Sea 2026-12-15"
+                    ]
+                },
+                {
+                    "sentence": "\"Hearing Buddy\" améliore ainsi le quotidien de salariés malentendants qui, forcés de revenir au bureau, rencontrent des difficultés d’audition dans les interactions directes.",
+                    "source_passages": [
+                        "So I think Hearing Buddy started as a way to make just my job more accessible to me.”Courtesy of Lilly Seay and Scott KragerAnd Seay knew she wasn’t alone.“I thought, you know, if I’m struggling with this in my full-time job and right now the trend is pulling everyone back into the office, then I know other people with hearing loss are probably struggling right now at work.”Krager and Seay are both coders based in Portland, Oregon.",
+                        "“If I have my hearing buddy with me, that doesn’t even matter because he will make sure that I’m included."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-016209e7c05290f40d395b08",
+            "subject_id": "news-3573a020e9339fbaacab55599e2be77e",
+            "collected_at": "2026-12-16T11:45:48+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-03",
+                    "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/"
+                }
+            ],
+            "source_sha256": "8cd2e2271fff8f5ad4e599c04d6e7239f79b50defca260a0317afadeb03ac9f3",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Seagrass_,_Posidonia_oceanica.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "f66c0fe19e92e06ce2d6adb882196d281473b765",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le retour des hippocampes dans le golfe de Naples, suite à la restauration des herbiers marins de Posidonia oceanica.",
+                "beneficiaries": "Les hippocampes, la biodiversité marine locale et les écosystèmes marins du golfe de Naples."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Dans le parc marin de la Gaiola, au large de Naples, la découverte d’un hippocampe accroché aux feuilles de Posidonia oceanica marque un retour encourageant de cette espèce protégée.",
+                    "source_passages": [
+                        "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something unexpected.",
+                        "According to Maurizio Simeone, director of the MPA, they were counting shoots and leaf bundles on the seabed, a job that can be quite boring at times, when, clinging to the Posidonia oceanica leaves, they suddenly spotted a long-snouted seahorse (Hippocampus guttulatus).",
+                        "The sighting felt like a small miracle.",
+                        "“We had been so thrilled to see signs of recovery — small rock fish, damselfish, and tube worms returning — but finding the seahorse was the cherry on the cake,” Simeone says.",
+                        "“We did not expect to see it so soon while the prairie was still developing.” “Finding the seahorse was the cherry on the cake,” says Maurizio Simeone.",
+                        "Courtesy of the Gaiola Underwater Park MPA For years, seahorses had been absent from the Gulf of Naples due to the systemic degradation of the seafloor.",
+                        "Though individual seahorses occasionally drift through the gulf as sick or storm-tossed vagrants, this one had clearly chosen its home, says Simeone: “When we approached, it detached and swam with purpose straight into the denser, more established patch.",
+                        "It seemed as if it knew the area well.” It soon became clear that this protected species and symbol of Mediterranean biodiversity had finally come home.",
+                        "Its return — the result of an effort launched through PosiFARM, a Naples-based conservation project — proves that when marine ecosystems are given a targeted helping hand, nature slowly reclaims its space."
+                    ]
+                },
+                {
+                    "sentence": "Absents depuis des années, ces poissons se sont réinstallés avec l’aide d’un projet de restauration ciblée des prairies sous-marines.",
+                    "source_passages": [
+                        "It seemed as if it knew the area well.” It soon became clear that this protected species and symbol of Mediterranean biodiversity had finally come home.",
+                        "Its return — the result of an effort launched through PosiFARM, a Naples-based conservation project — proves that when marine ecosystems are given a targeted helping hand, nature slowly reclaims its space."
+                    ]
+                },
+                {
+                    "sentence": "Les herbiers de Posidonia jouent un rôle essentiel : ils abritent de nombreuses espèces marines, protègent les côtes et capturent le carbone.",
+                    "source_passages": [
+                        "Often mistaken for simple seaweed, Posidonia oceanica, commonly known as Neptune grass, is a flowering marine plant native to the Mediterranean Sea.",
+                        "Its vast underwater meadows offer vital breeding grounds and refuge to thousands of species, including seahorses.",
+                        "It provides shelter from predators, abundant food and places for seahorses to anchor themselves with their prehensile tails as they wait for passing prey.",
+                        "Protecting seagrass meadows is no longer enough, Marina Pulcini explains: “Today, restoration is paramount.” Courtesy of the Gaiola Underwater Park MPA These underwater forests also protect coasts from erosion by dampening wave energy, produce vast quantities of oxygen, and act as a highly effective carbon sink.",
+                        "Their dense networks of roots and underground stems trap and store carbon in seabed sediments at rates up to 35 times faster than those of tropical rainforests.",
+                        "“Posidonia oceanica meadows have fundamental functions in the Mediterranean Sea,” says Marina Pulcini, a marine biologist at the Institute for Environmental Protection and Research (ISPRA)."
+                    ]
+                },
+                {
+                    "sentence": "Leur réhabilitation, après plusieurs décennies de dégradation causée par la pollution et l’ancrage des bateaux, permet aux écosystèmes de se redévelopper.",
+                    "source_passages": [
+                        "However, over the last half-century, nearly 60 percent of Posidonia prairies along the Italian coasts have disappeared — the result, according to Pulcini, of “decades of disastrous coastal management, uncontrolled development, illegal bottom trawling and relentless damage from boat anchors.” This decline has likely contributed to the decline of Mediterranean seahorse populations by reducing suitable habitat, food availability and protection.",
+                        "Protecting seagrass meadows is no longer enough, Marina Pulcini explains: “Today, restoration is paramount.” Courtesy of the Gaiola Underwater Park MPA These underwater forests also protect coasts from erosion by dampening wave energy, produce vast quantities of oxygen, and act as a highly effective carbon sink.",
+                        "Their dense networks of roots and underground stems trap and store carbon in seabed sediments at rates up to 35 times faster than those of tropical rainforests."
+                    ]
+                },
+                {
+                    "sentence": "L’hippocampe observé a ainsi retrouvé un habitat stable et fournissant nourriture et protection.",
+                    "source_passages": [
+                        "According to Maurizio Simeone, director of the MPA, they were counting shoots and leaf bundles on the seabed, a job that can be quite boring at times, when, clinging to the Posidonia oceanica leaves, they suddenly spotted a long-snouted seahorse (Hippocampus guttulatus).",
+                        "Though individual seahorses occasionally drift through the gulf as sick or storm-tossed vagrants, this one had clearly chosen its home, says Simeone: “When we approached, it detached and swam with purpose straight into the denser, more established patch.",
+                        "Its vast underwater meadows offer vital breeding grounds and refuge to thousands of species, including seahorses.",
+                        "It provides shelter from predators, abundant food and places for seahorses to anchor themselves with their prehensile tails as they wait for passing prey."
+                    ]
+                },
+                {
+                    "sentence": "Cette preuve concrète illustre l’impact positif d’une gestion attentive et de la restauration des milieux marins en Méditerranée.",
+                    "source_passages": [
+                        "Its return — the result of an effort launched through PosiFARM, a Naples-based conservation project — proves that when marine ecosystems are given a targeted helping hand, nature slowly reclaims its space.",
+                        "However, over the last half-century, nearly 60 percent of Posidonia prairies along the Italian coasts have disappeared — the result, according to Pulcini, of “decades of disastrous coastal management, uncontrolled development, illegal bottom trawling and relentless damage from boat anchors.” This decline has likely contributed to the decline of Mediterranean seahorse populations by reducing suitable habitat, food availability and protection.",
+                        "“Posidonia oceanica meadows have fundamental functions in the Mediterranean Sea,” says Marina Pulcini, a marine biologist at the Institute for Environmental Protection and Research (ISPRA)."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-f205a6a091fe442bbf7da8e1",
+            "subject_id": "news-1a978d3e50fef2a4d9132ddc55e6b806",
+            "collected_at": "2026-12-16T11:46:02+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-14",
+                    "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/"
+                }
+            ],
+            "source_sha256": "e9bab9e677565f1317490ce247bbea3728ad7b035c231aa236635b49c2a7ae23",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Buntwaran_(Varanus_varius)_in_einem_Australischen_Koala-Park_in_der_n%C3%A4he_von_Brisbane.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "f8b22a1b4d25a936530af9e30f5645c3c7f8b78b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La population de koalas dans la réserve naturelle Pooh Corner, près de Brisbane, a augmenté significativement, passant de moins de 5 à plus de 25 individus en peu de temps.",
+                "beneficiaries": "Les koalas relâchés et suivis ainsi que les visiteurs de la réserve, qui peuvent observer une population revitalisée proche de la ville."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Un projet de l'Université du Queensland a permis d’augmenter notablement le nombre de koalas dans la réserve Pooh Corner, située à environ 20 km du centre de Brisbane.",
+                    "source_passages": [
+                        "Chandler, a koala rescued and released into Pooh Corner Reserve – supplied to ABC News AU by Sean FitzGibbon News reports called a University of Queensland program that has expanded koala populations in a Brisbane nature reserve “stunningly simple.” “If you give them a safe habitat with a few boys around, you don’t have to do much more,” said the program’s organizer.",
+                        "University of Queensland’s Sean FitzGibbon explained that the project simply called for relocating animals from overcrowded reserves to those like Pooh where populations had collapsed.",
+                        "FitzGibbon and his team worked with Brisbane City Council to transfer juvenile animals rescued from the suburban areas around Whites Hill to Pooh Corner Reserve—very simple indeed."
+                    ]
+                },
+                {
+                    "sentence": "En 2022, cinq femelles koalas ont été transférées depuis des zones surpeuplées où les jeunes animaux peinent à s’établir, vers cette réserve moins peuplée où la population locale avait décliné.",
+                    "source_passages": [
+                        "Chandler, a koala rescued and released into Pooh Corner Reserve – supplied to ABC News AU by Sean FitzGibbon News reports called a University of Queensland program that has expanded koala populations in a Brisbane nature reserve “stunningly simple.” “If you give them a safe habitat with a few boys around, you don’t have to do much more,” said the program’s organizer.",
+                        "Indeed, from the 5 female koalas introduced into the reserve after preparations began in 2022, there are now more than 25 animals.",
+                        "University of Queensland’s Sean FitzGibbon explained that the project simply called for relocating animals from overcrowded reserves to those like Pooh where populations had collapsed.",
+                        "FitzGibbon and his team worked with Brisbane City Council to transfer juvenile animals rescued from the suburban areas around Whites Hill to Pooh Corner Reserve—very simple indeed."
+                    ]
+                },
+                {
+                    "sentence": "Grâce à cette simple relocalisation, la population observée est passée à plus de 25 individus.",
+                    "source_passages": [
+                        "Indeed, from the 5 female koalas introduced into the reserve after preparations began in 2022, there are now more than 25 animals.",
+                        "That’s 25 more than had been recorded in Pooh Corner Reserve for decades."
+                    ]
+                },
+                {
+                    "sentence": "Le suivi des femelles a montré qu’elles ont toutes eu des petits pendant la période d’étude, avec certaines produisant même deux portées.",
+                    "source_passages": [
+                        "A koala and her joey in Pooh Corner Reserve – supplied to ABC News AU by Sean FitzGibbon “Of the five females we released, we were able to monitor four of them through to reproduction, and four had little babies while we had [tracking] collars on them, and three raised two young while we were monitoring them,” FitzGibbon told ABC News AU."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode permet d’éviter que les jeunes koalas errants ne soient exposés aux dangers urbains, favorisant ainsi une meilleure dispersion et reproduction des animaux en milieu naturel proche de la ville.",
+                    "source_passages": [
+                        "Inside smaller forests where the koala population is robust, these newly independent animals are often crowded out by larger adults.",
+                        "In large forests this facilitates their spread across the landscape, but in small ones it means they often end up crossing roads or ending up in people’s backyards, where they are vulnerable to any number of hazards.",
+                        "FitzGibbon and his team worked with Brisbane City Council to transfer juvenile animals rescued from the suburban areas around Whites Hill to Pooh Corner Reserve—very simple indeed."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-833640a0e6eeae408b50d38d",
+            "subject_id": "Q544356",
+            "collected_at": "2026-12-16T11:47:01+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Hochelaga (village)",
+                    "url": "https://fr.wikipedia.org/wiki/Hochelaga_(village)"
+                }
+            ],
+            "source_sha256": "6f78d0c9d4f3d3c137d6a2f5a363e645a11f9aa5d1347906fc1d97baae680ab5",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Hochelaga_Site_01.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "13d16c226cb1443a2aafb6626ecf8301d3c80a1d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Hochelaga est reconnu officiellement comme lieu historique national, renforçant la mémoire collective autour de ce village iroquoien du XVIe siècle.",
+                "beneficiaries": "Les habitants actuels et visiteurs de Montréal, ainsi que les amateurs d'histoire et de patrimoine au Canada."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Hochelaga, village semi-sédentaire iroquoien du XVIe siècle, se situait près du mont Royal, sur le territoire de l'actuelle ville de Montréal, au Québec.",
+                    "source_passages": [
+                        "Hochelaga (prononciation : /ɔʃ.la.ɡa/) était une bourgade semi-sédentaire iroquoienne située au XVIe siècle aux environs du mont Royal, dans l'actuelle ville de Montréal au Québec."
+                    ]
+                },
+                {
+                    "sentence": "Bien que les archéologues n'aient pas retrouvé de vestiges matériels précis de ce village, sa localisation ainsi que sa configuration sont connues grâce notamment au récit de Jacques Cartier en 1535 et à une carte de l'époque dessinée par Giacomo Gastaldi.",
+                    "source_passages": [
+                        "Arrivé en barque le 2 octobre 1535, Jacques Cartier la visite le lendemain.",
+                        "On connaît un plan intitulé La Terra de Hochelaga nella Nova Francia qui illustre à la mode européenne du temps la visite de Cartier à Hochelaga.",
+                        "Dessiné par le cartographe vénitien Giacomo Gastaldi (c."
+                    ]
+                },
+                {
+                    "sentence": "En 1920, ce site a été officiellement désigné lieu historique national du Canada.",
+                    "source_passages": [
+                        "Bien qu'aucune trace archéologique de ce village n'ait été retrouvée, il a été désigné lieu historique national du Canada le 30 janvier 1920."
+                    ]
+                },
+                {
+                    "sentence": "Cette reconnaissance témoigne de la volonté de conserver et de valoriser la mémoire des premiers peuples et des premiers établissements sur ce territoire désormais urbain.",
+                    "source_passages": [
+                        "Bien qu'aucune trace archéologique de ce village n'ait été retrouvée, il a été désigné lieu historique national du Canada le 30 janvier 1920."
+                    ]
+                },
+                {
+                    "sentence": "Le site, recouvert d'herbe sur une surface d'environ 79 mètres carrés, rappelle cette présence ancienne dans un environnement métropolitain.",
+                    "source_passages": [
+                        "Bien qu'aucune trace archéologique de ce village n'ait été retrouvée, il a été désigné lieu historique national du Canada le 30 janvier 1920."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-9906b1e7817f49d067d469cd",
+            "subject_id": "Q219874",
+            "collected_at": "2026-12-16T11:47:11+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village People",
+                    "url": "https://fr.wikipedia.org/wiki/Village_People"
+                }
+            ],
+            "source_sha256": "fb015725d0f3216e2b1df50e5217cb514f7914e492b1d01df740e1ce58de8613",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:VillagePeople1978.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "aebbf01464120fe050a06e83af61262b766d9524",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création du groupe Village People à Greenwich Village a donné naissance à un ensemble musical disco emblématique à la fin des années 1970, atteignant un succès international avec plus de 80 millions de disques vendus.",
+                "beneficiaries": "les amateurs de musique disco dans le monde entier"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Formé à New York à la fin des années 1970, le groupe Village People est le fruit d'une collaboration entre les producteurs français Jacques Morali et Henri Belolo et le chanteur principal Victor Willis.",
+                    "source_passages": [
+                        "Village People est un groupe américain de disco, originaire de Greenwich Village, Manhattan, à New York.",
+                        "Le groupe est formé et produit par deux Français : Jacques Morali et Henri Belolo.",
+                        "== Histoire == === 1977–1979 === Alors que les producteurs français Henri Belolo et Jacques Morali, représentants de la vague disco, enregistrent en 1977 l'album African Queens de The Ritchie Family à New York, l'arrangeur Horace Ott leur suggère Victor Willis pour ajouter des chœurs.",
+                        "Victor Willis jouait The Wiz à Broadway et se révèle si bon en studio pour Henri Belolo et Jacques Morali, qu'ils lui proposent d'être le chanteur principal de quatre nouvelles chansons d'un tout nouveau projet."
+                    ]
+                },
+                {
+                    "sentence": "Le choix de Greenwich Village comme lieu de formation n'est pas anodin : ce quartier de Manhattan est d’où vient le nom du groupe et est reconnu comme un centre culturel dynamique.",
+                    "source_passages": [
+                        "Village People est un groupe américain de disco, originaire de Greenwich Village, Manhattan, à New York.",
+                        "Le nom du groupe est une référence directe à Greenwich Village (surnommé « The Village » par les New-Yorkais), lieu où le groupe a été fondé et qui compte également une grande communauté gay."
+                    ]
+                },
+                {
+                    "sentence": "Leur premier album, sorti en 1977, mélange des choristes et des voix fortes, avec notamment le titre \"San Francisco (You’ve Got Me)\".",
+                    "source_passages": [
+                        "== Histoire == === 1977–1979 === Alors que les producteurs français Henri Belolo et Jacques Morali, représentants de la vague disco, enregistrent en 1977 l'album African Queens de The Ritchie Family à New York, l'arrangeur Horace Ott leur suggère Victor Willis pour ajouter des chœurs.",
+                        "L'album Village People est enregistré en 1977 avec des choristes de studio et, puisqu'il devient un hit international — avec notamment San Francisco (You've Got Me) —, il est demandé au groupe d'apparaître à la télévision et..."
+                    ]
+                },
+                {
+                    "sentence": "Le succès fut immédiat, menant à une reconnaissance mondiale et à plus de 80 millions d’albums vendus, contribuant ainsi à populariser la musique disco.",
+                    "source_passages": [
+                        "Connaissant un grand succès à la fin des années 1970, ils ont vendu plus de 80 millions de disques.",
+                        "L'album Village People est enregistré en 1977 avec des choristes de studio et, puisqu'il devient un hit international — avec notamment San Francisco (You've Got Me) —, il est demandé au groupe d'apparaître à la télévision et..."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

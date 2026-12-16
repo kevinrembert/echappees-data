@@ -1,0 +1,187 @@
+{
+    "schema_version": 1,
+    "id": "generated-ddb54887bee111d36639",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-e049ac4078f1ca16798f4358",
+            "title": "Un écureuil surprend un jeune hibou : une photo primée qui aide la faune sauvage",
+            "body": "Lors des Comedy Wildlife Photography Awards 2026, une photo a saisi le moment exact où un écureuil a surpris un jeune hibou grand-duc de 7 mois en pleine nature. Le photographe Kevin Lohman, après plusieurs visites dans un parc local, a capturé cette interaction inattendue entre deux espèces. Ce concours, soutenu par Nikon, utilise l’humour autour d’images d’animaux pour mobiliser des fonds et sensibiliser à la protection des habitats et des espèces menacées. Les sommes récoltées sont dirigées vers l’ONG Born Free, qui agit sur le terrain pour la conservation. Cette association favorise ainsi la préservation concrète des paysages et animaux figurant dans les clichés primés. La reconnaissance des photographies montre aussi l’engagement des amateurs de nature dans la défense des milieux naturels.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Photo en extérieur représentant un homme adulte d'origine caucasienne en train de photographier la nature, illustrant la photographie animalière.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale illustrant la photographie animalière prise en milieu naturel. Crédit : Maekju, Wikimedia Commons, licence CC BY-SA 4.0.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/9e249f33c541ae691ba7f5263d4ebb1f9e04d49a14e0a7e2f4f00b0c932a5cc4.jpg",
+            "image_credit": "Maekju · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Phil_Slattery,_wildlife_photography,_2002.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-14",
+                    "url": "https://www.goodnewsnetwork.org/244772-2/"
+                }
+            ],
+            "subject_id": "news-a2acc034816a8cc83f4034c5e6e591fa",
+            "published_at": "2026-12-16",
+            "country": "Monde",
+            "source_published_at": "2026-12-14"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-be0a02151b7d4f98b793bd92",
+            "title": "Des stagiaires de la NASA participent activement à la préparation des missions lunaires Artemis",
+            "body": "Au centre spatial Johnson de la NASA, des stagiaires d'été 2026 se sont distingués par leurs contributions techniques concrètes. Parmi eux, Ty Hatler a mené avec succès les tests de choc pour les dispositifs de parachutes du module Orion, assurant leur fiabilité pour Artemis III. Simultanément, Britney Phan a développé des codes pour analyser une procédure d'abandon en orbite lunaire, informations qui ont éclairé les décisions des équipes Artemis IV. D'autres stagiaires ont travaillé sur la simulation de trajectoires et l'amélioration de systèmes thermiques, montrant une intégration rapide dans des projets complexes. Ces actions illustrent une transmission effective des compétences et un soutien opérationnel à la préparation des futures missions lunaires.",
+            "category": "Sciences",
+            "location": "Houston, Texas, États-Unis",
+            "image_description": "Annonce d’un programme de stages de la NASA en Nouvelle-Zélande en mai 2024, image d’une affiche officielle.",
+            "image_caption": "Annonce des stages NASA, prise en Nouvelle-Zélande en 2024, illustration documentaire générale",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5e9005cafb431383c3b2122f316a2986d0cf42918dff42daa44032e60372ccc9.jpg",
+            "image_credit": "US Embassy New Zealand · https://www.flickr.com/photos/46907600@N02/53704367485/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:National_Aeronautics_and_Space_Administration_(NASA)_internships_announcement_in_New_Zealand_on_6_May_2024_-_03.jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-16",
+                    "url": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/"
+                }
+            ],
+            "subject_id": "news-502675bf07ba511491b1da9854a5b2fa",
+            "published_at": "2026-12-16",
+            "country": "Monde",
+            "source_published_at": "2026-12-16"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-7225778fa2153930a0deb3ad",
+            "title": "Une application primée transmet des sous-titres en direct pour faciliter la communication des malentendants",
+            "body": "À Portland, Oregon, une équipe a développé \"Hearing Buddy\", une application qui transcrit en temps réel les paroles en sous-titres discrets sur smartphone. L’idée est née d’une expérience personnelle : Lilly Seay, atteinte de perte auditive modérée, doit souvent demander aux autres de répéter leurs paroles. Son partenaire Scott Krager a exploité une technologie de reconnaissance vocale pour créer une interface minimaliste, sans boutons encombrants, permettant aux utilisateurs de suivre les échanges en milieu bruyant ou lors de réunions. L’application propose différents personnages animés, symbolisant des profils variés de personnes malentendantes, pour renforcer le sentiment d’accompagnement. \"Hearing Buddy\" améliore ainsi le quotidien de salariés malentendants qui, forcés de revenir au bureau, rencontrent des difficultés d’audition dans les interactions directes.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Interface d’un service web convertissant du texte en parole, illustrant la technologie de synthèse vocale employée dans les applications d’accessibilité.",
+            "image_caption": "Illustration générale d’un service de synthèse vocale utilisé dans les technologies d’assistance, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8c7ca84f33fcdb1cc6db5b5fc1bb470d7e370f46a60d793313e4f307197b7425.jpg",
+            "image_credit": "Texttospeechonline · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Text-to-speech.png",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-15",
+                    "url": "https://www.goodgoodgood.co/articles/apple-app-store-hearing-buddy-awards"
+                }
+            ],
+            "subject_id": "news-b5d0d4dbf570e4085377c43801ad890c",
+            "published_at": "2026-12-16",
+            "country": "Monde",
+            "source_published_at": "2026-12-15"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-016209e7c05290f40d395b08",
+            "title": "Les hippocampes réinvestissent le golfe de Naples grâce à la restauration des herbiers marins",
+            "body": "Dans le parc marin de la Gaiola, au large de Naples, la découverte d’un hippocampe accroché aux feuilles de Posidonia oceanica marque un retour encourageant de cette espèce protégée. Absents depuis des années, ces poissons se sont réinstallés avec l’aide d’un projet de restauration ciblée des prairies sous-marines. Les herbiers de Posidonia jouent un rôle essentiel : ils abritent de nombreuses espèces marines, protègent les côtes et capturent le carbone. Leur réhabilitation, après plusieurs décennies de dégradation causée par la pollution et l’ancrage des bateaux, permet aux écosystèmes de se redévelopper. L’hippocampe observé a ainsi retrouvé un habitat stable et fournissant nourriture et protection. Cette preuve concrète illustre l’impact positif d’une gestion attentive et de la restauration des milieux marins en Méditerranée.",
+            "category": "Initiatives positives",
+            "location": "Golfe de Naples, Italie",
+            "image_description": "Photographie d’un herbier marin de Posidonia oceanica, une herbe aquatique méditerranéenne.",
+            "image_caption": "Illustration générale : prairies sous-marines de Posidonia oceanica, habitat clé pour la biodiversité marine en Méditerranée (crédit Wikimedia Commons, photo documentaire).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a1a19d3b27f5761b34bf5cfde7c84ff36b0676866288b46a8a24ee1873b5f4b3.jpg",
+            "image_credit": "Milorad Mikota · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Seagrass_,_Posidonia_oceanica.jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-03",
+                    "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/"
+                }
+            ],
+            "subject_id": "news-3573a020e9339fbaacab55599e2be77e",
+            "published_at": "2026-12-16",
+            "country": "Monde",
+            "source_published_at": "2026-12-03"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-f205a6a091fe442bbf7da8e1",
+            "title": "Les koalas reviennent en force à la réserve Pooh Corner, près de Brisbane",
+            "body": "Un projet de l'Université du Queensland a permis d’augmenter notablement le nombre de koalas dans la réserve Pooh Corner, située à environ 20 km du centre de Brisbane. En 2022, cinq femelles koalas ont été transférées depuis des zones surpeuplées où les jeunes animaux peinent à s’établir, vers cette réserve moins peuplée où la population locale avait décliné. Grâce à cette simple relocalisation, la population observée est passée à plus de 25 individus. Le suivi des femelles a montré qu’elles ont toutes eu des petits pendant la période d’étude, avec certaines produisant même deux portées. Cette méthode permet d’éviter que les jeunes koalas errants ne soient exposés aux dangers urbains, favorisant ainsi une meilleure dispersion et reproduction des animaux en milieu naturel proche de la ville.",
+            "category": "Initiatives positives",
+            "location": "Brisbane, Australie",
+            "image_description": "Un varan (Varanus varius) dans un parc australien pour koalas près de Brisbane",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale d’une faune présente dans les parcs naturels près de Brisbane. Source Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/cbfb5661a817f1d7a02d1fcfd1a184d56bf0fda8002914324eb660a55f715607.jpg",
+            "image_credit": "Varanus kujawis · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Buntwaran_(Varanus_varius)_in_einem_Australischen_Koala-Park_in_der_n%C3%A4he_von_Brisbane.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-14",
+                    "url": "https://www.goodnewsnetwork.org/koalas-flourishing-after-long-absence-from-brisbane-needing-only-a-safe-habitat-with-a-few-boys-around/"
+                }
+            ],
+            "subject_id": "news-1a978d3e50fef2a4d9132ddc55e6b806",
+            "published_at": "2026-12-16",
+            "country": "Monde",
+            "source_published_at": "2026-12-14"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-833640a0e6eeae408b50d38d",
+            "title": "Hochelaga, village iroquoien du XVIe siècle devenu site historique national au cœur de Montréal",
+            "body": "Hochelaga, village semi-sédentaire iroquoien du XVIe siècle, se situait près du mont Royal, sur le territoire de l'actuelle ville de Montréal, au Québec. Bien que les archéologues n'aient pas retrouvé de vestiges matériels précis de ce village, sa localisation ainsi que sa configuration sont connues grâce notamment au récit de Jacques Cartier en 1535 et à une carte de l'époque dessinée par Giacomo Gastaldi. En 1920, ce site a été officiellement désigné lieu historique national du Canada. Cette reconnaissance témoigne de la volonté de conserver et de valoriser la mémoire des premiers peuples et des premiers établissements sur ce territoire désormais urbain. Le site, recouvert d'herbe sur une surface d'environ 79 mètres carrés, rappelle cette présence ancienne dans un environnement métropolitain.",
+            "category": "Villages et villes",
+            "location": "Montréal, Québec, Canada",
+            "image_description": "Site national historique d'Hochelaga recouvert d'herbe sur une surface d'environ 79 m², commémorant un ancien village iroquoien.",
+            "image_caption": "Illustration documentaire générale du site national historique d'Hochelaga au Canada, une étendue herbeuse évoquant le village iroquoien disparu.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/0d6056c75265a9d0a78019e23ced70ba24122f5513c307eb5d03a303478e018b.jpg",
+            "image_credit": "Jeangagnon · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Hochelaga_Site_01.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Hochelaga (village)",
+                    "url": "https://fr.wikipedia.org/wiki/Hochelaga_(village)"
+                }
+            ],
+            "subject_id": "Q544356",
+            "published_at": "2026-12-16",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-9906b1e7817f49d067d469cd",
+            "title": "Comment le groupe Village People est-il né à Greenwich Village ?",
+            "body": "Formé à New York à la fin des années 1970, le groupe Village People est le fruit d'une collaboration entre les producteurs français Jacques Morali et Henri Belolo et le chanteur principal Victor Willis. Le choix de Greenwich Village comme lieu de formation n'est pas anodin : ce quartier de Manhattan est d’où vient le nom du groupe et est reconnu comme un centre culturel dynamique. Leur premier album, sorti en 1977, mélange des choristes et des voix fortes, avec notamment le titre \"San Francisco (You’ve Got Me)\". Le succès fut immédiat, menant à une reconnaissance mondiale et à plus de 80 millions d’albums vendus, contribuant ainsi à populariser la musique disco.",
+            "category": "Villages et villes",
+            "location": "Greenwich Village, New York",
+            "image_description": "Photographie du groupe Village People en 1978 avec ses membres originaux dans leurs costumes emblématiques.",
+            "image_caption": "Photo documentaire générale des Village People en 1978, illustration représentative du groupe et de leur époque musicale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/9652979f64b9513f5ea717cd1c76e1ce5f5431d8be6e151b106fa4788c58061f.jpg",
+            "image_credit": "Mario Casciano · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:VillagePeople1978.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village People",
+                    "url": "https://fr.wikipedia.org/wiki/Village_People"
+                }
+            ],
+            "subject_id": "Q219874",
+            "published_at": "2026-12-16",
+            "country": "Monde"
+        }
+    ]
+}
