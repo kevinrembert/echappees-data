@@ -1,0 +1,328 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-0ef257652df7ec5b8acec2ba",
+            "subject_id": "news-648960296680ee94436d4921ca231cc2",
+            "collected_at": "2026-12-17T05:51:00+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-16",
+                    "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/"
+                }
+            ],
+            "source_sha256": "fb1923854a720ade3842d93afddd7f0e5277cf02e05583b46c0fd820147447f2",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Makes_a_Donation_to_the_Feds_Feed_Families_Food_Bank_Drive.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "437372530b377a353224f3b7360460096491fce8",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des banques alimentaires à travers plusieurs États-Unis ont reçu des millions de dollars grâce à un don record d'un milliard de dollars, permettant d'augmenter significativement la fourniture de repas et de soutenir les opérations logistiques.",
+                "beneficiaries": "Les bénéficiaires sont les banques alimentaires et les personnes en situation d'insécurité alimentaire desservies par ces organisations aux États-Unis."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En décembre 2026, un don de 1 milliard de dollars a été réparti entre plus de 250 banques alimentaires aux États-Unis, une somme sans précédent dans ce secteur.",
+                    "source_passages": [
+                        "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries and meals for neighbors.",
+                        "The $1 billion in unrestricted funds is being distributed across every eligible partner food bank in its network of more than 250 food banks, and the national organization received a separate $75 million.",
+                        "It is the largest gift in Feeding America’s history."
+                    ]
+                },
+                {
+                    "sentence": "Ce financement sans condition permet aux banques alimentaires de renforcer leurs stocks, notamment en protéines, produits frais et laitiers, et d'améliorer leur logistique, incluant le carburant et la maintenance des véhicules.",
+                    "source_passages": [
+                        "The food bank plans to provide more food to its partners, create more access, and buy more costly staples such as protein, produce and dairy.",
+                        "The Food Bank of the Golden Crescent in Victoria, Texas will dedicate its share of more than $5 million toward buying and distributing food, as well as fuel, vehicle repairs and insurance, CEO Robin Cadle told Crossroads Today.",
+                        "Mid-Ohio Food Collective, which received a record $6 million, is putting food first, then other needs such as repairing old delivery trucks, according to WCMH."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, la banque alimentaire de Los Angeles, qui dessert 1,1 million de personnes par mois, pourra fournir 24 millions de repas supplémentaires.",
+                    "source_passages": [
+                        "In Los Angeles, the food bank serves 1.1 million people each month, and its $8.5 million share will allow it to provide about 24 million additional meals, Chief Development Officer Roger Castle told The New York Times.",
+                        "So far, Channel One Regional Food Bank in Rochester, Minnesota, is receiving $3.1 million, while City Harvest in New York and the Los Angeles Regional Food Bank are each receiving $8.5 million."
+                    ]
+                },
+                {
+                    "sentence": "Ces apports financiers facilitent aussi l'élaboration de plans stratégiques visant l'amélioration des infrastructures et partenariats locaux.",
+                    "source_passages": [
+                        "In Worcester County, Massachusetts, CEO Seana Weaver said the food bank’s $3.5 million will help shape a strategic plan that could include investments in facilities, equipment and community partnerships, the Worcester Business Journal reported."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode de redistribution adapte les ressources aux besoins spécifiques de chaque banque alimentaire dans divers territoires.",
+                    "source_passages": [
+                        "With no strings attached, each food bank can spend the money where it’s needed most."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-5a81b7ee2d558a986cd402d3",
+            "subject_id": "news-e337042c10ce8f8494a81f66023cdfba",
+            "collected_at": "2026-12-17T05:51:11+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-16",
+                    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
+                }
+            ],
+            "source_sha256": "050adffa5e0c1e134a0b7e374b7c96a5bac92246953d7540da58ebbe46c75f1f",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Rocket_Propulsion_Test_Program_Office_Visits_NASA_Stennis_(SSC-20240815-s00839).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "cd79320c264065f0f82da8bd9e60f1ad62c6a63d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Micah Jones a rejoint le personnel civil de la NASA après 27 ans en tant que technicien sous contrat, renforçant ainsi les compétences techniques du centre spatial Stennis et assurant la maintenance experte des infrastructures de propulsion de fusées.",
+                "beneficiaries": "Le centre spatial Stennis, les équipes de test de propulsion, et par ricochet les missions spatiales de la NASA et ses partenaires commerciaux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Micah Jones, spécialiste en mécanique et en installations de tuyauterie pour propulsion de fusées, a intégré en 2026 le personnel civil du centre spatial Stennis, près de Bay St.",
+                    "source_passages": [
+                        "Meet Micah Jones.",
+                        "He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St.",
+                        "Louis, Mississippi.",
+                        "After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last June as part of an initiative to restore core competencies.",
+                        "“I am excited to be working with NASA,” said Jones.",
+                        "“I hope I retire from here because this is the place I want to be.” As a lead mechanical engineering technician, the Carriere, Mississippi, native is part of a team at the highly adaptable E Complex, where facilities can be modified to meet propulsion test needs for NASA and commercial companies."
+                    ]
+                },
+                {
+                    "sentence": "Louis (Mississippi), après 27 ans en tant que contractant.",
+                    "source_passages": [
+                        "Micah Jones, lead mechanical engineering technician at NASA’s Stennis Space Center near Bay St.",
+                        "Louis, Mississippi, poses for a photograph at the E-1 Test Stand on Nov.",
+                        "16, 2026.",
+                        "After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last June as part of an initiative to restore core competencies."
+                    ]
+                },
+                {
+                    "sentence": "Cette intégration fait partie d’une initiative visant à renforcer les compétences clés au sein de la NASA.",
+                    "source_passages": [
+                        "Jones is now a NASA civil servant at Stennis as part of the administrator’s directive to strengthen technical core competencies within the civil service workforce.",
+                        "After spending most of his 27-year career as a contractor, he officially joined the agency as a civil servant last June as part of an initiative to restore core competencies.",
+                        "His transition to a NASA civil servant comes at a historic time."
+                    ]
+                },
+                {
+                    "sentence": "Jones contribue à garantir le bon fonctionnement et l’entretien des systèmes complexes de propulsion, y compris pour des partenaires commerciaux comme Cowboy Space et Rocket Lab.",
+                    "source_passages": [
+                        "During a recent project, Jones helped lead a fast-paced build-up to support commercial developmental testing for Cowboy Space’s rocket propulsion components.",
+                        "He is familiar with supporting commercial companies as they build up for test operations.",
+                        "Jones was part of the contract support that fabricated the gas systems for Rocket Lab at Stennis.",
+                        "From advancing NASA’s Artemis Moon missions to supporting propulsion test operations for commercial partners, the center is buzzing with activity.",
+                        "Each step of the way, Jones and the team will fabricate the hardware and make sure the necessary systems work safely to enable fast-paced test operations for both NASA and commercial partners."
+                    ]
+                },
+                {
+                    "sentence": "Son savoir-faire, désormais conservé au sein de l’agence, permet d’assurer la fiabilité des infrastructures critiques pour les essais de moteurs-fusées, en soutien aux missions Artemis et autres projets spatiaux.",
+                    "source_passages": [
+                        "For nearly three decades, he has helped build and maintain complex systems, component tubing, and metal piping at America’s largest rocket propulsion test site to make sure rocket fuel, gases, and cryogenic liquid systems flow safely and without leaks.",
+                        "Retaining his decades of specialized and hands-on knowledge as a civil servant means NASA ensures critical infrastructure at Stennis remains in expert hands.",
+                        "From advancing NASA’s Artemis Moon missions to supporting propulsion test operations for commercial partners, the center is buzzing with activity.",
+                        "Each step of the way, Jones and the team will fabricate the hardware and make sure the necessary systems work safely to enable fast-paced test operations for both NASA and commercial partners."
+                    ]
+                },
+                {
+                    "sentence": "Cet engagement local montre l’importance d’une expertise technique stable pour la réussite des opérations spatiales.",
+                    "source_passages": [
+                        "His transition to a NASA civil servant comes at a historic time.",
+                        "2026-12-16"
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-c178480ed2b5a04c4d40ee1b",
+            "subject_id": "news-08b023d7b72f1a3a973444367597ffc9",
+            "collected_at": "2026-12-17T05:52:53+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-16",
+                    "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/"
+                }
+            ],
+            "source_sha256": "f8bfc8442b5086e4466f393fd918a19b49e5ec5bf4b6458a252b74a7e14d4971",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Koala_Sculpture_-_Currumbin_Wildlife_Sanctuary_-_Currumbin_-_Queensland_-_Australia_(35873445806).jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "4ca82cfa8d49b4832b10cb6cb766e4e043d56081",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L’achat d’une ancienne ranch dans l’Outback australien a permis sa conversion en vaste sanctuaire pour la faune sauvage, favorisant la préservation de nombreuses espèces menacées et la restauration du paysage.",
+                "beneficiaries": "La biodiversité locale, notamment 228 espèces d’oiseaux dont plusieurs menacées, ainsi que les écosystèmes des zones humides et des terres arides de la région de Murchison en Australie occidentale."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Wooleen Station, un ranch de 1 289 km² situé dans la région biogéographique de Murchison en Australie-Occidentale, a été transformé en sanctuaire pour la faune après son acquisition par l’Australian Wildlife Conservancy (AWC).",
+                    "source_passages": [
+                        "His foundation’s gift enabled the Australian Wildlife Conservancy (AWC) to purchase Wooleen Station, a 498-square-mile (1,289-square-kilometer) property in Western Australia’s Murchison bioregion."
+                    ]
+                },
+                {
+                    "sentence": "Cet achat a été rendu possible par un don record d’environ 25 millions de dollars américains d’une fondation britannique.",
+                    "source_passages": [
+                        "The conversion was made possible thanks to the largest sum of money ever donated by a UK philanthropist to an Australian conservation project, highlighting not only the importance of the ranch to the surrounding ecosystem, but an increased focus on landscape-scale conservation in Australia from international philanthropists.",
+                        "Amounting to around $25 million, the donation came from the Luckock Family Foundation, established by Australian-born financier Nick Luckock, who now lives in the UK."
+                    ]
+                },
+                {
+                    "sentence": "Ancienne zone d’élevage, ce territoire héberge 228 espèces d’oiseaux, dont plusieurs menacées, grâce à une gestion respectueuse de l’environnement promue par les précédents propriétaires.",
+                    "source_passages": [
+                        "Wooleen is a remarkable refuge for wildlife, with its red sand, rocky outcrops, arid grasslands, and seasonal wetlands supporting 228 bird species, including the threatened Australian painted-snipe, southern whiteface, and sharp-tailed sandpiper.",
+                        "The property’s ecological richness is in large part thanks to decades of sensitive land management by its former owners, David and Frances Pollock.",
+                        "Their approach combined cattle ranching with regenerative practices, conservation, tourism, and education, helping restore the degraded cattle ranch while making it a place where visitors could experience the Australian Outback."
+                    ]
+                },
+                {
+                    "sentence": "L’AWC entend poursuivre la restauration des habitats et étudier la réintroduction de mammifères disparus localement.",
+                    "source_passages": [
+                        "AWC chief executive Tim Allard praised the Pollocks’ work and said the organization intended to build on their legacy, continuing to restore the landscape and provide opportunities for people to connect with nature.",
+                        "The acquisition also opens the door to potentially bringing back some of the region’s missing wildlife."
+                    ]
+                },
+                {
+                    "sentence": "Le projet implique aussi les peuples traditionnels locaux et prévoit des programmes éducatifs pour les enfants, contribuant ainsi à la conservation durable du paysage naturel australien.",
+                    "source_passages": [
+                        "ALSO CHECK OUT: Historic Hawaiian Land Once Designated for a Luxury Resort Is Now a Permanent Preserve The sanctuary lies on the traditional land of the Wajarri Yamaji people, who will continue to be involved in the property’s future.",
+                        "Luckock also highlighted opportunities for schoolchildren to camp and learn about the landscape, expressing hope that Wooleen could inspire further support for conservation across Australia."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-774249ab881ad570f76906e7",
+            "subject_id": "source-e97aa6b91221f442c6f76be2b954412d",
+            "collected_at": "2026-12-17T05:53:09+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is a Portuguese Man o’ War?",
+                    "url": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html"
+                }
+            ],
+            "source_sha256": "a0ba7f5223024bdaabe65409d71705745ccf956d6f685f17cc604fc6082b06ef",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:John_Philip_Sousa_(12927944).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "e5376db3d7613c4ddcefc0c7d19191fcb646c4a5",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La reconnaissance et la compréhension accrues du siphonophore appelé Portuguese Man o' War, montrant sa biologie coloniale unique et son adaptation naturelle à la vie marine.",
+                "beneficiaries": "Les passionnés de biologie marine, les scientifiques et le grand public intéressés par la faune océanique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le Portuguese Man o’ War, souvent confondu avec une méduse, est en réalité un siphonophore composé d’une colonie d’individus génétiquement identiques, appelés zooïdes.",
+                    "source_passages": [
+                        "The Man o’ War is a species of siphonophore, a group of animals that are closely related to jellyfish.",
+                        "Image credit: Elizabeth Condon, National Science Foundation The Portuguese man o’ war, (Physalia physalis) is often called a jellyfish, but is actually a species of siphonophore, a group of animals that are closely related to jellyfish.",
+                        "A siphonophore is unusual in that it is comprised of a colony of specialized, genetically identical individuals called zooids — clones — with various forms and functions, all working together as one."
+                    ]
+                },
+                {
+                    "sentence": "Chacun remplit une fonction spécifique comme la flottaison ou la capture des proies.",
+                    "source_passages": [
+                        "A siphonophore is unusual in that it is comprised of a colony of specialized, genetically identical individuals called zooids — clones — with various forms and functions, all working together as one.",
+                        "Each of the four specialized parts of a man o’ war is responsible for a specific task, such as floating, capturing prey, feeding, and reproduction."
+                    ]
+                },
+                {
+                    "sentence": "Cette structure complexe permet à cette espèce de prospérer en flottant grâce à son flotteur en forme de ballon coloré, parfois bleuté ou violet, au-dessus de l’eau.",
+                    "source_passages": [
+                        "The Portuguese man o’ war is recognized by its balloon-like float, which may be blue, violet, or pink and rises up to six inches above the water line.",
+                        "Resembling an 18th-century Portuguese warship under full sail, the man o’ war is recognized by its balloon-like float, which may be blue, violet, or pink and rises up to six inches above the waterline."
+                    ]
+                },
+                {
+                    "sentence": "Ses tentacules, pouvant s’étendre jusqu’à 30 mètres, contiennent des cellules venimeuses utilisées pour paralyser poisson et crustacés.",
+                    "source_passages": [
+                        "Lurking below the float are long strands of tentacles and polyps that grow to an average of 10 meters (about 30 feet) and may extend by as much as 30 meters (about 100 feet).",
+                        "The tentacles contain stinging nematocysts, microscopic capsules loaded with coiled, barbed tubes that deliver venom capable of paralyzing and killing small fish and crustaceans."
+                    ]
+                },
+                {
+                    "sentence": "Présent dans les mers tropicales et subtropicales, il se déplace uniquement avec les vents et courants.",
+                    "source_passages": [
+                        "Found mostly in tropical and subtropical seas, men o' war are propelled by winds and ocean currents alone, and sometimes float in legions of 1,000 or more!"
+                    ]
+                },
+                {
+                    "sentence": "Sa particularité met en lumière la diversité étonnante de la vie marine, et nourrit l’intérêt pour l’étude des siphonophores et leur écologie.",
+                    "source_passages": [
+                        "The Man o’ War is a species of siphonophore, a group of animals that are closely related to jellyfish.",
+                        "A siphonophore is unusual in that it is comprised of a colony of specialized, genetically identical individuals called zooids — clones — with various forms and functions, all working together as one.",
+                        "Found mostly in tropical and subtropical seas, men o' war are propelled by winds and ocean currents alone, and sometimes float in legions of 1,000 or more!"
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-f6ee9383559a5b4a7cc0de2e",
+            "subject_id": "Q111212133",
+            "collected_at": "2026-12-17T05:53:27+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village de Bamboula",
+                    "url": "https://fr.wikipedia.org/wiki/Village_de_Bamboula"
+                }
+            ],
+            "source_sha256": "7aed78fd64659a1423d8d77fd7d5961cbfd6282e60f0ce2a38fc9abc2a1b1683",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Planete_Sauvage_20180608_087.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "d2f59281d66eaf1d5dadb9c8982dc8d4aee9c9cf",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le village de Bamboula, initialement établi comme un zoo humain, a été désaffecté et n'existe plus en tant que tel.",
+                "beneficiaries": "La société française et les droits des personnes originaires d'Afrique, évitant la reproduction d'une pratique d'exploitation et de mise en scène humaine sur le sol national."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À Port-Saint-Père, près de Nantes, le village de Bamboula fut inauguré en 1994 dans le parc zoologique Safari Africain, aujourd'hui Planète Sauvage.",
+                    "source_passages": [
+                        "Le village de Bamboula (ou village Bamboula) est une ancienne reconstitution de village africain au sein du parc zoologique Safari Africain (renommé Planète sauvage en 1999), situé sur la côte atlantique française, à Port-Saint-Père, près de Nantes, dans le département de Loire-Atlantique.",
+                        "Inauguré le 13 avril 1994, il est créé dans le but de promouvoir le tourisme en Côte d'Ivoire, et en partenariat avec la Biscuiterie Saint-Michel qui y voit l'occasion de mettre en avant ses biscuits chocolatés Bamboula."
+                    ]
+                },
+                {
+                    "sentence": "Conçu comme une reconstitution d’un village africain avec de vrais habitants venus de Côte d'Ivoire, il avait pour but de promouvoir le tourisme ivoirien et de valoriser une marque de biscuits.",
+                    "source_passages": [
+                        "Le village de Bamboula (ou village Bamboula) est une ancienne reconstitution de village africain au sein du parc zoologique Safari Africain (renommé Planète sauvage en 1999), situé sur la côte atlantique française, à Port-Saint-Père, près de Nantes, dans le département de Loire-Atlantique.",
+                        "Inauguré le 13 avril 1994, il est créé dans le but de promouvoir le tourisme en Côte d'Ivoire, et en partenariat avec la Biscuiterie Saint-Michel qui y voit l'occasion de mettre en avant ses biscuits chocolatés Bamboula.",
+                        "Pour cela, Dany Laurent, directeur du parc Safari Africain, décide de faire venir des Ivoiriens qui vivraient dans ce village afin d'y présenter le folklore de leur pays."
+                    ]
+                },
+                {
+                    "sentence": "Ce « zoo humain » a néanmoins fermé, mettant fin à une pratique critiquée pour ses conditions de travail injustes et l’enclave du droit ivoirien sur le sol français.",
+                    "source_passages": [
+                        "Il est considéré comme étant le dernier zoo humain en France.",
+                        "Les Ivoiriens, dont les passeports sont confisqués, travaillent dans des conditions difficiles, bénéficient de salaires bien moindres que le minimum légal en France, ne peuvent pas sortir du village et couchent sur des matelas à même le sol.",
+                        "L'administration française est pointée du doigt pour avoir autorisé une enclave du droit du travail en appliquant le droit ivoirien sur le sol français."
+                    ]
+                },
+                {
+                    "sentence": "Sa disparition témoigne d’une évolution des normes sociales et juridiques en France concernant le respect des personnes et la fin d’une mise en scène déshumanisante.",
+                    "source_passages": [
+                        "Il est considéré comme étant le dernier zoo humain en France.",
+                        "L'administration française est pointée du doigt pour avoir autorisé une enclave du droit du travail en appliquant le droit ivoirien sur le sol français."
+                    ]
+                },
+                {
+                    "sentence": "Aujourd’hui, le parc valorise d’autres formes de découverte culturelle et naturelle, excluant ce type d’exposition.",
+                    "source_passages": [
+                        "Le village de Bamboula (ou village Bamboula) est une ancienne reconstitution de village africain au sein du parc zoologique Safari Africain (renommé Planète sauvage en 1999), situé sur la côte atlantique française, à Port-Saint-Père, près de Nantes, dans le département de Loire-Atlantique."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

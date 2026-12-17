@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-f293af67aff1485f4a45",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-0ef257652df7ec5b8acec2ba",
+            "title": "Un don historique booste la capacité des banques alimentaires américaines à nourrir leurs communautés",
+            "body": "En décembre 2026, un don de 1 milliard de dollars a été réparti entre plus de 250 banques alimentaires aux États-Unis, une somme sans précédent dans ce secteur. Ce financement sans condition permet aux banques alimentaires de renforcer leurs stocks, notamment en protéines, produits frais et laitiers, et d'améliorer leur logistique, incluant le carburant et la maintenance des véhicules. Par exemple, la banque alimentaire de Los Angeles, qui dessert 1,1 million de personnes par mois, pourra fournir 24 millions de repas supplémentaires. Ces apports financiers facilitent aussi l'élaboration de plans stratégiques visant l'amélioration des infrastructures et partenariats locaux. Cette méthode de redistribution adapte les ressources aux besoins spécifiques de chaque banque alimentaire dans divers territoires.",
+            "category": "Initiatives positives",
+            "location": "États-Unis",
+            "image_description": "Le secrétaire d'État américain John Kerry fait un don à une banque alimentaire lors d'une opération de collecte en 2013, photo d'archive prise à Washington, DC.",
+            "image_caption": "Illustration documentaire : don à une banque alimentaire aux États-Unis en 2013 (photo d'archives public domain).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/9722f3aab736b0148dce3330e0f7621760dc452915e9ae7b10d9e489cc2f6e6b.jpg",
+            "image_credit": "U.S. Department of State · https://www.flickr.com/photos/statephotos/9623548156/sizes/o/in/photostream/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Makes_a_Donation_to_the_Feds_Feed_Families_Food_Bank_Drive.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-16",
+                    "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/"
+                }
+            ],
+            "subject_id": "news-648960296680ee94436d4921ca231cc2",
+            "published_at": "2026-12-17",
+            "country": "Monde",
+            "source_published_at": "2026-12-16"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-5a81b7ee2d558a986cd402d3",
+            "title": "Technicien en mécanique devient agent civil : une expertise renforcée au centre spatial Stennis de la NASA",
+            "body": "Micah Jones, spécialiste en mécanique et en installations de tuyauterie pour propulsion de fusées, a intégré en 2026 le personnel civil du centre spatial Stennis, près de Bay St. Louis (Mississippi), après 27 ans en tant que contractant. Cette intégration fait partie d’une initiative visant à renforcer les compétences clés au sein de la NASA. Jones contribue à garantir le bon fonctionnement et l’entretien des systèmes complexes de propulsion, y compris pour des partenaires commerciaux comme Cowboy Space et Rocket Lab. Son savoir-faire, désormais conservé au sein de l’agence, permet d’assurer la fiabilité des infrastructures critiques pour les essais de moteurs-fusées, en soutien aux missions Artemis et autres projets spatiaux. Cet engagement local montre l’importance d’une expertise technique stable pour la réussite des opérations spatiales.",
+            "category": "Sciences",
+            "location": "Mississippi, États-Unis",
+            "image_description": "Représentants de la NASA en visite au complexe de test de propulsion du centre spatial Stennis, Mississipi, en août 2024.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale du centre spatial Stennis de la NASA, illustrant les infrastructures de test de propulsion. Photo prise lors d’une visite du programme de test de propulsion en 2024.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a628d414863260c4cca13befa41802541000abdd2f8cff23ddda667bc68b4fd3.jpg",
+            "image_credit": "NASA Stennis Space Center / Shane Corr · This image or video was catalogued by John C. Stennis Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: SSC-20240815-s00839. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_Rocket_Propulsion_Test_Program_Office_Visits_NASA_Stennis_(SSC-20240815-s00839).jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-16",
+                    "url": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/"
+                }
+            ],
+            "subject_id": "news-e337042c10ce8f8494a81f66023cdfba",
+            "published_at": "2026-12-17",
+            "country": "Monde",
+            "source_published_at": "2026-12-16"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-c178480ed2b5a04c4d40ee1b",
+            "title": "Un ranch de l’Outback devient un sanctuaire naturel grâce à un important don philanthropique",
+            "body": "Wooleen Station, un ranch de 1 289 km² situé dans la région biogéographique de Murchison en Australie-Occidentale, a été transformé en sanctuaire pour la faune après son acquisition par l’Australian Wildlife Conservancy (AWC). Cet achat a été rendu possible par un don record d’environ 25 millions de dollars américains d’une fondation britannique. Ancienne zone d’élevage, ce territoire héberge 228 espèces d’oiseaux, dont plusieurs menacées, grâce à une gestion respectueuse de l’environnement promue par les précédents propriétaires. L’AWC entend poursuivre la restauration des habitats et étudier la réintroduction de mammifères disparus localement. Le projet implique aussi les peuples traditionnels locaux et prévoit des programmes éducatifs pour les enfants, contribuant ainsi à la conservation durable du paysage naturel australien.",
+            "category": "Initiatives positives",
+            "location": "Australie occidentale",
+            "image_description": "Statue de koala au Currumbin Wildlife Sanctuary, Queensland, Australie.",
+            "image_caption": "Illustration documentaire générale : sculpture de koala au Currumbin Wildlife Sanctuary, Queensland, Australie, représentant la faune australienne protégée.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/ca21c1b22717ade23f05445d72d339f7c68b45883a1a7ffa9986f7d39547ea3e.jpg",
+            "image_credit": "Adam Jones from Kelowna, BC, Canada · Koala Sculpture - Currumbin Wildlife Sanctuary - Currumbin - Queensland - Australia · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Koala_Sculpture_-_Currumbin_Wildlife_Sanctuary_-_Currumbin_-_Queensland_-_Australia_(35873445806).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-16",
+                    "url": "https://www.goodnewsnetwork.org/australian-outback-land-to-become-vast-wildlife-sanctuary-after-uk-based-familys-donation/"
+                }
+            ],
+            "subject_id": "news-08b023d7b72f1a3a973444367597ffc9",
+            "published_at": "2026-12-17",
+            "country": "Monde",
+            "source_published_at": "2026-12-16"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-774249ab881ad570f76906e7",
+            "title": "Le Portuguese Man o’ War : une colonie animale surprise des mers tropicales",
+            "body": "Le Portuguese Man o’ War, souvent confondu avec une méduse, est en réalité un siphonophore composé d’une colonie d’individus génétiquement identiques, appelés zooïdes. Chacun remplit une fonction spécifique comme la flottaison ou la capture des proies. Cette structure complexe permet à cette espèce de prospérer en flottant grâce à son flotteur en forme de ballon coloré, parfois bleuté ou violet, au-dessus de l’eau. Ses tentacules, pouvant s’étendre jusqu’à 30 mètres, contiennent des cellules venimeuses utilisées pour paralyser poisson et crustacés. Présent dans les mers tropicales et subtropicales, il se déplace uniquement avec les vents et courants. Sa particularité met en lumière la diversité étonnante de la vie marine, et nourrit l’intérêt pour l’étude des siphonophores et leur écologie.",
+            "category": "Nature et animaux",
+            "location": "Océans tropicaux et subtropicaux, monde entier",
+            "image_description": "Photographie en gros plan d'un siphonophore Portuguese Man o' War avec son flotteur translucide bleu et ses longs tentacules dans l'eau.",
+            "image_caption": "Illustration générale documentaire du Portuguese Man o’ War, siphonophore colonial du milieu marin tropical (photo Wikimedia).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/53174369d44b859586c6242ed3f6a7f577a0f4a4b9bf2d6a2fb0dbd0fd4b57ff.jpg",
+            "image_credit": "dbking · John Philip Sousa · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:John_Philip_Sousa_(12927944).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What is a Portuguese Man o’ War?",
+                    "url": "https://oceanservice.noaa.gov/facts/portuguese-man-o-war.html"
+                }
+            ],
+            "subject_id": "source-e97aa6b91221f442c6f76be2b954412d",
+            "published_at": "2026-12-17",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-f6ee9383559a5b4a7cc0de2e",
+            "title": "Le village de Bamboula : fin d’un zoo humain et mémoire d’une controverse",
+            "body": "À Port-Saint-Père, près de Nantes, le village de Bamboula fut inauguré en 1994 dans le parc zoologique Safari Africain, aujourd'hui Planète Sauvage. Conçu comme une reconstitution d’un village africain avec de vrais habitants venus de Côte d'Ivoire, il avait pour but de promouvoir le tourisme ivoirien et de valoriser une marque de biscuits. Ce « zoo humain » a néanmoins fermé, mettant fin à une pratique critiquée pour ses conditions de travail injustes et l’enclave du droit ivoirien sur le sol français. Sa disparition témoigne d’une évolution des normes sociales et juridiques en France concernant le respect des personnes et la fin d’une mise en scène déshumanisante. Aujourd’hui, le parc valorise d’autres formes de découverte culturelle et naturelle, excluant ce type d’exposition.",
+            "category": "Villages et villes",
+            "location": "Port-Saint-Père, Loire-Atlantique, France",
+            "image_description": "Photo du parc Planète Sauvage en Loire-Atlantique, site de l'ancien village de Bamboula.",
+            "image_caption": "Vue du parc Planète Sauvage, lieu du village de Bamboula qui a cessé son activité de zoo humain.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e7d08186faacfb9370e245128df1cf6fa925e4fa00cbd41d9a6a9e553db49e0e.jpg",
+            "image_credit": "Georges Seguin (Okki) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Planete_Sauvage_20180608_087.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village de Bamboula",
+                    "url": "https://fr.wikipedia.org/wiki/Village_de_Bamboula"
+                }
+            ],
+            "subject_id": "Q111212133",
+            "published_at": "2026-12-17",
+            "country": "Monde"
+        }
+    ]
+}
