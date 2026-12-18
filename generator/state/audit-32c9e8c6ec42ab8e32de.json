@@ -1,0 +1,66 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-8b262b9783f0e74e64b3aaec",
+            "subject_id": "news-968a4ca42d71b0c42fc925fd99655cf9",
+            "collected_at": "2026-12-18T15:00:35+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-18",
+                    "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
+                }
+            ],
+            "source_sha256": "ecb6397c913eebbba80708c35971d8b560150d28cf85957314be2dcb3373f9a0",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Orinoco_river_crocodile.JPG",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "59b9ea3f15cfd3074c9e1f14bfc2409e7b7f8f5a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La réintroduction de 19 crocodiles adultes d’Orénoque, grands prédateurs de la biodiversité locale, dans leur habitat naturel, après 15 ans d’efforts de conservation.",
+                "beneficiaries": "Les populations de crocodiles d’Orénoque, ainsi que l’écosystème fluvial et les espèces aquatiques du parc national naturel El Tuparro en Colombie."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En Colombie, 19 crocodiles adultes d’Orénoque ont été relâchés dans le parc national naturel El Tuparro, cadre naturel originel de cette espèce menacée.",
+                    "source_passages": [
+                        "Home All News Animals Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’ An Orinoco crocodile slithers into the river after release by Colombian authorities – credit, released, ambiente.gov One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river.",
+                        "“We have made a miracle on the Orinoco a reality with the release of the first 19 crocodiles, with many more to come,” said Colombia’s Environment Minister Fabio Arjona.",
+                        "“We nearly drove the Orinoco crocodile to extinction because of the value of its skin; today, this government is giving it a second chance in El Tuparro National Natural Park.",
+                        "COLOMBIAN NEWS: Colombia Bans All New Oil and Mining Projects in its Amazon–an Area the Size of Sweden Their training ended, the real thing now awaits these crocs, in the same place no less than where the story of their species began."
+                    ]
+                },
+                {
+                    "sentence": "Ces reptiles, pesant chacun plus de 250 kg, ont été préparés au centre de biologie tropicale Roberto Franco pour retrouver leur instinct de chasse avant la réintroduction.",
+                    "source_passages": [
+                        "OUR SCALEY BREATHREN: 3 New Lizard Species Discovered in Australia–Including Stunning Orange-Headed Rock Monitor A delegation of 21 professionals—including veterinarians, biologists, communications specialists, and representatives of the participating organizations—accompanied the operation, from sedation of the crocodiles in their captive environment at Roberto Franco Tropical Biology Station through arrival at the park.",
+                        "The largest location on Earth dedicated to the Orinoco crocodile, the Franco Station first placed the animals into specialized enclosures that limited visual contact with humans and encouraged the crocs to develop their hunting instincts."
+                    ]
+                },
+                {
+                    "sentence": "Le projet, fruit d’une collaboration entre institutions colombiennes et internationales, marque une avancée concrète quinze ans après que ce crocodile est devenu une priorité de conservation.",
+                    "source_passages": [
+                        "This year, the Ministry of Environment rallied project partners including the National University of Colombia, the national parks authority, Wildlife Conservation Society in the USA, and the Colombian Air Force, the lattermost providing a Hercules C-130 for transporting the quarter-ton animals.",
+                        "Calling it the “Miracle on the Orinoco,” it was the first-ever reintroduction of large, sexually mature animals weighing more than 550 pounds into the river, and marked 15 years since this magnificent crocodilian became a conservation priority."
+                    ]
+                },
+                {
+                    "sentence": "Ces prédateurs contribuent à l’équilibre des populations de poissons et à la bonne santé des cours d’eau.",
+                    "source_passages": [
+                        "We will not allow an emblematic species of our biodiversity to become extinct.” The Orinoco crocodile (Crocodylus intermedius) is one of the great predators of the river basin.",
+                        "It regulates fish populations, feeds on carrion and sick animals, and helps maintain healthy rivers, streams and wetlands by digging burrows and channels.",
+                        "Stable crocodile populations are an indicator that the water, vegetation, and native wildlife of its ecosystem are in good condition."
+                    ]
+                },
+                {
+                    "sentence": "D’autres opérations similaires sont en cours dans la région pour renforcer cette dynamique restauratrice.",
+                    "source_passages": [
+                        "Meanwhile, further reintroduction programs in the River Tomo, and in the Maturin Nature Reserve in Casanare Department means there’s plenty more bites of life for these specialized reptiles."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

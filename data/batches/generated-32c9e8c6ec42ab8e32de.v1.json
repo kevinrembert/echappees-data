@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "id": "generated-32c9e8c6ec42ab8e32de",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-8b262b9783f0e74e64b3aaec",
+            "title": "Retour du crocodile d’Orénoque dans la nature grâce à une opération de réintroduction en Colombie",
+            "body": "En Colombie, 19 crocodiles adultes d’Orénoque ont été relâchés dans le parc national naturel El Tuparro, cadre naturel originel de cette espèce menacée. Ces reptiles, pesant chacun plus de 250 kg, ont été préparés au centre de biologie tropicale Roberto Franco pour retrouver leur instinct de chasse avant la réintroduction. Le projet, fruit d’une collaboration entre institutions colombiennes et internationales, marque une avancée concrète quinze ans après que ce crocodile est devenu une priorité de conservation. Ces prédateurs contribuent à l’équilibre des populations de poissons et à la bonne santé des cours d’eau. D’autres opérations similaires sont en cours dans la région pour renforcer cette dynamique restauratrice.",
+            "category": "Initiatives positives",
+            "location": "Parc national naturel El Tuparro, Colombie",
+            "image_description": "Un crocodile d’Orénoque se déplace près de Villavicencio, Colombie, illustration documentaire générale",
+            "image_caption": "Photographie d’un crocodile d’Orénoque prise à Bioparque Los Ocarros à Villavicencio, illustration Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/85e9db8791c1427cf4c74e800acf9f4308fedd99b95d1bca7d80e9000fdb4518.jpg",
+            "image_credit": "Pipeafcr · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Orinoco_river_crocodile.JPG",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-18",
+                    "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/"
+                }
+            ],
+            "subject_id": "news-968a4ca42d71b0c42fc925fd99655cf9",
+            "published_at": "2026-12-18",
+            "country": "Monde",
+            "source_published_at": "2026-12-18"
+        }
+    ]
+}
