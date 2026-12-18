@@ -1,0 +1,356 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-8924984f0be4c0080589de8a",
+            "subject_id": "news-40acd16c6383b13699d71b486ff6e757",
+            "collected_at": "2026-12-18T05:21:08+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-17",
+                    "url": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates"
+                }
+            ],
+            "source_sha256": "f037aa906f41ce99eb2c2312f2a8e8c5adc7f791c08d892ca7784e5480060640",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Community_volunteer,_Ramelton_-_geograph.org.uk_-_6561946.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "b5f982269d4ed40c9b26fbb5d942378a071e0fa9",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le taux de bénévolat aux États-Unis a atteint un record de 30,6 % en 2025, soit 83,8 millions de volontaires, un niveau jamais vu depuis 24 ans.",
+                "beneficiaries": "Les communautés locales américaines qui bénéficient des actions concrètes des bénévoles, ainsi que les volontaires eux-mêmes qui gagnent en empathie et en sentiment d'appartenance."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En 2025, plus de 83,8 millions d’Américains ont consacré du temps au bénévolat, soit 30,6 % de la population, selon une étude d’AmeriCorps.",
+                    "source_passages": [
+                        "On December 1, the federal agency released new data showing that more than 83.8 million people — 30.6% of Americans — volunteered in 2025, an all-time high.Seventy-five million Americans volunteered through Points of Light, a global nonprofit that leads the world’s largest network of volunteer action centers.Jennifer Sirangelo, the CEO of Points of Light, wants to double that rate by 2035.“Our goal is to double the number to 150 million Americans volunteering,” Sirangelo told Good Good Good.",
+                        "New study finds that nearly 84 million Americans volunteered last year — a 24-year highGood NewsPeopleHelpersVolunteering rates are at a record high."
+                    ]
+                },
+                {
+                    "sentence": "Ce niveau n’avait pas été atteint depuis 24 ans.",
+                    "source_passages": [
+                        "New study finds that nearly 84 million Americans volunteered last year — a 24-year highGood NewsPeopleHelpersVolunteering rates are at a record high."
+                    ]
+                },
+                {
+                    "sentence": "Le réseau Points of Light, qui fédère 75 millions de ces volontaires, espère doubler ce chiffre d’ici 2035 pour renforcer les liens sociaux.",
+                    "source_passages": [
+                        "On December 1, the federal agency released new data showing that more than 83.8 million people — 30.6% of Americans — volunteered in 2025, an all-time high.Seventy-five million Americans volunteered through Points of Light, a global nonprofit that leads the world’s largest network of volunteer action centers.Jennifer Sirangelo, the CEO of Points of Light, wants to double that rate by 2035.“Our goal is to double the number to 150 million Americans volunteering,” Sirangelo told Good Good Good."
+                    ]
+                },
+                {
+                    "sentence": "Les bénévoles interviennent dans divers domaines, comme la préparation de repas, la création d’objets pour des écoles ou le soutien aux associations.",
+                    "source_passages": [
+                        "After retiring from the television industry, the two signed up to provide free video services for nonprofits with limited budgets.Volunteers Mary Ellen Dawley and Bob Kovacs.",
+                        "“They don’t have the funding for in-house video staff and can’t afford to hire someone.",
+                        "Their appreciation for what we do is very rewarding and makes it all worthwhile.”Dawley and Kovacs also volunteer through AmeriCorps Seniors RSVP-Northern Virginia, which hosts a wide range of volunteer opportunities on a monthly basis.“We’ve packed meals for multiple partners, created I Spy jars for schools, made cards for many groups, created paper flowers for a hospice and put labels on Red Cross door hangers,” Dawley said.Kovacs said it keeps them busy — and constantly meeting new people.Jennifer Sirangelo volunteering.",
+                        "“We could go on cruises and take road trips — those have their value, and we’ve done a little of that."
+                    ]
+                },
+                {
+                    "sentence": "Selon des sondages, 83 % des bénévoles déclarent avoir développé plus d’empathie envers des personnes différentes et 71 % se sentent davantage connectés à leur communauté.",
+                    "source_passages": [
+                        "What’s made it necessary that we need to fill this gap?” Sirangelo asked.According to new data from affiliates within Points of Light’s network, 83% of polled volunteers said that their experience gave them more empathy for people different from them and 71% felt more connected to their community.“This is a true antidote to what we’re seeing of not understanding, not feeling connected, not feeling like you belong,” Sirangelo said."
+                    ]
+                },
+                {
+                    "sentence": "Cette augmentation s’appuie notamment sur le concept de « bénévolat intentionnel », où chacun comprend le pourquoi de son engagement.",
+                    "source_passages": [
+                        "I bring my sister or my niece with me, and that way I’m getting family time, but we’re also giving back.”Sirangelo believes another key to growing their network is leaning into “purposeful volunteering.”“It’s not just [about] a task and getting it done, but helping the volunteer understand: Why is this needed?",
+                        "Why is this needed in my community?"
+                    ]
+                },
+                {
+                    "sentence": "Ce phénomène illustre comment une activité collective peut favoriser le vivre-ensemble au quotidien.",
+                    "source_passages": [
+                        "What’s made it necessary that we need to fill this gap?” Sirangelo asked.According to new data from affiliates within Points of Light’s network, 83% of polled volunteers said that their experience gave them more empathy for people different from them and 71% felt more connected to their community.“This is a true antidote to what we’re seeing of not understanding, not feeling connected, not feeling like you belong,” Sirangelo said."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-5d3e3d6737309f96a39fa8a2",
+            "subject_id": "news-d69b33b8c4a89019d8169f7801bb98ad",
+            "collected_at": "2026-12-18T05:22:03+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-17",
+                    "url": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project"
+                }
+            ],
+            "source_sha256": "dad69382c2b6ed55b0adb50145017b586e94ca35454a82e62c9ebdea5cd4f610",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Salmon_River_wood_jam_%26_side_channel_restoration_project_at_Wildwood_(46335669502).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "67a174c58d4fdfd45ff2614a44d56bac437fa2db",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le retrait des barrages sur la rivière Klamath a permis la restauration significative des populations de saumons, autrefois décimées par la construction de ces infrastructures et la pollution.",
+                "beneficiaries": "La tribu Yurok et les écosystèmes aquatiques du fleuve Klamath bénéficient de cette restauration, retrouvant un lien culturel et écologique essentiel."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le fleuve Klamath en Californie, autrefois riche en saumons sauvages, a subi de lourds dommages au XXe siècle à cause des barrages, de la pollution et des détournements d’eau.",
+                    "source_passages": [
+                        "“My dad jokes that we share the same DNA with the salmon because we’ve been fishing with them and eating them for so long.”But in the mid-1800s, colonization made its way to Yurok country, and the entire ecosystem faced a period of “genocide, repression, and assimilation,” as Cordalis describes it.By the early 2000s, dams, habitat loss, pollution, and more had all but destroyed the Klamath River.",
+                        "Its salmon runs were once the third largest in the continental United States, but in 2002, under the order of then-Vice President Dick Cheney, water diversions and damming led to the largest fish kill in American history, bringing the salmon runs to as low as 3% of what they once were.“Not only were we colonized, but so was the river."
+                    ]
+                },
+                {
+                    "sentence": "Ces impacts ont réduit les frayères à seulement 3 % de leur niveau historique au début des années 2000.",
+                    "source_passages": [
+                        "Its salmon runs were once the third largest in the continental United States, but in 2002, under the order of then-Vice President Dick Cheney, water diversions and damming led to the largest fish kill in American history, bringing the salmon runs to as low as 3% of what they once were.“Not only were we colonized, but so was the river."
+                    ]
+                },
+                {
+                    "sentence": "En réponse, la tribu Yurok, liée culturellement au saumon, a mené une bataille juridique pour obtenir le retrait de ces barrages.",
+                    "source_passages": [
+                        "“And under that regime and that set of values, nobody thrived.”This spurred Cordalis’ legal career — and led to the Undam The Klamath movement, catalyzing countless Indigenous peoples and allies to free the river.",
+                        "Cordalis went to law school, relentlessly dedicating herself to the cause and later becoming the tribe’s general counsel — the first woman and tribal member to do so.",
+                        "She then co-founded the Ridges to Riffles Indigenous Conservation Group to ensure that “this kind of ecocide never happens again.”One of her biggest victories was in 2019, when Yurok adopted an ordinance to give the Klamath River legal personhood.“Culturally, for Yurok … the river is alive.",
+                        "It is its own being.",
+                        "It is its own entity.",
+                        "It is our lifeblood.",
+                        "It is our relative,” Cordalis explained.“And law is merely a reflection of society’s values.",
+                        "We make illegal behavior we want to prohibit, like crime and violence.",
+                        "And we make legal behavior we want to encourage, like tax incentives or encouraging business.",
+                        "A really good example of that is under the The Constitution, corporations have personhood rights, and that’s a reflection of the capitalistic values that the country has had,” she continued.",
+                        "“So for Yurok, because we see the Klamath as this ancient relative, personhood rights are appropriate.",
+                        "And what that does is expand the legal protections offered for the river under Yurok law.”Roger Tabor/USFWS (PDM 1.0)The ordinance adopted by the tribe lays out the rights of the river broadly: It has the right to exist, to have water that is clean and cold, to be protected from harms, to be free of dams.",
+                        "If there is, say, an oil spill, the tribe has the legal authority to sue whoever caused that oil spill for violating the river’s personhood.",
+                        "It’s a model being increasingly adopted across the world to protect ecological fixtures.And it was also part of what helped Cordalis and her community reach victory as they fought to finally remove the dams that had been built over the last century.",
+                        "Using the tribe’s constitutional rights and modern environmental and energy law, they litigated against the power company behind the dams, PacifiCorp."
+                    ]
+                },
+                {
+                    "sentence": "L’adoption d’une loi locale reconnaissant la rivière comme sujet de droit a renforcé cette démarche.",
+                    "source_passages": [
+                        "She then co-founded the Ridges to Riffles Indigenous Conservation Group to ensure that “this kind of ecocide never happens again.”One of her biggest victories was in 2019, when Yurok adopted an ordinance to give the Klamath River legal personhood.“Culturally, for Yurok … the river is alive.",
+                        "It is its own being.",
+                        "It is its own entity.",
+                        "It is our lifeblood.",
+                        "It is our relative,” Cordalis explained.“And law is merely a reflection of society’s values.",
+                        "We make illegal behavior we want to prohibit, like crime and violence.",
+                        "And we make legal behavior we want to encourage, like tax incentives or encouraging business.",
+                        "A really good example of that is under the The Constitution, corporations have personhood rights, and that’s a reflection of the capitalistic values that the country has had,” she continued.",
+                        "“So for Yurok, because we see the Klamath as this ancient relative, personhood rights are appropriate.",
+                        "And what that does is expand the legal protections offered for the river under Yurok law.”Roger Tabor/USFWS (PDM 1.0)The ordinance adopted by the tribe lays out the rights of the river broadly: It has the right to exist, to have water that is clean and cold, to be protected from harms, to be free of dams."
+                    ]
+                },
+                {
+                    "sentence": "Depuis le démantèlement des barrages, les habitats naturels se régénèrent, facilitant le retour des saumons sur leurs voies de migration ancestrales.",
+                    "source_passages": [
+                        "“And under that regime and that set of values, nobody thrived.”This spurred Cordalis’ legal career — and led to the Undam The Klamath movement, catalyzing countless Indigenous peoples and allies to free the river.",
+                        "It’s a model being increasingly adopted across the world to protect ecological fixtures.And it was also part of what helped Cordalis and her community reach victory as they fought to finally remove the dams that had been built over the last century.",
+                        "Using the tribe’s constitutional rights and modern environmental and energy law, they litigated against the power company behind the dams, PacifiCorp."
+                    ]
+                },
+                {
+                    "sentence": "Cette restauration s’illustre concrètement dans des projets comme celui mené sur la Salmon River, où la mise en place de bois morts et la réouverture de zones latérales favorisent la reproduction du poisson.",
+                    "source_passages": [
+                        "It’s a model being increasingly adopted across the world to protect ecological fixtures.And it was also part of what helped Cordalis and her community reach victory as they fought to finally remove the dams that had been built over the last century."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-e27214122500c4888cb89630",
+            "subject_id": "news-22fc568ee8058f8f94e485c2e7a3a323",
+            "collected_at": "2026-12-18T05:22:12+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-16",
+                    "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre"
+                }
+            ],
+            "source_sha256": "96a37595d1449d87795fc70ffce0a8db6b735bd05fe01a1e9e9bc6ffd5e63d45",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Kangaroo_at_Currumbin_Wildlife_Sanctuary_-_Currumbin_-_Queensland_-_Australia_(35913981345).jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "03b7c581f0ea3965e6c3ea6846eea87c3e262720",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un kangourou échappé du commerce illégal d’animaux a rejoint un sanctuaire de 1 400 acres au Texas, où il vit désormais en sécurité avec d’autres macropodes.",
+                "beneficiaries": "Pierre le kangourou, ainsi que les autres animaux du sanctuaire Black Beauty Ranch, bénéficient d’un environnement adapté à leurs besoins physiques et sociaux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Un jeune kangourou, surnommé Pierre, avait fui une situation de captivité dans un haras au Québec, après avoir été acquis illégalement.",
+                    "source_passages": [
+                        "A kangaroo escaped the illegal pet trade in Canada.",
+                        "They are extremely powerful with complex physical, social and behavioral needs.”According to Tygielski, Pierre had been purchased without a permit through the illegal wildlife trade and kept in a horse stable before his great escape.Pierre in transit to his new home."
+                    ]
+                },
+                {
+                    "sentence": "Après plusieurs jours en liberté, il a été accueilli au zoo de Granby avant d’être transféré au Black Beauty Ranch, un sanctuaire de 1 400 acres au Texas.",
+                    "source_passages": [
+                        "After several days on the loose, the kangaroo — later dubbed “Pierre” — was taken to the Granby Zoo, a local facility that allowed the young marsupial to eat and rest up as the experts discussed next steps with Humane World for Animals.Sue Tygielski is the senior managing director at Black Beauty Ranch, a 1,400-acre animal sanctuary in Murchison, Texas operated by Humane World for Animals.“The Quebec Environment Ministry contacted our Humane World for Animals Canada office for guidance,” Sue Tygielski told Good Good Good.",
+                        "“Pierre is one of the few lucky kangaroos from the wildlife trade who have been rescued and now lives in a safe, permanent home here at an accredited 1,400-acre sanctuary.”At Black Beauty Ranch, Pierre joined a sanctuary that is home to nearly 600 animals from over 40 species, who were all saved from research testing facilities, the illegal pet trade, roadside zoos or other cases of neglect and cruelty."
+                    ]
+                },
+                {
+                    "sentence": "Ce ranch abrite près de 600 animaux sauvés de diverses situations de maltraitance, dont d’autres kangourous.",
+                    "source_passages": [
+                        "“Pierre is one of the few lucky kangaroos from the wildlife trade who have been rescued and now lives in a safe, permanent home here at an accredited 1,400-acre sanctuary.”At Black Beauty Ranch, Pierre joined a sanctuary that is home to nearly 600 animals from over 40 species, who were all saved from research testing facilities, the illegal pet trade, roadside zoos or other cases of neglect and cruelty."
+                    ]
+                },
+                {
+                    "sentence": "Les spécialistes ont permis à Pierre de s’adapter à la vie sociale avec d’autres macropodes, notamment Ross et Joey, eux aussi rescapés du trafic.",
+                    "source_passages": [
+                        "After several days on the loose, the kangaroo — later dubbed “Pierre” — was taken to the Granby Zoo, a local facility that allowed the young marsupial to eat and rest up as the experts discussed next steps with Humane World for Animals.Sue Tygielski is the senior managing director at Black Beauty Ranch, a 1,400-acre animal sanctuary in Murchison, Texas operated by Humane World for Animals.“The Quebec Environment Ministry contacted our Humane World for Animals Canada office for guidance,” Sue Tygielski told Good Good Good.",
+                        "“Pierre is one of the few lucky kangaroos from the wildlife trade who have been rescued and now lives in a safe, permanent home here at an accredited 1,400-acre sanctuary.”At Black Beauty Ranch, Pierre joined a sanctuary that is home to nearly 600 animals from over 40 species, who were all saved from research testing facilities, the illegal pet trade, roadside zoos or other cases of neglect and cruelty.",
+                        "A team of experts tends to their daily needs, from trained animal caretakers to their veterinary staff.“Considering the journey this young wild animal has experienced — from captivity, to escape, to capture and now here — Pierre has already shown remarkable resilience and curiosity so far,” Tygielski said.Courtesy of Humane World for AnimalsAt first, the wildlife specialists weren’t sure if Pierre would be able to adapt to living with other kangaroos, after being held in solitary captivity for his natural life.“Our team let Pierre take his time to show us when he was ready for some new friends,” Tygielski said.",
+                        "“It became clear from the sniffing and interest through their shared fence that all three were ready."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative illustre un exemple concret de retrait d’un animal du commerce illégal vers un habitat respectueux de ses caractéristiques et besoins naturels.",
+                    "source_passages": [
+                        "They are extremely powerful with complex physical, social and behavioral needs.”According to Tygielski, Pierre had been purchased without a permit through the illegal wildlife trade and kept in a horse stable before his great escape.Pierre in transit to his new home.",
+                        "Screenshot via @humaneworldforanimals/YouTube“They suffer tremendously when kept in inadequate conditions, and captivity brings risks of injury, escape and danger — risks that jeopardize both animal welfare and public safety,” she said."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-7bf0b20167d3e53a546a2433",
+            "subject_id": "source-581f746625e9aa56430bca43400fe841",
+            "collected_at": "2026-12-18T05:22:39+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What is marine debris?",
+                    "url": "https://oceanservice.noaa.gov/facts/marinedebris.html"
+                }
+            ],
+            "source_sha256": "351e2258058f6c847636b091ea460a089c0c255bf9c2e0775b15bfcae4deb9ce",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Beach_at_Msasani_Bay,_Dar_es_Salaam,_Tanzania.JPG",
+            "image_license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
+            "original_sha1": "53c571c271adce7ab485b32fdc223bba7b3f023e",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les efforts de nettoyage et la prise de conscience réduisent la pollution par les déchets marins qui menacent la faune et la navigation.",
+                "beneficiaries": "la vie marine, les usagers des voies navigables et les populations riveraines."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les déchets marins comprennent des objets manufacturés persistants, abandonnés intentionnellement ou non dans les océans et grands lacs.",
+                    "source_passages": [
+                        "Marine debris is defined as any persistent solid material that is manufactured or processed and directly or indirectly, intentionally or unintentionally, disposed of or abandoned into the marine environment or the Great Lakes."
+                    ]
+                },
+                {
+                    "sentence": "Ces débris, allant des canettes aux engins de pêche abandonnés, blessent et tuent de nombreuses espèces marines par enchevêtrement.",
+                    "source_passages": [
+                        "Entanglement in derelict fishing gear can lead to injury or death in marine organisms.",
+                        "Abandoned or discarded fishing gear is also a major problem because this trash can entangle, injure, maim, and drown marine wildlife and damage property."
+                    ]
+                },
+                {
+                    "sentence": "Ils entravent aussi la navigation et peuvent présenter des risques pour la santé humaine.",
+                    "source_passages": [
+                        "Marine debris injures and kills marine life, interferes with navigation safety, and poses a threat to human health."
+                    ]
+                },
+                {
+                    "sentence": "La majorité des déchets rejetés provient de drains pluviaux, égouts et activités récréatives sur le littoral.",
+                    "source_passages": [
+                        "A majority of the trash and debris that covers our beaches comes from storm drains and sewers, as well as from shoreline and recreational activities such as picnicking and beachgoing."
+                    ]
+                },
+                {
+                    "sentence": "Ce constat montre combien les apports terrestres sont essentiels dans ce phénomène mondial.",
+                    "source_passages": [
+                        "A majority of the trash and debris that covers our beaches comes from storm drains and sewers, as well as from shoreline and recreational activities such as picnicking and beachgoing."
+                    ]
+                },
+                {
+                    "sentence": "Le nettoyage de ces déchets, combiné à une meilleure gestion des sources terrestres, vise à limiter ces impacts.",
+                    "source_passages": [
+                        "More Information NOAA Marine Debris Program Marine Debris Fast Facts Video: TRASH TALK Get Social Social Last updated: 1/04/21 Author: NOAA How to cite this article Contact Us"
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, la réduction progressive d'engins de pêche abandonnés devrait diminuer les risques pour la faune marine.",
+                    "source_passages": [
+                        "Abandoned or discarded fishing gear is also a major problem because this trash can entangle, injure, maim, and drown marine wildlife and damage property.",
+                        "More Information NOAA Marine Debris Program Marine Debris Fast Facts Video: TRASH TALK Get Social Social Last updated: 1/04/21 Author: NOAA How to cite this article Contact Us"
+                    ]
+                },
+                {
+                    "sentence": "La photo, prise sur une plage de Tanzanie, illustre un littoral exposé à ces pollutions.",
+                    "source_passages": [
+                        "Our ocean and waterways are polluted with a wide variety of marine debris ranging from soda cans and plastic bags to derelict fishing gear and abandoned vessels."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-5133c7420dfa46fc6e50103b",
+            "subject_id": "Q3549122",
+            "collected_at": "2026-12-18T05:22:49+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Un village français",
+                    "url": "https://fr.wikipedia.org/wiki/Un_village_fran%C3%A7ais"
+                }
+            ],
+            "source_sha256": "ed823c5fc796a970adfc6d8d78316f44c686d377e960e63f2d59107ee59ba33b",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Un_village_fran%C3%A7ais.png",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "original_sha1": "781974e4680818598f6457d253d3b4bf5f1be3b1",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La série télévisée \"Un village français\" offre un récit détaillé et nuancé sur l'Occupation allemande en France, enrichissant la connaissance et la compréhension de cette période historique par le grand public.",
+                "beneficiaries": "Les téléspectateurs et amateurs d’histoire bénéficient d’un regard approfondi et contextualisé sur la vie civile sous l’Occupation."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La série \"Un village français\" retrace, sur plusieurs saisons diffusées entre 2009 et 2017, la vie dans une petite sous-préfecture fictive du Jura durant l’Occupation allemande.",
+                    "source_passages": [
+                        "Un village français est une série télévisée française créée par Frédéric Krivine, Philippe Triboit et Emmanuel Daucé, respectivement scénariste principal, réalisateur principal et producteur.",
+                        "Elle est diffusée sur France 3 de 2009 à 2017, et est depuis janvier 2024 accessible sur la plateforme TF1+ et sur Pluto TV.",
+                        "Cette série retrace la chronologie de l'Occupation allemande dans une petite sous-préfecture fictive du Jura, non loin de la ligne de démarcation, du point de vue de la population civile, en prenant le temps de détailler les positionnements individuels et leurs évolutions en fonction des événements.",
+                        "L'historien Jean-Pierre Azéma, spécialiste de la Seconde Guerre mondiale, en est le conseiller historique.",
+                        "== Synopsis == En juin 1940, Villeneuve, petite sous-préfecture fictive du Jura, est bouleversée par l'arrivée de l'armée allemande : l'occupation de la France vient de commencer."
+                    ]
+                },
+                {
+                    "sentence": "Elle décrit les interactions et positionnements des habitants sur une période de quatre ans, avec l’appui d’un conseil historique, assurant rigueur et précision.",
+                    "source_passages": [
+                        "Cette série retrace la chronologie de l'Occupation allemande dans une petite sous-préfecture fictive du Jura, non loin de la ligne de démarcation, du point de vue de la population civile, en prenant le temps de détailler les positionnements individuels et leurs évolutions en fonction des événements.",
+                        "L'historien Jean-Pierre Azéma, spécialiste de la Seconde Guerre mondiale, en est le conseiller historique."
+                    ]
+                },
+                {
+                    "sentence": "Ce récit transversal invite à comprendre l’impact concret des événements sur la vie de civils ordinaires, loin des représentations simplistes.",
+                    "source_passages": [
+                        "Cette série retrace la chronologie de l'Occupation allemande dans une petite sous-préfecture fictive du Jura, non loin de la ligne de démarcation, du point de vue de la population civile, en prenant le temps de détailler les positionnements individuels et leurs évolutions en fonction des événements."
+                    ]
+                },
+                {
+                    "sentence": "Accessible désormais sur plusieurs plateformes, elle prolonge ainsi sa diffusion auprès d’un plus large public.",
+                    "source_passages": [
+                        "Elle est diffusée sur France 3 de 2009 à 2017, et est depuis janvier 2024 accessible sur la plateforme TF1+ et sur Pluto TV."
+                    ]
+                },
+                {
+                    "sentence": "Ce travail d’histoire scénarisée contribue à une meilleure connaissance d’un passé complexe, illustré par un logo identifiable, visible sur Wikimedia.",
+                    "source_passages": [
+                        "Un village français est une série télévisée française créée par Frédéric Krivine, Philippe Triboit et Emmanuel Daucé, respectivement scénariste principal, réalisateur principal et producteur.",
+                        "Elle est diffusée sur France 3 de 2009 à 2017, et est depuis janvier 2024 accessible sur la plateforme TF1+ et sur Pluto TV."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-1fa1d45b40426a65b687",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-8924984f0be4c0080589de8a",
+            "title": "Les États-Unis enregistrent un record de bénévolat en 2025, avec plus de 83 millions de volontaires",
+            "body": "En 2025, plus de 83,8 millions d’Américains ont consacré du temps au bénévolat, soit 30,6 % de la population, selon une étude d’AmeriCorps. Ce niveau n’avait pas été atteint depuis 24 ans. Le réseau Points of Light, qui fédère 75 millions de ces volontaires, espère doubler ce chiffre d’ici 2035 pour renforcer les liens sociaux. Les bénévoles interviennent dans divers domaines, comme la préparation de repas, la création d’objets pour des écoles ou le soutien aux associations. Selon des sondages, 83 % des bénévoles déclarent avoir développé plus d’empathie envers des personnes différentes et 71 % se sentent davantage connectés à leur communauté. Cette augmentation s’appuie notamment sur le concept de « bénévolat intentionnel », où chacun comprend le pourquoi de son engagement. Ce phénomène illustre comment une activité collective peut favoriser le vivre-ensemble au quotidien.",
+            "category": "Initiatives positives",
+            "location": "États-Unis",
+            "image_description": "Bénévole communautaire dans la ville de Ramelton, Irlande",
+            "image_caption": "Illustration documentaire générale : bénévole communautaire photographié à Ramelton (Irlande).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/190f2dc1323406054a7426794a76e9858aa68c1e58b1794777e0193ddd25dce0.jpg",
+            "image_credit": "Kenneth Allen · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Community_volunteer,_Ramelton_-_geograph.org.uk_-_6561946.jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-17",
+                    "url": "https://www.goodgoodgood.co/articles/new-study-points-of-light-volunteering-rates"
+                }
+            ],
+            "subject_id": "news-40acd16c6383b13699d71b486ff6e757",
+            "published_at": "2026-12-18",
+            "country": "Monde",
+            "source_published_at": "2026-12-17"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-5d3e3d6737309f96a39fa8a2",
+            "title": "Le démantèlement des barrages sur la Klamath restaure les populations de saumons pour la tribu Yurok",
+            "body": "Le fleuve Klamath en Californie, autrefois riche en saumons sauvages, a subi de lourds dommages au XXe siècle à cause des barrages, de la pollution et des détournements d’eau. Ces impacts ont réduit les frayères à seulement 3 % de leur niveau historique au début des années 2000. En réponse, la tribu Yurok, liée culturellement au saumon, a mené une bataille juridique pour obtenir le retrait de ces barrages. L’adoption d’une loi locale reconnaissant la rivière comme sujet de droit a renforcé cette démarche. Depuis le démantèlement des barrages, les habitats naturels se régénèrent, facilitant le retour des saumons sur leurs voies de migration ancestrales. Cette restauration s’illustre concrètement dans des projets comme celui mené sur la Salmon River, où la mise en place de bois morts et la réouverture de zones latérales favorisent la reproduction du poisson.",
+            "category": "Initiatives positives",
+            "location": "Californie, États-Unis",
+            "image_description": "Projet de restauration avec accumulation de bois et réouverture d’un chenal secondaire sur la Salmon River près de Wildwood Recreation Site, datant du 18 décembre 2018.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale montrant un site de restauration du cours d’eau avec des troncs d’arbre enchevêtrés et un chenal récemment creusé pour soutenir la faune aquatique, Bureau of Land Management Oregon et Washington, 2018.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/eb007e74e9a908fa475c8b6dd93ed1dbfcabfc96cde98e2218245911d9ae8bc2.jpg",
+            "image_credit": "Bureau of Land Management Oregon and Washington from Portland, America · Salmon River wood jam & side channel restoration project at Wildwood · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Salmon_River_wood_jam_%26_side_channel_restoration_project_at_Wildwood_(46335669502).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-17",
+                    "url": "https://www.goodgoodgood.co/articles/undam-the-klamath-river-restoration-project"
+                }
+            ],
+            "subject_id": "news-d69b33b8c4a89019d8169f7801bb98ad",
+            "published_at": "2026-12-18",
+            "country": "Monde",
+            "source_published_at": "2026-12-17"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-e27214122500c4888cb89630",
+            "title": "Au Texas, un kangourou canadien échappé du commerce illégal trouve refuge dans un vaste sanctuaire",
+            "body": "Un jeune kangourou, surnommé Pierre, avait fui une situation de captivité dans un haras au Québec, après avoir été acquis illégalement. Après plusieurs jours en liberté, il a été accueilli au zoo de Granby avant d’être transféré au Black Beauty Ranch, un sanctuaire de 1 400 acres au Texas. Ce ranch abrite près de 600 animaux sauvés de diverses situations de maltraitance, dont d’autres kangourous. Les spécialistes ont permis à Pierre de s’adapter à la vie sociale avec d’autres macropodes, notamment Ross et Joey, eux aussi rescapés du trafic. Cette initiative illustre un exemple concret de retrait d’un animal du commerce illégal vers un habitat respectueux de ses caractéristiques et besoins naturels.",
+            "category": "Initiatives positives",
+            "location": "Texas, États-Unis",
+            "image_description": "Un kangourou debout dans un sanctuaire de faune australienne",
+            "image_caption": "Illustration documentaire générale. Kangourou au Currumbin Wildlife Sanctuary dans le Queensland, Australie, photographie illustrative générale du sujet",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/ab8c0329e1bd28fe29a443851ee654c74a8b72a0ff927df37b639d9bdb2324e6.jpg",
+            "image_credit": "Adam Jones from Kelowna, BC, Canada · Kangaroo at Currumbin Wildlife Sanctuary - Currumbin - Queensland - Australia · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Kangaroo_at_Currumbin_Wildlife_Sanctuary_-_Currumbin_-_Queensland_-_Australia_(35913981345).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-16",
+                    "url": "https://www.goodgoodgood.co/articles/runaway-kangaroo-canada-texas-pierre"
+                }
+            ],
+            "subject_id": "news-22fc568ee8058f8f94e485c2e7a3a323",
+            "published_at": "2026-12-18",
+            "country": "Monde",
+            "source_published_at": "2026-12-16"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-7bf0b20167d3e53a546a2433",
+            "title": "Déchets marins : un phénomène mondial aux impacts concrets sur la nature et l’homme",
+            "body": "Les déchets marins comprennent des objets manufacturés persistants, abandonnés intentionnellement ou non dans les océans et grands lacs. Ces débris, allant des canettes aux engins de pêche abandonnés, blessent et tuent de nombreuses espèces marines par enchevêtrement. Ils entravent aussi la navigation et peuvent présenter des risques pour la santé humaine. La majorité des déchets rejetés provient de drains pluviaux, égouts et activités récréatives sur le littoral. Ce constat montre combien les apports terrestres sont essentiels dans ce phénomène mondial. Le nettoyage de ces déchets, combiné à une meilleure gestion des sources terrestres, vise à limiter ces impacts. Par exemple, la réduction progressive d'engins de pêche abandonnés devrait diminuer les risques pour la faune marine. La photo, prise sur une plage de Tanzanie, illustre un littoral exposé à ces pollutions. ",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Plage de Msasani Bay, Dar es Salaam, Tanzanie, montrant un littoral exposé aux débris marins",
+            "image_caption": "Illustration documentaire générale d’une plage affectée par les déchets marins (Msasani Bay, Tanzanie)",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c46e807876763a15241bc6de407cf2c92b8fd68023cc84296e6572864aa300a2.jpg",
+            "image_credit": "Loranchet · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Beach_at_Msasani_Bay,_Dar_es_Salaam,_Tanzania.JPG",
+            "sources": [
+                {
+                    "label": "NOAA · What is marine debris?",
+                    "url": "https://oceanservice.noaa.gov/facts/marinedebris.html"
+                }
+            ],
+            "subject_id": "source-581f746625e9aa56430bca43400fe841",
+            "published_at": "2026-12-18",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-5133c7420dfa46fc6e50103b",
+            "title": "\"Un village français\" : une série qui éclaire sous un jour humain l’Occupation en milieu rural",
+            "body": "La série \"Un village français\" retrace, sur plusieurs saisons diffusées entre 2009 et 2017, la vie dans une petite sous-préfecture fictive du Jura durant l’Occupation allemande. Elle décrit les interactions et positionnements des habitants sur une période de quatre ans, avec l’appui d’un conseil historique, assurant rigueur et précision. Ce récit transversal invite à comprendre l’impact concret des événements sur la vie de civils ordinaires, loin des représentations simplistes. Accessible désormais sur plusieurs plateformes, elle prolonge ainsi sa diffusion auprès d’un plus large public. Ce travail d’histoire scénarisée contribue à une meilleure connaissance d’un passé complexe, illustré par un logo identifiable, visible sur Wikimedia.",
+            "category": "Villages et villes",
+            "location": "Jura, France",
+            "image_description": "Logo de la série télévisée française \"Un village français\", diffusée sur France 3 entre 2009 et 2017",
+            "image_caption": "Logo illustrant la série \"Un village français\" diffusée sur France 3, illustration documentaire générale",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/7f762b4487310cfe955111bbc804d83e61fb5615ae0cde69d36d16e40dae9246.jpg",
+            "image_credit": "Pierre2002 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Un_village_fran%C3%A7ais.png",
+            "sources": [
+                {
+                    "label": "Wikipédia · Un village français",
+                    "url": "https://fr.wikipedia.org/wiki/Un_village_fran%C3%A7ais"
+                }
+            ],
+            "subject_id": "Q3549122",
+            "published_at": "2026-12-18",
+            "country": "Monde"
+        }
+    ]
+}
