@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-10777eb78b4f57d5833f",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-7027ed1a9a8e6060136548f3",
+            "title": "Une loi américaine facilite les dons de nourriture périmée aux refuges pour animaux",
+            "body": "Aux États-Unis, une loi adoptée en décembre 2026 supprime les obstacles juridiques liés aux dons de nourriture et de matériel pour animaux, même si ceux-ci sont périmés ou de seconde main. Cette mesure protège contre les responsabilités civiles et pénales les entreprises et particuliers effectuant de tels dons de bonne foi. Elle permet aux grandes enseignes de rediriger vers les refuges des stocks souvent destinés à la poubelle. Cette initiative arrive alors que de nombreuses familles ont du mal à nourrir leurs animaux et recourent aux refuges pour obtenir de l’aide. L’organisme Humane World for Animals souligne que ces dons améliorent concrètement la prise en charge des animaux en attente d’adoption, tout en soutenant les foyers en difficulté. Par exemple, des produits comme des sacs de nourriture, des couvertures et des cages peuvent ainsi être transférés sans risque légal.",
+            "category": "Initiatives positives",
+            "location": "États-Unis",
+            "image_description": "Un abri temporaire pour animaux, installé sur Turner Field au Naval Amphibious Base Coronado, avec un militaire versant de la nourriture à un chien.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale d’un abri d’animaux sur le Naval Amphibious Base Coronado, illustrant un lieu d’accueil temporaire – Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c97622561e85f909e7076c94ff6bce67f1f063835161b3bcd83589f3627050a2.jpg",
+            "image_credit": "Petty Officer 3rd Class Brian Morales · https://www.dvidshub.net/image/64759 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Shelter_on_Turner_Field_at_Naval_Amphibious_Base_Coronado_DVIDS64759.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-17",
+                    "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/"
+                }
+            ],
+            "subject_id": "news-e016482ad602cd6745aa6dfb891a0325",
+            "published_at": "2026-12-19",
+            "country": "Monde",
+            "source_published_at": "2026-12-17"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-0e5c25db04a43e794eb93371",
+            "title": "Des essais en soufflerie améliorent la conception d’aéronefs à voilure basculante pour la mobilité aérienne avancée",
+            "body": "Le Tilt-Wing Test Rig a été testé dans la soufflerie subsonique de 14 x 22 pieds du centre de recherche NASA Langley en 2025. Six configurations du modèle, combinant différentes positions d’ailes, volets et nacelles, ont été étudiées pour mieux comprendre le comportement aérodynamique des voilures basculantes. Cette campagne fournit des données précises, jusqu’ici indisponibles publiquement, essentielles à la validation des outils de conception pour des avions à décollage et atterrissage verticaux. En parallèle, la performance d’une hélice isolée a été mesurée dans une autre soufflerie. Ces résultats renforcent les connaissances pour développer des engins adaptés au futur marché de la mobilité aérienne avancée, avec des tests conduits dans des conditions contrôlées. Une documentation complète est accessible au public.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Photographie montrant le KAMAN K-16-B, un avion à voilure basculante.",
+            "image_caption": "Illustration documentaire générale d’un avion à voilure basculante, prise par NASA Ames Research Center, utilisée ici pour accompagner l’article.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/1612c4d40f040d9cbee6998867e820fada5c1b66704d3276e2fd587cbfd18b46.jpg",
+            "image_credit": "NASA Ames Research Center / Emerson Shaw · This image or video was catalogued by Ames Research Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: ARC-1962-A-28975. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Kaman_K-16-B_tilt_wing_aircraft_(ARC-1962-A-28975).jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-19",
+                    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+                }
+            ],
+            "subject_id": "news-578d573fc5aad4328dcf3db8348e9079",
+            "published_at": "2026-12-19",
+            "country": "Monde",
+            "source_published_at": "2026-12-19"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-1fb8b36734cbbce51134be3f",
+            "title": "Détection d’un signal radio inédit autour d’une étoile proche par le radiotélescope européen LOFAR",
+            "body": "Une équipe internationale a utilisé LOFAR, un réseau européen de radiotélescopes, pour détecter un signal radio exceptionnel entre 42 et 50 mégahertz, provenant de GJ 725A, une étoile située à 11,5 années-lumière. Ce signal, cohérent et fortement polarisé, pourrait provenir d’un phénomène magnétisé proche de celui observé autour de Jupiter. Si l’origine planétaire se confirme, cette découverte offre une nouvelle voie pour identifier et étudier les champs magnétiques d’exoplanètes, un domaine jusque-là limité à quelques planètes du système solaire. La proximité de la planète connue GJ 725Ab pourrait favoriser des interactions avec le champ magnétique stellaire, provoquant cette émission. Ainsi, LOFAR ouvre des perspectives inédites en radioastronomie pour mieux comprendre les environnements planétaires dans d’autres systèmes.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "National Radio Astronomy Observatory Very Large Array Telescope (VLA)",
+            "image_caption": "Photographie documentaire générale du radiotélescope Very Large Array (VLA), illustration du type d’instrument utilisé en radioastronomie",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/16e85c8a2b6da7ad5ef9afe215a171183aa9482bdd45f287f476bab30952cb6f.jpg",
+            "image_credit": "Dameon Hudson · https://web.archive.org/web/20161026201121/http://www.panoramio.com/photo/70976153 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:National_Radio_Astronomy_Observatory_Very_Large_Array_Telescope_(VLA)_-_panoramio.jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-16",
+                    "url": "https://www.cnrs.fr/fr/presse/un-signal-radio-inedit-detecte-par-le-radiotelescope-europeen-lofar"
+                }
+            ],
+            "subject_id": "news-34444591658164e1aff75ded569d6b00",
+            "published_at": "2026-12-19",
+            "country": "Monde",
+            "source_published_at": "2026-12-16"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-52aee8def2d1ddb06590c1b2",
+            "title": "Le village de Noël : une miniature pour recréer l’ambiance des fêtes du XIXe siècle",
+            "body": "Le village de Noël est une tradition décorative venue des États-Unis, où de petites maquettes composées de maisons, moulins, cascades et autres détails recréent les villes du XIXe siècle en hiver. À l’origine faits en carton, ces villages se font aujourd’hui souvent en porcelaine. Ils ne visent pas à représenter la nativité comme les crèches, mais plutôt à évoquer l’atmosphère festive et nostalgique des fêtes de fin d’année. Cette mise en scène miniature est installée au pied du sapin et permet d’embellir les intérieurs avec un décor rappelant d’anciennes époques. Le soin apporté aux détails comme les illuminations ou l’eau figurée contribue à la sensation d’immersion dans un petit monde de fête.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Miniature Christmas Village illuminated at night.",
+            "image_caption": "Illustration documentaire générale d’un village de Noël miniature illuminé la nuit, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/bd411b33d7d762fb5bb9458c73a848a0c5a619d422da231f0a88565d284a0fe5.jpg",
+            "image_credit": "Angus2816 · Picture taken by user Angus2816 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:ChristmasVillage2008.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village de Noël",
+                    "url": "https://fr.wikipedia.org/wiki/Village_de_No%C3%ABl"
+                }
+            ],
+            "subject_id": "Q612649",
+            "published_at": "2026-12-19",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-81889af836fd898421b7d3f0",
+            "title": "« Moi et le Village » de Marc Chagall, une vision cubiste de la mémoire collective",
+            "body": "Peint en 1911, \"Moi et le Village\" de Marc Chagall illustre la fusion de souvenirs personnels et de l'esthétique cubiste à Paris, alors capitale artistique mondiale. Le tableau rassemble des images symboliques et oniriques, mêlant figures humaines et animaux dans un espace continu. Il reflète la vie communautaire idéale de Vitebsk, sa ville natale, où humains et bétail coexistaient harmonieusement. Cette œuvre permet de saisir comment la mémoire d'enfance s'exprime dans un style moderne, offrant une représentation qui échappe à la stricte objectivité. Conservée au Musée d'art moderne de New York, elle continue d'enrichir la compréhension de cette période majeure de l'art.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Peinture de Marc Chagall intitulée 'I and the Village' réalisée en 1911, représentant une scène cubiste mêlant figures humaines et animales dans un style onirique.",
+            "image_caption": "Reproduction documentaire générale du tableau 'Moi et le Village' de Marc Chagall, 1911, Musée d'art moderne de New York",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/be5efed6ef28c66ddd5789ec8f32aac3807eeccf2891e1a13a3a28265439a0dd.jpg",
+            "image_credit": "Marc Chagall · Marc Chagall, I and the Village · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Marc_Chagall,_I_and_the_Village_(50394064557).jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Moi et le Village",
+                    "url": "https://fr.wikipedia.org/wiki/Moi_et_le_Village"
+                }
+            ],
+            "subject_id": "Q2272215",
+            "published_at": "2026-12-19",
+            "country": "Monde"
+        }
+    ]
+}

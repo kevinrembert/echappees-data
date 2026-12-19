@@ -1,0 +1,315 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-7027ed1a9a8e6060136548f3",
+            "subject_id": "news-e016482ad602cd6745aa6dfb891a0325",
+            "collected_at": "2026-12-19T05:10:16+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-17",
+                    "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/"
+                }
+            ],
+            "source_sha256": "93c067d6554736a0f7b2a67ad5c2c61f17f3a3484b07252187146209932a7c01",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Shelter_on_Turner_Field_at_Naval_Amphibious_Base_Coronado_DVIDS64759.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "010f73280d7f62b85deaa24513e2af29badd7203",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une nouvelle loi fédérale américaine facilite les dons de nourriture et fournitures pour animaux périmées ou surplus aux refuges, réduisant ainsi le gaspillage.",
+                "beneficiaries": "Refuges pour animaux, animaux en attente d’adoption, et familles ayant des difficultés financières à nourrir leurs animaux de compagnie."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Aux États-Unis, une loi adoptée en décembre 2026 supprime les obstacles juridiques liés aux dons de nourriture et de matériel pour animaux, même si ceux-ci sont périmés ou de seconde main.",
+                    "source_passages": [
+                        "A worker carries out food at the Pets for Life program in Milwaukee – credit, Andy Manis/AP Content Services for Humane World for Animals Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies.",
+                        "The federal law will guarantee liability protections for those looking to make good faith donations of expired or second hand products, and will particularly empower large businesses to divert expired goods to those in need.",
+                        "Called the BARK Act, the bill was introduced in June and robust support across the aisles.",
+                        "Passing the Senate on December 9th, it awaits the executive signature to become law."
+                    ]
+                },
+                {
+                    "sentence": "Cette mesure protège contre les responsabilités civiles et pénales les entreprises et particuliers effectuant de tels dons de bonne foi.",
+                    "source_passages": [
+                        "The federal law will guarantee liability protections for those looking to make good faith donations of expired or second hand products, and will particularly empower large businesses to divert expired goods to those in need.",
+                        "The protections cover civil and criminal liability arising from the condition, age, and packaging of donated foods, and apply to individuals and businesses donating food, beds, blankets, crates, and other pet supplies in good faith to shelters, nonprofits, and government agencies.",
+                        "The protections do not extend to cases of gross negligence or intentional misconduct."
+                    ]
+                },
+                {
+                    "sentence": "Elle permet aux grandes enseignes de rediriger vers les refuges des stocks souvent destinés à la poubelle.",
+                    "source_passages": [
+                        "The federal law will guarantee liability protections for those looking to make good faith donations of expired or second hand products, and will particularly empower large businesses to divert expired goods to those in need.",
+                        "Previously, concerns about potential liability could discourage businesses from giving away surplus products, even when they were perfectly safe and usable.",
+                        "The new legislation is expected to make it easier for businesses to redirect surplus products to these organizations, helping them care for animals awaiting adoption while supporting people trying to keep their pets at home.",
+                        "FROM THE HILL: US Passes HEARTS Act to Fund Defibrillators For Schools–Urged By NFL’s Damar Hamlin Who Almost Died on Field Large businesses would typically throw out cat and dog food that had expired for free that giving it away could result, the Humane Society explains."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative arrive alors que de nombreuses familles ont du mal à nourrir leurs animaux et recourent aux refuges pour obtenir de l’aide.",
+                    "source_passages": [
+                        "The change comes at an important time for America’s animal shelters, which are increasingly serving as community lifelines for families struggling to afford their pets.",
+                        "Humane World for Animals estimates that around 20 million pets live in poverty alongside their human companions, with millions more in households just above the poverty line.",
+                        "For some families, access to donated food and supplies can make the difference between keeping a beloved companion and having to surrender them to a shelter."
+                    ]
+                },
+                {
+                    "sentence": "L’organisme Humane World for Animals souligne que ces dons améliorent concrètement la prise en charge des animaux en attente d’adoption, tout en soutenant les foyers en difficulté.",
+                    "source_passages": [
+                        "For some families, access to donated food and supplies can make the difference between keeping a beloved companion and having to surrender them to a shelter.",
+                        "Through its work in communities across the country, the organization sees firsthand the lengths people go to care for their animals, and how much of a relief a simple donated bag of dog food can be.",
+                        "The new legislation is expected to make it easier for businesses to redirect surplus products to these organizations, helping them care for animals awaiting adoption while supporting people trying to keep their pets at home."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, des produits comme des sacs de nourriture, des couvertures et des cages peuvent ainsi être transférés sans risque légal.",
+                    "source_passages": [
+                        "The protections cover civil and criminal liability arising from the condition, age, and packaging of donated foods, and apply to individuals and businesses donating food, beds, blankets, crates, and other pet supplies in good faith to shelters, nonprofits, and government agencies.",
+                        "The new legislation is expected to make it easier for businesses to redirect surplus products to these organizations, helping them care for animals awaiting adoption while supporting people trying to keep their pets at home."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-0e5c25db04a43e794eb93371",
+            "subject_id": "news-578d573fc5aad4328dcf3db8348e9079",
+            "collected_at": "2026-12-19T05:10:30+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-19",
+                    "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+                }
+            ],
+            "source_sha256": "71e8182690bc1a0af483d5dc14fba91a5bfeecd4833c3a4ce0291fbdaa340364",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Kaman_K-16-B_tilt_wing_aircraft_(ARC-1962-A-28975).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "03a5d4140de9235b1ddbcfb76bd233273b307def",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des données inédites validant les performances de configurations d’aéronefs à voilure basculante ont été recueillies lors d’essais en soufflerie.",
+                "beneficiaries": "Les concepteurs d’aéronefs à décollage et atterrissage verticaux, ainsi que les chercheurs en mobilité aérienne avancée."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le Tilt-Wing Test Rig a été testé dans la soufflerie subsonique de 14 x 22 pieds du centre de recherche NASA Langley en 2025.",
+                    "source_passages": [
+                        "The Tilt-Wing Test Rig (TWTR) installed in test section of the 14- by 22-Foot Subsonic Tunnel at NASA Langley Research Center.",
+                        "This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025."
+                    ]
+                },
+                {
+                    "sentence": "Six configurations du modèle, combinant différentes positions d’ailes, volets et nacelles, ont été étudiées pour mieux comprendre le comportement aérodynamique des voilures basculantes.",
+                    "source_passages": [
+                        "The six configurations tested were the clean wing with stowed flap; wing with flap stowed and nacelles installed; wing with flap stowed, nacelles, and blades; wing with flap deployed 60°; wing with flap deployed 60° and nacelles installed; and wing with flap deployed 60°, nacelles, and blades."
+                    ]
+                },
+                {
+                    "sentence": "Cette campagne fournit des données précises, jusqu’ici indisponibles publiquement, essentielles à la validation des outils de conception pour des avions à décollage et atterrissage verticaux.",
+                    "source_passages": [
+                        "One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against.",
+                        "This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025."
+                    ]
+                },
+                {
+                    "sentence": "En parallèle, la performance d’une hélice isolée a été mesurée dans une autre soufflerie.",
+                    "source_passages": [
+                        "Additionally, the performance of an isolated prop, from testing of an isolated Motor-Propeller Assembly (MPA) from the TWTR, is documented in this data report.",
+                        "The isolated prop work was conducted in the Low-Speed Aeroacoustics Wind Tunnel at NASA Langley Research Center in 2026."
+                    ]
+                },
+                {
+                    "sentence": "Ces résultats renforcent les connaissances pour développer des engins adaptés au futur marché de la mobilité aérienne avancée, avec des tests conduits dans des conditions contrôlées.",
+                    "source_passages": [
+                        "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives.",
+                        "This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025."
+                    ]
+                },
+                {
+                    "sentence": "Une documentation complète est accessible au public.",
+                    "source_passages": [
+                        "Linked below is a data report, NASA/TM–20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six configurations that the model was tested in.",
+                        "E.; Tilt-Wing Test Rig First Wind Tunnel Entry Data Report, NASA/TM–20260011439, NASA Langley Research Center, Hampton, VA, December 2026."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-1fb8b36734cbbce51134be3f",
+            "subject_id": "news-34444591658164e1aff75ded569d6b00",
+            "collected_at": "2026-12-19T05:11:12+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-16",
+                    "url": "https://www.cnrs.fr/fr/presse/un-signal-radio-inedit-detecte-par-le-radiotelescope-europeen-lofar"
+                }
+            ],
+            "source_sha256": "c75c708cd2436bbd4d42ebbc9f303e7def44db2b589dd868672c69c180f9e707",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:National_Radio_Astronomy_Observatory_Very_Large_Array_Telescope_(VLA)_-_panoramio.jpg",
+            "image_license": "CC BY 3.0 · https://creativecommons.org/licenses/by/3.0/",
+            "original_sha1": "6a3833b123e74cefb3ca968ae7077a2718b32159",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La détection d'un signal radio inédit à basse fréquence en provenance de l'étoile GJ 725A ouvre une nouvelle méthode pour détecter et étudier les champs magnétiques d'exoplanètes.",
+                "beneficiaries": "Les astronomes et les scientifiques spécialisés dans l'exploration des exoplanètes bénéficient de cette avancée, qui permet d'élargir les observations au-delà du système solaire."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une équipe internationale a utilisé LOFAR, un réseau européen de radiotélescopes, pour détecter un signal radio exceptionnel entre 42 et 50 mégahertz, provenant de GJ 725A, une étoile située à 11,5 années-lumière.",
+                    "source_passages": [
+                        "Des scientifiques du CNRS, de l'Observatoire de Paris – PSL et de l'Observatoire Côte d'Azur¹, au sein d'une équipe internationale, ont détecté un signal radio inédit en provenance de GJ 725A, une naine rouge² située à seulement 11,5 années-lumière de la Terre.",
+                        "L'équipe a utilisé le Low Frequency Array (LOFAR), un radiotélescope européen composé d'environ 3 000 antennes à basse fréquence réparties dans plusieurs pays européens dont la France (à l'Oservatoire Radioastronomique de Nançay), pour explorer le ciel à la recherche de sources radio présentant une polarisation circulaire, caractéristique des émissions provenant d'environnements fortement magnétisés.",
+                        "C'est dans les données du relevé LoLSS (LOFAR Low-band Antenna Sky Survey), qui vise à produire la cartographie du ciel la plus sensible jamais réalisée dans cette gamme de fréquences, qu'ils ont découvert un signal provenant de GJ 725A, détecté entre 42 et 50 mégahertz."
+                    ]
+                },
+                {
+                    "sentence": "Ce signal, cohérent et fortement polarisé, pourrait provenir d’un phénomène magnétisé proche de celui observé autour de Jupiter.",
+                    "source_passages": [
+                        "Il s'agit de l'émission radio cohérente confirmée à la plus basse fréquence jamais observée dans un système stellaire extérieur au nôtre.La luminosité, la basse fréquence et la forte polarisation du signal indiquent qu'il provient d'un « maser », l'équivalent naturel d'un laser dans le domaine des ondes radio, phénomène qui nécessite un environnement fortement magnétisé, comparable à celui de l'environnement de Jupiter."
+                    ]
+                },
+                {
+                    "sentence": "Si l’origine planétaire se confirme, cette découverte offre une nouvelle voie pour identifier et étudier les champs magnétiques d’exoplanètes, un domaine jusque-là limité à quelques planètes du système solaire.",
+                    "source_passages": [
+                        "Si son origine s'avérait planétaire, les radiotélescopes offriraient une nouvelle méthode pour détecter des exoplanètes et sonder leurs champs magnétiques.",
+                        "GJ 725Ab, la seule planète connue du système, a une masse d'environ trois fois celle de la Terre et orbite très près de son étoile, à une distance environ six fois plus faible que celle qui sépare Mercure du Soleil."
+                    ]
+                },
+                {
+                    "sentence": "La proximité de la planète connue GJ 725Ab pourrait favoriser des interactions avec le champ magnétique stellaire, provoquant cette émission.",
+                    "source_passages": [
+                        "GJ 725Ab, la seule planète connue du système, a une masse d'environ trois fois celle de la Terre et orbite très près de son étoile, à une distance environ six fois plus faible que celle qui sépare Mercure du Soleil.",
+                        "Cette proximité pourrait favoriser une interaction avec le champ magnétique de l'étoile, susceptible de générer une émission radio, ce qui constituerait une première détection directe de ce mécanisme."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, LOFAR ouvre des perspectives inédites en radioastronomie pour mieux comprendre les environnements planétaires dans d’autres systèmes.",
+                    "source_passages": [
+                        "Si son origine s'avérait planétaire, les radiotélescopes offriraient une nouvelle méthode pour détecter des exoplanètes et sonder leurs champs magnétiques."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-52aee8def2d1ddb06590c1b2",
+            "subject_id": "Q612649",
+            "collected_at": "2026-12-19T05:12:05+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village de Noël",
+                    "url": "https://fr.wikipedia.org/wiki/Village_de_No%C3%ABl"
+                }
+            ],
+            "source_sha256": "f84bb5b87d223732e69bca77794523892672ace00b690b3b9d28d2d09d0a6ae4",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:ChristmasVillage2008.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "eff1f66032613f25eebcabfee1de4250bebb82fc",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les villages de Noël reproduisent en miniature l'ambiance et le décor nostalgique des villes du XIXe siècle pendant les fêtes de fin d'année.",
+                "beneficiaries": "Les personnes souhaitant décorer leur intérieur pour Noël avec une tradition d'origine américaine."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le village de Noël est une tradition décorative venue des États-Unis, où de petites maquettes composées de maisons, moulins, cascades et autres détails recréent les villes du XIXe siècle en hiver.",
+                    "source_passages": [
+                        "Un village de Noël (en anglais : Christmas village ou putz) est un village décoratif à échelle réduite, la plupart du temps mis en place lors de la saison de Noël et plus globalement pour les fêtes de fin d'année.",
+                        "À la différence des crèches, les villages de Noël ne cherchent pas à reproduire et représenter en détail la nativité et la dimension chrétienne de Noël, mais avant tout à reconstituer le décor et l'ambiance nostalgique des villes du XIXe siècle en période de fêtes.",
+                        "Ces villages ont grandi et dépassé la seule représentation d'une crèche, avec l'aménagement de décors plus grands dans lesquels on pouvait retrouver des moulins, des cascades et..."
+                    ]
+                },
+                {
+                    "sentence": "À l’origine faits en carton, ces villages se font aujourd’hui souvent en porcelaine.",
+                    "source_passages": [
+                        "Originaire des États-Unis, les villages de Noël étaient jusqu'au milieu du XXe siècle faits en carton, avant que la popularité pour les villages en porcelaine ne gagne du terrain à la fin du siècle."
+                    ]
+                },
+                {
+                    "sentence": "Ils ne visent pas à représenter la nativité comme les crèches, mais plutôt à évoquer l’atmosphère festive et nostalgique des fêtes de fin d’année.",
+                    "source_passages": [
+                        "À la différence des crèches, les villages de Noël ne cherchent pas à reproduire et représenter en détail la nativité et la dimension chrétienne de Noël, mais avant tout à reconstituer le décor et l'ambiance nostalgique des villes du XIXe siècle en période de fêtes."
+                    ]
+                },
+                {
+                    "sentence": "Cette mise en scène miniature est installée au pied du sapin et permet d’embellir les intérieurs avec un décor rappelant d’anciennes époques.",
+                    "source_passages": [
+                        "Un village de Noël (en anglais : Christmas village ou putz) est un village décoratif à échelle réduite, la plupart du temps mis en place lors de la saison de Noël et plus globalement pour les fêtes de fin d'année.",
+                        "Semblable aux crèches, le village prenait racine aux pieds du sapin de Noël."
+                    ]
+                },
+                {
+                    "sentence": "Le soin apporté aux détails comme les illuminations ou l’eau figurée contribue à la sensation d’immersion dans un petit monde de fête.",
+                    "source_passages": [
+                        "Ces villages ont grandi et dépassé la seule représentation d'une crèche, avec l'aménagement de décors plus grands dans lesquels on pouvait retrouver des moulins, des cascades et..."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-81889af836fd898421b7d3f0",
+            "subject_id": "Q2272215",
+            "collected_at": "2026-12-19T05:12:12+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Moi et le Village",
+                    "url": "https://fr.wikipedia.org/wiki/Moi_et_le_Village"
+                }
+            ],
+            "source_sha256": "c7b0e803a498438f0a2362c10759a27fbc0e8c6e3c5aadb6ddae22c49f3cfe75",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Marc_Chagall,_I_and_the_Village_(50394064557).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "8ca18b36ce64816ef40ac0d5f44bb1d1f212f9ab",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L'œuvre 'Moi et le village' permet une compréhension renouvelée de l'art cubiste à travers une perspective personnelle et poétique.",
+                "beneficiaries": "les amateurs d'art, les visiteurs du Musée d'art moderne de New York et les étudiants en histoire de l'art"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Peint en 1911, \"Moi et le Village\" de Marc Chagall illustre la fusion de souvenirs personnels et de l'esthétique cubiste à Paris, alors capitale artistique mondiale.",
+                    "source_passages": [
+                        "== Historique == Moi et le village est une œuvre peinte en 1911 par un Chagall qui venait d'arriver à Paris, après avoir quitté sa patrie pour chercher de nouveaux horizons et une reconnaissance dans ce qui était alors la capitale de l'art.",
+                        "Moi et le village est un tableau réalisé en 1911 par le peintre Marc Chagall, une peinture à l'huile sur toile de 191 × 150 cm, conservée au Musée d'art moderne de New York."
+                    ]
+                },
+                {
+                    "sentence": "Le tableau rassemble des images symboliques et oniriques, mêlant figures humaines et animaux dans un espace continu.",
+                    "source_passages": [
+                        "L'œuvre est de facture cubiste et contient de nombreuses images tendres et oniriques qui se chevauchent dans un espace continu.",
+                        "Dans ce tableau, on peut voir différents éléments représentatifs d'une réalité abordée du point de vue des souvenirs d'enfance de l'auteur, combinés de telle sorte que l'on peut parler d'une évocation plutôt que d'une réalité objective."
+                    ]
+                },
+                {
+                    "sentence": "Il reflète la vie communautaire idéale de Vitebsk, sa ville natale, où humains et bétail coexistaient harmonieusement.",
+                    "source_passages": [
+                        "Tout au long de sa vie, Chagall a traité presque les mêmes thèmes, liés à son enfance et à sa jeunesse à Vitebsk, à sa ville natale et à ses coutumes, au monde des traditions juives et au symbolisme d'une vision subjective et personnelle du monde.",
+                        "== Description == Le tableau dépeint une idéalisation du type de communauté où Chagall a grandi, dans laquelle les gens et les animaux vivent en harmonie."
+                    ]
+                },
+                {
+                    "sentence": "Cette œuvre permet de saisir comment la mémoire d'enfance s'exprime dans un style moderne, offrant une représentation qui échappe à la stricte objectivité.",
+                    "source_passages": [
+                        "Dans ce tableau, on peut voir différents éléments représentatifs d'une réalité abordée du point de vue des souvenirs d'enfance de l'auteur, combinés de telle sorte que l'on peut parler d'une évocation plutôt que d'une réalité objective."
+                    ]
+                },
+                {
+                    "sentence": "Conservée au Musée d'art moderne de New York, elle continue d'enrichir la compréhension de cette période majeure de l'art.",
+                    "source_passages": [
+                        "Moi et le village est un tableau réalisé en 1911 par le peintre Marc Chagall, une peinture à l'huile sur toile de 191 × 150 cm, conservée au Musée d'art moderne de New York."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
