@@ -91,14 +91,5 @@
     ],
     "category": "Initiatives positives",
     "focus_france": true
-  },
-  {
-    "label": "INRAE · actualités",
-    "url": "https://www.inrae.fr/rss.xml",
-    "article_hosts": [
-      "www.inrae.fr"
-    ],
-    "category": "Sciences",
-    "focus_france": true
   }
 ]
