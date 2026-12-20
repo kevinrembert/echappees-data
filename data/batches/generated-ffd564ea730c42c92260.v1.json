@@ -1,0 +1,161 @@
+{
+    "schema_version": 1,
+    "id": "generated-ffd564ea730c42c92260",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-be3b9924a8b7c76144603815",
+            "title": "Réplique de la grotte Chauvet : préserver et faire découvrir l'art préhistorique",
+            "body": "Découverte il y a 31 ans dans le sud de la France, la grotte Chauvet-Pont-d’Arc abrite des peintures vieilles de 32 000 ans, représentant diverses espèces animales disparues ou actuelles. Ces œuvres exceptionnelles ont été protégées depuis 1994 en interdisant l'accès au public, afin d'éviter la détérioration due à l'humidité et aux moisissures. Pour rendre ce patrimoine accessible tout en le préservant, une reproduction à taille réelle a été inaugurée en 2015 près du site, reproduisant aussi bien l'art que l'ambiance originale, avec lumière, température et acoustique simulées. Ce dispositif permet aux visiteurs et aux scientifiques d'explorer ce témoignage unique sans compromettre son intégrité. Par ailleurs, une visite virtuelle en 3D est proposée pour découvrir la grotte de manière immersive.",
+            "category": "Initiatives positives",
+            "location": "Sud de la France",
+            "image_description": "Gravure d’un hibou issue de la grotte Chauvet, reproduite dans un musée à Brno",
+            "image_caption": "Illustration documentaire : reproduction d’une gravure de la grotte Chauvet (musée d’Anthropos, Brno)",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a32ed116efdbd77ffa3adf2bc499e25692206ed8fd55f32dd72c27b0d00a9ed0.jpg",
+            "image_credit": "HTO · Self-photographed · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Owl_engraving,_Chauvet_Cave_(museum_replica).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-18",
+                    "url": "https://www.goodnewsnetwork.org/events061218/"
+                }
+            ],
+            "subject_id": "news-f7cf482f5194b4eb52f023cfae5ec101",
+            "published_at": "2026-12-20",
+            "country": "Monde",
+            "source_published_at": "2026-12-18"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-547df579ac4c2246a32dc71e",
+            "title": "La NASA finance 11 projets innovants pour préparer les missions spatiales de demain",
+            "body": "La NASA a attribué de nouveaux financements à 11 projets prometteurs déjà validés lors d’une première phase, afin de poursuivre leur développement sur deux ans. Ces projets visent à concevoir des technologies avancées, telles qu’un aéronef solaire capable de parcourir l’ensemble de Mars, une thérapie mitochondriale pour protéger les astronautes des radiations, ou encore des instruments destinés à analyser l’atmosphère de Vénus. Cette étape de financement permet de confirmer la faisabilité de ces innovations et d’envisager leur intégration dans de futures missions scientifiques ou d’exploration humaine. Avec un budget pouvant atteindre 750 000 dollars par projet, cette initiative contribue à enrichir les possibilités technologiques pour l’aérospatial et à préparer l’exploration planétaire.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Image du disque rouge de Mars capturée par le télescope spatial Hubble en juillet 2018, prise proche de l’opposition terrestre de la planète.",
+            "image_caption": "Mars photographiée par le télescope spatial Hubble en juillet 2018, illustration documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/065992f4d3a5f09d71324c8ac88a179efa2334c13bfc74f50628905c970c56db.jpg",
+            "image_credit": "NASA, ESA, and STScI · https://www.nasa.gov/image-feature/goddard/2018/mars-opposition-2018 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mars,_image_taken_by_NASA%27s_Hubble_Space_Telescope,_July_2018.png",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-18",
+                    "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+                }
+            ],
+            "subject_id": "news-657c5aabdd0e1f0646a40c80945832f5",
+            "published_at": "2026-12-20",
+            "country": "Monde",
+            "source_published_at": "2026-12-18"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-03886166b3747d5831d65c60",
+            "title": "Des progrès dans l'eau potable et l'assainissement sauvent des millions de vies",
+            "body": "Un rapport récent de l'Organisation mondiale de la santé révèle qu'entre 2000 et 2023, les progrès dans les services d'eau potable, d'assainissement et d'hygiène ont empêché environ 3,8 millions de décès dans le monde. En 2023 seulement, ces améliorations ont permis d'éviter environ 285 000 morts dues aux maladies liées à l'eau insalubre. Cependant, la réalité reste préoccupante avec environ 1,2 million de décès encore enregistrés chaque année en raison de conditions non sécurisées, particulièrement chez les enfants de moins de cinq ans. Cette situation souligne l'importance des infrastructures sanitaires et l'accès à une eau propre pour la santé publique, et montre que des avancées concrètes peuvent produire des résultats très nets en matière de réduction de la mortalité liée à l'eau.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Affiche promouvant l'accès sûr à l'eau potable, l'assainissement et l'hygiène, réalisée par SuSanA Secretariat.",
+            "image_caption": "Illustration documentaire générale sur l'eau potable et l'assainissement - Photo Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/44f09dcdd2d0aa2100e4b7da6a98b8eef1b813b32ac7dc895f35230561058d3a.jpg",
+            "image_credit": "SuSanA Secretariat · https://www.flickr.com/photos/gtzecosan/6840305695/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Safe_drinking_water,_sanitation_and_hygiene_for_all_-_WASH_United_poser_(6840305695).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-19",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+                }
+            ],
+            "subject_id": "news-5da291cb70d650c8ce0dd4756f103c90",
+            "published_at": "2026-12-20",
+            "country": "Monde",
+            "source_published_at": "2026-12-19"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-ffd33136b9015b4bc166d1fd",
+            "title": "Réouverture de l’église coloniale bolivienne avec ses fresques mêlant art biblique et traditions andines",
+            "body": "Après plusieurs mois de travaux, l’église Curahuara de Carangas, construite entre le XVIe et le XVIIe siècle en Bolivie, a rouvert ses portes. Surnommée la «Chapelle Sixtine des Andes», elle est réputée pour ses peintures murales exceptionnelles qui combinent scènes bibliques avec des motifs indigènes andins, comme un cochon d’Inde sur la table de la Cène. La restauration a duré plus de sept mois, incluant la remise en état du toit en chaume, menace pour les fresques, ainsi que la réparation du mur nord. Le projet, financé par un fonds culturel américain, a permis de protéger ce patrimoine unique et de redonner vie à un lieu central pour les habitants et les visiteurs.",
+            "category": "Initiatives positives",
+            "location": "Bolivie",
+            "image_description": "Photographie montrant le clocher protégé de l’église de Curahuara de Carangas en Bolivie, monument classé.",
+            "image_caption": "Illustration générale : le clocher de l’église de Curahuara de Carangas, Bolivie. Photo Wikimedia, utilisée comme documentation.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a157df703d3d574ae61dc7b1a57eeaf8e02038170177ed92ecec4e879b3ee213.jpg",
+            "image_credit": "Rodrigo Sandoval · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Campanario_del_Templo_de_Curahuara_de_Carangas.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-17",
+                    "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/"
+                }
+            ],
+            "subject_id": "news-320ea4b72dd2c234d16bd22ed79a6392",
+            "published_at": "2026-12-20",
+            "country": "Monde",
+            "source_published_at": "2026-12-17"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-d3f0d6a89172aba5f127013f",
+            "title": "Protection renforcée des baleines franches de l'Atlantique Nord pour freiner leur déclin",
+            "body": "La baleine franche de l'Atlantique Nord est l'une des espèces les plus en danger, avec environ 400 individus restants, dont moins de 100 femelles reproductrices. Ces cétacés souffrent principalement de collisions avec des navires et d'enchevêtrements dans les engins de pêche, ce qui freine leur reproduction. Des réglementations ont été mises en place pour limiter la vitesse des navires dans des zones sensibles, notamment les aires de mise bas, et pour encadrer l'utilisation des engins de pêche afin de réduire les risques d'emmêlement. Ces mesures sont appliquées notamment sur le sanctuaire marin de Stellwagen Bank, zone saisonnière de nourrissage au large du Massachusetts. Bien que le déclin perdure, ces protections offrent des opportunités concrètes pour la survie de cette espèce menacée.",
+            "category": "Nature et animaux",
+            "location": "Océan Atlantique Nord",
+            "image_description": "Squelette de baleine franche de l'Atlantique Nord exposé au musée des sciences naturelles de Caroline du Nord, Raleigh, États-Unis.",
+            "image_caption": "Illustration documentaire générale : squelette de baleine franche de l'Atlantique Nord (Eubalaena glacialis) au musée des sciences naturelles de Caroline du Nord.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/28515391215d7bfa2869fba2ad731dd90f77630258064c79d347f24259c74cb8.jpg",
+            "image_credit": "James St. John · Eubalaena glacialis (North Atlantic right whale) 1 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Eubalaena_glacialis_(North_Atlantic_right_whale)_1_(30986325841).jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What makes the right whale \"right\"?",
+                    "url": "https://oceanservice.noaa.gov/facts/rtwhale.html"
+                }
+            ],
+            "subject_id": "source-739cf1e24cfb878510de8da0e55fa814",
+            "published_at": "2026-12-20",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-d006781e0c82bce4f201bd4c",
+            "title": "Sénégal : l’augmentation du nombre de villages reflète une organisation territoriale plus fine",
+            "body": "Au Sénégal, le recensement des villages révèle une progression notable, avec 12 990 villages répertoriés en 1972, 13 544 en 1988, et près de 15 000 en 2013. Ces villages, qui constituent l’unité de base de l'administration territoriale, regroupent plusieurs familles en une seule agglomération. Ils sont regroupés en communautés rurales et administrés par un chef de village nommé. Cette augmentation illustre une meilleure identification et reconnaissance des unités rurales, témoignant d’une structuration territoriale plus précise qui peut faciliter la gestion locale. Par ailleurs, les recherches archéologiques montrent que la présence de ces centres de vie s’inscrit dans une très longue histoire, avec des pratiques agricoles et d’élevage attestées depuis le IIe millénaire av. J.-C., notamment dans la moyenne vallée du fleuve Sénégal.",
+            "category": "Villages et villes",
+            "location": "Sénégal",
+            "image_description": "Habitation en terre battue à Agnam-Goly, un village sénégalais.",
+            "image_caption": "Habitation en terre battue illustrant l’architecture traditionnelle d’un village au Sénégal, photo documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/baada0e852a70297d3a0e0834a5bbfc1a811e2dcb61c98ad86b4ddbe988605a8.jpg",
+            "image_credit": "Adama Diop · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Premi%C3%A8res_habitations_de_Agnam-Goly.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Villages du Sénégal",
+                    "url": "https://fr.wikipedia.org/wiki/Villages_du_S%C3%A9n%C3%A9gal"
+                }
+            ],
+            "subject_id": "Q3559024",
+            "published_at": "2026-12-20",
+            "country": "Monde"
+        }
+    ]
+}

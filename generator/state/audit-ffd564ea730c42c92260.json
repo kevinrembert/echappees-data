@@ -1,0 +1,342 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-be3b9924a8b7c76144603815",
+            "subject_id": "news-f7cf482f5194b4eb52f023cfae5ec101",
+            "collected_at": "2026-12-20T04:58:20+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-18",
+                    "url": "https://www.goodnewsnetwork.org/events061218/"
+                }
+            ],
+            "source_sha256": "a482238b12a60036655d60b266de86f92a27c3d1c06d4eaac73e73b3c795c82b",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Owl_engraving,_Chauvet_Cave_(museum_replica).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "36d2ebf490e9cdda0705d267388e6af18aa38d2d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création d'une réplique grandeur nature de la grotte Chauvet-Pont-d’Arc a permis la préservation des peintures préhistoriques originales tout en rendant accessible au public cet art ancien.",
+                "beneficiaries": "les visiteurs, les chercheurs et la conservation du patrimoine préhistorique"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Découverte il y a 31 ans dans le sud de la France, la grotte Chauvet-Pont-d’Arc abrite des peintures vieilles de 32 000 ans, représentant diverses espèces animales disparues ou actuelles.",
+                    "source_passages": [
+                        "Home This Day In History Good News in History, December 18 31 years ago today, the Chauvet-Pont-d’Arc Caves were discovered in southern France containing remarkable cave paintings that are roughly 32,000 years old, the earliest-known and best-preserved cave art and engravings in the world.",
+                        "In addition to the paintings of lions, deer, horses, and rhinoceros, other human evidence was discovered from the Paleolithic era, including fossilized remains, footprints, and markings from a variety of animals, some of which are now extinct."
+                    ]
+                },
+                {
+                    "sentence": "Ces œuvres exceptionnelles ont été protégées depuis 1994 en interdisant l'accès au public, afin d'éviter la détérioration due à l'humidité et aux moisissures.",
+                    "source_passages": [
+                        "Extinct woolly rhinoceroses butting heads – archeologie.culture.fr The cave has been sealed off to the public since 1994, after the damage that other decorated caves, such as Altamira and Lascaux, experience when visitor tours led to the growth of mold on the walls that damaged the art."
+                    ]
+                },
+                {
+                    "sentence": "Pour rendre ce patrimoine accessible tout en le préservant, une reproduction à taille réelle a été inaugurée en 2015 près du site, reproduisant aussi bien l'art que l'ambiance originale, avec lumière, température et acoustique simulées.",
+                    "source_passages": [
+                        "A facsimile of Chauvet Cave is open to the public.",
+                        "Opened in 2015, it is the largest cave replica ever built—and the art is reproduced full-size in a condensed replica of the underground environment.",
+                        "A few kilometers from the actual cave, in a circular building above ground visitors’ senses are stimulated by the same sensations of silence, darkness, temperature, humidity and acoustics."
+                    ]
+                },
+                {
+                    "sentence": "Ce dispositif permet aux visiteurs et aux scientifiques d'explorer ce témoignage unique sans compromettre son intégrité.",
+                    "source_passages": [
+                        "A facsimile of Chauvet Cave is open to the public.",
+                        "Opened in 2015, it is the largest cave replica ever built—and the art is reproduced full-size in a condensed replica of the underground environment."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, une visite virtuelle en 3D est proposée pour découvrir la grotte de manière immersive.",
+                    "source_passages": [
+                        "And, now anyone can take a virtual tour of the cave, made from 3D imagery, at archeologie.culture.fr/chauvet."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-547df579ac4c2246a32dc71e",
+            "subject_id": "news-657c5aabdd0e1f0646a40c80945832f5",
+            "collected_at": "2026-12-20T04:58:33+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-18",
+                    "url": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/"
+                }
+            ],
+            "source_sha256": "70b22534436e803551d42cfb9dab4a0f6427de17be6fc9d1fd53b8f9e508b3ec",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mars,_image_taken_by_NASA%27s_Hubble_Space_Telescope,_July_2018.png",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "086f7fc52de26068609ce6b17808026ee70e4e4c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des recherches financées par la NASA ont permis de développer 11 concepts innovants pour la conquête spatiale, incluant des technologies capables d’améliorer la protection contre les radiations en mission spatiale lointaine et des engins d’exploration martienne capables de parcourir de très longues distances.",
+                "beneficiaries": "Les astronautes engagés dans des missions spatiales, les scientifiques étudiant les planètes et l’atmosphère de corps célestes comme Mars et Vénus, ainsi que la recherche aérospatiale en général."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La NASA a attribué de nouveaux financements à 11 projets prometteurs déjà validés lors d’une première phase, afin de poursuivre leur développement sur deux ans.",
+                    "source_passages": [
+                        "Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas.",
+                        "Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA."
+                    ]
+                },
+                {
+                    "sentence": "Ces projets visent à concevoir des technologies avancées, telles qu’un aéronef solaire capable de parcourir l’ensemble de Mars, une thérapie mitochondriale pour protéger les astronautes des radiations, ou encore des instruments destinés à analyser l’atmosphère de Vénus.",
+                    "source_passages": [
+                        "MitoMars is a potential therapy that would deliver healthy mitochondria to radiation-damaged cells to restore their function, potentially protecting astronauts on deep-space missions and benefiting treatments for diseases on Earth.",
+                        "Mars Aerial and Ground Global Intelligent Explorer is a proposed solar-powered, vertical-takeoff-and-landing aircraft that would travel more than 24,855 miles (40,000 kilometers) across Mars in a Martian year, studying its atmosphere, magnetic history, methane and subsurface water ice to advance planetary science and future human exploration.",
+                        "Exploring Venus with Electrolysis is a developing technology that could enable future Venusian research balloons to replenish their lifting gas from elements of the atmosphere while also generating electricity at night – potentially enabling long-duration atmospheric exploration of Venus.",
+                        "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology is a proposed mission that would collect particles from Venus’ sulfuric acid clouds and return them to Earth for detailed analysis, helping scientists investigate complex chemistry, potential habitability and the possibility of life in Venus’ atmosphere."
+                    ]
+                },
+                {
+                    "sentence": "Cette étape de financement permet de confirmer la faisabilité de ces innovations et d’envisager leur intégration dans de futures missions scientifiques ou d’exploration humaine.",
+                    "source_passages": [
+                        "Each of the 11 new awards support concepts that have already completed the first NIAC phase, showing the feasibility of their futuristic ideas.",
+                        "Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA."
+                    ]
+                },
+                {
+                    "sentence": "Avec un budget pouvant atteindre 750 000 dollars par projet, cette initiative contribue à enrichir les possibilités technologiques pour l’aérospatial et à préparer l’exploration planétaire.",
+                    "source_passages": [
+                        "Following their initial Phase I investigations, these NIAC Phase II projects have been awarded up to $750,000 each over two years to continue developing their advanced Phase I concepts and to explore potential infusion opportunities within and beyond NASA."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-03886166b3747d5831d65c60",
+            "subject_id": "news-5da291cb70d650c8ce0dd4756f103c90",
+            "collected_at": "2026-12-20T04:59:26+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-19",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-19-2026"
+                }
+            ],
+            "source_sha256": "d7b013feb006b8bcd73461060a47fc77e2a44622f8a86c243492f2f72c030519",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Safe_drinking_water,_sanitation_and_hygiene_for_all_-_WASH_United_poser_(6840305695).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "3b0ece187bfe996b6c25fa44928f41a9e2403fbd",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Depuis 2000, les améliorations dans l'accès à l'eau potable, à l'assainissement et à l'hygiène ont permis de sauver environ 3,8 millions de vies dans le monde.",
+                "beneficiaries": "Les populations mondiales, en particulier les jeunes enfants de moins de cinq ans qui restent vulnérables aux maladies liées à l'eau."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Un rapport récent de l'Organisation mondiale de la santé révèle qu'entre 2000 et 2023, les progrès dans les services d'eau potable, d'assainissement et d'hygiène ont empêché environ 3,8 millions de décès dans le monde.",
+                    "source_passages": [
+                        "It also has rich cultural and historical significance for Native Hawaiians, and the trust said it will protect wildlife and restore cultural sites, as well as launch a collaborative process to build a stewardship plan.→ Read more​‍Better water and sanitation have saved 3.8 million lives since 2000According to a new World Health Organization report, improvements in drinking water, sanitation, and hygiene services globally have saved an estimated 3.8 million lives.An estimated 285,000 deaths were prevented in 2023 alone.More progress still needs to be made, as that year, there were also an estimated 1.2 million deaths due to unsafe water, sanitation, and hygiene, and children under five are still among the most vulnerable.→ Read more​‍Strippers are the number one toy donor at a Portland children’s hospital, raising over $250KFor 15 years, the annual “Tatas for Toys” holiday fundraiser has featured adult entertainers putting on a variety show with singing, dancing, comedy, and burlesque to support Portland, Oregon’s Doernbecher Chi 2026-12-19"
+                    ]
+                },
+                {
+                    "sentence": "En 2023 seulement, ces améliorations ont permis d'éviter environ 285 000 morts dues aux maladies liées à l'eau insalubre.",
+                    "source_passages": [
+                        "It also has rich cultural and historical significance for Native Hawaiians, and the trust said it will protect wildlife and restore cultural sites, as well as launch a collaborative process to build a stewardship plan.→ Read more​‍Better water and sanitation have saved 3.8 million lives since 2000According to a new World Health Organization report, improvements in drinking water, sanitation, and hygiene services globally have saved an estimated 3.8 million lives.An estimated 285,000 deaths were prevented in 2023 alone.More progress still needs to be made, as that year, there were also an estimated 1.2 million deaths due to unsafe water, sanitation, and hygiene, and children under five are still among the most vulnerable.→ Read more​‍Strippers are the number one toy donor at a Portland children’s hospital, raising over $250KFor 15 years, the annual “Tatas for Toys” holiday fundraiser has featured adult entertainers putting on a variety show with singing, dancing, comedy, and burlesque to support Portland, Oregon’s Doernbecher Chi 2026-12-19"
+                    ]
+                },
+                {
+                    "sentence": "Cependant, la réalité reste préoccupante avec environ 1,2 million de décès encore enregistrés chaque année en raison de conditions non sécurisées, particulièrement chez les enfants de moins de cinq ans.",
+                    "source_passages": [
+                        "It also has rich cultural and historical significance for Native Hawaiians, and the trust said it will protect wildlife and restore cultural sites, as well as launch a collaborative process to build a stewardship plan.→ Read more​‍Better water and sanitation have saved 3.8 million lives since 2000According to a new World Health Organization report, improvements in drinking water, sanitation, and hygiene services globally have saved an estimated 3.8 million lives.An estimated 285,000 deaths were prevented in 2023 alone.More progress still needs to be made, as that year, there were also an estimated 1.2 million deaths due to unsafe water, sanitation, and hygiene, and children under five are still among the most vulnerable.→ Read more​‍Strippers are the number one toy donor at a Portland children’s hospital, raising over $250KFor 15 years, the annual “Tatas for Toys” holiday fundraiser has featured adult entertainers putting on a variety show with singing, dancing, comedy, and burlesque to support Portland, Oregon’s Doernbecher Chi 2026-12-19"
+                    ]
+                },
+                {
+                    "sentence": "Cette situation souligne l'importance des infrastructures sanitaires et l'accès à une eau propre pour la santé publique, et montre que des avancées concrètes peuvent produire des résultats très nets en matière de réduction de la mortalité liée à l'eau.",
+                    "source_passages": [
+                        "It also has rich cultural and historical significance for Native Hawaiians, and the trust said it will protect wildlife and restore cultural sites, as well as launch a collaborative process to build a stewardship plan.→ Read more​‍Better water and sanitation have saved 3.8 million lives since 2000According to a new World Health Organization report, improvements in drinking water, sanitation, and hygiene services globally have saved an estimated 3.8 million lives.An estimated 285,000 deaths were prevented in 2023 alone.More progress still needs to be made, as that year, there were also an estimated 1.2 million deaths due to unsafe water, sanitation, and hygiene, and children under five are still among the most vulnerable.→ Read more​‍Strippers are the number one toy donor at a Portland children’s hospital, raising over $250KFor 15 years, the annual “Tatas for Toys” holiday fundraiser has featured adult entertainers putting on a variety show with singing, dancing, comedy, and burlesque to support Portland, Oregon’s Doernbecher Chi 2026-12-19"
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-ffd33136b9015b4bc166d1fd",
+            "subject_id": "news-320ea4b72dd2c234d16bd22ed79a6392",
+            "collected_at": "2026-12-20T04:59:41+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-17",
+                    "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/"
+                }
+            ],
+            "source_sha256": "971e12322a5768e2f9b8ed5ea63d63fab94d83402f4af82bec96a54ee5c2a218",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Campanario_del_Templo_de_Curahuara_de_Carangas.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "c23b0d03d298578242613d17f29a97faf2a7c02c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La restauration achevée d'une église coloniale bolivienne, ornée de fresques uniques mêlant iconographie biblique et éléments andins, a permis la réouverture au public et la sauvegarde de ce patrimoine exceptionnel.",
+                "beneficiaries": "les habitants locaux, les visiteurs culturels et les amateurs d'art religieux colonial, qui bénéficient à nouveau de l'accès à cet édifice et à ses œuvres murales préservées"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Après plusieurs mois de travaux, l’église Curahuara de Carangas, construite entre le XVIe et le XVIIe siècle en Bolivie, a rouvert ses portes.",
+                    "source_passages": [
+                        "Embassy and Jose Ignacio Camacho CC BY-SA 3.0 A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration.",
+                        "Known as the “Sistine Chapel of the Andes,” the Church of Curahuara de Carangas is one of the country’s most treasured examples of colonial religious art, with the elaborate paintings covering its walls and ceilings beneath a thatched roof.",
+                        "MORE TREASURES LIKE THIS: Iraq Embarks on Preservation Work for the Ziggurat of Ur Using Bricks of Identical Material to 5,000-yo Original Cleaning a Millennium of Sand and Soot Egyptologists Reveal Ancient Creation Myth in Exquisite Artwork Masterpieces Saved from Notre Dame Fire Now Restored and Back on View: It’s ‘Miraculous’ The project took more than 7 months to complete, with particular attention paid to the building’s deteriorating thatched roof as leaks and moisture had begun threatening the priceless murals inside, Restoration crews also repaired the northern perimeter wall, recovering the unity of the historic complex and its exterior facades."
+                    ]
+                },
+                {
+                    "sentence": "Surnommée la «Chapelle Sixtine des Andes», elle est réputée pour ses peintures murales exceptionnelles qui combinent scènes bibliques avec des motifs indigènes andins, comme un cochon d’Inde sur la table de la Cène.",
+                    "source_passages": [
+                        "Known as the “Sistine Chapel of the Andes,” the Church of Curahuara de Carangas is one of the country’s most treasured examples of colonial religious art, with the elaborate paintings covering its walls and ceilings beneath a thatched roof.",
+                        "Among its most unusual details is a depiction of the Last Supper in which a guinea pig, a traditional Andean festive dish, is served on a platter at the center of the table."
+                    ]
+                },
+                {
+                    "sentence": "La restauration a duré plus de sept mois, incluant la remise en état du toit en chaume, menace pour les fresques, ainsi que la réparation du mur nord.",
+                    "source_passages": [
+                        "MORE TREASURES LIKE THIS: Iraq Embarks on Preservation Work for the Ziggurat of Ur Using Bricks of Identical Material to 5,000-yo Original Cleaning a Millennium of Sand and Soot Egyptologists Reveal Ancient Creation Myth in Exquisite Artwork Masterpieces Saved from Notre Dame Fire Now Restored and Back on View: It’s ‘Miraculous’ The project took more than 7 months to complete, with particular attention paid to the building’s deteriorating thatched roof as leaks and moisture had begun threatening the priceless murals inside, Restoration crews also repaired the northern perimeter wall, recovering the unity of the historic complex and its exterior facades."
+                    ]
+                },
+                {
+                    "sentence": "Le projet, financé par un fonds culturel américain, a permis de protéger ce patrimoine unique et de redonner vie à un lieu central pour les habitants et les visiteurs.",
+                    "source_passages": [
+                        "The $66,240 project was funded by the US State Department’s Ambassadors Fund for Cultural Preservation, which has supported more than 25 heritage preservation projects in Bolivia since 2001, with total investment exceeding $2 million.",
+                        "Curahuara de Carangas Mayor Lalo Alconz Sarmiento called the church a “jewel of the Altiplano,” expressing hope that its restoration would encourage more visitors to discover the region’s cultural heritage."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-d3f0d6a89172aba5f127013f",
+            "subject_id": "source-739cf1e24cfb878510de8da0e55fa814",
+            "collected_at": "2026-12-20T04:59:54+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What makes the right whale \"right\"?",
+                    "url": "https://oceanservice.noaa.gov/facts/rtwhale.html"
+                }
+            ],
+            "source_sha256": "739d161d19d37451910f12bce0fda35e7568f0a213d8f1791c92a2e4b17b1826",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Eubalaena_glacialis_(North_Atlantic_right_whale)_1_(30986325841).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "344ccf7812c7f857aa73258f6a9e1d6fdca4431b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des mesures de protection intégrées, incluant des limitations de vitesse des navires et des réglementations sur les engins de pêche, contribuent à réduire les collisions et les enchevêtrements du rorqual à bosse dans des zones clés de l'Atlantique Nord.",
+                "beneficiaries": "La population très réduite de baleines franches de l'Atlantique Nord, notamment les femelles reproductrices, qui subissent moins de collisions et d'emmêlements dans les engins et peuvent mieux se reproduire."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La baleine franche de l'Atlantique Nord est l'une des espèces les plus en danger, avec environ 400 individus restants, dont moins de 100 femelles reproductrices.",
+                    "source_passages": [
+                        "As of 2018, researchers estimate that there are only about 400 North Atlantic right whales remaining, and fewer than 100 breeding females."
+                    ]
+                },
+                {
+                    "sentence": "Ces cétacés souffrent principalement de collisions avec des navires et d'enchevêtrements dans les engins de pêche, ce qui freine leur reproduction.",
+                    "source_passages": [
+                        "The main dangers these whales face are being hit by vessels and becoming entangled in fishing gear.",
+                        "As of 2018, researchers estimate that there are only about 400 North Atlantic right whales remaining, and fewer than 100 breeding females."
+                    ]
+                },
+                {
+                    "sentence": "Des réglementations ont été mises en place pour limiter la vitesse des navires dans des zones sensibles, notamment les aires de mise bas, et pour encadrer l'utilisation des engins de pêche afin de réduire les risques d'emmêlement.",
+                    "source_passages": [
+                        "These include regulations to maintain a safe distance; vessel speed limits in important areas, like calving grounds; and fishing gear regulations designed to prevent entanglement."
+                    ]
+                },
+                {
+                    "sentence": "Ces mesures sont appliquées notamment sur le sanctuaire marin de Stellwagen Bank, zone saisonnière de nourrissage au large du Massachusetts.",
+                    "source_passages": [
+                        "Stellwagen Sightings Stellwagen Bank National Marine Sanctuary in Massachusetts is a seasonal feeding area for right whales, as well as humpback, fin, sei, and minke whales.",
+                        "These include regulations to maintain a safe distance; vessel speed limits in important areas, like calving grounds; and fishing gear regulations designed to prevent entanglement."
+                    ]
+                },
+                {
+                    "sentence": "Bien que le déclin perdure, ces protections offrent des opportunités concrètes pour la survie de cette espèce menacée.",
+                    "source_passages": [
+                        "Yet, their population continues to decline.",
+                        "These include regulations to maintain a safe distance; vessel speed limits in important areas, like calving grounds; and fishing gear regulations designed to prevent entanglement."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-d006781e0c82bce4f201bd4c",
+            "subject_id": "Q3559024",
+            "collected_at": "2026-12-20T05:00:11+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Villages du Sénégal",
+                    "url": "https://fr.wikipedia.org/wiki/Villages_du_S%C3%A9n%C3%A9gal"
+                }
+            ],
+            "source_sha256": "7e276c0c8c400d2c83793b32f98da738e16557f46ddc3d1f5b15f01311d94233",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Premi%C3%A8res_habitations_de_Agnam-Goly.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "ef3d93575a11421ead4c196edf34cb6fa1a8beef",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le nombre de villages recensés au Sénégal a augmenté, passant de 12 990 en 1972 à 14 958 en 2013.",
+                "beneficiaries": "Les populations rurales sénégalaises vivant dans ces villages, bénéficiaires d'une reconnaissance administrative plus précise et d'un cadre territorial structuré."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Au Sénégal, le recensement des villages révèle une progression notable, avec 12 990 villages répertoriés en 1972, 13 544 en 1988, et près de 15 000 en 2013.",
+                    "source_passages": [
+                        "En 1972, 12990 villages ont été répertoriés.",
+                        "Lors du recensement de 1988, on dénombrait 13 544 villages dans le pays.",
+                        "En 2013, on en compte 14 958."
+                    ]
+                },
+                {
+                    "sentence": "Ces villages, qui constituent l’unité de base de l'administration territoriale, regroupent plusieurs familles en une seule agglomération.",
+                    "source_passages": [
+                        "Les villages du Sénégal sont les cellules de base de l'administration territoriale du Sénégal.",
+                        "Ils sont constitués « par la réunion de plusieurs familles ou carrés en une seule agglomération »."
+                    ]
+                },
+                {
+                    "sentence": "Ils sont regroupés en communautés rurales et administrés par un chef de village nommé.",
+                    "source_passages": [
+                        "Les villages appartenant au même terroir sont regroupés au sein d'une communauté rurale.",
+                        "Ils sont administrés par un chef de village nommé."
+                    ]
+                },
+                {
+                    "sentence": "Cette augmentation illustre une meilleure identification et reconnaissance des unités rurales, témoignant d’une structuration territoriale plus précise qui peut faciliter la gestion locale.",
+                    "source_passages": [
+                        "En 1972, 12990 villages ont été répertoriés.",
+                        "Lors du recensement de 1988, on dénombrait 13 544 villages dans le pays.",
+                        "En 2013, on en compte 14 958."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, les recherches archéologiques montrent que la présence de ces centres de vie s’inscrit dans une très longue histoire, avec des pratiques agricoles et d’élevage attestées depuis le IIe millénaire av.",
+                    "source_passages": [
+                        "== Histoire == Les recherches archéologiques menées au Sénégal permettent d'établir que l'élevage et l'agriculture y étaient pratiqués au IIe millénaire av.",
+                        "On y trouvait donc de longue date des regroupements plus ou moins permanents d'habitations, c'est-à-dire des villages."
+                    ]
+                },
+                {
+                    "sentence": "J.-C., notamment dans la moyenne vallée du fleuve Sénégal.",
+                    "source_passages": [
+                        "J.-C..",
+                        "Les plus étudiés sont les anciens villages de la moyenne vallée du fleuve Sénégal.",
+                        "On sait ainsi que certains sites, comme Cubalel, ont été occupés pendant tout le premier millénaire."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
