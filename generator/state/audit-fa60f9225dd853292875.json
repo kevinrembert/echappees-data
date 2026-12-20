@@ -1,0 +1,224 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-43cc5c54d5c6ec889ac58b06",
+            "subject_id": "news-92e100c33620027e7f1169b6e63770e2",
+            "collected_at": "2026-12-20T20:09:21+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-20",
+                    "url": "https://positivr.fr/oubliez-les-fruitiers-classiques-le-goyavier-revele-un-potentiel-insoupconne/"
+                }
+            ],
+            "source_sha256": "6460c8a21a8837f816e3f42a23084971d7c3609ddbdb27856eaeafbc5a1471f7",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Psidium_guajava_(fruit).jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "1cf5575a8fb999400f1236e738f8ed5fd15c5758",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La culture du goyavier s'adapte dans les jardins tempérés grâce à une taille douce après la récolte, qui favorise une nouvelle floraison et étend la période de production.",
+                "beneficiaries": "les jardiniers urbains et amateurs de vergers familiaux dans les zones au climat tempéré"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le goyavier, ou Psidium guajava, est apprécié pour son feuillage persistant et ses fleurs blanches réunies en touffes, attirant pollinisateurs et contribuant à la biodiversité locale.",
+                    "source_passages": [
+                        "Photo : Shutterstock Le goyavier, connu des botanistes sous le nom de Psidium guajava, appartient à la vaste famille des Myrtacées.",
+                        "Avec son feuillage persistant d’un vert brillant et sa robustesse remarquable, cet arbuste séduit un public grandissant.",
+                        "Dès l’apparition de ses fleurs blanches aux étamines saillantes, regroupées en petites touffes délicates, il transforme le jardin en refuge pour la biodiversité.",
+                        "Les abeilles et autres insectes pollinisateurs s’y pressent, garantissant ainsi l’équilibre écologique de l’espace extérieur."
+                    ]
+                },
+                {
+                    "sentence": "Ce fruitier offre un compromis entre ornement et récolte, produisant en fin d'été des fruits riches en vitamine C et antioxydants, appréciés frais ou en préparations culinaires.",
+                    "source_passages": [
+                        "Un concentré de saveurs et de nutriments dans l’assiette Au-delà de son allure soignée, c’est évidemment dans le panier de récolte que Psidium guajava dévoile tout son potentiel.",
+                        "Le pic principal de maturation survient habituellement à la fin de l’été, offrant des goyaves au parfum particulièrement intense.",
+                        "Sur le plan nutritionnel, ce fruit produit à domicile coche toutes les cases de l’aliment santé.",
+                        "Sa pulpe regorge de vitamine C, d’antioxydants protecteurs et de fibres essentielles, répondant parfaitement aux attentes de ceux qui souhaitent consommer des produits sains directement issus de leur parcelle."
+                    ]
+                },
+                {
+                    "sentence": "Dans les climats tempérés, où la croissance ralentit avec le froid, une taille douce juste après la cueillette stimule l'apparition de jeunes rameaux et permet de multiplier les floraisons.",
+                    "source_passages": [
+                        "En revanche, l’équation se complexifie sous un climat tempéré.",
+                        "Confronté aux chutes de mercure et aux épisodes de gel, l’arbre ralentit sa croissance et peine à maintenir ce rythme effréné en pleine terre.",
+                        "Pour espérer multiplier les floraisons sous nos latitudes, il convient de lui offrir une situation très abritée ou l’abri d’une serre lumineuse.",
+                        "Le sécateur devient alors un outil stratégique : une taille douce pratiquée juste après la cueillette stimule l’apparition de jeunes rameaux, futurs porteurs de fleurs."
+                    ]
+                },
+                {
+                    "sentence": "Cette pratique rend le goyavier accessible aux jardiniers disposant de surfaces limitées, leur procurant un arbre décoratif et productif, à condition de lui garantir exposition ensoleillée et sol bien drainé.",
+                    "source_passages": [
+                        "Dénicher l’arbre fruitier idéal relève souvent du casse-tête pour les amoureux de nature disposant d’une surface limitée.",
+                        "Entre le manque de place et la crainte d’un entretien chronophage, les jardiniers urbains comme les propriétaires de vergers familiaux cherchent la perle rare : un sujet compact, esthétique, capable d’offrir de belles floraisons décoratives et des récoltes généreuses.",
+                        "Du verger au balcon : les secrets d’une culture réussie Accessible aux jardiniers débutants, Psidium guajava réclame avant tout du bon sens et quelques gestes ciblés pour s’épanouir pleinement : Exposition : installez-le en plein soleil, du matin jusqu’au soir, pour maximiser le taux de sucre des fruits.",
+                        "Sol : privilégiez une terre légère et parfaitement drainée, les racines redoutant l’eau stagnant 2026-12-20"
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-c2a90b9aa1d14682e7d20bf7",
+            "subject_id": "news-345786386d40a57cfb858c92dfbb5ff4",
+            "collected_at": "2026-12-20T20:09:42+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-19",
+                    "url": "https://positivr.fr/gelees-tardives-et-pechers-ces-3-varietes-dejouent-le-froid-pour-sauver-vos-recoltes/"
+                }
+            ],
+            "source_sha256": "29ea5a9a45d14018f0d39d73bdb8bc136bab53eccc715eaf47d3e597bebe8cd5",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8E%E8%AC%9D%E8%95%AA%E6%9D%91%E7%AD%86_%E6%9F%B3%E7%B7%91%E6%A1%83%E7%B4%85%E5%9B%B3-Birds_in_Willows_and_Blossoming_Peach_Tree_MET_DP277566.jpg",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "original_sha1": "d077330a659153bc23c0cbb17b33345b3150825e",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L'adoption de trois variétés de pêchers à floraison tardive réduit la perte des fleurs due aux gelées printanières.",
+                "beneficiaries": "Les jardiniers amateurs dans les régions aux printemps instables et gelées tardives."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Chaque printemps, les pêchers peuvent perdre leur floraison à cause des gelées tardives, laissant les arbres sans fruits malgré un bois intact.",
+                    "source_passages": [
+                        "L’arbre n’est pas mort, son bois est intact, mais une seule nuit de gel tardif a suffi à brûler l’intégralité des fleurs.",
+                        "Selon les variétés et les conditions de culture, cet arbre tolère des températures hivernales plongeant jusqu’à -20 °C.",
+                        "Toutefois, cette résistance extrême ne protège que le bois en période de dormance, jamais les boutons floraux une fois ouverts.",
+                        "Dès que la sève remonte et que la floraison s’enclenche — une fenêtre critique qui s’étale généralement de février à avril — la moindre gelée printanière détruit les organes reproducteurs de l’arbre."
+                    ]
+                },
+                {
+                    "sentence": "Cette perte survient car les bourgeons floraux s'ouvrent trop tôt, avant les dernières gelées.",
+                    "source_passages": [
+                        "Toutefois, cette résistance extrême ne protège que le bois en période de dormance, jamais les boutons floraux une fois ouverts.",
+                        "Dès que la sève remonte et que la floraison s’enclenche — une fenêtre critique qui s’étale généralement de février à avril — la moindre gelée printanière détruit les organes reproducteurs de l’arbre."
+                    ]
+                },
+                {
+                    "sentence": "Pour éviter ce problème, il est important de distinguer floraison et maturité des fruits lors du choix de la variété.",
+                    "source_passages": [
+                        "Or, beaucoup d’amateurs confondent deux notions agronomiques totalement indépendantes : la date de maturité des fruits et la date d’apparition des fleurs.",
+                        "Une variété réputée pour sa récolte tardive en fin d’été peut parfaitement fleurir dès le mois de février et perdre toute sa production au premier coup de froid.",
+                        "Avant de valider votre choix chez un pépiniériste, ce professionnel spécialiste de la multiplication et de l’élevage des végétaux, il convient de dissocier ces deux critères en posant deux questions précises : « Quand cet arbre fleurit-il chez vous ?",
+                        "» et, séparément, « À quelle période se fait la récolte ?",
+                        "».",
+                        "Cette distinction permet d’écarter les sujets trop précoces, incapables de fructifier durablement sous un climat frais."
+                    ]
+                },
+                {
+                    "sentence": "Trois variétés, la Pêche de vigne jaune, la Charles Roux et la Sanguine Vineuse, sont reconnues pour leur floraison tardive, ce qui leur permet d'échapper aux gelées printanières.",
+                    "source_passages": [
+                        "Trois variétés plébiscitées et l’équation cachée des heures de froid Pour contourner les gelées printanières dans les zones exposées, trois variétés se démarquent particulièrement : la Pêche de vigne jaune, la Charles Roux et la Sanguine Vineuse.",
+                        "La Société Nationale d’Horticulture de France, une institution reconnue dédiée à la diffusion des savoirs botaniques et des bonnes pratiques de jardinage, met notamment en avant la pêche de vigne à chair jaune pour sa floraison tardive adaptée aux régions où le printemps reste instable."
+                    ]
+                },
+                {
+                    "sentence": "Leur emploi dans les régions à printemps capricieux améliore la réussite des récoltes.",
+                    "source_passages": [
+                        "Trois variétés plébiscitées et l’équation cachée des heures de froid Pour contourner les gelées printanières dans les zones exposées, trois variétés se démarquent particulièrement : la Pêche de vigne jaune, la Charles Roux et la Sanguine Vineuse.",
+                        "La Société Nationale d’Horticulture de France, une institution reconnue dédiée à la diffusion des savoirs botaniques et des bonnes pratiques de jardinage, met notamment en avant la pêche de vigne à chair jaune pour sa floraison tardive adaptée aux régions où le printemps reste instable."
+                    ]
+                },
+                {
+                    "sentence": "Le bon déploiement de ces options passe aussi par l'évaluation du nombre d'heures de froid hivernal nécessaires pour lever la dormance des arbres.",
+                    "source_passages": [
+                        "Paradoxalement, l’adaptation au froid impose un second équilibre physiologique : les besoins en froid hivernal.",
+                        "Pour lever sa dormance et redémarrer correctement au printemps, l’arbre doit accumuler un certain quota de froid durant l’hiver, estimé par les catalogues spécialisés entre 350 et 900 heures passées sous la barre des 7 °C.",
+                        "Dans les régions aux hivers trop doux, une variété trop exigeante en froid peinera à débourrer, compromettant tout autant la récolte future."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-4dd92822188a6831428da2cf",
+            "subject_id": "news-1e7aac7be0ec79ed88a136477526a9f7",
+            "collected_at": "2026-12-20T20:10:01+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-19",
+                    "url": "https://positivr.fr/cepes-en-decembre-3-secrets-pour-denicher-les-derniers-bolets-avant-noel/"
+                }
+            ],
+            "source_sha256": "58c72495c0b40a15b818f1d76c3d934ed04f965fb2e65b4b13f885878b94c77c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1964_CPA_3125_stamp_(Mushrooms._Cep_or_penny_bun_(Boletus_edulis)).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "c63b0ed196d2d813b7bdf9dde9861c40c4401e00",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le prolongement de la saison des cèpes jusqu'en décembre, grâce à l'adaptation au changement climatique et à une stratégie de collecte adaptée.",
+                "beneficiaries": "Les amateurs de cueillette et de gastronomie forestière, qui peuvent désormais trouver des cèpes tardifs en hiver."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La saison des cèpes s’étire désormais jusqu’en décembre, un fait rendu possible par des automnes plus doux liés au changement climatique.",
+                    "source_passages": [
+                        "Aujourd’hui, alors que les guirlandes lumineuses envahissent les rues et que le sapin de Noël trône dans les salons, une interrogation agite les forums de mycologie et passionne les amateurs de gastronomie forestière : la saison du bolet joue-t-elle les prolongations jusqu’en décembre ?",
+                        "Oui, dénicher des cèpes aux portes de l’hiver est désormais une réalité tangible, à condition de maîtriser de nouveaux codes climatiques et d’éviter un piège sanitaire redoutable.",
+                        "Mais le bouleversement climatique a totalement rebattu les cartes.",
+                        "Face à des automnes qui s’étirent comme d’interminables étés indiens et des hivers nettement plus doux, le calendrier naturel s’affole.",
+                        "Tant que la terre ne gèle pas en profondeur, le cycle de reproduction fongique refuse de s’arrêter.",
+                        "Dès lors que le mercure oscille entre 5 et 10 degrés en journée et que l’humidité persiste, le mycélium est leurré : il « croit » que l’automne se prolonge et déclenche une ultime fructification.",
+                        "Les mycologues observent ainsi de plus en plus ces fameuses « poussées tardives » jusqu’au cœur du mois de décembre."
+                    ]
+                },
+                {
+                    "sentence": "Deux espèces résistantes, le Cèpe de Bordeaux et le Cèpe des pins, survivent aux premières gelées en profitant de microclimats plus chauds en plaine.",
+                    "source_passages": [
+                        "Deux survivants face aux premiers frimas Inutile toutefois d’espérer croiser toute la famille des bolets lors d’une sortie hivernale.",
+                        "Les variétés thermophiles ont déserté les sous-bois depuis longtemps : le Cèpe d’été (Boletus aestivalis) a tiré sa révérence, tout comme le Cèpe bronzé (Boletus aereus), amateur de chaleur, qui ne subsiste éventuellement que dans d’infimes niches méditerranéennes ultra-protégées.",
+                        "Pour les cueilleurs obstinés, la traque se concentre sur deux champions de la résistance : Le Cèpe de Bordeaux (Boletus edulis) : Véritable roi de l’adaptation, ce spécimen particulièrement robuste encaisse les baisses de température mieux que quiconque.",
+                        "Le Cèpe des pins (Boletus pinophilus) : Ce montagnard endurci tolère remarquablement la fraîcheur, à la condition stricte de le chercher à basse altitude à cette période de l’année."
+                    ]
+                },
+                {
+                    "sentence": "Les cueilleurs ont ajusté leur recherche en ciblant les lisières orientées sud, les forêts de résineux qui maintiennent la chaleur et la litière isolante au sol.",
+                    "source_passages": [
+                        "La traque en plaine et le secret de la « couverture thermique » Chercher des bolets au mois de décembre exige d’abandonner ses réflexes automnaux.",
+                        "Les secteurs habituels de moyenne montagne, situés entre 800 et 1 000 mètres d’altitude et si généreux en septembre, sont désormais figés par le froid.",
+                        "La chasse hivernale se déplace impérativement en plaine, là où les microclimats préservent la chaleur.",
+                        "Pour débusquer ces trophées tardifs, il faut adopter la stratégie de la « couverture thermique » en ciblant trois paramètres précis : L’exposition solaire : Privilégiez les lisières orientées au sud ou au sud-ouest, véritables capteurs solaires qui emmagasinent la moindre calorie diurne.",
+                        "Le bouclier des résineux : Contrairement aux feuillus dénudés qui laissent passer le froid, les forêts de pins et d’épicéas conservent un couvert végétal dense, limitant drastiquement le refroidissement nocturne du sol.",
+                        "La litière isolante : L’épais tapis formé par les aiguilles de pin ou les feuilles mortes agit comme une couette naturelle."
+                    ]
+                },
+                {
+                    "sentence": "Ces conditions permettent aux champignons de fructifier tardivement sous une couverture protectrice, souvent invisibles sans observation attentive du relief du sol.",
+                    "source_passages": [
+                        "La litière isolante : L’épais tapis formé par les aiguilles de pin ou les feuilles mortes agit comme une couette naturelle.",
+                        "En décembre, les cèpes ne sortent pas à découvert ; ils grandissent enfouis sous cette couche protectrice.",
+                        "Le cueilleur averti doit donc scruter le sol à la recherche de discrets monticules ou de « bosses » suspectes, en tâtant délicatement le terrain à l’aide de son bâton."
+                    ]
+                },
+                {
+                    "sentence": "Cette nouvelle approche contribue à prolonger la récolte des bolets, jusque-là arrêtée par le gel en moyenne montagne.",
+                    "source_passages": [
+                        "Aujourd’hui, alors que les guirlandes lumineuses envahissent les rues et que le sapin de Noël trône dans les salons, une interrogation agite les forums de mycologie et passionne les amateurs de gastronomie forestière : la saison du bolet joue-t-elle les prolongations jusqu’en décembre ?",
+                        "Oui, dénicher des cèpes aux portes de l’hiver est désormais une réalité tangible, à condition de maîtriser de nouveaux codes climatiques et d’éviter un piège sanitaire redoutable.",
+                        "Mais le bouleversement climatique a totalement rebattu les cartes.",
+                        "Face à des automnes qui s’étirent comme d’interminables étés indiens et des hivers nettement plus doux, le calendrier naturel s’affole.",
+                        "Tant que la terre ne gèle pas en profondeur, le cycle de reproduction fongique refuse de s’arrêter.",
+                        "Dès lors que le mercure oscille entre 5 et 10 degrés en journée et que l’humidité persiste, le mycélium est leurré : il « croit » que l’automne se prolonge et déclenche une ultime fructification.",
+                        "Les mycologues observent ainsi de plus en plus ces fameuses « poussées tardives » jusqu’au cœur du mois de décembre.",
+                        "La traque en plaine et le secret de la « couverture thermique » Chercher des bolets au mois de décembre exige d’abandonner ses réflexes automnaux.",
+                        "Les secteurs habituels de moyenne montagne, situés entre 800 et 1 000 mètres d’altitude et si généreux en septembre, sont désormais figés par le froid.",
+                        "La chasse hivernale se déplace impérativement en plaine, là où les microclimats préservent la chaleur."
+                    ]
+                },
+                {
+                    "sentence": "Une prudence reste nécessaire face au risque sanitaire accru lors des gelées et dégelures hivernales.",
+                    "source_passages": [
+                        "Le piège invisible du dégel : une menace toxicologique Décrocher un cèpe sain le 15 décembre procure une satisfaction rare, mais l’euphorie ne doit jamais faire baisser la garde.",
+                        "En hiver, le froid devient un redoutable ennemi sanitaire."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

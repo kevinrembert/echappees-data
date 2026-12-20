@@ -1,7 +1,18 @@
 {
     "schema_version": 1,
-    "version": "2026-12-20.ffd564ea730c42c9.locations",
+    "version": "2026-12-20.fa60f9225dd85329",
     "batches": [
+        {
+            "id": "generated-fa60f9225dd853292875",
+            "version": "1",
+            "url": "batches/generated-fa60f9225dd853292875.v1.json",
+            "count": 3,
+            "locations": [
+                "jardins en climat tempéré, Monde",
+                "France",
+                "Plaines forestières, Monde"
+            ]
+        },
         {
             "id": "generated-ffd564ea730c42c92260",
             "version": "1",

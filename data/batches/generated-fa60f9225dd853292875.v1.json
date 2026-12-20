@@ -1,0 +1,85 @@
+{
+    "schema_version": 1,
+    "id": "generated-fa60f9225dd853292875",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-43cc5c54d5c6ec889ac58b06",
+            "title": "Le goyavier, un fruitier productif adapté aux petits jardins en climat tempéré",
+            "body": "Le goyavier, ou Psidium guajava, est apprécié pour son feuillage persistant et ses fleurs blanches réunies en touffes, attirant pollinisateurs et contribuant à la biodiversité locale. Ce fruitier offre un compromis entre ornement et récolte, produisant en fin d'été des fruits riches en vitamine C et antioxydants, appréciés frais ou en préparations culinaires.\n\nDans les climats tempérés, où la croissance ralentit avec le froid, une taille douce juste après la cueillette stimule l'apparition de jeunes rameaux et permet de multiplier les floraisons. Cette pratique rend le goyavier accessible aux jardiniers disposant de surfaces limitées, leur procurant un arbre décoratif et productif, à condition de lui garantir exposition ensoleillée et sol bien drainé.",
+            "category": "Initiatives positives",
+            "location": "jardins en climat tempéré, Monde",
+            "image_description": "Fruits de goyavier à différents stades de maturité, avec un fruit vert non mûr et un fruit rouge mûr.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale de goyaves en différents stades de maturation.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e9e60284178ea1690ab0f33532cd696f129141dd3f3b6fc7338fbf0b4936ad95.jpg",
+            "image_credit": "Hans Hillewaert · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Psidium_guajava_(fruit).jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-20",
+                    "url": "https://positivr.fr/oubliez-les-fruitiers-classiques-le-goyavier-revele-un-potentiel-insoupconne/"
+                }
+            ],
+            "subject_id": "news-92e100c33620027e7f1169b6e63770e2",
+            "published_at": "2026-12-20",
+            "country": "Monde",
+            "source_published_at": "2026-12-20"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-c2a90b9aa1d14682e7d20bf7",
+            "title": "Trois variétés de pêchers à floraison tardive assurent mieux les récoltes malgré les gelées printanières",
+            "body": "Chaque printemps, les pêchers peuvent perdre leur floraison à cause des gelées tardives, laissant les arbres sans fruits malgré un bois intact. Cette perte survient car les bourgeons floraux s'ouvrent trop tôt, avant les dernières gelées. Pour éviter ce problème, il est important de distinguer floraison et maturité des fruits lors du choix de la variété. Trois variétés, la Pêche de vigne jaune, la Charles Roux et la Sanguine Vineuse, sont reconnues pour leur floraison tardive, ce qui leur permet d'échapper aux gelées printanières. Leur emploi dans les régions à printemps capricieux améliore la réussite des récoltes. Le bon déploiement de ces options passe aussi par l'évaluation du nombre d'heures de froid hivernal nécessaires pour lever la dormance des arbres.",
+            "category": "Initiatives positives",
+            "location": "France",
+            "image_description": "Une peinture sur rouleau vertical illustrant des pêchers en fleurs avec des oiseaux, œuvre japonaise traditionnelle.",
+            "image_caption": "Illustration documentaire générale : peinture japonaise représentant des pêchers en fleur avec des oiseaux. Source Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5a65955e37bc1e2b12e5607eeab61b6d52b2683a04fe4000db90a01dc0d63224.jpg",
+            "image_credit": "Yosa Buson · This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8E%E8%AC%9D%E8%95%AA%E6%9D%91%E7%AD%86_%E6%9F%B3%E7%B7%91%E6%A1%83%E7%B4%85%E5%9B%B3-Birds_in_Willows_and_Blossoming_Peach_Tree_MET_DP277566.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-19",
+                    "url": "https://positivr.fr/gelees-tardives-et-pechers-ces-3-varietes-dejouent-le-froid-pour-sauver-vos-recoltes/"
+                }
+            ],
+            "subject_id": "news-345786386d40a57cfb858c92dfbb5ff4",
+            "published_at": "2026-12-20",
+            "country": "France",
+            "source_published_at": "2026-12-19"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-4dd92822188a6831428da2cf",
+            "title": "Cèpes de décembre : deux variétés et une méthode assurent la récolte tardive",
+            "body": "La saison des cèpes s’étire désormais jusqu’en décembre, un fait rendu possible par des automnes plus doux liés au changement climatique. Deux espèces résistantes, le Cèpe de Bordeaux et le Cèpe des pins, survivent aux premières gelées en profitant de microclimats plus chauds en plaine. Les cueilleurs ont ajusté leur recherche en ciblant les lisières orientées sud, les forêts de résineux qui maintiennent la chaleur et la litière isolante au sol. Ces conditions permettent aux champignons de fructifier tardivement sous une couverture protectrice, souvent invisibles sans observation attentive du relief du sol. Cette nouvelle approche contribue à prolonger la récolte des bolets, jusque-là arrêtée par le gel en moyenne montagne. Une prudence reste nécessaire face au risque sanitaire accru lors des gelées et dégelures hivernales.",
+            "category": "Initiatives positives",
+            "location": "Plaines forestières, Monde",
+            "image_description": "Illustration postale soviétique représentant un bolet comestible, Boletus edulis, communément appelé cèpe.",
+            "image_caption": "Illustration documentaire générale montrant un cèpe (Boletus edulis) – photo ancienne postale soviétique, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e16119799b67d880f4bdb2033a3649495aa8ddee29b5673e4c3aa5b9ec17f55e.jpg",
+            "image_credit": "Post of the Soviet Union (L. Sharov, Z. Sharova). · New: Scanned 600 dpi by User Matsievsky from personal collection. Old: Personal collection. Scanned and processed by Mariluna. 5 December 2007 (original upload date) · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1964_CPA_3125_stamp_(Mushrooms._Cep_or_penny_bun_(Boletus_edulis)).jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-19",
+                    "url": "https://positivr.fr/cepes-en-decembre-3-secrets-pour-denicher-les-derniers-bolets-avant-noel/"
+                }
+            ],
+            "subject_id": "news-1e7aac7be0ec79ed88a136477526a9f7",
+            "published_at": "2026-12-20",
+            "country": "Monde",
+            "source_published_at": "2026-12-19"
+        }
+    ]
+}
