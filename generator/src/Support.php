@@ -113,7 +113,7 @@ interface Transport {
 }
 
 final class Http implements Transport {
-    public const EDITORIAL_HOSTS = ['www.positive.news', 'www.goodnewsnetwork.org', 'reasonstobecheerful.world', 'www.goodgoodgood.co', 'lejournal.cnrs.fr', 'www.unistra.fr', 'www.nasa.gov', 'www.esa.int', 'www.cnrs.fr', 'www.inrae.fr', 'icmpg.hub.inrae.fr', 'www.anses.fr', 'www.mangerbouger.fr', 'whc.unesco.org', 'www.kew.org', 'www.nhm.ac.uk', 'www.nps.gov', 'oceanservice.noaa.gov', 'www.exploratorium.edu', 'annex.exploratorium.edu', 'www.seriouseats.com'];
+    public const EDITORIAL_HOSTS = ['positivr.fr', 'www.positive.news', 'www.goodnewsnetwork.org', 'reasonstobecheerful.world', 'www.goodgoodgood.co', 'lejournal.cnrs.fr', 'www.unistra.fr', 'www.nasa.gov', 'www.esa.int', 'www.cnrs.fr', 'www.inrae.fr', 'icmpg.hub.inrae.fr', 'www.anses.fr', 'www.mangerbouger.fr', 'whc.unesco.org', 'www.kew.org', 'www.nhm.ac.uk', 'www.nps.gov', 'oceanservice.noaa.gov', 'www.exploratorium.edu', 'annex.exploratorium.edu', 'www.seriouseats.com'];
     private const HOSTS = ['fr.wikipedia.org', 'commons.wikimedia.org', 'upload.wikimedia.org', 'thumb.wikimedia.org', 'api.openai.com', ...self::EDITORIAL_HOSTS];
     public function __construct(private readonly string $contact) {}
     public function request(string $url, ?array $payload = null, ?string $token = null, int $maxBytes = 4194304): array {

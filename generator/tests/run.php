@@ -517,6 +517,17 @@ try {
         ensure(array_keys($selected) === [1], 'Un candidat hors ligne est conservé.');
     });
 
+    test('La priorité française privilégie les candidats sans présumer du lieu réel', function (): void {
+        $topics = [
+            ['source_url'=>'https://www.positive.news/a', 'category'=>'Sciences'],
+            ['source_url'=>'https://www.inrae.fr/a', 'category'=>'Sciences', 'focus_france'=>true],
+        ];
+        ensure(Echappees\Feeds::next($topics, [], [], true) === 1, 'Priorité française non appliquée.');
+        ensure(Echappees\Feeds::next($topics, [], [], false) === 0, 'Priorité maintenue après l’objectif.');
+        ensure(Echappees\Editorial::isInFrance('Rennes, France'), 'Lieu français non reconnu.');
+        ensure(!Echappees\Editorial::isInFrance('Paris, Texas, États-Unis'), 'Homonyme étranger classé en France.');
+    });
+
 } finally {
     putenv('GITHUB_ACTIONS'); putenv('GENERATION_ENABLED');
     foreach ($directories as $dir) if (is_dir($dir)) removeTree($dir);

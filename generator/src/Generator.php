@@ -47,12 +47,13 @@ final class Generator {
             $knownTitles = array_map(static fn(array $a): string => $a['title'], $history);
             $openings = array_map(static fn(array $a): string => mb_substr($a['body'], 0, 160), $history);
             $usedTitles = array_fill_keys(['ainhoa', 'porto', 'machu picchu', 'récif corallien', 'glacier'], true);
-            $providers = []; $categories = []; $mix = [];
+            $providers = []; $categories = []; $mix = []; $frenchNews = 0;
             foreach ($catalog->articles as $article) {
                 if (($article['published_at'] ?? '') !== quotaDate($this->config)) continue;
                 if (($article['editorial_policy'] ?? '') === Editorial::VERSION && ($article['editorial_batch'] ?? 'daily') === $entry['mode']) {
                     $kind = $article['editorial_kind']; $mix[$kind] = ($mix[$kind] ?? 0) + 1;
                 }
+                if (($article['editorial_kind'] ?? '') === 'recent' && Editorial::isInFrance($article['location'])) $frenchNews++;
                 $provider = Feeds::provider($article['sources'][0]['url']);
                 $providers[$provider] = ($providers[$provider] ?? 0) + 1;
                 $categories[$article['category']] = ($categories[$article['category']] ?? 0) + 1;
@@ -71,7 +72,7 @@ final class Generator {
                 $remaining = array_slice($topics, $cursor, null, true);
                 $eligible = Editorial::eligible($remaining, $mix, Editorial::limits($this->config));
                 if ($eligible === []) break;
-                $next = Feeds::next($eligible, $providers, $categories);
+                $next = Feeds::next($eligible, $providers, $categories, $frenchNews < 4);
                 [$topics[$cursor], $topics[$next]] = [$topics[$next], $topics[$cursor]];
                 $topic = $topics[$cursor]; $titleKey = fingerprint($topic['topic_key'] ?? $topic['wiki_title'] ?? '');
                 if ($titleKey === '' || isset($usedTitles[$titleKey]) || isset($state['subjects']['title:' . $titleKey])) continue;
@@ -89,12 +90,13 @@ final class Generator {
                     $kind = $source['kind'];
                     $article = ['editorial_policy'=>Editorial::VERSION, 'editorial_kind'=>$kind, 'editorial_batch'=>$entry['mode'], 'id'=>$id, ...$draft, 'image_url'=>$photoUrl, 'image_credit'=>$source['photo']['credit'],
                         'image_license'=>$source['photo']['license'], 'image_source_url'=>$source['photo']['source_url'],
-                        'sources'=>$source['sources'], 'subject_id'=>$source['subject_id'], 'published_at'=>gmdate('Y-m-d'), 'country'=>$source['country']];
+                        'sources'=>$source['sources'], 'subject_id'=>$source['subject_id'], 'published_at'=>gmdate('Y-m-d'), 'country'=>Editorial::isInFrance($draft['location']) ? 'France' : $source['country']];
                     if ($source['kind'] === 'recent') $article['source_published_at'] = $source['source_published_at'];
                     Catalog::validateArticle($article);
                     $provider = Feeds::provider($article['sources'][0]['url']);
                     $providers[$provider] = ($providers[$provider] ?? 0) + 1;
                     $categories[$article['category']] = ($categories[$article['category']] ?? 0) + 1;
+                    if ($kind === 'recent' && $article['country'] === 'France') $frenchNews++;
                     $mix[$kind] = ($mix[$kind] ?? 0) + 1;
                     $articles[] = $article; $knownTitles[] = $article['title'];
                     $openings[] = mb_substr($article['body'], 0, 160);

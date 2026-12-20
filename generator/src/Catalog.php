@@ -67,7 +67,8 @@ final class Catalog {
         // Le fichier immuable est complet avant de remplacer l'index.
         atomicJson($this->root . '/data/' . $relative, $batch);
         $index = $this->index;
-        array_unshift($index['batches'], ['id'=>$id, 'version'=>'1', 'url'=>$relative, 'count'=>count($articles)]);
+        array_unshift($index['batches'], ['id'=>$id, 'version'=>'1', 'url'=>$relative, 'count'=>count($articles),
+            'locations'=>array_values(array_unique(array_column($articles, 'location')))]);
         $index['version'] = gmdate('Y-m-d') . '.' . substr(hash('sha256', $run), 0, 16);
         atomicJson($this->root . '/data/index.json', $index);
         new self($this->root);

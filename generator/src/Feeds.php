@@ -28,7 +28,7 @@ final class Feeds {
                 $url = https($url, $feed['article_hosts']);
                 $topics[$url] = ['wiki_title'=>$title, 'source_url'=>$url, 'source_label'=>$feed['label'],
                     'photo_query'=>$title, 'category'=>$feed['category'], 'country'=>'Monde',
-                    'kind'=>'recent', 'source_published_at'=>gmdate('Y-m-d', $date)];
+                    'kind'=>'recent', 'focus_france'=>($feed['focus_france'] ?? false) === true, 'source_published_at'=>gmdate('Y-m-d', $date)];
             } catch (\Throwable) { /* Une entrée invalide ne condamne pas le flux. */ }
             if (count($topics) >= 12) break;
         }
@@ -54,11 +54,12 @@ final class Feeds {
         if ($host === 'cnrs.fr' || str_ends_with($host, '.cnrs.fr')) return 'cnrs.fr';
         return preg_replace('/^www\./', '', $host);
     }
-    public static function next(array $topics, array $providers, array $categories): int {
+    public static function next(array $topics, array $providers, array $categories, bool $preferFrance = false): int {
         $best = 0; $score = PHP_INT_MAX;
         foreach ($topics as $index=>$topic) {
             $provider = self::provider($topic['source_url'] ?? 'https://fr.wikipedia.org');
             $candidate = 100 * ($providers[$provider] ?? 0) + ($categories[$topic['category'] ?? 'Divers'] ?? 0);
+            if ($preferFrance && !($topic['focus_france'] ?? false)) $candidate += 1000;
             if ($candidate < $score) { $score = $candidate; $best = $index; }
         }
         return $best;

@@ -11,6 +11,9 @@ final class Editorial {
     public static function excludedTopic(string $text): bool {
         return preg_match('/\b(?:politi(?:que[s]?|cs|cal)|élections?|elections?|parlement(?:aire[s]?)?|député[e]?[s]?|sénateur[s]?|racis\p{L}*|racial\p{L}*|discriminat\p{L}*|homophob\p{L}*|transphob\p{L}*|lgbt\p{L}*|transgenre[s]?|transgender|sexualité|sexuel\p{L}*|sexuality|intersex\p{L}*|sexisme|avortement|abortion|réélection[s]?|electoral|partisan\p{L}*|gouverneur\p{L}*)\b|orientation[s]? sexuelle[s]?|sexual orientation|gender identity|identité[s]? de genre|préférence[s]? sexuelle[s]?/iu', $text) === 1;
     }
+    public static function isInFrance(string $location): bool {
+        return preg_match('/(?:^|[,·]\s*)France$/iu', trim($location)) === 1;
+    }
     public static function limits(array $config): array { return $config['editorial_mix'] ?? []; }
     public static function eligible(array $topics, array $counts, array $limits): array {
         $topics = array_filter($topics, static fn(array $topic): bool => !self::excludedTopic($topic['wiki_title'] ?? $topic['topic_key'] ?? ''));

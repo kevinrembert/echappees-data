@@ -1,516 +1,972 @@
 {
     "schema_version": 1,
-    "version": "2026-12-20.ffd564ea730c42c9",
+    "version": "2026-12-20.ffd564ea730c42c9.locations",
     "batches": [
         {
             "id": "generated-ffd564ea730c42c92260",
             "version": "1",
             "url": "batches/generated-ffd564ea730c42c92260.v1.json",
-            "count": 6
+            "count": 6,
+            "locations": [
+                "Sud de la France",
+                "Monde",
+                "Bolivie",
+                "Océan Atlantique Nord",
+                "Sénégal"
+            ]
         },
         {
             "id": "generated-10777eb78b4f57d5833f",
             "version": "1",
             "url": "batches/generated-10777eb78b4f57d5833f.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "États-Unis",
+                "Monde"
+            ]
         },
         {
             "id": "generated-32c9e8c6ec42ab8e32de",
             "version": "1",
             "url": "batches/generated-32c9e8c6ec42ab8e32de.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Parc national naturel El Tuparro, Colombie"
+            ]
         },
         {
             "id": "generated-1fa1d45b40426a65b687",
             "version": "1",
             "url": "batches/generated-1fa1d45b40426a65b687.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "États-Unis",
+                "Californie, États-Unis",
+                "Texas, États-Unis",
+                "Monde",
+                "Jura, France"
+            ]
         },
         {
             "id": "generated-f293af67aff1485f4a45",
             "version": "1",
             "url": "batches/generated-f293af67aff1485f4a45.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "États-Unis",
+                "Mississippi, États-Unis",
+                "Australie occidentale",
+                "Océans tropicaux et subtropicaux, monde entier",
+                "Port-Saint-Père, Loire-Atlantique, France"
+            ]
         },
         {
             "id": "generated-ddb54887bee111d36639",
             "version": "1",
             "url": "batches/generated-ddb54887bee111d36639.v1.json",
-            "count": 7
+            "count": 7,
+            "locations": [
+                "Monde",
+                "Houston, Texas, États-Unis",
+                "Golfe de Naples, Italie",
+                "Brisbane, Australie",
+                "Montréal, Québec, Canada",
+                "Greenwich Village, New York"
+            ]
         },
         {
             "id": "generated-0f889f21f3e50a38cbf6",
             "version": "1",
             "url": "batches/generated-0f889f21f3e50a38cbf6.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Grand Rapids, Michigan, États-Unis",
+                "Monde",
+                "Californie, États-Unis",
+                "Paris, France"
+            ]
         },
         {
             "id": "generated-eaf01c08dc0037cf9cc7",
             "version": "1",
             "url": "batches/generated-eaf01c08dc0037cf9cc7.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Monde",
+                "Crimée",
+                "New York, États-Unis"
+            ]
         },
         {
             "id": "generated-e16f1fed449c5feee2cc",
             "version": "1",
             "url": "batches/generated-e16f1fed449c5feee2cc.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Australie",
+                "Monde"
+            ]
         },
         {
             "id": "generated-8beafc5e5f17b8db817d",
             "version": "1",
             "url": "batches/generated-8beafc5e5f17b8db817d.v1.json",
-            "count": 6
+            "count": 6,
+            "locations": [
+                "Ladakh, Inde",
+                "Monde",
+                "États-Unis - Monde",
+                "Montana, États-Unis",
+                "Océans du monde"
+            ]
         },
         {
             "id": "generated-c9cca5c53557909616d2",
             "version": "1",
             "url": "batches/generated-c9cca5c53557909616d2.v1.json",
-            "count": 9
+            "count": 9,
+            "locations": [
+                "Monde",
+                "Lituanie",
+                "Union européenne",
+                "Californie, États-Unis",
+                "Milieux côtiers du monde"
+            ]
         },
         {
             "id": "generated-80969e5d5b0249b4a5b8",
             "version": "1",
             "url": "batches/generated-80969e5d5b0249b4a5b8.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Jordanie",
+                "Monde",
+                "Océans tropicaux et tempérés chauds dans le monde"
+            ]
         },
         {
             "id": "generated-e6be0d1a467f2caae7ed",
             "version": "1",
             "url": "batches/generated-e6be0d1a467f2caae7ed.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Monde",
+                "New York, États-Unis"
+            ]
         },
         {
             "id": "generated-784c510f6ff22ab35fef",
             "version": "1",
             "url": "batches/generated-784c510f6ff22ab35fef.v1.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "Kyoto, Japon",
+                "Monde"
+            ]
         },
         {
             "id": "generated-e3e439f770ab2e9d7771",
             "version": "1",
             "url": "batches/generated-e3e439f770ab2e9d7771.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Monde",
+                "Rio de Janeiro, Brésil",
+                "Baie de Dornoch, Highlands, Écosse"
+            ]
         },
         {
             "id": "generated-35c50e1daee03951f53d",
             "version": "1",
             "url": "batches/generated-35c50e1daee03951f53d.v1.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "San Diego, États-Unis",
+                "Monde",
+                "Zones intertidales côtières dans le monde"
+            ]
         },
         {
             "id": "generated-0c2694b44db749f2787c",
             "version": "1",
             "url": "batches/generated-0c2694b44db749f2787c.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Quito, Équateur"
+            ]
         },
         {
             "id": "generated-c35c963b42718142bd6d",
             "version": "1",
             "url": "batches/generated-c35c963b42718142bd6d.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Monde",
+                "Océans du monde"
+            ]
         },
         {
             "id": "generated-67c1535dc9fa1b33e974",
             "version": "1",
             "url": "batches/generated-67c1535dc9fa1b33e974.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Blair, Nebraska, États-Unis",
+                "Monde"
+            ]
         },
         {
             "id": "generated-6d1034deef3e84fc5465",
             "version": "1",
             "url": "batches/generated-6d1034deef3e84fc5465.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Kansas, États-Unis",
+                "Monde",
+                "Océan mondial",
+                "Grande Barrière de Corail, Australie"
+            ]
         },
         {
             "id": "generated-4d28f0c0ed038a0904c6",
             "version": "1",
             "url": "batches/generated-4d28f0c0ed038a0904c6.v1.json",
-            "count": 8
+            "count": 8,
+            "locations": [
+                "Géorgie, États-Unis",
+                "Station spatiale internationale",
+                "Monde",
+                "Bassin du lac Tchad, Afrique",
+                "Texas, États-Unis"
+            ]
         },
         {
             "id": "generated-5ac13e14046d6a9cb2f0",
             "version": "1",
             "url": "batches/generated-5ac13e14046d6a9cb2f0.v1.json",
-            "count": 7
+            "count": 7,
+            "locations": [
+                "Whitehall, États-Unis",
+                "Monde",
+                "Italie",
+                "Niagara Falls, Canada",
+                "Forêts de varech, Monde"
+            ]
         },
         {
             "id": "generated-33ce3fd319a019b29927",
             "version": "1",
             "url": "batches/generated-33ce3fd319a019b29927.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Mur d’Hadrien, Angleterre",
+                "Monde"
+            ]
         },
         {
             "id": "generated-31363c06f73bc7d9d94c",
             "version": "1",
             "url": "batches/generated-31363c06f73bc7d9d94c.v1.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "États-Unis",
+                "Angleterre",
+                "Récifs coralliens tropicaux dans le monde",
+                "Europe"
+            ]
         },
         {
             "id": "generated-357534a85c03ecc49e62",
             "version": "1",
             "url": "batches/generated-357534a85c03ecc49e62.v1.json",
-            "count": 6
+            "count": 6,
+            "locations": [
+                "Île-du-Prince-Édouard, Canada",
+                "France",
+                "Monde",
+                "États-Unis",
+                "Matera, Italie"
+            ]
         },
         {
             "id": "generated-6afe870cce858c5e5c70",
             "version": "1",
             "url": "batches/generated-6afe870cce858c5e5c70.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Colleyville, Texas, États-Unis",
+                "Ladakh, Himalaya",
+                "Eastham, Massachusetts, États-Unis",
+                "Monde",
+                "Bayeux, France"
+            ]
         },
         {
             "id": "generated-39dde7fa95307ee41dc2",
             "version": "1",
             "url": "batches/generated-39dde7fa95307ee41dc2.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Mars (exploration spatiale)"
+            ]
         },
         {
             "id": "generated-88e863bde17eaade7271",
             "version": "1",
             "url": "batches/generated-88e863bde17eaade7271.v1.json",
-            "count": 7
+            "count": 7,
+            "locations": [
+                "Navarre, Espagne",
+                "États-Unis",
+                "Mongolie",
+                "New York, États-Unis",
+                "Monde"
+            ]
         },
         {
             "id": "generated-632d4d40b64acfa9f3e2",
             "version": "1",
             "url": "batches/generated-632d4d40b64acfa9f3e2.v1.json",
-            "count": 8
+            "count": 8,
+            "locations": [
+                "Belo Horizonte, Brésil",
+                "Greenbelt, Maryland, États-Unis",
+                "Pontevedra, Espagne",
+                "Station spatiale internationale (Orbite terrestre)",
+                "Île de Yap, Micronésie",
+                "Monde",
+                "Milieux extrêmes océaniques"
+            ]
         },
         {
             "id": "generated-815a2bef49da49cccf29",
             "version": "1",
             "url": "batches/generated-815a2bef49da49cccf29.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Monde",
+                "Point Lay, Alaska (États-Unis)",
+                "Océan Atlantique",
+                "Régions méditerranéennes"
+            ]
         },
         {
             "id": "generated-9c3bcb57b50992ebfce3",
             "version": "1",
             "url": "batches/generated-9c3bcb57b50992ebfce3.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "La Nouvelle-Orléans, États-Unis",
+                "Houston, États-Unis",
+                "Fjord de Kitimat, Colombie-Britannique, Canada",
+                "Milieux marins tropicaux et subtropicaux",
+                "Collonges-la-Rouge, Nouvelle-Aquitaine, France"
+            ]
         },
         {
             "id": "generated-f3fa342aa6959ec490bd",
             "version": "1",
             "url": "batches/generated-f3fa342aa6959ec490bd.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Océan mondial",
+                "France"
+            ]
         },
         {
             "id": "generated-e2a296abd5046cbece3a",
             "version": "1",
             "url": "batches/generated-e2a296abd5046cbece3a.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "États-Unis"
+            ]
         },
         {
             "id": "generated-4b22d9fd2c2f349785b5",
             "version": "1",
             "url": "batches/generated-4b22d9fd2c2f349785b5.v1.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "Monde",
+                "Nouvelle-Zélande"
+            ]
         },
         {
             "id": "generated-3584f59b3140c51844e7",
             "version": "1",
             "url": "batches/generated-3584f59b3140c51844e7.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Toronto, Canada"
+            ]
         },
         {
             "id": "generated-73c35e5ca1050d8d66a1",
             "version": "1",
             "url": "batches/generated-73c35e5ca1050d8d66a1.v1.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "Province du Zhejiang, Chine",
+                "Toronto, Canada",
+                "Monde",
+                "Slovénie"
+            ]
         },
         {
             "id": "generated-faa7c11c8535dc8b3f8b",
             "version": "1",
             "url": "batches/generated-faa7c11c8535dc8b3f8b.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Monde",
+                "Chester, Angleterre",
+                "Dolomites, Italie"
+            ]
         },
         {
             "id": "generated-0cd30f844e999bf25b2a",
             "version": "1",
             "url": "batches/generated-0cd30f844e999bf25b2a.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Monde"
+            ]
         },
         {
             "id": "generated-f66907979eef0c09a12f",
             "version": "1",
             "url": "batches/generated-f66907979eef0c09a12f.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Océan Austral",
+                "Monde"
+            ]
         },
         {
             "id": "generated-38cf6f072c9724a74f00",
             "version": "1",
             "url": "batches/generated-38cf6f072c9724a74f00.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Californie, États-Unis",
+                "Station spatiale internationale",
+                "Lawrence, Kansas, États-Unis et Algérie",
+                "Océans profonds (Monde)",
+                "Alberobello, Pouilles, Italie"
+            ]
         },
         {
             "id": "generated-7daceae52d20e9b1bb6a",
             "version": "1",
             "url": "batches/generated-7daceae52d20e9b1bb6a.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "South Bronx, New York, États-Unis"
+            ]
         },
         {
             "id": "generated-6c05e51fb990b8286944",
             "version": "1",
             "url": "batches/generated-6c05e51fb990b8286944.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Tokyo, Japon",
+                "Lahaina, Maui, Hawaii",
+                "Mossoul, Irak",
+                "Auvergne, France",
+                "Monde"
+            ]
         },
         {
             "id": "generated-4d92c3bbae722789be66",
             "version": "1",
             "url": "batches/generated-4d92c3bbae722789be66.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Stennis Space Center, Mississippi, États-Unis",
+                "Monde"
+            ]
         },
         {
             "id": "generated-38def481bd17bef83dff",
             "version": "1",
             "url": "batches/generated-38def481bd17bef83dff.v1.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "États-Unis (Midwest)",
+                "Monde",
+                "Patan, Inde",
+                "Océans du monde"
+            ]
         },
         {
             "id": "generated-a6d19503d4c42ad981e2",
             "version": "1",
             "url": "batches/generated-a6d19503d4c42ad981e2.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "San Francisco, États-Unis"
+            ]
         },
         {
             "id": "generated-f61f5acf88a5ee61085b",
             "version": "1",
             "url": "batches/generated-f61f5acf88a5ee61085b.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "East Sussex, Angleterre",
+                "France",
+                "Îles Marshall",
+                "Monde",
+                "Himeji, Japon"
+            ]
         },
         {
             "id": "generated-f66e0ba6bd0691f5bed7",
             "version": "1",
             "url": "batches/generated-f66e0ba6bd0691f5bed7.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Chine",
+                "Vancouver, Canada"
+            ]
         },
         {
             "id": "generated-07818f374bb61c81bfa8",
             "version": "1",
             "url": "batches/generated-07818f374bb61c81bfa8.v1.json",
-            "count": 7
+            "count": 7,
+            "locations": [
+                "New York, États-Unis",
+                "Monde",
+                "Los Angeles, Californie, États-Unis",
+                "Système solaire et exoplanètes",
+                "Gironde, France"
+            ]
         },
         {
             "id": "generated-9929b8ec6dcf6f9e855c",
             "version": "1",
             "url": "batches/generated-9929b8ec6dcf6f9e855c.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Monde",
+                "Côte nord de la Colombie-Britannique, Canada"
+            ]
         },
         {
             "id": "generated-a3d73ecba60b73fc6f48",
             "version": "1",
             "url": "batches/generated-a3d73ecba60b73fc6f48.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Catalogne",
+                "Grands Lacs, Amérique du Nord",
+                "La Bastide-Clairence"
+            ]
         },
         {
             "id": "generated-d94177a8e114df5a1baf",
             "version": "1",
             "url": "batches/generated-d94177a8e114df5a1baf.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Côte Ouest des États-Unis",
+                "Monde",
+                "Pays basque français et Béarn"
+            ]
         },
         {
             "id": "generated-97ea52689685f791feff",
             "version": "2",
             "url": "batches/generated-97ea52689685f791feff.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Allemagne",
+                "Monde",
+                "Sare, France"
+            ]
         },
         {
             "id": "generated-38ace1e4c46abdfbf408",
             "version": "1",
             "url": "batches/generated-38ace1e4c46abdfbf408.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Désert d’Atacama, Chili"
+            ]
         },
         {
             "id": "generated-2c1be5956caed24bdbd5",
             "version": "1",
             "url": "batches/generated-2c1be5956caed24bdbd5.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Monde",
+                "golfe d'Amérique",
+                "Camargue, France"
+            ]
         },
         {
             "id": "generated-04897bb93db6580e0041",
             "version": "2",
             "url": "batches/generated-04897bb93db6580e0041.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Monde",
+                "Pays basque français"
+            ]
         },
         {
             "id": "generated-7b86af28bb5244c6e962",
             "version": "1",
             "url": "batches/generated-7b86af28bb5244c6e962.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Rufford, Lancashire, Angleterre",
+                "Océans du monde",
+                "Toulouse, France"
+            ]
         },
         {
             "id": "generated-177d3271fc35efff6a4d",
             "version": "2",
             "url": "batches/generated-177d3271fc35efff6a4d.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "États-Unis",
+                "Monde",
+                "Norvège"
+            ]
         },
         {
             "id": "generated-a58d73c44ff6e6a4d2fe",
             "version": "1",
             "url": "batches/generated-a58d73c44ff6e6a4d2fe.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "France",
+                "Louisville, États-Unis"
+            ]
         },
         {
             "id": "generated-f0b8e8ee592f94b5f34c",
             "version": "2",
             "url": "batches/generated-f0b8e8ee592f94b5f34c.v2.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Côte sud de l’Angleterre",
+                "Loch Ness, Écosse",
+                "Vienne, Autriche",
+                "Monde",
+                "Genève, Suisse et communes françaises proches"
+            ]
         },
         {
             "id": "generated-47306dcf97f1c2918d0a",
             "version": "2",
             "url": "batches/generated-47306dcf97f1c2918d0a.v2.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "Italie",
+                "États-Unis",
+                "Plages tropicales du monde",
+                "Espelette, France"
+            ]
         },
         {
             "id": "generated-063e28f9cb6418bab63d",
             "version": "1",
             "url": "batches/generated-063e28f9cb6418bab63d.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Reading, Royaume-Uni",
+                "Monde",
+                "Lisbonne, Portugal"
+            ]
         },
         {
             "id": "generated-ef439580017edda022b1",
             "version": "2",
             "url": "batches/generated-ef439580017edda022b1.v2.json",
-            "count": 4
+            "count": 4,
+            "locations": [
+                "Botton, Royaume-Uni",
+                "France",
+                "Atlanta",
+                "Londres, Royaume-Uni"
+            ]
         },
         {
             "id": "generated-b1c229198bf52d91edf9",
             "version": "1",
             "url": "batches/generated-b1c229198bf52d91edf9.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Amelia Island, Floride, États-Unis",
+                "Monde",
+                "Sintra, Portugal"
+            ]
         },
         {
             "id": "generated-417b3c654707235da520",
             "version": "2",
             "url": "batches/generated-417b3c654707235da520.v2.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "New Jersey, États-Unis",
+                "Maine, États-Unis",
+                "Hokkaido, Japon",
+                "Monde",
+                "Yakushima, Japon"
+            ]
         },
         {
             "id": "generated-10d6c29006a2ad3a45db",
             "version": "1",
             "url": "batches/generated-10d6c29006a2ad3a45db.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Monde",
+                "Portugal"
+            ]
         },
         {
             "id": "generated-08282219ac2164ff4f12",
             "version": "2",
             "url": "batches/generated-08282219ac2164ff4f12.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Michigan, États-Unis",
+                "Monde",
+                "Pays basque, France"
+            ]
         },
         {
             "id": "generated-cd02138ffc564f99a94d",
             "version": "2",
             "url": "batches/generated-cd02138ffc564f99a94d.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "France",
+                "Monde",
+                "Cinque Terre, Italie"
+            ]
         },
         {
             "id": "generated-cc6d0f085f8e0b599728",
             "version": "1",
             "url": "batches/generated-cc6d0f085f8e0b599728.v1.json",
-            "count": 5
+            "count": 5,
+            "locations": [
+                "Somerset, Royaume-Uni",
+                "St. Louis, Missouri, États-Unis",
+                "États-Unis",
+                "Monde",
+                "Colorado, États-Unis"
+            ]
         },
         {
             "id": "generated-0c7c79f70907116a9b8c",
             "version": "2",
             "url": "batches/generated-0c7c79f70907116a9b8c.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Atewa, Ghana",
+                "Monde",
+                "États-Unis"
+            ]
         },
         {
             "id": "generated-77902f05b28f32b14a05",
             "version": "3",
             "url": "batches/generated-77902f05b28f32b14a05.v3.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Baie de Boston, Australie-Méridionale",
+                "Île de La Palma, Canaries",
+                "Forêt amazonienne, Pérou"
+            ]
         },
         {
             "id": "generated-44b958a015e80b7d640a",
             "version": "2",
             "url": "batches/generated-44b958a015e80b7d640a.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Patagonie, Argentine",
+                "Monde",
+                "Massif des Écrins, Alpes françaises"
+            ]
         },
         {
             "id": "generated-4e1ed9e3cd1aac9f6d80",
             "version": "1",
             "url": "batches/generated-4e1ed9e3cd1aac9f6d80.v1.json",
-            "count": 8
+            "count": 8,
+            "locations": [
+                "Monde",
+                "Océan mondial",
+                "Océans du monde",
+                "Océan Monde"
+            ]
         },
         {
             "id": "generated-25d50bcf5ba72dc7aa52",
             "version": "1",
             "url": "batches/generated-25d50bcf5ba72dc7aa52.v1.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Orange, France",
+                "Belém, Lisbonne, Portugal"
+            ]
         },
         {
             "id": "generated-e9fbfb28e47d8f7bf867",
             "version": "2",
             "url": "batches/generated-e9fbfb28e47d8f7bf867.v2.json",
-            "count": 9
+            "count": 9,
+            "locations": [
+                "Monde",
+                "Saint-Jean-Pied-de-Port, Pyrénées-Atlantiques, France",
+                "Bordeaux, France",
+                "Vers-Pont-du-Gard, France",
+                "Óbidos, Portugal",
+                "Pic du Midi de Bigorre, France",
+                "Aveiro, Portugal"
+            ]
         },
         {
             "id": "generated-3fd531358f228e3effe5",
             "version": "1",
             "url": "batches/generated-3fd531358f228e3effe5.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Monde"
+            ]
         },
         {
             "id": "generated-ca216727cbf337554c46",
             "version": "1",
             "url": "batches/generated-ca216727cbf337554c46.v1.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Portugal",
+                "Cerro Paranal, Chili",
+                "Monde"
+            ]
         },
         {
             "id": "generated-f71b9c6a86150dde9aa1",
             "version": "2",
             "url": "batches/generated-f71b9c6a86150dde9aa1.v2.json",
-            "count": 3
+            "count": 3,
+            "locations": [
+                "Barcelone",
+                "Pointon, Lincolnshire, Angleterre",
+                "Raïon de Ielizovo, Kamtchatka, Russie"
+            ]
         },
         {
             "id": "generated-6c26c8025cac814e6cb5",
             "version": "1",
             "url": "batches/generated-6c26c8025cac814e6cb5.v1.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Monde"
+            ]
         },
         {
             "id": "generated-b434c2ffd6e5e47f27b9",
             "version": "1",
             "url": "batches/generated-b434c2ffd6e5e47f27b9.v1.json",
-            "count": 9
+            "count": 9,
+            "locations": [
+                "Rocamadour, Lot, Occitanie, France",
+                "Chine",
+                "Paris, France",
+                "Limoges, France",
+                "Sierra Nevada, Californie",
+                "Mer Méditerranée",
+                "Afrique tropicale sèche",
+                "Asie",
+                "Monde"
+            ]
         },
         {
             "id": "generated-d9802f7631e669942d61",
             "version": "1",
             "url": "batches/generated-d9802f7631e669942d61.v1.json",
-            "count": 8
+            "count": 8,
+            "locations": [
+                "Monde",
+                "Islande",
+                "Fontarrabie, Espagne",
+                "Europe",
+                "Océans du monde",
+                "Éphèse, Turquie"
+            ]
         },
         {
             "id": "generated-a2a859f3722da50ca189",
             "version": "1",
             "url": "batches/generated-a2a859f3722da50ca189.v1.json",
-            "count": 9
+            "count": 9,
+            "locations": [
+                "Costa Rica",
+                "Bidart (Pyrénées-Atlantiques, France)",
+                "Rome, Italie",
+                "Europe",
+                "Parc national Banff, Alberta, Canada",
+                "Chambord, Centre-Val de Loire, France",
+                "Monde",
+                "Croatie",
+                "Le Verdon-sur-Mer, Gironde, France"
+            ]
         },
         {
             "id": "generated-16020ef8b4048ebefb5d",
             "version": "1",
             "url": "batches/generated-16020ef8b4048ebefb5d.v1.json",
-            "count": 7
+            "count": 7,
+            "locations": [
+                "Mont-Saint-Michel, Normandie, France",
+                "Europe",
+                "Odeillo, France",
+                "Portugal",
+                "Londres, Royaume-Uni",
+                "Lisbonne, Portugal"
+            ]
         },
         {
             "id": "demo-a",
             "version": "2",
             "url": "batches/demo-a.v2.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Ainhoa · Pays basque",
+                "Porto · Portugal"
+            ]
         },
         {
             "id": "demo-b",
             "version": "2",
             "url": "batches/demo-b.v2.json",
-            "count": 2
+            "count": 2,
+            "locations": [
+                "Vallée de l’Urubamba · Pérou",
+                "Océan Indien · Maldives"
+            ]
         },
         {
             "id": "demo-c",
             "version": "2",
             "url": "batches/demo-c.v2.json",
-            "count": 1
+            "count": 1,
+            "locations": [
+                "Les grandes montagnes du monde"
+            ]
         }
     ]
 }
