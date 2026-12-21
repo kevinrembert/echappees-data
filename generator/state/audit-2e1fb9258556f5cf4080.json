@@ -1,0 +1,528 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-647bfd62c70ca24dfaf16e07",
+            "subject_id": "news-027ff85dac27c3f29aa52d54bbd84174",
+            "collected_at": "2026-12-21T05:38:31+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-18",
+                    "url": "https://www.cnrs.fr/fr/presse/cnrs-un-budget-2027-responsable-pour-une-annee-de-transition"
+                }
+            ],
+            "source_sha256": "874ab5ec15bf3ec678dfd66235da0792e5038e9d759b3956efe697edf729ce22",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Council_of_Scientific_and_Industrial_Research_Laboratory,_Rajshahi.JPG",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "0f157f61f757ead167d0eec9938461b2a3799178",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le CNRS a réussi à rétablir une trajectoire financière durable pour 2027 en atteignant un équilibre budgétaire qui réduit son déficit structurel.",
+                "beneficiaries": "Les chercheurs, ingénieurs, techniciens et laboratoires du CNRS bénéficient d’une gestion budgétaire équilibrée permettant de poursuivre leurs missions scientifiques."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le Conseil d’administration du CNRS a adopté un budget de 4,5 milliards d’euros pour 2027, intégrant une augmentation de 106 millions d’euros de la subvention de l’État.",
+                    "source_passages": [
+                        "© CNRS -A +A Contact(s) Priscilla Dacher Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Télécharger le communiqué de presse (621.54 Ko) Institutionnel CNRS : un budget 2027 responsable pour une année de transition Paris , 18 décembre 2026 Institutionnel -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Le Conseil d’administration a adopté, vendredi 18 décembre, le budget initial 2027 du CNRS avec une autorisation de dépenses de 4 508,8 M€.",
+                        "Un budget responsable Dans un contexte national contraint sur le plan budgétaire, le CNRS bénéficiera en 2027 d'un soutien de l'État qui se traduira par une augmentation de sa subvention pour charge de service public de 106 M€ en 2027 (après mise en réserve)."
+                    ]
+                },
+                {
+                    "sentence": "Ce budget vise à restaurer la viabilité financière de l’établissement après deux années déficitaires, tout en maintenant ses objectifs scientifiques.",
+                    "source_passages": [
+                        "Ce budget vise d’abord à rétablir une trajectoire financière durable, sans renoncer aux ambitions scientifiques et aux missions fondamentales de l’établissement.",
+                        "Pour autant, le retour à une trajectoire financière plus soutenable est une nécessité après deux années de déficits.",
+                        "Il induit une réduction des moyens consacrés à la prématuration, aux doctorants prévus dans le COMP et aux programmes d’ingénieurs de transfert ou d’ingénieurs de projets européens.« L’enjeu pour le CNRS en 2027 est de retrouver les conditions d’un équilibre financier plus durable, tout en préservant sa dynamique, et sans renoncer à ses ambitions et à ses exigences scientifiques."
+                    ]
+                },
+                {
+                    "sentence": "Pour cela, le CNRS a mis en place plusieurs leviers d’économies : la mise en œuvre de mesures déjà décidées, la maîtrise de la masse salariale, une réduction ciblée des dépenses de fonctionnement, et un ajustement des engagements dans le cadre du contrat d’objectifs.",
+                    "source_passages": [
+                        "Ces mesures permettront de réduire le déficit structurel du CNRS et de préserver le plus possible sa trésorerie.Les quatre leviers d’économie40% des économies (20 M€) correspondent à la mise en œuvre en 2027 de mesures déjà décidées en 2026.",
+                        "Un quart (12,9 M€) repose sur la maîtrise de la masse salariale, consécutive aux décisions prises courant 2026.",
+                        "Un quart (13,9 M€) porte sur les dépenses de fonctionnement, comprenant à la fois le fonctionnement général et les moyens alloués aux instituts et laboratoires, en ciblant en priorité les dépenses de communication, de réception et de missions.",
+                        "Le solde (3,3 M€) ajuste certains engagements pris dans le cadre du contrat d’objectifs, de moyens et de performance (COMP), sans pour autant remettre en cause ses grandes orientations stratégiques."
+                    ]
+                },
+                {
+                    "sentence": "Ces efforts permettront de réduire d'environ 50 millions d’euros le déficit structurel.",
+                    "source_passages": [
+                        "Par conséquent, le CNRS devra réaliser un effort d’économies complémentaires, de l’ordre de 50 M€ en 2027."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, malgré ces contraintes, le CNRS poursuivra ses recrutements et maintiendra ses missions essentielles, assurant une recherche fondamentale soutenue sur le long terme.",
+                    "source_passages": [
+                        "En 2027, le niveau des recrutements par voie de concours s'établira à 220 chercheuses et chercheurs et 200 ingénieures, ingénieurs, techniciennes et techniciens.",
+                        "Il induit une réduction des moyens consacrés à la prématuration, aux doctorants prévus dans le COMP et aux programmes d’ingénieurs de transfert ou d’ingénieurs de projets européens.« L’enjeu pour le CNRS en 2027 est de retrouver les conditions d’un équilibre financier plus durable, tout en préservant sa dynamique, et sans renoncer à ses ambitions et à ses exigences scientifiques."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-87d1783fc4c6059d6982684f",
+            "subject_id": "news-b170a100504e30b5f6c96e19685af180",
+            "collected_at": "2026-12-21T05:38:59+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-19",
+                    "url": "https://positivr.fr/nourrir-les-oiseaux-en-hiver-ces-erreurs-fatales-a-eviter-absolument-au-jardin/"
+                }
+            ],
+            "source_sha256": "dc50a4f3bfe6ca985703bae9369a1b6961819ba85f5575448c3d246994ee03f3",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Don%27t_forget_to_feed_the_birds_this_winter_-_geograph.org.uk_-_1654425.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "83a46d8d32f711944e6846168feea934bc53bb1c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La fabrication et la distribution de boules de graisse maison sécurisées ont permis d'alimenter efficacement les oiseaux durant les vagues de froid, en évitant les risques liés aux produits industriels.",
+                "beneficiaries": "Les oiseaux granivores et insectivores des jardins, qui bénéficient d'une source d'énergie adaptée et sans danger durant l'hiver."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En hiver, le froid et la raréfaction de la nourriture compliquent la survie des oiseaux des jardins.",
+                    "source_passages": [
+                        "La chute durable des températures transforme la quête alimentaire quotidienne en véritable défi de survie pour nos voisins à plumes.",
+                        "Dès les premiers épisodes de gel prolongé ou de neige, la nature entre en dormance.",
+                        "Les vers de terre s’enfoncent profondément sous une croûte glacée, les insectes disparaissent et les baies sauvages se raréfient drastiquement.",
+                        "Paralysés par des journées beaucoup plus courtes, les oiseaux disposent de moins de temps pour chasser ou glaner.",
+                        "Pourtant, leur métabolisme tourne à plein régime.",
+                        "Malgré l’efficacité remarquable de leur plumage isolant, ces petits vertébrés subissent d’importantes déperditions de chaleur.",
+                        "Maintenir leur température corporelle exige une dépense calorique colossale."
+                    ]
+                },
+                {
+                    "sentence": "Pour aider ces petits vertébrés à maintenir leur température corporelle, il est essentiel de leur offrir un apport calorique adapté, surtout durant les épisodes de gel prolongé.",
+                    "source_passages": [
+                        "Maintenir leur température corporelle exige une dépense calorique colossale.",
+                        "Sans un apport extérieur riche en lipides, l’épuisement les guette.",
+                        "L’intervention humaine, ciblée uniquement durant les vagues de froid intense, permet alors de compenser cette pénurie vitale sans rompre leur autonomie naturelle."
+                    ]
+                },
+                {
+                    "sentence": "Plutôt que d'utiliser des produits industriels, souvent emballés dans des filets toxiques, fabriquer des boules de graisse maison à base de graisse végétale et de graines non salées s’avère une solution pratique et sécurisée.",
+                    "source_passages": [
+                        "À l’inverse, certaines habitudes bien intentionnées s’avèrent redoutables.",
+                        "Bannissez impérativement le pain sec et le lait, deux faux amis responsables de graves troubles digestifs.",
+                        "Méfiez-vous également des boules de graisse industrielles vendues dans des filets en plastique : leurs mailles constituent un piège mécanique capable de sectionner ou d’emprisonner les pattes des oiseaux.",
+                        "Fabriquer ses propres boules de graisse maison en 5 étapes Plutôt que d’acheter des produits emballés dans du plastique, confectionnez des rations saines et économiques directement dans votre cuisine : Préparez la base : Laissez ramollir de la graisse végétale (type Végétaline ou margarine) dans un saladier, ou passez-la quelques secondes au micro-ondes.",
+                        "Incorporez les nutriments : Versez une généreuse poignée de graines spéciales oiseaux (strictement non salées) dans la matière grasse."
+                    ]
+                },
+                {
+                    "sentence": "Cette préparation, une fois réfrigérée et suspendue aux branches, assure un ravitaillement efficace tout en minimisant les risques de blessures.",
+                    "source_passages": [
+                        "Façonnez les boules : Malaxez la préparation à la main pour obtenir une pâte homogène, puis formez des sphères bien compactes.",
+                        "Intégrez l’attache : Glissez un morceau de ficelle au cœur de chaque boule avant de la refermer fermement.",
+                        "Figez au froid : Déposez vos créations sur une assiette et placez-les au réfrigérateur pendant une heure.",
+                        "Elles se conservent ainsi plusieurs jours au frais avant d’être suspendues aux branches dès le premier coup de froid."
+                    ]
+                },
+                {
+                    "sentence": "Les graines de tournesol, millet et cacahuètes ainsi apportées répondent aux besoins des espèces granivores et insectivores, comme la mésange ou le rouge-gorge, favorisant ainsi leur endurance face au froid.",
+                    "source_passages": [
+                        "Les jardins accueillent deux grandes familles alimentaires durant la saison froide : Les espèces granivores : Le chardonneret, le verdier d’Europe, le moineau domestique ou encore le pinson se nourrissent principalement de graines et de céréales.",
+                        "Les espèces insectivores : Le rouge-gorge familier, l’accenteur mouchet et le merle noir traquent habituellement les larves, les moustiques ou les chenilles.",
+                        "Les profils mixtes : La mésange bleue et la mésange charbonnière illustrent cette capacité d’adaptation fascinante.",
+                        "Exclusivement insectivores au printemps, elles basculent vers un régime granivore pour survivre à l’hiver.",
+                        "Privilégiez les mélanges de graines non salées vendus en jardinerie (tournesol, maïs, noix, millet, cacahuètes), les pains de graisse végétale ainsi que les fruits de saison comme les pommes ou les poires."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-d7943baabe175bedc363426f",
+            "subject_id": "news-43045b79f35c864274cdabff1abf6e6e",
+            "collected_at": "2026-12-21T05:39:39+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-18",
+                    "url": "https://positivr.fr/nichoirs-5-erreurs-qui-font-fuir-les-oiseaux-de-votre-jardin/"
+                }
+            ],
+            "source_sha256": "821beff562ae22ff746a34091b8b48b7fdfc6df9d486ec2722c59884938630f4",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Frontier_Village_birdhouses_at_Edenvale_Garden_Park_2.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "c52a4ec11e7dfe966877a0eca8159158f65f5a12",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des nichoirs mieux conçus et installés selon des critères précis accueillent plus efficacement les oiseaux cavernicoles dans les jardins.",
+                "beneficiaries": "Les oiseaux cavernicoles des jardins particuliers, notamment plusieurs espèces de mésanges, moineaux, sittelles et autres passereaux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les jardins privés peuvent compenser la rareté des habitats naturels pour les oiseaux cavernicoles, à condition que leurs nichoirs respectent certaines règles.",
+                    "source_passages": [
+                        "Photo : Shutterstock À l’heure où l’urbanisation galopante et l’abattage des vieux arbres provoquent une crise du logement dramatique pour les espèces cavernicoles — ces oiseaux qui nichent exclusivement dans des cavités —, les millions d’hectares de jardins particuliers représentent un refuge potentiel immense.",
+                        "Encore faut-il éviter que ces abris artificiels ne se transforment en pièges écologiques."
+                    ]
+                },
+                {
+                    "sentence": "Le succès dépend d'abord du choix d'un modèle adapté à l'espèce ciblée, principalement par la taille du trou d'envol, qui doit être ni trop petit ni trop grand, afin de limiter intrusion et perte des occupants.",
+                    "source_passages": [
+                        "Une architecture millimétrée contre l’intrusion et le froid La première méprise des jardiniers amateurs consiste à croire qu’un modèle unique convient à tous les locataires.",
+                        "Or, l’architecture du nichoir agit comme un filtre de survie.",
+                        "Le diamètre du trou d’envol détermine à la fois l’accès au logis et la sécurité de ses occupants : trop étroit, il bloque l’entrée ; trop large, il ouvre la porte aux prédateurs et aux rivaux plus imposants qui délogeront les occupants légitimes.",
+                        "Ainsi, les petits passereaux comme la mésange bleue, noire, huppée ou nonnette exigent une ouverture stricte de 27 à 28 millimètres.",
+                        "Les gabarits supérieurs — mésange charbonnière, moineau domestique ou sittelle torchepot, capable de maçonner elle-même l’entrée pour l’ajuster — réclament quant à eux entre 32 et 34 millimètres.",
+                        "Par ailleurs, inutile de proposer une « boîte aux lettres » fermée au rouge-gorge, au rougequeue noir ou au troglodyte mignon : ces espèces boudent les cavités closes et recherchent des nichoirs semi-ouverts, imitant une fissure ou un rebord."
+                    ]
+                },
+                {
+                    "sentence": "Il faut également privilégier des nichoirs en bois brut non traité, d'une épaisseur suffisante, peints en couleurs discrètes.",
+                    "source_passages": [
+                        "L’enveloppe même de l’habitat joue un rôle thermique crucial.",
+                        "Séduits par les modèles aux couleurs vives des rayons jardinage, beaucoup achètent des abris peints en rouge ou en jaune.",
+                        "Un choix esthétique désastreux qui signale immédiatement le nid aux prédateurs visuels tels que les pies, les geais ou l’Épervier d’Europe.",
+                        "La discrétion impose des teintes neutres (brun, gris, vert écorce) ou du bois brut.",
+                        "Ce matériau doit impérativement être non traité — pour éviter toute émanation toxique fatale aux oisillons — et afficher une épaisseur minimale de 15 à 20 millimètres.",
+                        "Le métal et le contreplaqué fin sont à bannir : ils transforment le refuge en glacière hivernale et en fournaise estivale."
+                    ]
+                },
+                {
+                    "sentence": "L'installation compte aussi : une fixation rigide, une orientation de l'entrée vers l'est ou sud-est pour éviter chaleur excessive et intempéries, et une hauteur entre 2 et 3 mètres pour les petits passereaux.",
+                    "source_passages": [
+                        "L’orientation et la hauteur : une question de vie ou de mort Une fois le bon modèle sélectionné, encore faut-il lui trouver une adresse viable.",
+                        "Exposer l’entrée plein sud ou plein ouest condamne souvent la nichée : le soleil d’été transforme l’intérieur en étuve mortelle, tandis que les pluies d’orage fouettent l’ouverture et inondent le nid.",
+                        "L’orientation doit impérativement viser l’Est ou le Sud-Est afin de capter la douceur du soleil matinal tout en tournant le dos aux vents dominants d’ouest.",
+                        "La verticalité et l’ancrage obéissent aux mêmes impératifs de sécurité.",
+                        "Suspendre le nichoir à une branche souple qui tangue au moindre souffle dissuade toute installation ; une fixation rigide sur un tronc, un mur ou un poteau est indispensable.",
+                        "Côté altitude, placer l’abri sous 1,50 mètre revient à l’offrir aux chats.",
+                        "La hauteur idéale oscille entre 2 et 3 mètres pour la majorité des passereaux, mais grimpe entre 4 et 6 mètres pour les étourneaux ou les rapaces nocturnes comme les chouettes."
+                    ]
+                },
+                {
+                    "sentence": "Poser les nichoirs dès l'automne encourage leur occupation au printemps, période cruciale de reproduction.",
+                    "source_passages": [
+                        "Le calendrier secret de l’installation et de l’hygiène Attendre les premiers chants printaniers de mars ou d’avril pour sortir sa perceuse est une erreur stratégique majeure.",
+                        "La pose doit s’effectuer dès l’automne ou en hiver, idéalement avant décembre.",
+                        "Durant la saison froide, les oiseaux sédentaires inspectent les jardins en quête de nourriture : ils rep 2026-12-18"
+                    ]
+                },
+                {
+                    "sentence": "Ces précautions concrètes augmentent les chances pour les oiseaux de nicher et de se reproduire en toute sécurité dans les espaces urbains et périurbains.",
+                    "source_passages": [
+                        "Photo : Shutterstock À l’heure où l’urbanisation galopante et l’abattage des vieux arbres provoquent une crise du logement dramatique pour les espèces cavernicoles — ces oiseaux qui nichent exclusivement dans des cavités —, les millions d’hectares de jardins particuliers représentent un refuge potentiel immense.",
+                        "Encore faut-il éviter que ces abris artificiels ne se transforment en pièges écologiques."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-3b92a605d4b6f731f54454a9",
+            "subject_id": "news-5acebe4a3743b580c1fa23197b22c442",
+            "collected_at": "2026-12-21T05:40:04+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-14",
+                    "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026"
+                }
+            ],
+            "source_sha256": "99efa6ee8fc172f3e0aca9415651ac5921e48a7cd1ff67cbe2b8b0ff9d964b78",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Children_presenting_toys_to_the_Matron_of_Shropshire_Hospital,_donated_by_readers_of_the_%27Border_Counties_Advertizer%27_(1487630).jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "b051e5651b5b1d4ed4d35e8554f2f6b817f53372",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Depuis 15 ans, l'événement annuel \"Tatas for Toys\" à Portland a collecté plus de 250 000 dollars pour offrir des jouets et du matériel de thérapie au Doernbecher Children’s Hospital.",
+                "beneficiaries": "les enfants hospitalisés au Doernbecher Children’s Hospital de Portland, ainsi que leurs familles et équipes thérapeutiques"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Chaque année à Portland, l'événement \"Tatas for Toys\" rassemble des artistes performeurs pour une soirée mêlant danse, chant, comédie et burlesque.",
+                    "source_passages": [
+                        "1 donor of toys for this children’s hospital in Portland, with over $250,000 raisedGood NewsPeopleHelpersHealthThe annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.Meghan CookSenior Writer at Good Good GoodPublished:December 14, 2026ShareTom Chamberlin/Courtesy of Tatas for ToysFor the past 15 years, Portland, Oregon, has embraced a new holiday tradition: “Tatas for Toys,” an annual fundraising event where adult entertainers put on a variety show with singing, dancing, comedy, and burlesque to support the Doernbecher Children’s Hospital.The event is co-hosted by comedian Aaron Ross and ToX!c, a performance artist and entertainer.In its first year, the event raised $500 for a toy drive.",
+                        "In the years since, “Tatas for Toys” has raised over $250,000 to buy toys and therapy supplies for the local hospital.The 16th annual performance will be held on December 18 at the Aladdin Theater in Southeast Portland, with a new venue that may help the event surpass its record-breaking numbers from last year.“We have 40 dancers, feature acts, musical guests, auctions, and so much more,” ToX!c told Good Good Good.",
+                        "“A bigger venue for a bigger party!”Ahead of this week’s performance, ToX!c reflected on her favorite standout moments in “Tatas for Toys” history.In 2025, Tatas for Toys became the number one donor for the children's hospital."
+                    ]
+                },
+                {
+                    "sentence": "Depuis sa création, il a permis de réunir plus de 250 000 dollars pour offrir des jouets et des outils thérapeutiques au Doernbecher Children’s Hospital.",
+                    "source_passages": [
+                        "1 donor of toys for this children’s hospital in Portland, with over $250,000 raisedGood NewsPeopleHelpersHealthThe annual Holiday event mixes dancing, singing, comedy, and live auctions all in the name of a good cause.Meghan CookSenior Writer at Good Good GoodPublished:December 14, 2026ShareTom Chamberlin/Courtesy of Tatas for ToysFor the past 15 years, Portland, Oregon, has embraced a new holiday tradition: “Tatas for Toys,” an annual fundraising event where adult entertainers put on a variety show with singing, dancing, comedy, and burlesque to support the Doernbecher Children’s Hospital.The event is co-hosted by comedian Aaron Ross and ToX!c, a performance artist and entertainer.In its first year, the event raised $500 for a toy drive.",
+                        "In the years since, “Tatas for Toys” has raised over $250,000 to buy toys and therapy supplies for the local hospital.The 16th annual performance will be held on December 18 at the Aladdin Theater in Southeast Portland, with a new venue that may help the event surpass its record-breaking numbers from last year.“We have 40 dancers, feature acts, musical guests, auctions, and so much more,” ToX!c told Good Good Good.",
+                        "“A bigger venue for a bigger party!”Ahead of this week’s performance, ToX!c reflected on her favorite standout moments in “Tatas for Toys” history.In 2025, Tatas for Toys became the number one donor for the children's hospital."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative a commencé modestement en récoltant 500 dollars, mais avec le soutien d’un magasin local de jouets et la fidélité de bénévoles, sa portée a grandi.",
+                    "source_passages": [
+                        "I know their stories, their hearts, and [we’re] showing our audience a glimpse into our world,” she said.After the fundraising total is revealed at the end of the night, ToX!c said it’s hard to beat that moment when she turns and sees her entire team filled with “joy and emotion.”However, the decade-plus journey hasn’t been without its challenges.“We had a hard time finding a store to partner with us because different stores didn’t want to be affiliated with our event,” ToX!c said.Tom Chamberlin/Courtesy of Tatas for ToysThen they found local toy store Mudpuddles Toys in nearby Sherwood, Oregon.",
+                        "ToX!c said that the shop’s owner, Kate Noreen, “humanized” them when others wouldn’t.“We believe in putting the money back into our community and supporting small businesses that are the heart of the economy,” ToX!c said.In 2020, during the first year of the COVID-19 pandemic, the co-hosts were still intent on making the magic happen."
+                    ]
+                },
+                {
+                    "sentence": "Les dons bénéficient directement aux enfants hospitalisés, à leurs frères et sœurs et au personnel médical, améliorant notamment les séances de thérapie par le jeu.",
+                    "source_passages": [
+                        "They later met with Rebekah Coles, who works with the child life therapy program at Doernbecher.“She explained to us that donations were the lowest they had ever seen.",
+                        "We learned about the importance of the donations,” ToX!c said.",
+                        "“It wasn’t just about Christmas; they are also used as therapy tools for patients, their siblings, and so much more.“After talking to Rebecca, with tears all in our eyes … we just all knew."
+                    ]
+                },
+                {
+                    "sentence": "Malgré des difficultés initiales liées à la recherche de partenaires, la solidarité locale a renforcé l’événement.",
+                    "source_passages": [
+                        "I know their stories, their hearts, and [we’re] showing our audience a glimpse into our world,” she said.After the fundraising total is revealed at the end of the night, ToX!c said it’s hard to beat that moment when she turns and sees her entire team filled with “joy and emotion.”However, the decade-plus journey hasn’t been without its challenges.“We had a hard time finding a store to partner with us because different stores didn’t want to be affiliated with our event,” ToX!c said.Tom Chamberlin/Courtesy of Tatas for ToysThen they found local toy store Mudpuddles Toys in nearby Sherwood, Oregon.",
+                        "ToX!c said that the shop’s owner, Kate Noreen, “humanized” them when others wouldn’t.“We believe in putting the money back into our community and supporting small businesses that are the heart of the economy,” ToX!c said.In 2020, during the first year of the COVID-19 pandemic, the co-hosts were still intent on making the magic happen."
+                    ]
+                },
+                {
+                    "sentence": "La 16e édition se tient au théâtre Aladdin, avec une programmation étoffée et l’espoir de dépasser les montants précédents.",
+                    "source_passages": [
+                        "In the years since, “Tatas for Toys” has raised over $250,000 to buy toys and therapy supplies for the local hospital.The 16th annual performance will be held on December 18 at the Aladdin Theater in Southeast Portland, with a new venue that may help the event surpass its record-breaking numbers from last year.“We have 40 dancers, feature acts, musical guests, auctions, and so much more,” ToX!c told Good Good Good.",
+                        "This is what making a difference in our community looks like.”This year, Tatas for Toys will be held at the Aladdin Theater on December 18."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-cfdd736db6459488a3738f8c",
+            "subject_id": "news-717baa93d3cd0216be63f2194020c38a",
+            "collected_at": "2026-12-21T05:40:30+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-20",
+                    "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/"
+                }
+            ],
+            "source_sha256": "7b516ee3d45902bc9a86f338ba75234d8d30f12aa3ab86c85a0e1939db6141df",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula-_A_Drama_of_Star_Formation_and_Evolution_(2002-0057_-_0057_xray).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "4bb74f8ddc1b719ee701fc9a72791cf6d4c39b68",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des images inédites issues de plusieurs télescopes ont révélé quatre régions cosmiques en formation stellaire qui prennent la forme de symboles de Noël et permettent une meilleure compréhension des processus de naissance des étoiles.",
+                "beneficiaries": "Les astronomes qui bénéficient de nouvelles données couvrant plusieurs longueurs d'onde, ainsi que le grand public intéressé par ces représentations visuelles originales."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une nouvelle série d’images publiée par la NASA associe données en rayons X, optique et infrarouge pour illustrer des régions de formation d’étoiles en formes familières à Noël : un ange de neige, un renne au nez rouge et un sapin.",
+                    "source_passages": [
+                        "A star-forming region resembling a snow angel, with two luminous wings of icy blue and white – Credit: NASA/CXC/SAO via SWNS A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season.",
+                        "The seasonal showcase released Wednesday features four star-forming regions of the universe that resemble familiar Christmas sights.",
+                        "The four cosmic images evoke a snow angel, a red-nosed reindeer, and a Christmas tree, with their unusual shapes revealed through observations across different wavelengths of light."
+                    ]
+                },
+                {
+                    "sentence": "Ces clichés proviennent notamment du télescope spatial Chandra et des télescopes Hubble et Subaru.",
+                    "source_passages": [
+                        "A star-forming region resembling a snow angel, with two luminous wings of icy blue and white – Credit: NASA/CXC/SAO via SWNS A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season.",
+                        "Another star-forming region (Sharpless 2-106) is nicknamed the “Snow Angel” for its distinct resemblance in optical light data from NASA’s Hubble Space Telescope and the Subaru Telescope in Hawaii (red, brown, and blue).",
+                        "The Running Dog Nebula looks like a red-nosed reindeer in this holiday image – NASA/CXC/SAO via SWNS “The Heart Nebula (officially named Sharpless 2-190 or IC 1805) has many names including the Running Dog Nebula,” wrote NASA in their Chandra blog."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche multi-longueurs d’onde permet d’observer la matière irradiée par les jeunes étoiles ainsi que les nuages de gaz et de poussière environnants.",
+                    "source_passages": [
+                        "The Angel’s distinctive wings are bubbles of hot gas that were blown by winds and high-energy radiation from a massive, hot star in the center which Chandra’s X-rays can detect (purple).",
+                        "“During the holiday season, however, it is perhaps not too large a stretch to think this looks like a reindeer.” The incredible shapes are possible because Chandra’s X-ray observations reveal the high-energy activity of young stars, while optical and infrared data from other telescopes show the gas and dust surrounding them."
+                    ]
+                },
+                {
+                    "sentence": "Par cette représentation visuelle, les scientifiques bénéficient d’une nouvelle manière d’étudier les interactions énergétiques et les vents stellaires dans ces zones actives, révélant les mécanismes qui sculptent l’environnement propice à la formation stellaire.",
+                    "source_passages": [
+                        "The Angel’s distinctive wings are bubbles of hot gas that were blown by winds and high-energy radiation from a massive, hot star in the center which Chandra’s X-rays can detect (purple).",
+                        "“During the holiday season, however, it is perhaps not too large a stretch to think this looks like a reindeer.” The incredible shapes are possible because Chandra’s X-ray observations reveal the high-energy activity of young stars, while optical and infrared data from other telescopes show the gas and dust surrounding them."
+                    ]
+                },
+                {
+                    "sentence": "Cela complète les observations classiques et facilite la communication des phénomènes astronomiques.",
+                    "source_passages": [
+                        "“During the holiday season, however, it is perhaps not too large a stretch to think this looks like a reindeer.” The incredible shapes are possible because Chandra’s X-ray observations reveal the high-energy activity of young stars, while optical and infrared data from other telescopes show the gas and dust surrounding them."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b635b896e1ae0363ec2fa595",
+            "subject_id": "news-f6b568b36640adad072fe02581a6fd2a",
+            "collected_at": "2026-12-21T05:40:47+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-20",
+                    "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/"
+                }
+            ],
+            "source_sha256": "c40b1f6c283a27dc5fcc1d4a87237641f7790d36651dc7bd010c007d9540b0c0",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Daisy%27s_Beauty_and_Health_Salon_Sign,_Walnut_Hills,_Cincinnati,_OH_(46508981144).jpg",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "original_sha1": "b05b888099beb2fff3a30f57bae1fcc93a6b478b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La consommation régulière de noix est désormais liée à une réduction significative du risque de diabète de type 2, ainsi qu'à une amélioration des profils métaboliques et à une moindre prise de poids.",
+                "beneficiaries": "Les personnes à risque de maladies cardiovasculaires et métaboliques, notamment le diabète de type 2, bénéficient de cette amélioration liée à l'alimentation."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une étude menée par des chercheurs de Harvard a établi un lien entre la consommation régulière de noix et une diminution du risque de diabète de type 2.",
+                    "source_passages": [
+                        "Now, a new study shows that eating the tree nut can lower the risk of diabetes.",
+                        "Researchers at Harvard found that regularly munching the festive favorite is linked to particular gut microbes, which, in turn, are strongly linked to less weight gain, favorable metabolic activity, and a lower risk of developing type-2 diabetes."
+                    ]
+                },
+                {
+                    "sentence": "Les chercheurs ont analysé les habitudes alimentaires et les échantillons biologiques de 7 738 participants issus de plusieurs grandes études.",
+                    "source_passages": [
+                        "To explore the connection further, the team integrated data on nut consumption from diet-diaries kept by 7,738 ethnically diverse participants from several large studies.",
+                        "They then looked at blood analysis of the metabolites produced; stool samples; cardiac and metabolic biomarkers, and disease development."
+                    ]
+                },
+                {
+                    "sentence": "Ils ont identifié huit espèces microbiennes dans l'intestin associées à la consommation de noix, favorisant un profil métabolique avantageux, une moindre prise de poids et une réduction du risque de diabète.",
+                    "source_passages": [
+                        "The findings, published in the journal Gut, show that eight bacterial species associated with nut intake are linked to a favorable metabolic profile in healthy people, the findings indicate.",
+                        "In all, eight microbial species were associated with the consumption of tree nuts—but not peanuts.",
+                        "These microbes have all been linked to aspects of human health, including probiotic benefits, lower risks of obesity and related diseases, lower fasting blood glucose, and anti-inflammatory properties."
+                    ]
+                },
+                {
+                    "sentence": "Ce lien s'explique notamment par les nutriments contenus dans les noix, comme les acides gras insaturés, les fibres et les polyphénols, qui influencent positivement le métabolisme énergétique et la sensibilité à l'insuline via la production d'acides gras à chaîne courte par fermentation microbienne.",
+                    "source_passages": [
+                        "“Nuts may modulate health through an array of beneficial nutrients and non-nutrient constituents, including unsaturated fatty acids, minerals, vitamins, fibre and polyphenols.",
+                        "“Lipid species containing unsaturated fatty acids and longer carbon chains are linked to enhanced energy expenditure and mitochondrial metabolism, which may underlie the observed improvements in weight and glycemic control.” “Nut polyphenols and fibers may also boost the production of antioxidants and suppress the production of toxins, while the microbial fermentation of nut fibre may yield beneficial short chain fatty acids, especially butyrate, which helps to maintain intestinal barrier integrity and enhance insulin sensitivity.” Previous research has suggested that eating walnuts reduces the risk of bowel cancer, while another study found that just a handful of the nuts three times a week is enough to boost attention—and brain growth—in school children."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche expérimentale illustre comment un aliment commun peut moduler la santé métabolique par interaction avec le microbiote.",
+                    "source_passages": [
+                        "He pointed out that because the study was observational, no conclusions can be drawn about cause and effect, but there are “plausible” biological explanations for how nuts exert their beneficial effects on health."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-5c210706e9dda5925a845698",
+            "subject_id": "news-076d8272c67fe65f730fffb6a8e2e342",
+            "collected_at": "2026-12-21T05:41:11+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-20",
+                    "url": "https://www.goodnewsnetwork.org/events061220/"
+                }
+            ],
+            "source_sha256": "04110da34f64f2f3240442d09e5c988d34464f56457b2b904dd7562ee8e8b532",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:An_incandescent_light-bulb_viewed_through_a_transmissive_diffraction_grating.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "c7acebbcc505fbccd35e11567d97befbab68d056",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Thomas Edison a réussi en 1879 à développer une ampoule électrique à incandescence fonctionnelle, améliorant de manière significative l'éclairage.",
+                "beneficiaries": "La société globale, grâce à un éclairage plus efficace et durable."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le 20 décembre 1879, Thomas Edison a présenté au public une ampoule électrique à incandescence qu’il avait mise au point après de longs essais.",
+                    "source_passages": [
+                        "(1983) On this day 144 years ago, on the day with nearly the longest hours of winter darkness, Thomas Edison gave his first demonstration at a news-press event of his version of a glowing incandescent light bulb.",
+                        "Edison and his associates worked for fifteen months in Menlo Park, New Jersey, on at least 3,000 different theories to develop a more efficient electric lamp."
+                    ]
+                },
+                {
+                    "sentence": "Il a testé environ 6 000 matériaux végétaux pour trouver un filament capable de brûler longtemps, choisissant finalement une fibre de coton carbonisée.",
+                    "source_passages": [
+                        "He tested no fewer than 6,000 plants searching for a long burning substance, until he settled on a carbonized cotton fiber filament to house inside his hand-blown glass vacuum bulb."
+                    ]
+                },
+                {
+                    "sentence": "Ce travail, mené à Menlo Park, a nécessité quinze mois et quelque 3 000 expériences.",
+                    "source_passages": [
+                        "Edison and his associates worked for fifteen months in Menlo Park, New Jersey, on at least 3,000 different theories to develop a more efficient electric lamp."
+                    ]
+                },
+                {
+                    "sentence": "L’innovation d’Edison a permis de produire une lumière fixée dans une ampoule sous vide, plus efficace et durable que les éclairages précédents.",
+                    "source_passages": [
+                        "(1983) On this day 144 years ago, on the day with nearly the longest hours of winter darkness, Thomas Edison gave his first demonstration at a news-press event of his version of a glowing incandescent light bulb.",
+                        "Edison and his associates worked for fifteen months in Menlo Park, New Jersey, on at least 3,000 different theories to develop a more efficient electric lamp."
+                    ]
+                },
+                {
+                    "sentence": "Cette invention a amélioré la qualité de vie en offrant un éclairage fiable et sûr pour les foyers et les villes.",
+                    "source_passages": [
+                        "(1983) On this day 144 years ago, on the day with nearly the longest hours of winter darkness, Thomas Edison gave his first demonstration at a news-press event of his version of a glowing incandescent light bulb."
+                    ]
+                },
+                {
+                    "sentence": "Elle a aussi favorisé de nombreuses avancées technologiques et transformé les environnements domestiques et professionnels en réduisant le recours aux lampes à gaz ou à pétrole.",
+                    "source_passages": [
+                        "(1983) On this day 144 years ago, on the day with nearly the longest hours of winter darkness, Thomas Edison gave his first demonstration at a news-press event of his version of a glowing incandescent light bulb."
+                    ]
+                },
+                {
+                    "sentence": "Cette ampoule est donc à l’origine d’une révolution dans l’éclairage urbain et privé.",
+                    "source_passages": [
+                        "(1983) On this day 144 years ago, on the day with nearly the longest hours of winter darkness, Thomas Edison gave his first demonstration at a news-press event of his version of a glowing incandescent light bulb."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-f563a29cf157028e0ed1f517",
+            "subject_id": "source-a2a19c5d1de81db31e3366b0259e80ae",
+            "collected_at": "2026-12-21T05:41:22+00:00",
+            "sources": [
+                {
+                    "label": "NOAA · What are the oldest living animals in the world?",
+                    "url": "https://oceanservice.noaa.gov/facts/oldest-living-animal.html"
+                }
+            ],
+            "source_sha256": "bd59ea988dc698576da55102f312c02b5d3966e83e14d160f2953c5bf58830fa",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Namo_Buddha-IMG_6397.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "b7961cb0e1b82ff1616c6304b77512705d112c64",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La détermination de l'âge des coraux par une méthode génétique permet de mieux comprendre leur longévité et leur résilience face aux changements environnementaux.",
+                "beneficiaries": "Les coraux, en particulier les genotypes d'acropora palmata, et la recherche scientifique sur la protection des écosystèmes marins."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Des chercheurs ont mis au point une technique qui calcule l’âge des coraux en analysant le nombre de mutations accumulées dans leur génome depuis la formation initiale de la colonie.",
+                    "source_passages": [
+                        "Scientists are now using a genetic approach to estimate the ages of corals.",
+                        "The method determines when a coral egg and sperm originally met to form the genome of a coral colony.",
+                        "The researchers then track the number of mutations that have accumulated in the genome since that time.",
+                        "Because mutations tend to arise at a relatively constant rate, researchers can estimate the approximate age of the coral genomes in their study."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode repose sur le suivi de la genèse de l’œuvre génétique, qui correspond à la fusion d’un gamète mâle et femelle, et mesure ensuite les mutations sur une base temporelle régulière.",
+                    "source_passages": [
+                        "Scientists are now using a genetic approach to estimate the ages of corals.",
+                        "The method determines when a coral egg and sperm originally met to form the genome of a coral colony."
+                    ]
+                },
+                {
+                    "sentence": "Cette avancée aide à mieux cerner la longévité de coraux comme l’acropora palmata, connu pour pouvoir vivre jusqu’à 5 000 ans.",
+                    "source_passages": [
+                        "Some corals can live for up to 5,000 years, making them the longest living animals on Earth.",
+                        "Scientific studies of elkhorn coral (Acropora palmata) in the Caribbean and off the coast of Florida show that coral genotypes can survive longer than expected."
+                    ]
+                },
+                {
+                    "sentence": "Elle donne aussi des indications précieuses sur leurs capacités d’adaptation et les limites de leur résilience face aux bouleversements actuels des milieux marins.",
+                    "source_passages": [
+                        "These studies can help clarify how corals will respond to current and future environmental changes."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

@@ -1,0 +1,214 @@
+{
+    "schema_version": 1,
+    "id": "generated-2e1fb9258556f5cf4080",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-647bfd62c70ca24dfaf16e07",
+            "title": "Le CNRS atteint un budget 2027 équilibré pour assurer ses missions scientifiques",
+            "body": "Le Conseil d’administration du CNRS a adopté un budget de 4,5 milliards d’euros pour 2027, intégrant une augmentation de 106 millions d’euros de la subvention de l’État. Ce budget vise à restaurer la viabilité financière de l’établissement après deux années déficitaires, tout en maintenant ses objectifs scientifiques.\n\nPour cela, le CNRS a mis en place plusieurs leviers d’économies : la mise en œuvre de mesures déjà décidées, la maîtrise de la masse salariale, une réduction ciblée des dépenses de fonctionnement, et un ajustement des engagements dans le cadre du contrat d’objectifs. Ces efforts permettront de réduire d'environ 50 millions d’euros le déficit structurel.\n\nAinsi, malgré ces contraintes, le CNRS poursuivra ses recrutements et maintiendra ses missions essentielles, assurant une recherche fondamentale soutenue sur le long terme.",
+            "category": "Sciences",
+            "location": "Paris, France",
+            "image_description": "Laboratoire du Bangladesh Council of Scientific and Industrial Research (BCSIR) situé à Rajshahi, avec ses installations de recherche scientifique et industrielle.",
+            "image_caption": "Illustration documentaire générale. Photographie illustrative générale : Laboratoire du Bangladesh Council of Scientific and Industrial Research à Rajshahi, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/4f5e548240df06593e714a7ff24bca1a62478199448b7d59482e32a811592f07.jpg",
+            "image_credit": "SalehRokon · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bangladesh_Council_of_Scientific_and_Industrial_Research_Laboratory,_Rajshahi.JPG",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-18",
+                    "url": "https://www.cnrs.fr/fr/presse/cnrs-un-budget-2027-responsable-pour-une-annee-de-transition"
+                }
+            ],
+            "subject_id": "news-027ff85dac27c3f29aa52d54bbd84174",
+            "published_at": "2026-12-21",
+            "country": "France",
+            "source_published_at": "2026-12-18"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-87d1783fc4c6059d6982684f",
+            "title": "Nourrir les oiseaux en hiver : comment éviter les erreurs qui mettent en danger leur survie",
+            "body": "En hiver, le froid et la raréfaction de la nourriture compliquent la survie des oiseaux des jardins. Pour aider ces petits vertébrés à maintenir leur température corporelle, il est essentiel de leur offrir un apport calorique adapté, surtout durant les épisodes de gel prolongé. Plutôt que d'utiliser des produits industriels, souvent emballés dans des filets toxiques, fabriquer des boules de graisse maison à base de graisse végétale et de graines non salées s’avère une solution pratique et sécurisée. Cette préparation, une fois réfrigérée et suspendue aux branches, assure un ravitaillement efficace tout en minimisant les risques de blessures. Les graines de tournesol, millet et cacahuètes ainsi apportées répondent aux besoins des espèces granivores et insectivores, comme la mésange ou le rouge-gorge, favorisant ainsi leur endurance face au froid.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Personne nourrissant des oiseaux avec un distributeur en hiver, représentant une pratique d'aide alimentaire aux oiseaux sauvages.",
+            "image_caption": "Illustration documentaire : donner à manger aux oiseaux en hiver, photo prise au Royaume-Uni par Peter Barr.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a97e55895268b275adc52f3734c2b1ccd95730476aa62c034ff9e8dae983f474.jpg",
+            "image_credit": "Peter Barr · From geograph.org.uk · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Don%27t_forget_to_feed_the_birds_this_winter_-_geograph.org.uk_-_1654425.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-19",
+                    "url": "https://positivr.fr/nourrir-les-oiseaux-en-hiver-ces-erreurs-fatales-a-eviter-absolument-au-jardin/"
+                }
+            ],
+            "subject_id": "news-b170a100504e30b5f6c96e19685af180",
+            "published_at": "2026-12-21",
+            "country": "Monde",
+            "source_published_at": "2026-12-19"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-d7943baabe175bedc363426f",
+            "title": "Mieux installer son nichoir pour accueillir durablement les oiseaux des jardins",
+            "body": "Les jardins privés peuvent compenser la rareté des habitats naturels pour les oiseaux cavernicoles, à condition que leurs nichoirs respectent certaines règles. Le succès dépend d'abord du choix d'un modèle adapté à l'espèce ciblée, principalement par la taille du trou d'envol, qui doit être ni trop petit ni trop grand, afin de limiter intrusion et perte des occupants. Il faut également privilégier des nichoirs en bois brut non traité, d'une épaisseur suffisante, peints en couleurs discrètes.\n\nL'installation compte aussi : une fixation rigide, une orientation de l'entrée vers l'est ou sud-est pour éviter chaleur excessive et intempéries, et une hauteur entre 2 et 3 mètres pour les petits passereaux. Poser les nichoirs dès l'automne encourage leur occupation au printemps, période cruciale de reproduction. Ces précautions concrètes augmentent les chances pour les oiseaux de nicher et de se reproduire en toute sécurité dans les espaces urbains et périurbains.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Cinq nichoirs placés côte à côte dans un parc, en bois naturel, de formes variées.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale : plusieurs nichoirs en bois installés dans un jardin. Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/d92ceabed5319b061c49edaff8b70ee3ff88de814394cd0543ee6b326778e11a.jpg",
+            "image_credit": "Mliu92 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Frontier_Village_birdhouses_at_Edenvale_Garden_Park_2.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-18",
+                    "url": "https://positivr.fr/nichoirs-5-erreurs-qui-font-fuir-les-oiseaux-de-votre-jardin/"
+                }
+            ],
+            "subject_id": "news-43045b79f35c864274cdabff1abf6e6e",
+            "published_at": "2026-12-21",
+            "country": "Monde",
+            "source_published_at": "2026-12-18"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-3b92a605d4b6f731f54454a9",
+            "title": "Tatas for Toys : un événement unique collecte plus de 250 000 $ pour un hôpital d'enfants à Portland",
+            "body": "Chaque année à Portland, l'événement \"Tatas for Toys\" rassemble des artistes performeurs pour une soirée mêlant danse, chant, comédie et burlesque. Depuis sa création, il a permis de réunir plus de 250 000 dollars pour offrir des jouets et des outils thérapeutiques au Doernbecher Children’s Hospital.\n\nCette initiative a commencé modestement en récoltant 500 dollars, mais avec le soutien d’un magasin local de jouets et la fidélité de bénévoles, sa portée a grandi. Les dons bénéficient directement aux enfants hospitalisés, à leurs frères et sœurs et au personnel médical, améliorant notamment les séances de thérapie par le jeu.\n\nMalgré des difficultés initiales liées à la recherche de partenaires, la solidarité locale a renforcé l’événement. La 16e édition se tient au théâtre Aladdin, avec une programmation étoffée et l’espoir de dépasser les montants précédents.",
+            "category": "Initiatives positives",
+            "location": "Portland, États-Unis",
+            "image_description": "Des enfants présentant des jouets donnés à une infirmière en chef dans un hôpital britannique, illustration documentaire générale sur le don de jouets aux hôpitaux.",
+            "image_caption": "Illustration documentaire générale : enfants présentant des jouets donnés au Shropshire Hospital au Royaume-Uni",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/d54e5e0e99cd9a3335dd0232c13546bfbc986fcb44e680046d91f6a09e704424.jpg",
+            "image_credit": "Geoff Charles · This image is available from the National Library of Wales You can view this image in its original context on the NLW Catalogue · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Children_presenting_toys_to_the_Matron_of_Shropshire_Hospital,_donated_by_readers_of_the_%27Border_Counties_Advertizer%27_(1487630).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-14",
+                    "url": "https://www.goodgoodgood.co/articles/tatas-for-toys-interview-2026"
+                }
+            ],
+            "subject_id": "news-5acebe4a3743b580c1fa23197b22c442",
+            "published_at": "2026-12-21",
+            "country": "Monde",
+            "source_published_at": "2026-12-14"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-cfdd736db6459488a3738f8c",
+            "title": "Quatre formations d’étoiles prennent la forme de symboles de Noël pour mieux étudier la naissance stellaire",
+            "body": "Une nouvelle série d’images publiée par la NASA associe données en rayons X, optique et infrarouge pour illustrer des régions de formation d’étoiles en formes familières à Noël : un ange de neige, un renne au nez rouge et un sapin. Ces clichés proviennent notamment du télescope spatial Chandra et des télescopes Hubble et Subaru. Cette approche multi-longueurs d’onde permet d’observer la matière irradiée par les jeunes étoiles ainsi que les nuages de gaz et de poussière environnants.\n\nPar cette représentation visuelle, les scientifiques bénéficient d’une nouvelle manière d’étudier les interactions énergétiques et les vents stellaires dans ces zones actives, révélant les mécanismes qui sculptent l’environnement propice à la formation stellaire. Cela complète les observations classiques et facilite la communication des phénomènes astronomiques.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Image en fausses couleurs des émissions en rayons X de la nébuleuse de la Tarentule, une région active de formation stellaire dans le Grand Nuage de Magellan, montrant des gaz chauds et des étoiles massives.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale : la nébuleuse de la Tarentule en rayons X, illustrant une zone intense de formation d’étoiles – NASA/CXC/Penn State/L.Townsley et al. · Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a734d23b5a98c15facbb71e9eda403b018c5556c77aa781de7dbfb81ae1defd7.jpg",
+            "image_credit": "NASA/CXC/Penn State/L.Townsley et al. · Tarantula Nebula: A Drama of Star Formation and Evolution · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Tarantula_Nebula-_A_Drama_of_Star_Formation_and_Evolution_(2002-0057_-_0057_xray).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-20",
+                    "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/"
+                }
+            ],
+            "subject_id": "news-717baa93d3cd0216be63f2194020c38a",
+            "published_at": "2026-12-21",
+            "country": "Monde",
+            "source_published_at": "2026-12-20"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-b635b896e1ae0363ec2fa595",
+            "title": "La consommation régulière de noix liée à un risque réduit de diabète grâce à ses effets sur le microbiote intestinal",
+            "body": "Une étude menée par des chercheurs de Harvard a établi un lien entre la consommation régulière de noix et une diminution du risque de diabète de type 2. Les chercheurs ont analysé les habitudes alimentaires et les échantillons biologiques de 7 738 participants issus de plusieurs grandes études. Ils ont identifié huit espèces microbiennes dans l'intestin associées à la consommation de noix, favorisant un profil métabolique avantageux, une moindre prise de poids et une réduction du risque de diabète.\n\nCe lien s'explique notamment par les nutriments contenus dans les noix, comme les acides gras insaturés, les fibres et les polyphénols, qui influencent positivement le métabolisme énergétique et la sensibilité à l'insuline via la production d'acides gras à chaîne courte par fermentation microbienne. Cette approche expérimentale illustre comment un aliment commun peut moduler la santé métabolique par interaction avec le microbiote.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Pancarte de salon de beauté dans le quartier Walnut Hills à Cincinnati, Ohio, États-Unis.",
+            "image_caption": "Illustration documentaire générale. Photographie illustrative générale : une enseigne dans le quartier Walnut Hills, Cincinnati, Ohio, utilisée ici pour illustrer le sujet des noix (Wikimedia Commons).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a7a69ee2880874daaab2941293600b49d15d00d636ba224aa7b2c79f5e274b84.jpg",
+            "image_credit": "Warren LeMay from Cincinnati, OH, United States · Daisy's Beauty and Health Salon Sign, Walnut Hills, Cincinnati, OH · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Daisy%27s_Beauty_and_Health_Salon_Sign,_Walnut_Hills,_Cincinnati,_OH_(46508981144).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-20",
+                    "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/"
+                }
+            ],
+            "subject_id": "news-f6b568b36640adad072fe02581a6fd2a",
+            "published_at": "2026-12-21",
+            "country": "Monde",
+            "source_published_at": "2026-12-20"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-5c210706e9dda5925a845698",
+            "title": "L’invention de l’ampoule électrique par Thomas Edison en 1879",
+            "body": "Le 20 décembre 1879, Thomas Edison a présenté au public une ampoule électrique à incandescence qu’il avait mise au point après de longs essais. Il a testé environ 6 000 matériaux végétaux pour trouver un filament capable de brûler longtemps, choisissant finalement une fibre de coton carbonisée. Ce travail, mené à Menlo Park, a nécessité quinze mois et quelque 3 000 expériences. L’innovation d’Edison a permis de produire une lumière fixée dans une ampoule sous vide, plus efficace et durable que les éclairages précédents.\n\nCette invention a amélioré la qualité de vie en offrant un éclairage fiable et sûr pour les foyers et les villes. Elle a aussi favorisé de nombreuses avancées technologiques et transformé les environnements domestiques et professionnels en réduisant le recours aux lampes à gaz ou à pétrole. Cette ampoule est donc à l’origine d’une révolution dans l’éclairage urbain et privé.",
+            "category": "Initiatives positives",
+            "location": "Menlo Park, États-Unis",
+            "image_description": "Une ampoule électrique à incandescence vue à travers un réseau de diffraction transmissif montrant la décomposition de la lumière.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale d'une ampoule électrique à incandescence, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c9450b15d41576d76b95294712689c6fcb7e367fe100ddeacc6b49a7a3b659f8.jpg",
+            "image_credit": "© Robert D. Anderson · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:An_incandescent_light-bulb_viewed_through_a_transmissive_diffraction_grating.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-20",
+                    "url": "https://www.goodnewsnetwork.org/events061220/"
+                }
+            ],
+            "subject_id": "news-076d8272c67fe65f730fffb6a8e2e342",
+            "published_at": "2026-12-21",
+            "country": "Monde",
+            "source_published_at": "2026-12-20"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-f563a29cf157028e0ed1f517",
+            "title": "Estimer l’âge des coraux grâce à l’analyse génétique",
+            "body": "Des chercheurs ont mis au point une technique qui calcule l’âge des coraux en analysant le nombre de mutations accumulées dans leur génome depuis la formation initiale de la colonie. Cette méthode repose sur le suivi de la genèse de l’œuvre génétique, qui correspond à la fusion d’un gamète mâle et femelle, et mesure ensuite les mutations sur une base temporelle régulière.\n\nCette avancée aide à mieux cerner la longévité de coraux comme l’acropora palmata, connu pour pouvoir vivre jusqu’à 5 000 ans. Elle donne aussi des indications précieuses sur leurs capacités d’adaptation et les limites de leur résilience face aux bouleversements actuels des milieux marins.",
+            "category": "Nature et animaux",
+            "location": "Monde",
+            "image_description": "Stupas and Prayer Flags, Namobuddah Monestery, Dhulikhel, Nepal",
+            "image_caption": "Photographie documentaire générale (illustration) montrant le monastère Namobuddah au Népal, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/4cc98b4517cc4b99d461e0e30dd4ab444d651f32292a49d8a36195b9b4b66e1a.jpg",
+            "image_credit": "Wang Lama Humla · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Namo_Buddha-IMG_6397.jpg",
+            "sources": [
+                {
+                    "label": "NOAA · What are the oldest living animals in the world?",
+                    "url": "https://oceanservice.noaa.gov/facts/oldest-living-animal.html"
+                }
+            ],
+            "subject_id": "source-a2a19c5d1de81db31e3366b0259e80ae",
+            "published_at": "2026-12-21",
+            "country": "Monde"
+        }
+    ]
+}

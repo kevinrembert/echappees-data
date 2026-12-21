@@ -1,7 +1,19 @@
 {
     "schema_version": 1,
-    "version": "2026-12-20.fa60f9225dd85329",
+    "version": "2026-12-21.2e1fb9258556f5cf",
     "batches": [
+        {
+            "id": "generated-2e1fb9258556f5cf4080",
+            "version": "1",
+            "url": "batches/generated-2e1fb9258556f5cf4080.v1.json",
+            "count": 8,
+            "locations": [
+                "Paris, France",
+                "Monde",
+                "Portland, États-Unis",
+                "Menlo Park, États-Unis"
+            ]
+        },
         {
             "id": "generated-fa60f9225dd853292875",
             "version": "1",
