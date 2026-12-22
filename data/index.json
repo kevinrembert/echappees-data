@@ -1,7 +1,21 @@
 {
     "schema_version": 1,
-    "version": "2026-12-21.2e1fb9258556f5cf",
+    "version": "2026-12-22.5b572781e53f196f",
     "batches": [
+        {
+            "id": "generated-5b572781e53f196f2ee2",
+            "version": "1",
+            "url": "batches/generated-5b572781e53f196f2ee2.v1.json",
+            "count": 9,
+            "locations": [
+                "Monde",
+                "France",
+                "Canberra, Australie",
+                "Bogotá, Colombie",
+                "Lima, Ohio, États-Unis",
+                "Village-Neuf, France"
+            ]
+        },
         {
             "id": "generated-2e1fb9258556f5cf4080",
             "version": "1",

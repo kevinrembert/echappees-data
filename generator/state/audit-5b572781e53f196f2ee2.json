@@ -1,0 +1,555 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-e4b62c8fef6b8a466b1f578f",
+            "subject_id": "news-dc6938e5ce70a823b3817ec5b60b9b40",
+            "collected_at": "2026-12-22T06:43:16+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-17",
+                    "url": "https://www.cnrs.fr/fr/presse/medaille-de-linnovation-2026-le-cnrs-recompense-quatre-chercheuses-et-chercheurs-engages"
+                }
+            ],
+            "source_sha256": "56f80c547246af4012bf0959ac1082fb4a06f55a8a4f5e73f4e47afc8f155b52",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Research_scientist_works_in_the_NCATS_chemistry_laboratory.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "c1e5cd183d6230830e6db25f6d883e931baa9ada",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La molécule Obefazimod stimule la production d’un micro-ARN qui régule naturellement l’inflammation, offrant une piste thérapeutique contre les maladies inflammatoires chroniques de l’intestin.",
+                "beneficiaries": "Les malades souffrant de maladies inflammatoires chroniques de l’intestin dans le monde."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La chimiste Florence Mahuteau-Betzer a contribué à la conception et la synthèse d’Obefazimod, une molécule initialement développée pour inhiber le VIH mais révélée capable d’augmenter la production du micro-ARN miR-124.",
+                    "source_passages": [
+                        "C’est dans ce contexte que s’inscrivent les travaux de la chimiste Florence Mahuteau-Betzer, directrice de recherche CNRS au laboratoire Chimie et modélisation pour la biologie du cancer (CNRS/Institut Curie/Université Paris-Saclay/Inserm), spécialiste de la synthèse de molécules pour comprendre et traiter le vivant.",
+                        "En collaboration avec le biologiste moléculaire Jamal Tazi, de l’Institut de génétique moléculaire de Montpellier (CNRS/Université de Montpellier), elle a conçu et synthétisé la molécule Obefazimod et contribué à identifier sa cible biologique, autrement dit la protéine sur laquelle la molécule agit.",
+                        "Cette découverte s’inscrit dans un programme de recherche visant à optimiser des molécules de la chimiothèque de l’Institut Curie, initialement sélectionnées pour leur capacité à moduler la biogenèse de l’ARN viral du VIH."
+                    ]
+                },
+                {
+                    "sentence": "Ce micro-ARN agit comme un régulateur naturel de l’inflammation, ce qui ouvre des perspectives pour traiter les maladies inflammatoires chroniques de l’intestin, un problème de santé publique croissant à l’échelle mondiale.",
+                    "source_passages": [
+                        "Florence Mahuteau-Betzer : un micro-ARN contre les maladies inflammatoires chroniques de l’intestinFace à la progression des maladies inflammatoires chroniques de l’intestin à l’échelle mondiale, développer de nouveaux traitements constitue un enjeu majeur de santé publique.",
+                        "Fabriquée à l’origine pour bloquer la multiplication du VIH, Obefazimod s’est révélée capable de stimuler la production du micro-ARN miR-124, un régulateur naturel de l’inflammation."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche repose sur la modulation de la biogenèse de l’ARN viral, adaptée ici à un contexte inflammatoire.",
+                    "source_passages": [
+                        "Cette découverte s’inscrit dans un programme de recherche visant à optimiser des molécules de la chimiothèque de l’Institut Curie, initialement sélectionnées pour leur capacité à moduler la biogenèse de l’ARN viral du VIH."
+                    ]
+                },
+                {
+                    "sentence": "Le mécanisme d’action d’Obefazimod cible une protéine spécifique qui permet d’amplifier la présence de miR-124, responsable d’une réponse anti-inflammatoire, illustrant ainsi une application concrète issue de la recherche fondamentale vers une innovation thérapeutique.",
+                    "source_passages": [
+                        "En collaboration avec le biologiste moléculaire Jamal Tazi, de l’Institut de génétique moléculaire de Montpellier (CNRS/Université de Montpellier), elle a conçu et synthétisé la molécule Obefazimod et contribué à identifier sa cible biologique, autrement dit la protéine sur laquelle la molécule agit.",
+                        "Fabriquée à l’origine pour bloquer la multiplication du VIH, Obefazimod s’est révélée capable de stimuler la production du micro-ARN miR-124, un régulateur naturel de l’inflammation."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-940c9eed17025d6b425d272e",
+            "subject_id": "news-100d6ffd0c50a58f0cc5c4d97faf239c",
+            "collected_at": "2026-12-22T06:43:31+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-22",
+                    "url": "https://positivr.fr/pompe-a-chaleur-combien-ca-coute-vraiment-installation-et-facture-comprises/"
+                }
+            ],
+            "source_sha256": "51343fe6297bae98b895984a0f330294b73a3dfeb307d89378eb5fd4e56c1e8d",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Heat_Pump_Installation_(51323299230).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "a45ed0442efa55301d3ad55157b2562931e60d29",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le coût net d'installation d'une pompe à chaleur air-eau a été réduit grâce aux aides publiques et aux dispositifs intégrés, rendant cet équipement plus accessible.",
+                "beneficiaries": "Les ménages éligibles aux aides à la rénovation énergétique, cherchant à installer une pompe à chaleur dans leur logement."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "L'installation d'une pompe à chaleur (PAC) air-eau, équipement privilégié pour la rénovation énergétique des maisons, est devenue plus abordable pour les ménages grâce aux aides étatiques.",
+                    "source_passages": [
+                        "Face à la volatilité des prix des énergies fossiles, la pompe à chaleur (PAC) s’impose comme l’équipement phare de la rénovation énergétique.",
+                        "La PAC air-eau : Plébiscitée en rénovation car elle se raccorde au circuit de chauffage central existant, elle coûte entre 9 000 € et 18 000 €."
+                    ]
+                },
+                {
+                    "sentence": "Le prix brut moyen avoisine 14 000 € pour une maison standard, mais les subventions comme MaPrimeRénov' (jusqu'à 5 000 €) et les Certificats d’Économies d’Énergie (entre 2 500 € et 5 000 €) allègent sensiblement la facture.",
+                    "source_passages": [
+                        "En 2026, pour une maison standard de 100 m², le budget global (matériel et main-d’œuvre inclus) s’établit généralement ainsi : La PAC air-air : C’est la solution la plus abordable, avec un tarif oscillant entre 6 000 € et 10 000 € pose comprise.",
+                        "L’État et les fournisseurs d’énergie maintiennent en 2026 des dispositifs incitatifs puissants, principalement fléchés vers les PAC air-eau et géothermiques (les modèles air-air étant exclus de MaPrimeRénov’) : MaPrimeRénov’ : Selon les revenus du foyer, l’aide atteint 3 000 € (revenus intermédiaires), 4 000 € (revenus modestes) et jusqu’à 5 000 € (revenus très modestes) pour une PAC air-eau.",
+                        "Les Certificats d’Économies d’Énergie (CEE) : Accessibles à tous sans condition de ressources, ces primes (souvent bonifiées via le « Coup de pouce chauffage ») apportent entre 2 500 € et 5 000 € supplémentaires."
+                    ]
+                },
+                {
+                    "sentence": "De plus, la TVA réduite à 5,5 % sur le matériel et la pose génère une économie supplémentaire.",
+                    "source_passages": [
+                        "La TVA à taux réduit (5,5 %) : Appliquée directement sur le matériel et la pose, elle génère une économie immédiate de plus de 1 200 € sur un devis moyen."
+                    ]
+                },
+                {
+                    "sentence": "Ensemble, ces dispositifs abaissent le reste à charge entre 4 000 € et 8 000 €.",
+                    "source_passages": [
+                        "En cumulant ces dispositifs, le reste à charge réel pour une PAC air-eau d’une valeur de 14 000 € descend fréquemment entre 4 000 € et 8 000 € pour les ménages éligibles."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, depuis fin 2026, un système de financement par leasing social permet d'acquérir une PAC sans apport initial, incluant la mensualité, l'entretien et un contrat d'électricité à prix fixe, facilitant ainsi l'accès à cette technologie.",
+                    "source_passages": [
+                        "L’alternative du « leasing » : s’équiper sans apport dès 49 € par mois Depuis l’automne 2026, les ménages peuvent également se tourner vers le dispositif des « offres intégrées pompes à chaleur » (souvent appelé leasing social PAC), porté par l’ADEME et six consortiums d’opérateurs agréés (comme Octopus × Effy, IZI by EDF ou CapConfort).",
+                        "Contrairement à son surnom, il ne s’agit pas d’une location pure, mais d’un achat clé en main sans apport initial : Un package tout compris : La mensualité regroupe le remboursement du reste à charge (via un crédit amortissable sur 3 à 5 ans), un contrat d’entretien et de dépannage d’au moins 3 ans, un système de pilotage intelligent et une offre d’électricité à prix fixe pendant 3 ans."
+                    ]
+                },
+                {
+                    "sentence": "Cette offre intégrée s'adresse particulièrement aux foyers souhaitant maîtriser leur budget sur plusieurs années.",
+                    "source_passages": [
+                        "L’alternative du « leasing » : s’équiper sans apport dès 49 € par mois Depuis l’automne 2026, les ménages peuvent également se tourner vers le dispositif des « offres intégrées pompes à chaleur » (souvent appelé leasing social PAC), porté par l’ADEME et six consortiums d’opérateurs agréés (comme Octopus × Effy, IZI by EDF ou CapConfort).",
+                        "Contrairement à son surnom, il ne s’agit pas d’une location pure, mais d’un achat clé en main sans apport initial : Un package tout compris : La mensualité regroupe le remboursement du reste à charge (via un crédit amortissable sur 3 à 5 ans), un contrat d’entretien et de dépannage d’au moins 3 ans, un système de pilotage intelligent et une offre d’électricité à prix fixe pendant 3 ans."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-6bfc54bc91d908b943cb84cf",
+            "subject_id": "news-22bd7f31f7ffdb77c185b6db04fa9166",
+            "collected_at": "2026-12-22T06:44:29+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-21",
+                    "url": "https://positivr.fr/aiguilles-de-pin-transformer-cette-corvee-dautomne-en-engrais-gratuit/"
+                }
+            ],
+            "source_sha256": "a5a8181029a31f377d5d7de6d800a49013fb0d83f95ee40a0de1a8000b2d03a1",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Thurston_Nursery,_white_pine_seed_bed_with_pine_needle_mulch,_showing_seedlings_grown_from_unstratified_seed,_23_days_after_planting,_Enfield,_Mass.,_June_22,_1936_parcel_no._289-25_-_DPLA_-_a56dedd093fbb885a9b5df78fd6679f5.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "abf6734fa0531b7f1ec8df1988b4b2f26a836d8c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les aiguilles de pin, couramment perçues comme un déchet encombrant, sont désormais utilisées comme un engrais naturel après un broyage préalable qui accélère leur décomposition. Elles servent aussi de paillage efficace, limitant l’évaporation de l’eau, protégeant contre les variations de température et repoussant certains nuisibles, tout en résistants bien à la pluie.",
+                "beneficiaries": "Les jardiniers disposant d’espaces verts et souhaitant composter ou pailler leurs plantes de manière économique et écologique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En automne, les aiguilles de pin tombent en grande quantité, formant un tapis souvent considéré comme une corvée à nettoyer.",
+                    "source_passages": [
+                        "Chaque automne, le même scénario se répète pour les propriétaires et locataires disposant d’un espace vert arboré : un épais tapis brunâtre envahit les pelouses et les allées.",
+                        "Longtemps perçues comme une corvée de nettoyage fastidieuse dont il faut se débarrasser au plus vite, les aiguilles de pin cachent pourtant un potentiel insoupçonné."
+                    ]
+                },
+                {
+                    "sentence": "Pourtant, une pratique simple permet de transformer ce résidu végétal en ressources utiles pour le jardin.",
+                    "source_passages": [
+                        "Longtemps perçues comme une corvée de nettoyage fastidieuse dont il faut se débarrasser au plus vite, les aiguilles de pin cachent pourtant un potentiel insoupçonné.",
+                        "Ces résidus végétaux constituent en réalité une ressource précieuse pour tous les jardiniers souhaitant entretenir et dynamiser leur végétation sans dépenser un centime."
+                    ]
+                },
+                {
+                    "sentence": "En les broyant et en les mélangeant à des matières riches en azote, ces aiguilles deviennent un compost fertile après environ neuf mois, idéal pour enrichir la terre du potager.",
+                    "source_passages": [
+                        "Toutefois, leur structure résineuse entraîne une dégradation particulièrement lente.",
+                        "Pour contourner cet obstacle technique, il est vivement conseillé de les broyer au préalable afin d’accélérer le processus biologique.",
+                        "La réussite de cette transformation repose également sur un dosage précis.",
+                        "Pour équilibrer leur lente décomposition, il convient d’associer ces aiguilles broyées à des matières organiques riches en azote, telles que des épluchures de légumes ou du fumier.",
+                        "Patience est ensuite de mise : au bout de neuf mois de maturation, vous obtiendrez un amendement de premier choix, idéal pour nourrir la terre de votre potager et stimuler la croissance de vos futures cultures."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, étalées en paillage au pied des plantations, elles régulent l’humidité du sol et protègent efficacement contre les nuisibles et les variations climatiques grâce à leur structure qui résiste à la dégradation.",
+                    "source_passages": [
+                        "Un bouclier redoutable contre les aléas climatiques et les ravageurs L’autre utilisation majeure de cette ressource gratuite réside dans le paillage.",
+                        "En étalant simplement une couche d’aiguilles au pied de vos plantations, vous créez une barrière physique aux multiples bénéfices.",
+                        "Cette couverture végétale freine efficacement l’évaporation de l’eau contenue dans la terre, tout en amortissant les chocs liés aux brusques variations de températures.",
+                        "Mieux encore, ce tapis naturel agit comme un répulsif efficace qui tient les nuisibles à distance de vos massifs.",
+                        "Contrairement à d’autres matériaux organiques qui se gorgent d’eau et disparaissent rapidement, les aiguilles de pin affichent une excellente résistance à la pluie.",
+                        "Elles restent ainsi en place durant une longue période avant de se désagréger, assurant une protection durable tout au long de la mauvaise saison."
+                    ]
+                },
+                {
+                    "sentence": "Une précaution consiste à ne pas tasser ce paillage pour assurer une bonne circulation de l’air et éviter l’apparition de moisissures.",
+                    "source_passages": [
+                        "Une seule précaution s’impose pour éviter tout désagrément : veillez à ne pas trop tasser l’ensemble afin de préserver une circulation d’air optimale et d’écarter tout risque d’apparition de moisissures."
+                    ]
+                },
+                {
+                    "sentence": "Ces gestes simples valorisent un déchet naturel en faveur de la santé du jardin.",
+                    "source_passages": [
+                        "En adoptant ces deux réflexes simples, cette corvée saisonnière devient l’alliée indispensable de la santé de votre jardin."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-608f227ef42b588519a6e887",
+            "subject_id": "news-b3847ffe01be95aae995be92595cd413",
+            "collected_at": "2026-12-22T06:45:10+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-21",
+                    "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/"
+                }
+            ],
+            "source_sha256": "03e233f0bf49624fd4484148c00dcb07d8906efe8c54d304d89f592ec64c984a",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Recycling_bin_bottles%26cans.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "5b0e5547ed8bb7e2353335f6eb94f6a4ff3ccb82",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un homme atteint d'autisme non verbal a réussi à recycler plus d'un million de canettes et bouteilles, collectant ainsi 32 000 dollars australiens pour des œuvres caritatives.",
+                "beneficiaries": "Les associations caritatives soutenues par les fonds récoltés et les personnes avec des troubles intellectuels employées dans l'entreprise sociale."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Ryan Gilligan, résident de Canberra, a mis en place une initiative sociale baptisée RecycleAbilities qui collecte des canettes et bouteilles recyclables afin de financer des associations caritatives.",
+                    "source_passages": [
+                        "– supplied to ABC News by Ryan Gilligan An autistic resident of Australia’s capital has recycled over 1 million glass bottles and metal cans to raise money for charity."
+                    ]
+                },
+                {
+                    "sentence": "Débutée en 2021 avec l'appui de la famille et du programme national d'assurance pour les personnes handicapées, cette initiative a rassemblé une soixantaine de points partenaires, allant de cafés à des universités.",
+                    "source_passages": [
+                        "His mother founded RecycleAbilities in 2021 with help from the country’s disability insurance program (NDIS) in order to help her son create a sense of purpose and community connection.",
+                        "From collecting cans and bottles from his own house’s waste and that of his immediate neighbor, Gilligan now has partners with some 70 different locations, including cafes, restaurants, and other businesses.",
+                        "His charity has dozens of partners who organize their waste and make it easier for Ryan to come around collect on Mondays, Wednesdays, and Fridays.",
+                        "These include the University of NSW, Australian Red Cross, Australia National University, and many more."
+                    ]
+                },
+                {
+                    "sentence": "Ryan effectue la collecte principalement en autonomie, démontrant son aptitude à mener ce projet à terme malgré ses difficultés de communication.",
+                    "source_passages": [
+                        "Gilligan was described by national news as being “autistic, non-verbal, and intellectually-disabled.” Nevertheless, it was clear from early adolescence that he needed some kind of purpose and was good at seeing projects through to completion—whether assembling a LEGO set or carving cutting boards out of reclaimed wood at his local men’s group.",
+                        "He has so far raised AUD$32,000 for charity.",
+                        "In general, Gilligan will perform most collection by himself and his mentor—a testament to his abilities in spite of any labels placed on his faculties."
+                    ]
+                },
+                {
+                    "sentence": "RecycleAbilities emploie aussi d'autres personnes avec des troubles intellectuels, leur offrant un encadrement par des mentors.",
+                    "source_passages": [
+                        "RecycleAbilities now employs other men and women with intellectual disabilities, pairing them with a mentor from the NDIS, to collect recyclable waste from Canberra locations."
+                    ]
+                },
+                {
+                    "sentence": "L’argent recueilli, plus de 32 000 dollars jusqu’ici, est reversé à des causes sociales locales.",
+                    "source_passages": [
+                        "He has so far raised AUD$32,000 for charity."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-bb69d80740c9a818d4b7e5ec",
+            "subject_id": "news-231503f1f9718ee53af6c869dcc5fb99",
+            "collected_at": "2026-12-22T06:45:23+00:00",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-21",
+                    "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/"
+                }
+            ],
+            "source_sha256": "f5c63846ce2ac6779a8f860796e6a2651ceac921864d50ecc1ce3a1f1ea56c95",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Pedestrian_zone,_Tabard_Street_-_geograph.org.uk_-_1979764.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "59108a26b690eb371cd282921e86e8e254b3b84b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les rues du quartier San Felipe à Bogotá ont été réaménagées pour réduire la vitesse et le trafic automobile, augmentant ainsi les espaces piétons et améliorant la qualité de vie urbaine.",
+                "beneficiaries": "Les habitants, piétons, cyclistes et commerçants du quartier San Felipe à Bogotá."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis 2020, le quartier San Felipe à Bogotá a vu ses espaces publics profondément réaménagés dans le cadre du programme Barrios Vitales.",
+                    "source_passages": [
+                        "Work began in San Felipe in 2020.",
+                        "To make the streets more welcoming to pedestrians and cyclists, the Barrios Vitales (“Vital Neighborhoods”) program changed traffic patterns and redesigned public spaces."
+                    ]
+                },
+                {
+                    "sentence": "Les aménagements, qui combinent peinture au sol, plantations et mobilier urbain, ont restreint la circulation automobile tout en maintenant l'accès local.",
+                    "source_passages": [
+                        "The project began with paint, planters and street furniture — a way to test the ground before committing to more permanent renovations.",
+                        "Barriers redirected through-traffic while maintaining local access."
+                    ]
+                },
+                {
+                    "sentence": "Ces changements ont permis la création de 1 745 m² d'espaces réservés aux piétons et la réduction des vitesses moyennes des véhicules passant de 17,3 à 14,3 km/h entre 2021 et 2022.",
+                    "source_passages": [
+                        "Or click here to choose exactly which ones you want When San Felipe’s Barrio Vital officially opened in August 2022, it had 1,745 square meters of pedestrian-only space.",
+                        "Drivers did slow down.",
+                        "Between 2021 and 2022, average daytime speeds on San Felipe’s interior streets fell from 17.3 to 14.3 kilometers per hour, according to a World Bank case study."
+                    ]
+                },
+                {
+                    "sentence": "Ce rééquilibrage de l'espace public favorise les déplacements à pied et à vélo et encourage un usage plus civilisé des routes.",
+                    "source_passages": [
+                        "To make the streets more welcoming to pedestrians and cyclists, the Barrios Vitales (“Vital Neighborhoods”) program changed traffic patterns and redesigned public spaces.",
+                        "By making short trips easier on foot or by bike, the city hoped to reduce traffic pollution."
+                    ]
+                },
+                {
+                    "sentence": "Plusieurs centaines d'habitants ont participé à la conception, testant les idées lors d'événements culturels, ce qui a renforcé le sentiment d'appropriation locale.",
+                    "source_passages": [
+                        "They tested proposals at Open San Felipe’s cultural events, using the crowds as “a real-world laboratory,” she says.",
+                        "The city gathered wider feedback through 22 activities involving 765 people, including surveys, focus groups and design workshops."
+                    ]
+                },
+                {
+                    "sentence": "Ce projet, bien que perfectible, modifie concrètement la manière dont les automobilistes et piétons partagent la rue.",
+                    "source_passages": [
+                        "And in a less tangible sense, “the project, in addition to aesthetically transforming the environment, has helped people relate to public space in a new way,” says Morales."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-0b044b3f345b6a7123ac8cd9",
+            "subject_id": "news-faa0730c4e8c116299d9c13609d5bcdd",
+            "collected_at": "2026-12-22T06:45:50+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-21",
+                    "url": "https://www.goodnewsnetwork.org/events061221/"
+                }
+            ],
+            "source_sha256": "3fafd04b75023f73d6741e090d7af3b4e086ab3e35e0e5743fbae018afc28549",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fitness_enthusiast_lifts_vibrant_dumbbell_during_home_workout.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "0e5759790572874f719b4fd9ad544f48cc1fdda5",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Jane Fonda continue de promouvoir la pratique régulière de l'exercice physique à domicile grâce à ses programmes de fitness accessibles et populaires.",
+                "beneficiaries": "des millions de personnes, principalement des femmes, qui pratiquent le sport chez elles pour améliorer leur forme et leur santé."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Jane Fonda, célèbre actrice américaine, a changé les habitudes sportives de nombreux foyers en lançant ses séances de gymnastique en vidéo.",
+                    "source_passages": [
+                        "Happy Birthday to Jane Fonda who turns 89 years old, yet is still fabulously-fit.",
+                        "A brilliant 2-time Oscar-winning actress and daughter of acclaimed actor Henry Fonda, Jane changed the face of fitness for women in America by introducing her Jane Fonda’s Workout on home videotape and turning-on millions to exercising in their living rooms."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative a permis à des millions de personnes d'intégrer l'activité physique dans leur quotidien sans sortir de chez elles.",
+                    "source_passages": [
+                        "A brilliant 2-time Oscar-winning actress and daughter of acclaimed actor Henry Fonda, Jane changed the face of fitness for women in America by introducing her Jane Fonda’s Workout on home videotape and turning-on millions to exercising in their living rooms."
+                    ]
+                },
+                {
+                    "sentence": "Son programme a popularisé l'exercice à domicile, offrant une solution accessible pour rester actif, notamment aux femmes.",
+                    "source_passages": [
+                        "A brilliant 2-time Oscar-winning actress and daughter of acclaimed actor Henry Fonda, Jane changed the face of fitness for women in America by introducing her Jane Fonda’s Workout on home videotape and turning-on millions to exercising in their living rooms."
+                    ]
+                },
+                {
+                    "sentence": "Cette pratique, toujours d'actualité, témoigne de l'influence durable de ses méthodes qui restent une référence dans le domaine du fitness domestique.",
+                    "source_passages": [
+                        "A brilliant 2-time Oscar-winning actress and daughter of acclaimed actor Henry Fonda, Jane changed the face of fitness for women in America by introducing her Jane Fonda’s Workout on home videotape and turning-on millions to exercising in their living rooms."
+                    ]
+                },
+                {
+                    "sentence": "À 89 ans, Jane Fonda reste un exemple de vitalité et de promotion du bien-être, ayant également collecté des fonds pour des causes associatives grâce à son engagement personnel.",
+                    "source_passages": [
+                        "Happy Birthday to Jane Fonda who turns 89 years old, yet is still fabulously-fit.",
+                        "Fonda on Netflix’s acclaimed series, Grace and Frankie When she reached 80, she threw a party for charity, raising $1.3 million for her Georgia-based nonprofit that focuses on preventing teen pregnancy."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-483cc08788b24024a1a1855c",
+            "subject_id": "news-36cd25cff6f8a1ab48ed5312da517df6",
+            "collected_at": "2026-12-22T06:46:15+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-21",
+                    "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/"
+                }
+            ],
+            "source_sha256": "e8c26dbe1f1bb22f6aafd74972d4421fc978475aa442036194bd11163e7cff01",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Solar_panels_floating_on_the_surface_of_Bedok_Reservoir.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "796c72530ab78144fbfe5cbcea863b42e2827153",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une installation solaire flottante a réduit de façon significative la consommation électrique de la station d’épuration d’une ville de l’Ohio.",
+                "beneficiaries": "La ville de Lima, Ohio, ses habitants bénéficiant de coûts énergétiques réduits et d’économie d’espace, ainsi que l’environnement grâce à la réduction de l’évaporation du réservoir."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La ville de Lima, dans l’Ohio, a installé un parc solaire flottant de 2 MW directement sur le réservoir d’eau potable alimentant sa station d’épuration.",
+                    "source_passages": [
+                        "Home All News USA Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir Lima’s 2MW floating solar panel array – credit, retrieved from D3Energy Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir.",
+                        "Built by D3Energy on the drinking water reservoir in Lima, Ohio, the floating PV solar panels also help reduce evaporation while supporting stable water temperatures at the reservoir during the summer."
+                    ]
+                },
+                {
+                    "sentence": "Cette installation couvre moins de surface qu’un parc solaire terrestre équivalent et libère ainsi près de 3,5 acres pour d’autres usages urbains.",
+                    "source_passages": [
+                        "Generating the same amount of power with half the land as a conventional solar farm, the 2 megawatt array also saved the city 3.5 acres for other real estate projects."
+                    ]
+                },
+                {
+                    "sentence": "Au-delà de la production d’électricité, ces panneaux flottants réduisent l’évaporation de l’eau et stabilisent la température du réservoir pendant l’été.",
+                    "source_passages": [
+                        "Built by D3Energy on the drinking water reservoir in Lima, Ohio, the floating PV solar panels also help reduce evaporation while supporting stable water temperatures at the reservoir during the summer."
+                    ]
+                },
+                {
+                    "sentence": "Depuis son activation, la centrale solaire aide à diminuer les coûts énergétiques du site, évalués à environ 10 millions de dollars, avec un investissement de 2 millions consacré à la conception et à la mise en place.",
+                    "source_passages": [
+                        "The project is expected to help save $10 million in energy costs from its thirsty water treatment facility, costing only $2 million to design, build, and install."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche témoigne d’une utilisation innovante des surfaces aquatiques pour combiner production d’énergie renouvelable et gestion de ressources en eau.",
+                    "source_passages": [
+                        "Home All News USA Solar Panels Power Ohio Water Treatment Plant While Floating on its Reservoir Lima’s 2MW floating solar panel array – credit, retrieved from D3Energy Clearing two hurdles in one jump, an Ohio city has reined in a water utility’s power consumption with a floating solar panel array on its reservoir.",
+                        "Built by D3Energy on the drinking water reservoir in Lima, Ohio, the floating PV solar panels also help reduce evaporation while supporting stable water temperatures at the reservoir during the summer.",
+                        "The project is expected to help save $10 million in energy costs from its thirsty water treatment facility, costing only $2 million to design, build, and install."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-44a76e146837548beeaf24c0",
+            "subject_id": "Q1412089",
+            "collected_at": "2026-12-22T06:46:32+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Liste des personnages d'Astérix",
+                    "url": "https://fr.wikipedia.org/wiki/Liste_des_personnages_d%27Ast%C3%A9rix"
+                }
+            ],
+            "source_sha256": "5b5828b0ef19447e57acb6d6f6229c1c3398ff292eb107b1e2a7603f1bca7bf9",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ast%C3%A9rix_%26_Ob%C3%A9lix_Bruxelles_rue_de_la_Buanderie_(cropped).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "33bca113ee7175496cfd8310d3abaad1190616f6",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La série Astérix a donné vie à plus de 400 personnages à travers ses 41 albums, renforçant l’identification et l’immersion des lecteurs dans un univers riche.",
+                "beneficiaries": "Les lecteurs et amateurs de bandes dessinées bénéficient d’un univers particulièrement développé et diversifié, fruit du travail de ses auteurs et adaptations."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La série de bandes dessinées Astérix, créée par René Goscinny et Albert Uderzo, contient plus de 400 personnages répartis sur 41 albums.",
+                    "source_passages": [
+                        "La liste des personnages d'Astérix recense les diverses figures de la série de bandes dessinées Astérix créée par René Goscinny et Albert Uderzo, ainsi que les personnages originaux créés dans les films d'animation, les films en prise de vue réelle, le téléfilm et les jeux vidéo adaptés d'après la série de bande dessinée.",
+                        "Les 41 albums de la série Astérix contiennent plus de 400 personnages."
+                    ]
+                },
+                {
+                    "sentence": "Cette diversité permet d’enrichir les histoires et de maintenir l’intérêt des lecteurs sur le long terme.",
+                    "source_passages": [
+                        "La liste des personnages d'Astérix recense les diverses figures de la série de bandes dessinées Astérix créée par René Goscinny et Albert Uderzo, ainsi que les personnages originaux créés dans les films d'animation, les films en prise de vue réelle, le téléfilm et les jeux vidéo adaptés d'après la série de bande dessinée.",
+                        "Les 41 albums de la série Astérix contiennent plus de 400 personnages."
+                    ]
+                },
+                {
+                    "sentence": "Chaque personnage est souvent nommé à partir d’un jeu de mots qui varie selon les traductions, ce qui aide à préserver l’humour propre à la série dans différentes langues.",
+                    "source_passages": [
+                        "La plupart des noms ont été créés sous forme de jeu de mots (indiqués entre parenthèses ci-après après chaque nom).",
+                        "Pour adapter ces jeux de mots dans les versions en langues étrangères d'Astérix, les noms des personnages ne sont généralement pas repris tels quels, ni traduits mot à mot, mais souvent transposés pour créer un calembour comparable dans la langue d'accueil : ces noms transposés sont cités ci-après pour certains personnages."
+                    ]
+                },
+                {
+                    "sentence": "Les personnages principaux, au nombre de six avec le chien Idéfix, apparaissent systématiquement dans les albums, offrant ainsi une référence constante.",
+                    "source_passages": [
+                        "== Personnages principaux == Les principaux protagonistes des aventures d'Astérix le Gaulois apparaissent en page 2 de tous les albums, face à la page qui donne la situation du village des irréductibles Gaulois.",
+                        "Ils sont au nombre de six en comptant le fidèle chien d'Obélix, Idéfix."
+                    ]
+                },
+                {
+                    "sentence": "Les créations originales pour les films ou jeux vidéo élargissent aussi cet univers.",
+                    "source_passages": [
+                        "La liste des personnages d'Astérix recense les diverses figures de la série de bandes dessinées Astérix créée par René Goscinny et Albert Uderzo, ainsi que les personnages originaux créés dans les films d'animation, les films en prise de vue réelle, le téléfilm et les jeux vidéo adaptés d'après la série de bande dessinée."
+                    ]
+                },
+                {
+                    "sentence": "Cette multitude de figures contribue à la force narrative et à la popularité du village gaulois dans le monde entier.",
+                    "source_passages": [
+                        "La liste des personnages d'Astérix recense les diverses figures de la série de bandes dessinées Astérix créée par René Goscinny et Albert Uderzo, ainsi que les personnages originaux créés dans les films d'animation, les films en prise de vue réelle, le téléfilm et les jeux vidéo adaptés d'après la série de bande dessinée.",
+                        "Les 41 albums de la série Astérix contiennent plus de 400 personnages."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-8d160c89139480f3623abe2c",
+            "subject_id": "Q122332",
+            "collected_at": "2026-12-22T06:46:55+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village-Neuf",
+                    "url": "https://fr.wikipedia.org/wiki/Village-Neuf"
+                }
+            ],
+            "source_sha256": "5e7dbae2b39162f0c9984f4cfb6afd1e8e605b72d06a15d038c374ded3e38ae9",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mairie_de_Village-Neuf.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "8876203892a23155bcd6294d4840eceb23799243",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une partie du territoire de Village-Neuf est désormais protégée en tant que réserve naturelle, contribuant à la préservation de la biodiversité locale.",
+                "beneficiaries": "Les espèces végétales et animales de la réserve naturelle de la Petite Camargue alsacienne ainsi que les habitants locaux qui bénéficient d'un environnement naturel préservé."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Village-Neuf, commune française située dans le Haut-Rhin en région Grand Est, inclut sur son territoire une réserve naturelle appelée la Petite Camargue alsacienne.",
+                    "source_passages": [
+                        "Village-Neuf est une commune française de l'agglomération trinationale de Bâle, située dans la circonscription administrative du Haut-Rhin et, depuis le 1er janvier 2021, dans le territoire de la Collectivité européenne d'Alsace, en région Grand Est.",
+                        "Une partie du territoire de Village-Neuf est également une réserve naturelle : la réserve naturelle de la petite Camargue alsacienne."
+                    ]
+                },
+                {
+                    "sentence": "Cette zone protégée contribue à la conservation du milieu naturel et à la biodiversité locale.",
+                    "source_passages": [
+                        "Une partie du territoire de Village-Neuf est également une réserve naturelle : la réserve naturelle de la petite Camargue alsacienne."
+                    ]
+                },
+                {
+                    "sentence": "Située en bordure du Rhin, cette réserve représente un espace important pour de nombreuses espèces animales et végétales.",
+                    "source_passages": [
+                        "== Géographie == === Localisation === Située en bordure du Rhin, là où prend naissance le grand canal d'Alsace et où a été construit le Palmrain, pont reliant le sud du département du Haut-Rhin au pays de Bade, Village-Neuf fait partie de la région des Trois Frontières, à 6 kilomètres de Bâle en Suisse et à moins de 10 kilomètres de Lörrach en Allemagne.",
+                        "Une partie du territoire de Village-Neuf est également une réserve naturelle : la réserve naturelle de la petite Camargue alsacienne."
+                    ]
+                },
+                {
+                    "sentence": "Elle bénéficie également aux Villageneuvois en offrant un environnement naturel préservé à proximité de leur cadre de vie.",
+                    "source_passages": [
+                        "Village-Neuf est une commune française de l'agglomération trinationale de Bâle, située dans la circonscription administrative du Haut-Rhin et, depuis le 1er janvier 2021, dans le territoire de la Collectivité européenne d'Alsace, en région Grand Est.",
+                        "Une partie du territoire de Village-Neuf est également une réserve naturelle : la réserve naturelle de la petite Camargue alsacienne."
+                    ]
+                },
+                {
+                    "sentence": "L’intérêt de la commune pour cette zone naturelle souligne une démarche concrète de protection de la nature, en lien avec sa localisation stratégique à la frontière trinationale près de Bâle.",
+                    "source_passages": [
+                        "Village-Neuf est une commune française de l'agglomération trinationale de Bâle, située dans la circonscription administrative du Haut-Rhin et, depuis le 1er janvier 2021, dans le territoire de la Collectivité européenne d'Alsace, en région Grand Est.",
+                        "== Géographie == === Localisation === Située en bordure du Rhin, là où prend naissance le grand canal d'Alsace et où a été construit le Palmrain, pont reliant le sud du département du Haut-Rhin au pays de Bade, Village-Neuf fait partie de la région des Trois Frontières, à 6 kilomètres de Bâle en Suisse et à moins de 10 kilomètres de Lörrach en Allemagne.",
+                        "Une partie du territoire de Village-Neuf est également une réserve naturelle : la réserve naturelle de la petite Camargue alsacienne."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

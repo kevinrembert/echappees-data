@@ -1,0 +1,239 @@
+{
+    "schema_version": 1,
+    "id": "generated-5b572781e53f196f2ee2",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-e4b62c8fef6b8a466b1f578f",
+            "title": "Une molécule innovante stimule un régulateur naturel contre l’inflammation intestinale",
+            "body": "La chimiste Florence Mahuteau-Betzer a contribué à la conception et la synthèse d’Obefazimod, une molécule initialement développée pour inhiber le VIH mais révélée capable d’augmenter la production du micro-ARN miR-124. Ce micro-ARN agit comme un régulateur naturel de l’inflammation, ce qui ouvre des perspectives pour traiter les maladies inflammatoires chroniques de l’intestin, un problème de santé publique croissant à l’échelle mondiale.\n\nCette approche repose sur la modulation de la biogenèse de l’ARN viral, adaptée ici à un contexte inflammatoire. Le mécanisme d’action d’Obefazimod cible une protéine spécifique qui permet d’amplifier la présence de miR-124, responsable d’une réponse anti-inflammatoire, illustrant ainsi une application concrète issue de la recherche fondamentale vers une innovation thérapeutique.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Scientifique travaillant en laboratoire de chimie sur la synthèse et l'étude de molécules.",
+            "image_caption": "Photographie documentaire générale d’une chercheuse en laboratoire de chimie, illustration du travail scientifique en innovation. Crédit : National Center for Advancing Translational Sciences, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/1f6765897ee69c8219ba19a3c1d8e33a39735d1c2b8f3b5cc5fc1a97fef3919a.jpg",
+            "image_credit": "National Center for Advancing Translational Sciences from Bethesda, MD · Flickr · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Research_scientist_works_in_the_NCATS_chemistry_laboratory.jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-17",
+                    "url": "https://www.cnrs.fr/fr/presse/medaille-de-linnovation-2026-le-cnrs-recompense-quatre-chercheuses-et-chercheurs-engages"
+                }
+            ],
+            "subject_id": "news-dc6938e5ce70a823b3817ec5b60b9b40",
+            "published_at": "2026-12-22",
+            "country": "Monde",
+            "source_published_at": "2026-12-17"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-940c9eed17025d6b425d272e",
+            "title": "Pompes à chaleur : le vrai coût pour les ménages après aides et offres récentes",
+            "body": "L'installation d'une pompe à chaleur (PAC) air-eau, équipement privilégié pour la rénovation énergétique des maisons, est devenue plus abordable pour les ménages grâce aux aides étatiques. Le prix brut moyen avoisine 14 000 € pour une maison standard, mais les subventions comme MaPrimeRénov' (jusqu'à 5 000 €) et les Certificats d’Économies d’Énergie (entre 2 500 € et 5 000 €) allègent sensiblement la facture. De plus, la TVA réduite à 5,5 % sur le matériel et la pose génère une économie supplémentaire. Ensemble, ces dispositifs abaissent le reste à charge entre 4 000 € et 8 000 €.\n\nPar ailleurs, depuis fin 2026, un système de financement par leasing social permet d'acquérir une PAC sans apport initial, incluant la mensualité, l'entretien et un contrat d'électricité à prix fixe, facilitant ainsi l'accès à cette technologie. Cette offre intégrée s'adresse particulièrement aux foyers souhaitant maîtriser leur budget sur plusieurs années.",
+            "category": "Initiatives positives",
+            "location": "France",
+            "image_description": "Installation d'une pompe à chaleur extérieure sur une façade, illustration d'une unité condensatrice avec compresseur visible.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale d'une installation de pompe à chaleur, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/240ecf7870170a4d885a95426960b4fb5defe766abc7f8c9d25beb44e076ed99.jpg",
+            "image_credit": "Vernon Air Conditioning, Plumbing & Electrical Services · Heat Pump Installation · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Heat_Pump_Installation_(51323299230).jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-22",
+                    "url": "https://positivr.fr/pompe-a-chaleur-combien-ca-coute-vraiment-installation-et-facture-comprises/"
+                }
+            ],
+            "subject_id": "news-100d6ffd0c50a58f0cc5c4d97faf239c",
+            "published_at": "2026-12-22",
+            "country": "France",
+            "source_published_at": "2026-12-22"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-6bfc54bc91d908b943cb84cf",
+            "title": "Réhabilitation des aiguilles de pin : un engrais et paillage pratique pour les jardiniers",
+            "body": "En automne, les aiguilles de pin tombent en grande quantité, formant un tapis souvent considéré comme une corvée à nettoyer. Pourtant, une pratique simple permet de transformer ce résidu végétal en ressources utiles pour le jardin.\n\nEn les broyant et en les mélangeant à des matières riches en azote, ces aiguilles deviennent un compost fertile après environ neuf mois, idéal pour enrichir la terre du potager. Par ailleurs, étalées en paillage au pied des plantations, elles régulent l’humidité du sol et protègent efficacement contre les nuisibles et les variations climatiques grâce à leur structure qui résiste à la dégradation.\n\nUne précaution consiste à ne pas tasser ce paillage pour assurer une bonne circulation de l’air et éviter l’apparition de moisissures. Ces gestes simples valorisent un déchet naturel en faveur de la santé du jardin.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Semis de jeunes pins blancs avec un paillage d’aiguilles de pin dans une pépinière à Enfield, Massachusetts, en 1936.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale montrant une pépinière avec des semis de pins blancs protégés par un paillage d’aiguilles, prise à Enfield, Massachusetts en 1936.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5c7f571c77c3c1be02643d068eb2b3182ac5c17a4c49953a5dae59af793e264e.jpg",
+            "image_credit": "Massachusetts. Metropolitan District Water Supply Commission, Pike, Stuart D., 1910-1978, Pike, Stuart D., 1910-1978 · File URL IIIF manifest Catalog record · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Thurston_Nursery,_white_pine_seed_bed_with_pine_needle_mulch,_showing_seedlings_grown_from_unstratified_seed,_23_days_after_planting,_Enfield,_Mass.,_June_22,_1936_parcel_no._289-25_-_DPLA_-_a56dedd093fbb885a9b5df78fd6679f5.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-21",
+                    "url": "https://positivr.fr/aiguilles-de-pin-transformer-cette-corvee-dautomne-en-engrais-gratuit/"
+                }
+            ],
+            "subject_id": "news-22bd7f31f7ffdb77c185b6db04fa9166",
+            "published_at": "2026-12-22",
+            "country": "Monde",
+            "source_published_at": "2026-12-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-608f227ef42b588519a6e887",
+            "title": "Un homme autiste non verbal mobilise le recyclage pour financer des œuvres caritatives à Canberra",
+            "body": "Ryan Gilligan, résident de Canberra, a mis en place une initiative sociale baptisée RecycleAbilities qui collecte des canettes et bouteilles recyclables afin de financer des associations caritatives.\n\nDébutée en 2021 avec l'appui de la famille et du programme national d'assurance pour les personnes handicapées, cette initiative a rassemblé une soixantaine de points partenaires, allant de cafés à des universités. Ryan effectue la collecte principalement en autonomie, démontrant son aptitude à mener ce projet à terme malgré ses difficultés de communication.\n\nRecycleAbilities emploie aussi d'autres personnes avec des troubles intellectuels, leur offrant un encadrement par des mentors. L’argent recueilli, plus de 32 000 dollars jusqu’ici, est reversé à des causes sociales locales.",
+            "category": "Initiatives positives",
+            "location": "Canberra, Australie",
+            "image_description": "Un bac de recyclage pour bouteilles et canettes dans un parc du nord de la Californie, photo prise en novembre 2007.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale d’un bac de recyclage pour canettes et bouteilles. Source Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/01ce37a1625d6a249d2e35007d641633a6ca8d35bd283c3b82ffeaef2a1110f8.jpg",
+            "image_credit": "The original uploader was J.smith at English Wikipedia. · Transferred from en.wikipedia to Commons by J.smith using CommonsHelper. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Recycling_bin_bottles%26cans.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-21",
+                    "url": "https://www.goodnewsnetwork.org/non-verbal-autist-recycles-1-million-cans-and-bottles-raising-32k-for-charity/"
+                }
+            ],
+            "subject_id": "news-b3847ffe01be95aae995be92595cd413",
+            "published_at": "2026-12-22",
+            "country": "Monde",
+            "source_published_at": "2026-12-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-bb69d80740c9a818d4b7e5ec",
+            "title": "Bogotá transforme le quartier San Felipe en favorisant les piétons grâce à la peinture et aux plantes",
+            "body": "Depuis 2020, le quartier San Felipe à Bogotá a vu ses espaces publics profondément réaménagés dans le cadre du programme Barrios Vitales. Les aménagements, qui combinent peinture au sol, plantations et mobilier urbain, ont restreint la circulation automobile tout en maintenant l'accès local. Ces changements ont permis la création de 1 745 m² d'espaces réservés aux piétons et la réduction des vitesses moyennes des véhicules passant de 17,3 à 14,3 km/h entre 2021 et 2022.\n\nCe rééquilibrage de l'espace public favorise les déplacements à pied et à vélo et encourage un usage plus civilisé des routes. Plusieurs centaines d'habitants ont participé à la conception, testant les idées lors d'événements culturels, ce qui a renforcé le sentiment d'appropriation locale. Ce projet, bien que perfectible, modifie concrètement la manière dont les automobilistes et piétons partagent la rue.",
+            "category": "Initiatives positives",
+            "location": "Bogotá, Colombie",
+            "image_description": "Zone piétonne sur Tabard Street, illustrant un espace de rue aménagé pour les piétons avec mobilier urbain et plantations.",
+            "image_caption": "Illustration documentaire générale. Photographie illustrative documentaire générale d'une zone piétonne, Tabard Street, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/fa521d8cb9c6ec74433cd91e0ff9479f1b17c16858b0f91a4730d815b9c26474.jpg",
+            "image_credit": "Stephen Craven · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Pedestrian_zone,_Tabard_Street_-_geograph.org.uk_-_1979764.jpg",
+            "sources": [
+                {
+                    "label": "Reasons to be Cheerful · publié le 2026-12-21",
+                    "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/"
+                }
+            ],
+            "subject_id": "news-231503f1f9718ee53af6c869dcc5fb99",
+            "published_at": "2026-12-22",
+            "country": "Monde",
+            "source_published_at": "2026-12-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-0b044b3f345b6a7123ac8cd9",
+            "title": "Jane Fonda et la démocratisation du fitness à domicile depuis plusieurs décennies",
+            "body": "Jane Fonda, célèbre actrice américaine, a changé les habitudes sportives de nombreux foyers en lançant ses séances de gymnastique en vidéo. Cette initiative a permis à des millions de personnes d'intégrer l'activité physique dans leur quotidien sans sortir de chez elles.\n\nSon programme a popularisé l'exercice à domicile, offrant une solution accessible pour rester actif, notamment aux femmes. Cette pratique, toujours d'actualité, témoigne de l'influence durable de ses méthodes qui restent une référence dans le domaine du fitness domestique.\n\nÀ 89 ans, Jane Fonda reste un exemple de vitalité et de promotion du bien-être, ayant également collecté des fonds pour des causes associatives grâce à son engagement personnel.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Une passionnée de fitness soulève un haltère coloré lors d’un entraînement à domicile.",
+            "image_caption": "Photographie documentaire générale d'une personne pratiquant le fitness à domicile, illustration du sujet abordé.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/81815a8f6a17da90fd36160df0a4c7a3c7f2b3c4cea1c4aa9ed0ce17614b42e7.jpg",
+            "image_credit": "Shixart1985 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fitness_enthusiast_lifts_vibrant_dumbbell_during_home_workout.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-21",
+                    "url": "https://www.goodnewsnetwork.org/events061221/"
+                }
+            ],
+            "subject_id": "news-faa0730c4e8c116299d9c13609d5bcdd",
+            "published_at": "2026-12-22",
+            "country": "Monde",
+            "source_published_at": "2026-12-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-483cc08788b24024a1a1855c",
+            "title": "À Lima (Ohio), des panneaux solaires flottants font baisser la consommation électrique d’une station d’épuration",
+            "body": "La ville de Lima, dans l’Ohio, a installé un parc solaire flottant de 2 MW directement sur le réservoir d’eau potable alimentant sa station d’épuration. Cette installation couvre moins de surface qu’un parc solaire terrestre équivalent et libère ainsi près de 3,5 acres pour d’autres usages urbains. \n\nAu-delà de la production d’électricité, ces panneaux flottants réduisent l’évaporation de l’eau et stabilisent la température du réservoir pendant l’été. Depuis son activation, la centrale solaire aide à diminuer les coûts énergétiques du site, évalués à environ 10 millions de dollars, avec un investissement de 2 millions consacré à la conception et à la mise en place.\n\nCette approche témoigne d’une utilisation innovante des surfaces aquatiques pour combiner production d’énergie renouvelable et gestion de ressources en eau.",
+            "category": "Initiatives positives",
+            "location": "Lima, Ohio, États-Unis",
+            "image_description": "Panneaux solaires flottant à la surface du réservoir de Bedok.",
+            "image_caption": "Photographie documentaire générale : panneaux solaires flottant sur Bedok Reservoir, illustration de parcs solaires flottants similaires.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/f4f67f0082f42bc325cdcce26d06b402f0c396751b50614c8b8eb570cc9837be.jpg",
+            "image_credit": "Wzhkevin · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Solar_panels_floating_on_the_surface_of_Bedok_Reservoir.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-21",
+                    "url": "https://www.goodnewsnetwork.org/solar-panels-power-ohio-water-treatment-plant-while-floating-on-its-reservoir/"
+                }
+            ],
+            "subject_id": "news-36cd25cff6f8a1ab48ed5312da517df6",
+            "published_at": "2026-12-22",
+            "country": "Monde",
+            "source_published_at": "2026-12-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-44a76e146837548beeaf24c0",
+            "title": "La richesse des personnages dans la série Astérix",
+            "body": "La série de bandes dessinées Astérix, créée par René Goscinny et Albert Uderzo, contient plus de 400 personnages répartis sur 41 albums. Cette diversité permet d’enrichir les histoires et de maintenir l’intérêt des lecteurs sur le long terme. Chaque personnage est souvent nommé à partir d’un jeu de mots qui varie selon les traductions, ce qui aide à préserver l’humour propre à la série dans différentes langues.\n\nLes personnages principaux, au nombre de six avec le chien Idéfix, apparaissent systématiquement dans les albums, offrant ainsi une référence constante. Les créations originales pour les films ou jeux vidéo élargissent aussi cet univers. Cette multitude de figures contribue à la force narrative et à la popularité du village gaulois dans le monde entier.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Une fresque murale montrant les personnages d’Astérix et Obélix, réalisée à Bruxelles sur la rue de la Buanderie.",
+            "image_caption": "Illustration générale : fresque murale reprenant les personnages d’Astérix et Obélix à Bruxelles, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/53681368b2b721ef3176bd829a3c0a0ad4efd5cb2cad7eb5e859c97a7a125bc0.jpg",
+            "image_credit": "Lin Mei · originally posted to Flickr as New without information · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ast%C3%A9rix_%26_Ob%C3%A9lix_Bruxelles_rue_de_la_Buanderie_(cropped).jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Liste des personnages d'Astérix",
+                    "url": "https://fr.wikipedia.org/wiki/Liste_des_personnages_d%27Ast%C3%A9rix"
+                }
+            ],
+            "subject_id": "Q1412089",
+            "published_at": "2026-12-22",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-8d160c89139480f3623abe2c",
+            "title": "La Petite Camargue alsacienne à Village-Neuf, un espace naturel protégé",
+            "body": "Village-Neuf, commune française située dans le Haut-Rhin en région Grand Est, inclut sur son territoire une réserve naturelle appelée la Petite Camargue alsacienne. Cette zone protégée contribue à la conservation du milieu naturel et à la biodiversité locale. \n\nSituée en bordure du Rhin, cette réserve représente un espace important pour de nombreuses espèces animales et végétales. Elle bénéficie également aux Villageneuvois en offrant un environnement naturel préservé à proximité de leur cadre de vie. \n\nL’intérêt de la commune pour cette zone naturelle souligne une démarche concrète de protection de la nature, en lien avec sa localisation stratégique à la frontière trinationale près de Bâle.",
+            "category": "Nature et animaux",
+            "location": "Village-Neuf, France",
+            "image_description": "Façade moderne de la mairie de Village-Neuf, construite en briques avec des fenêtres rectangulaires.",
+            "image_caption": "Photo documentaire générale : la mairie de Village-Neuf illustre la commune où se trouve la réserve naturelle de la Petite Camargue alsacienne.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/119a608b53b0161814139ef62cbc764400c6734757332d43fbd93c98cd5b40a5.jpg",
+            "image_credit": "Arnaud Ginther · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mairie_de_Village-Neuf.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village-Neuf",
+                    "url": "https://fr.wikipedia.org/wiki/Village-Neuf"
+                }
+            ],
+            "subject_id": "Q122332",
+            "published_at": "2026-12-22",
+            "country": "France"
+        }
+    ]
+}
