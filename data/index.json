@@ -1,7 +1,18 @@
 {
     "schema_version": 1,
-    "version": "2026-12-22.5b572781e53f196f",
+    "version": "2026-12-23.12b12809e2d971db",
     "batches": [
+        {
+            "id": "generated-12b12809e2d971db857f",
+            "version": "1",
+            "url": "batches/generated-12b12809e2d971db857f.v1.json",
+            "count": 7,
+            "locations": [
+                "Antarctique de l’Est, Antarctique",
+                "Monde",
+                "Paris, France"
+            ]
+        },
         {
             "id": "generated-5b572781e53f196f2ee2",
             "version": "1",

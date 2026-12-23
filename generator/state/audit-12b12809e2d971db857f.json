@@ -1,0 +1,460 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-7565aa466aacef2182db3e42",
+            "subject_id": "news-dd32b5b938a28b2bc4e0e2ba281b5c4e",
+            "collected_at": "2026-12-23T05:59:33+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-17",
+                    "url": "https://www.cnrs.fr/fr/presse/les-bulles-dair-de-lantarctique-revelent-un-decalage-de-500-ans-entre-les-pics-de"
+                }
+            ],
+            "source_sha256": "9cb9aa14695486c37dcba689c36ee82e8ce27ac20787f6c7232de23b1492a9a3",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Temperature-change-and-carbon-dioxide-change-measured-from-the-EPICA-Dome-C-ice-core-in-Antarctica-v2.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "2321770900bbdacd905708bebaab1e4c2443466c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une recherche a démontré un décalage d'environ 500 ans entre les pics de température enregistrés en Antarctique et les pics de concentration atmosphérique de CO₂ durant les grandes déglaciations passées.",
+                "beneficiaries": "Les connaissances scientifiques sur les interactions entre climat et cycles du carbone, enrichissant la compréhension des réservoirs naturels et de leur réaction au réchauffement."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Des scientifiques ont analysé les bulles d'air piégées dans la carotte de glace EPICA Dome C, en Antarctique de l’Est, pour étudier le climat des 800 000 dernières années.",
+                    "source_passages": [
+                        "Crédit : FROID -A +A Contact(s) Estelle Torgue Amaëlle Landais Émilie Capron Etienne Legrain Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Télécharger le communiqué de presse (515.15 Ko) Climat Les bulles d'air de l'Antarctique révèlent un décalage de 500 ans entre les pics de température et CO₂ au cours des réchauffements du passé 21 décembre 2026 Environnement -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Lors des grandes déglaciations du passé, environ 500 ans se sont écoulés entre le pic de température en Antarctique et le pic de concentration atmosphérique de CO₂.",
+                        "Menés à partir de la carotte de glace EPICA Dome C2 prélevée en Antarctique de l'Est, ces travaux s’appuient sur un nouveau traceur climatique : la composition isotopique de l'azote (δ¹⁵N) de l'air piégé dans la glace.",
+                        "Les scientifiques ont travaillé en collaboration avec des équipes en provenance du Danemark et de Belgique.2Ces recherches ont été menées à partir de la carotte de glace EPICA Dome C : EPICA Dome C (EDC) - Etude du climat et du cycle hydrologique via les isotopes Menés à partir de la carotte de glace EPICA Dome C2prélevée en Antarctique de l'Est, ces travaux s’appuient sur un nouveau traceur climatique : la composition isotopique de l'azote (δ¹⁵N) de l'air piégé dans la glace, qui reflète la température de surface et l'accumulation de neige au centre de l'Antarctique.En effet, si cette carotte conserve dans ses bulles d'air l'atmosphère des 800 000 dernières années, la reconstruction classique du climat, fondée sur les isotopes de la glace, comportait jusqu’à présent plusieurs incertitudes liées au changement de la saisonnalité des précipitations au cours du temps.Ce nouveau traceur climatique permet de s’affranchir de cette incertitude et d’améliorer aussi les reconstructions des variations d’accumulation de neige en surface."
+                    ]
+                },
+                {
+                    "sentence": "Ce travail s’appuie sur un nouveau traceur, la composition isotopique de l’azote (δ¹⁵N), qui révèle des informations plus précises sur la température et l’accumulation de neige.",
+                    "source_passages": [
+                        "Menés à partir de la carotte de glace EPICA Dome C2 prélevée en Antarctique de l'Est, ces travaux s’appuient sur un nouveau traceur climatique : la composition isotopique de l'azote (δ¹⁵N) de l'air piégé dans la glace.",
+                        "Les scientifiques ont travaillé en collaboration avec des équipes en provenance du Danemark et de Belgique.2Ces recherches ont été menées à partir de la carotte de glace EPICA Dome C : EPICA Dome C (EDC) - Etude du climat et du cycle hydrologique via les isotopes Menés à partir de la carotte de glace EPICA Dome C2prélevée en Antarctique de l'Est, ces travaux s’appuient sur un nouveau traceur climatique : la composition isotopique de l'azote (δ¹⁵N) de l'air piégé dans la glace, qui reflète la température de surface et l'accumulation de neige au centre de l'Antarctique.En effet, si cette carotte conserve dans ses bulles d'air l'atmosphère des 800 000 dernières années, la reconstruction classique du climat, fondée sur les isotopes de la glace, comportait jusqu’à présent plusieurs incertitudes liées au changement de la saisonnalité des précipitations au cours du temps.Ce nouveau traceur climatique permet de s’affranchir de cette incertitude et d’améliorer aussi les reconstructions des variations d’accumulation de neige en surface."
+                    ]
+                },
+                {
+                    "sentence": "Les résultats montrent qu’à la fin de plusieurs grandes déglaciations, le maximum de CO₂ atmosphérique est survenu environ 500 ans après le pic de température.",
+                    "source_passages": [
+                        "Crédit : FROID -A +A Contact(s) Estelle Torgue Amaëlle Landais Émilie Capron Etienne Legrain Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Télécharger le communiqué de presse (515.15 Ko) Climat Les bulles d'air de l'Antarctique révèlent un décalage de 500 ans entre les pics de température et CO₂ au cours des réchauffements du passé 21 décembre 2026 Environnement -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Lors des grandes déglaciations du passé, environ 500 ans se sont écoulés entre le pic de température en Antarctique et le pic de concentration atmosphérique de CO₂.",
+                        "Lors des grandes déglaciations du passé, environ 500 ans se sont écoulés entre le pic de température en Antarctique et le pic de concentration atmosphérique de CO₂.",
+                        "La seconde l’utilise pour montrer qu'à la fin de quatre des cinq dernières déglaciations, le maximum de CO₂ atmosphérique a été atteint environ 500 ans après le maximum de température en Antarctique, et ce indépendamment de la méthode statistique employée.Ce décalage de 500 ans suggère que les océans et les réservoirs naturels de carbone continuent de réagir au réchauffement initial pendant plusieurs siècles."
+                    ]
+                },
+                {
+                    "sentence": "Cela suggère que les réservoirs naturels de carbone, comme les océans, continuent à réagir au réchauffement initial sur plusieurs siècles.",
+                    "source_passages": [
+                        "Ces nouveaux résultats pilotés par des scientifiques du CNRS1 suggèrent que les réservoirs naturels de carbone ont continué à réagir au réchauffement initial pendant plusieurs siècles.",
+                        "La seconde l’utilise pour montrer qu'à la fin de quatre des cinq dernières déglaciations, le maximum de CO₂ atmosphérique a été atteint environ 500 ans après le maximum de température en Antarctique, et ce indépendamment de la méthode statistique employée.Ce décalage de 500 ans suggère que les océans et les réservoirs naturels de carbone continuent de réagir au réchauffement initial pendant plusieurs siècles."
+                    ]
+                },
+                {
+                    "sentence": "Ces résultats enrichissent la compréhension des interactions naturelles entre température et CO₂, sans remettre en cause le rôle du CO₂ dans le réchauffement actuel d'origine humaine.",
+                    "source_passages": [
+                        "Sans remettre en cause le rôle du CO₂ dans le réchauffement actuel d'origine humaine, ces nouveaux résultats pilotés par des scientifiques du CNRS1 suggèrent que les réservoirs naturels de carbone ont continué à réagir au réchauffement initial pendant plusieurs siècles.",
+                        "Contrairement aux grands réchauffements naturels du passé, le réchauffement climatique actuel est provoqué par les émissions de gaz à effet de serre issues des activités humaines : le décalage observé dans les glaces ne remet donc pas en cause le rôle du CO₂ dans le réchauffement global actuel."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-922b43002668ce747b9678cd",
+            "subject_id": "news-c9a790156118600c088844e9e6b7fccf",
+            "collected_at": "2026-12-23T06:00:06+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-21",
+                    "url": "https://positivr.fr/mirabellier-ce-reglage-de-10-cm-a-la-plantation-qui-declenche-vos-futures-recoltes-de-fruits/"
+                }
+            ],
+            "source_sha256": "48384d70695c2ee8ec752ef3a3918de98991b578555cb5e1de2eb02d2d489d56",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mirabelle_plums_on_tree_2.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "0b008221bd6b3793b6b91a77093128b66157e263",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le réglage précis de la profondeur de plantation, en positionnant le collet du mirabellier au niveau exact du sol avec une marge de 10 cm entre le point de greffe et la terre, favorise la reprise rapide de l'arbre et accélère sa mise à fruit.",
+                "beneficiaries": "Les jardiniers amateurs et propriétaires de jeunes mirabelliers, ainsi que les arbres eux-mêmes, qui fructifieront plus vite et de manière plus abondante."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "La réussite de la plantation d’un mirabellier repose sur un ajustement minutieux de sa profondeur dans le sol.",
+                    "source_passages": [
+                        "Toutefois, entre une reprise timide et un verger généreux, tout se joue dès les premières minutes de la mise en terre.",
+                        "Photo : Shutterstock Le repère visuel sur le tronc qui change tout Lors de l’installation d’un jeune mirabellier, l’erreur la plus fréquente réside dans un mauvais ajustement de la profondeur.",
+                        "Enfouir l’arbre trop profondément étouffe le système racinaire : privé d’air, il stagne dans une terre froide et humide, favorisant l’apparition de pourritures fatales.",
+                        "À l’inverse, une plantation trop superficielle expose les racines au dessèchement rapide et rend l’arbre vulnérable aux coups de vent.",
+                        "Pour éviter ce piège, il suffit d’observer attentivement la base du tronc avant de reboucher le trou.",
+                        "Le geste décisif consiste à aligner parfaitement le collet au niveau exact de la surface du sol, tout en veillant à laisser le point de greffe — ce petit bourrelet caractéristique situé un peu plus haut sur l’écorce — totalement à l’air libre.",
+                        "Pour un sujet greffé, les experts recommandent de conserver une marge d’environ 10 cm entre ce bourrelet et la terre.",
+                        "C’est cette hauteur précise qui garantit l’équilibre vital de l’arbre.",
+                        "Fixer le support et positionner l’arbre : plantez le tuteur directement au fond de la fosse avant de remettre la terre, étalez délicatement les racines autour, puis ajustez le collet au ras du sol en gardant le point de greffe bien visible."
+                    ]
+                },
+                {
+                    "sentence": "Il faut positionner le collet exactement au niveau du sol sans l’enfouir, en laissant environ 10 cm entre le point de greffe — un bourrelet visible sur l'écorce — et la terre.",
+                    "source_passages": [
+                        "Pour éviter ce piège, il suffit d’observer attentivement la base du tronc avant de reboucher le trou.",
+                        "Le geste décisif consiste à aligner parfaitement le collet au niveau exact de la surface du sol, tout en veillant à laisser le point de greffe — ce petit bourrelet caractéristique situé un peu plus haut sur l’écorce — totalement à l’air libre.",
+                        "Pour un sujet greffé, les experts recommandent de conserver une marge d’environ 10 cm entre ce bourrelet et la terre.",
+                        "C’est cette hauteur précise qui garantit l’équilibre vital de l’arbre.",
+                        "Fixer le support et positionner l’arbre : plantez le tuteur directement au fond de la fosse avant de remettre la terre, étalez délicatement les racines autour, puis ajustez le collet au ras du sol en gardant le point de greffe bien visible."
+                    ]
+                },
+                {
+                    "sentence": "Ce soin évite l’étouffement des racines ou leur dessèchement, deux situations nuisibles à la croissance et à la fructification de l’arbre.",
+                    "source_passages": [
+                        "Enfouir l’arbre trop profondément étouffe le système racinaire : privé d’air, il stagne dans une terre froide et humide, favorisant l’apparition de pourritures fatales.",
+                        "À l’inverse, une plantation trop superficielle expose les racines au dessèchement rapide et rend l’arbre vulnérable aux coups de vent.",
+                        "Dans les deux cas, le verdict est sans appel : la fructification prend des années de retard, quand le sujet ne dépérit pas purement et simplement au bout de quelques saisons.",
+                        "Le geste décisif consiste à aligner parfaitement le collet au niveau exact de la surface du sol, tout en veillant à laisser le point de greffe — ce petit bourrelet caractéristique situé un peu plus haut sur l’écorce — totalement à l’air libre.",
+                        "Pour un sujet greffé, les experts recommandent de conserver une marge d’environ 10 cm entre ce bourrelet et la terre.",
+                        "C’est cette hauteur précise qui garantit l’équilibre vital de l’arbre."
+                    ]
+                },
+                {
+                    "sentence": "Planté à la bonne profondeur, dans un sol drainé et exposé au soleil, le mirabellier reprend rapidement et peut produire jusqu’à 100 kg de fruits par an à l’âge adulte.",
+                    "source_passages": [
+                        "À l’âge adulte, ce petit arbre couvert de fleurs blanches au printemps peut offrir une abondance spectaculaire, allant jusqu’à 100 kg de fruits par an.",
+                        "Côté emplacement, le mirabellier réclame le plein soleil, un abri contre les vents dominants et un sol frais mais parfaitement drainé.",
+                        "Toutefois, entre une reprise timide et un verger généreux, tout se joue dès les premières minutes de la mise en terre."
+                    ]
+                },
+                {
+                    "sentence": "Cette technique simple est particulièrement recommandée aux amateurs qui cultivent ces arbres en racines nues ou en pot.",
+                    "source_passages": [
+                        "Pour les sujets vendus en racines nues, la fenêtre de tir s’étend de l’automne jusqu’à la fin de l’hiver, période durant laquelle l’arbre est en repos végétatif, en prenant soin d’éviter les épisodes de gel ou de fortes pluies.",
+                        "Notez que cette règle s’applique à l’identique pour une culture en pot, qui exige un contenant d’au moins 50 cm."
+                    ]
+                },
+                {
+                    "sentence": "Le respect de cet écart de 10 cm permet ainsi un équilibre vital favorisant une croissance saine et une fructification précoce du mirabellier.",
+                    "source_passages": [
+                        "Pour un sujet greffé, les experts recommandent de conserver une marge d’environ 10 cm entre ce bourrelet et la terre.",
+                        "C’est cette hauteur précise qui garantit l’équilibre vital de l’arbre.",
+                        "Fixer le support et positionner l’arbre : plantez le tuteur directement au fond de la fosse avant de remettre la terre, étalez délicatement les racines autour, puis ajustez le collet au ras du sol en gardant le point de greffe bien visible."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-e2595c7eecff30e4d821b166",
+            "subject_id": "news-68aa631cb065039d64c6eb25b1dcd465",
+            "collected_at": "2026-12-23T06:00:50+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-21",
+                    "url": "https://positivr.fr/taille-dhiver-ces-5-plantes-que-vous-devez-absolument-couper-avant-janvier-pour-sauver-vos-recoltes/"
+                }
+            ],
+            "source_sha256": "5f8cf77824c4e0372c0c50bdd3531e5a98dde50588a81b7d4c23a8a65b92e3af",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Vines_before_winter_pruning.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "4cb018d244d138bf006deb6167a7bb78eb2a19cf",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La taille d'hiver effectuée avant janvier protège les plantes comme la vigne, le pommier, et le poirier, assurant une meilleure santé des arbres et des récoltes plus abondantes et de qualité.",
+                "beneficiaries": "Les propriétaires de jardins et vergers, ainsi que les plantes concernées (vigne, pommier, poirier, arbres ornementaux à feuilles caduques, glycine)."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À l'approche de l'hiver, il est conseillé de pratiquer la taille d'hiver sur certaines plantes avant l'arrivée du gel.",
+                    "source_passages": [
+                        "Alors que le thermomètre frôle le zéro et que les journées raccourcissent, la plupart des jardiniers amateurs rangent leurs outils au fond de l’abri, persuadés que la nature réclame un repos absolu.",
+                        "Ignorer ces travaux hivernaux avant que le gel ne fige le paysage menace directement la santé, l’esthétique et la productivité future de vos plantations.",
+                        "Pour éviter de compromettre vos prochaines récoltes, cinq espèces exigeantes doivent passer sous la lame sans attendre."
+                    ]
+                },
+                {
+                    "sentence": "Pour la vigne, cette opération évite les « pleurs », écoulements qui affaiblissent la plante et favorisent les parasites, tout en concentrant la sève sur les bourgeons porteurs de fruits.",
+                    "source_passages": [
+                        "Photo : Shutterstock L’urgence viticole : stopper les « pleurs » avant la reprise de sève Contrairement à d’autres espèces qui tolèrent un léger décalage dans le calendrier, la vigne impose une véritable course contre la montre biologique.",
+                        "Intervenir trop tard, au moment où la sève recommence à monter, déclenche un phénomène redouté des viticulteurs : les « pleurs ».",
+                        "Ces écoulements excessifs au niveau des plaies de coupe épuisent sévèrement la plante, réduisent sa vigueur et ouvrent la porte aux parasites.",
+                        "Puisque les raisins se forment exclusivement sur le bois de l’année, le geste doit être radical.",
+                        "Il convient de rabattre la vigne jusqu’à sa structure principale, appelée charpente, en ne conservant que quelques « yeux », ces bourgeons prometteurs qui garantiront de belles grappes."
+                    ]
+                },
+                {
+                    "sentence": "De même, la taille des pommiers et poiriers en décembre améliore la circulation de l'air et réduit les maladies fongiques, ce qui donne des fruits plus gros et savoureux.",
+                    "source_passages": [
+                        "Pommier et poirier : une chirurgie au service du fruit Dans le verger, les fruitiers à pépins ne pardonnent aucune négligence en décembre.",
+                        "Star des jardins, le pommier réclame une véritable chirurgie de précision pour conditionner la récolte de l’automne suivant.",
+                        "En éclaircissant le cœur de l’arbre et en supprimant les branches qui se croisent, vous favorisez la circulation de l’air et de la lumière, ce qui freine drastiquement les maladies fongiques friandes d’humidité.",
+                        "Cette sélection canalise l’énergie de la sève : vous obtiendrez certes moins de pommes, mais elles seront nettement plus grosses et savoureuses.",
+                        "Sur les sujets les plus âgés, éliminer les pousses fragiles stimulera également une reprise vigoureuse au printemps.",
+                        "Son cousin germain, le poirier, partage cette même exigence.",
+                        "Livré à lui-même, il file vers le ciel en produisant des « gourmands », du bois inutile qui monopolise les ressources au détriment des fruits.",
+                        "La taille de fructification consiste ici à raccourcir les rameaux latéraux pour concentrer la sève vers les bourgeons à fleurs, situés près de la charpentière.",
+                        "Profitez de cette inspection hivernale pour traquer le chancre sur l’écorce : retirer les parties atteintes sauvera la récolte d’été.",
+                        "Pensez impérativement à désinfecter vos lames entre chaque sujet afin de ne pas propager d’agents infectieux."
+                    ]
+                },
+                {
+                    "sentence": "Cette période est également propice à l'élagage des arbres caducs, car sans feuilles, on peut mieux repérer le bois mort ou les branches gênantes, facilitant leur suppression.",
+                    "source_passages": [
+                        "Arbres caducs : profiter de la « lecture de la charpente » Pour les arbres ornementaux à feuilles caduques, l’hiver offre un avantage stratégique majeur : la visibilité.",
+                        "Une fois le feuillage tombé, l’architecture globale se dévoile, permettant ce que les professionnels nomment la « lecture de la charpente ».",
+                        "Sans l’obstacle des feuilles, repérer les déséquilibres structurels, le bois mort ou les branches qui s’entrechoquent devient un jeu d’enfant.",
+                        "Comme le souligne Richard Barker, spécialiste cité dans le dossier source, l’hiver présente aussi un atout physiologique déterminant : en décembre, la sève est redescendue et tourne au ralenti.",
+                        "Les coupes cicatrisent donc beaucoup mieux et risquent moins de « saigner », limitant ainsi l’intrusion des pathogènes.",
+                        "Sur le plan pratique et esthétique, profitez-en pour dégager les branches basses qui entravent le passage de la tondeuse et nettoyer le tronc de ses petites repousses latérales."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-abefa2b30d264820d8ab2524",
+            "subject_id": "news-8e794b3c946a1163848cd1e54c2caac3",
+            "collected_at": "2026-12-23T06:01:08+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-22",
+                    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+                }
+            ],
+            "source_sha256": "36ce44e062f777d96d095062fadb1b7cfb9be84d8c61a1e4a405181b8f7b1563",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NASA_Artemis_II_Briefing_(NHQ202412050020).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "509518b68d7fded378bc008fce0ace1940614865",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La mission Artemis II a permis de réaliser le premier vol habité autour de la Lune depuis plus de 50 ans, avec un retour sécurisé sur Terre, marquant une étape majeure dans l'exploration spatiale humaine.",
+                "beneficiaries": "Les astronautes impliqués, la communauté scientifique mondiale et, plus largement, l'ensemble de l'humanité bénéficient de ces avancées en exploration spatiale."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En 2026, la NASA a mené avec succès la mission Artemis II, qui a envoyé des astronautes en orbite lunaire pour la première fois depuis plus de cinq décennies.",
+                    "source_passages": [
+                        "Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
+                        "In April, over a nearly 10-day mission, NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, and CSA (Canadian Space Agency) astronaut Jeremy Hansen carried out the first crewed test of Orion’s life support, navigation and communication systems in deep space – verifying the spacecraft was ready to carry astronauts to the Moon and safely home again.",
+                        "The Artemis II crew members did more than deliver “Moon Joy” and share spectacular images with the world: at their farthest point, they were 252,756 miles from Earth, and over the course of their mission they traveled 695,081 miles round trip, farther from home than any humans in history, surpassing the record Apollo 13 astronauts set in 1970."
+                    ]
+                },
+                {
+                    "sentence": "Cette mission de près de dix jours a permis de tester les systèmes vitaux du vaisseau Orion dans l'espace profond, assurant leur fiabilité pour des missions futures.",
+                    "source_passages": [
+                        "In April, over a nearly 10-day mission, NASA astronauts Reid Wiseman, Victor Glover, and Christina Koch, and CSA (Canadian Space Agency) astronaut Jeremy Hansen carried out the first crewed test of Orion’s life support, navigation and communication systems in deep space – verifying the spacecraft was ready to carry astronauts to the Moon and safely home again."
+                    ]
+                },
+                {
+                    "sentence": "Les quatre astronautes ont parcouru environ 695 000 miles, atteignant une distance maximale de 252 756 miles de la Terre, un record surpassant celui d'Apollo 13.",
+                    "source_passages": [
+                        "The Artemis II crew members did more than deliver “Moon Joy” and share spectacular images with the world: at their farthest point, they were 252,756 miles from Earth, and over the course of their mission they traveled 695,081 miles round trip, farther from home than any humans in history, surpassing the record Apollo 13 astronauts set in 1970."
+                    ]
+                },
+                {
+                    "sentence": "Parallèlement, la NASA a lancé le télescope spatial Nancy Grace Roman, déjà actif dans l'étude des mystères cosmiques comme la matière sombre.",
+                    "source_passages": [
+                        "Following a successful launch in late August, the Roman telescope is already probing the mysteries of dark energy, dark matter, and distant worlds.",
+                        "During a short commissioning period preparing the telescope for operations, the agency released Roman’s first images on Dec.",
+                        "7, as a holiday gift to humanity."
+                    ]
+                },
+                {
+                    "sentence": "Ces progrès posent les bases d'une installation humaine durable sur la Lune et des futures missions vers Mars.",
+                    "source_passages": [
+                        "This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space Telescope, inspiring the world with the first images.",
+                        "This was showcased during the historic Artemis II mission and commissioning of the Roman telescope, in the very meaningful steps taken toward building a Moon Base and a nuclear-powered spaceship, and in ushering in quiet supersonic flight on the wings of X-59.",
+                        "presence in low Earth orbit could look like in the transition to a commercial space station, underscored the need to pursue science faster and more affordably, and announced new missions to advance nuclear power and propulsion development in space.",
+                        "The Space Reactor-1 (SR-1) Freedom program is beginning to take nuclear electric propulsion out of the lab, maturing the technology needed for a future human mission to Mars."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-e8ccd8cbf8ffd869d6bcaa4f",
+            "subject_id": "news-f473944199a45dbff5fc884f83e80dd3",
+            "collected_at": "2026-12-23T06:01:58+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-22",
+                    "url": "https://www.goodnewsnetwork.org/events061222/"
+                }
+            ],
+            "source_sha256": "5af32233b92a339981330514c3ce73cb9151b6f68b4e808c1b0e31951359c15a",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Flaka_Siqeca_-_Doctors_without_Borders.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "f9f40b1dc507e34f44e1dfb7cdc7ae432629ed76",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La coordination de plus de 30 000 professionnels médicaux, en majorité bénévoles, a permis de fournir des soins essentiels aux populations affectées par la guerre et la pauvreté dans 70 pays.",
+                "beneficiaries": "Les populations pauvres et dévastées par les conflits dans 70 pays à travers le monde."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Créée il y a 54 ans à Paris, Médecins Sans Frontières (MSF) a étendu son action humanitaire à travers le globe.",
+                    "source_passages": [
+                        "(1990) 54 years ago today, the renowned international aid group Doctors Without Borders (Médecins Sans Frontières) was founded by Bernard Kouchner and a group of journalists in Paris."
+                    ]
+                },
+                {
+                    "sentence": "En 2025, cette organisation médicale privée a rassemblé plus de 30 000 personnes, dont une large part de bénévoles, pour répondre aux besoins sanitaires de populations plongées dans la pauvreté ou les conflits armés.",
+                    "source_passages": [
+                        "In 1999, the private organization was awarded the Nobel Peace Prize, and last year coordinated more than 30,000 personnel — mostly volunteer medical professionals — to treat the poor and war-ravaged population in 70 countries."
+                    ]
+                },
+                {
+                    "sentence": "Parmi les clés de ce succès logistique figurent leur capacité à mobiliser rapidement du personnel médical volontaire et à coordonner des missions dans une diversité de contextes difficiles.",
+                    "source_passages": [
+                        "In 1999, the private organization was awarded the Nobel Peace Prize, and last year coordinated more than 30,000 personnel — mostly volunteer medical professionals — to treat the poor and war-ravaged population in 70 countries."
+                    ]
+                },
+                {
+                    "sentence": "Cette organisation illustre un modèle d'aide médicale décentralisée et volontaire, fonctionnant en parallèle des structures sanitaires locales.",
+                    "source_passages": [
+                        "In 1999, the private organization was awarded the Nobel Peace Prize, and last year coordinated more than 30,000 personnel — mostly volunteer medical professionals — to treat the poor and war-ravaged population in 70 countries."
+                    ]
+                },
+                {
+                    "sentence": "Aujourd’hui, elle agit dans une soixantaine de pays, offrant des soins vitaux souvent introuvables ailleurs.",
+                    "source_passages": [
+                        "In 1999, the private organization was awarded the Nobel Peace Prize, and last year coordinated more than 30,000 personnel — mostly volunteer medical professionals — to treat the poor and war-ravaged population in 70 countries."
+                    ]
+                },
+                {
+                    "sentence": "Ces missions témoignent du rôle crucial d’un réseau mondial de professionnels indépendants, capables d’intervenir avec réactivité auprès de populations vulnérables tout en s’adaptant à des conditions spécifiques.",
+                    "source_passages": [
+                        "In 1999, the private organization was awarded the Nobel Peace Prize, and last year coordinated more than 30,000 personnel — mostly volunteer medical professionals — to treat the poor and war-ravaged population in 70 countries."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-42060afc3a52c3681802be5f",
+            "subject_id": "Q16424889",
+            "collected_at": "2026-12-23T06:02:21+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village d'Astérix et Obélix",
+                    "url": "https://fr.wikipedia.org/wiki/Village_d%27Ast%C3%A9rix_et_Ob%C3%A9lix"
+                }
+            ],
+            "source_sha256": "ca417f45c7cccefd87574cd1c145d619852e68f3e9c1e1f30b7ecab9d4130358",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:RoemermuseumHaltern001.JPG",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "b1759e5f937043e8b6c4d3f77c8f6413b60b416c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La série Astérix a contribué à faire connaître et valoriser un village gaulois fictif situé en Armorique, inspirant une meilleure compréhension de la vie villageoise antique et de son contexte maritime.",
+                "beneficiaries": "Les lecteurs de la bande dessinée et le public intéressé par l'histoire ancienne et la culture populaire."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le village d'Astérix et Obélix, bien qu'imaginaire, est situé en Armorique et illustre la vie d’un village gaulois près de la mer.",
+                    "source_passages": [
+                        "Le Village d'Astérix et Obélix (ou village gaulois, ou encore village des irréductibles gaulois) est un village fictif situé en Armorique et jouant un rôle central dans la série de bande dessinée française Astérix.",
+                        "== Situation du village == === Le choix des bédéistes === Le village se situe en Armorique, comme il est fréquemment rappelé dans la série, sans qu'il soit donné plus de précisions sur son emplacement exact.",
+                        "Cependant, on sait qu'Albert Uderzo (le dessinateur) choisit de le placer en Bretagne, région où il a vécu."
+                    ]
+                },
+                {
+                    "sentence": "Cette localisation permet aux héros de voyager par voie maritime, soulignant un aspect important des échanges à l’époque.",
+                    "source_passages": [
+                        "L'unique contrainte que lui donna René Goscinny (le scénariste) est qu'il soit positionné près de la mer, afin que les héros puissent voyager par voie maritime."
+                    ]
+                },
+                {
+                    "sentence": "Conçu sans nom précis, ce village incarne le modèle des petites communautés autonomes de l'Antiquité.",
+                    "source_passages": [
+                        "== Un village sans nom == Le village n'a pas de nom, les auteurs n'ayant pas jugé nécessaire de le baptiser.",
+                        "D'ailleurs, il n'est pas prouvé historiquement qu'à l'époque de l'action, des villages de cette taille aient porté de nom."
+                    ]
+                },
+                {
+                    "sentence": "Les créateurs, René Goscinny et Albert Uderzo, ont ainsi rendu tangible le cadre de vie des irréductibles Gaulois, sans charge historique précise mais avec une cohérence géographique liée à la Bretagne.",
+                    "source_passages": [
+                        "== Situation du village == === Le choix des bédéistes === Le village se situe en Armorique, comme il est fréquemment rappelé dans la série, sans qu'il soit donné plus de précisions sur son emplacement exact.",
+                        "Cependant, on sait qu'Albert Uderzo (le dessinateur) choisit de le placer en Bretagne, région où il a vécu.",
+                        "L'unique contrainte que lui donna René Goscinny (le scénariste) est qu'il soit positionné près de la mer, afin que les héros puissent voyager par voie maritime."
+                    ]
+                },
+                {
+                    "sentence": "Cette simple fiction facilite la compréhension d’un mode de vie ancien souvent méconnu, en lui donnant corps dans un contexte maritime propice aux récits d’aventure.",
+                    "source_passages": [
+                        "Le Village d'Astérix et Obélix (ou village gaulois, ou encore village des irréductibles gaulois) est un village fictif situé en Armorique et jouant un rôle central dans la série de bande dessinée française Astérix.",
+                        "== Situation du village == === Le choix des bédéistes === Le village se situe en Armorique, comme il est fréquemment rappelé dans la série, sans qu'il soit donné plus de précisions sur son emplacement exact.",
+                        "Cependant, on sait qu'Albert Uderzo (le dessinateur) choisit de le placer en Bretagne, région où il a vécu.",
+                        "L'unique contrainte que lui donna René Goscinny (le scénariste) est qu'il soit positionné près de la mer, afin que les héros puissent voyager par voie maritime."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-91fcca3d6e1bb2e5225246ae",
+            "subject_id": "Q46169",
+            "collected_at": "2026-12-23T06:03:04+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national"
+                }
+            ],
+            "source_sha256": "d102a8f89862692a503b20d967c04d2a9c09b85487e847c89b3292db7314a509",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Los_Cardones_National_Park_02.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "28deabebb2eb7546b2fda8c7d4186ba3fd7131ed",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des espaces naturels sont protégés de l'impact humain pour préserver la biodiversité et les paysages authentiques.",
+                "beneficiaries": "La faune, la flore et les milieux naturels dans les zones de parcs nationaux à travers le monde."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les parcs nationaux sont des territoires où la nature est protégée des activités humaines afin de conserver la faune, la flore et les milieux naturels dans leur état d'origine.",
+                    "source_passages": [
+                        "Un parc national est une portion de territoire dans laquelle la faune, la flore et le milieu naturel en général sont protégés des activités humaines."
+                    ]
+                },
+                {
+                    "sentence": "Cette protection s'applique dans de nombreux pays, avec des définitions qui varient mais qui partagent cet objectif commun.",
+                    "source_passages": [
+                        "La notion de parc national renvoie à des définitions réglementaires très différentes selon les États."
+                    ]
+                },
+                {
+                    "sentence": "Cette idée moderne a été pensée dès le début du XIXe siècle, avec le projet d’un parc préservé où la nature garderait son authenticité.",
+                    "source_passages": [
+                        "== Histoire == La première vision « moderne » de l'idée de parc national semble revenir à un peintre américain, George Catlin, qui définit le concept de parc national en 1832 dans un article du New York Times.",
+                        "De retour d'un voyage dans l'Ouest, il y propose une politique de protection par le gouvernement d'un « parc où hommes et bêtes auraient conservé le côté sauvage et authentique de leur beauté naturelle »."
+                    ]
+                },
+                {
+                    "sentence": "Le parc national de Yellowstone, aux États-Unis, est reconnu comme le premier de ce type, consacré à la fois à la conservation et à une forme de tourisme respectueux.",
+                    "source_passages": [
+                        "C'est Yellowstone, à cheval sur les États de l'Idaho, du Montana et du Wyoming, qui doit être considéré comme le premier parc national au monde, Yosemite ayant été déclaré parc national seulement en 1890...."
+                    ]
+                },
+                {
+                    "sentence": "C’est souvent un détail visible sur le terrain, comme la limitation des interventions humaines, qui permet d’assurer la protection concrète des milieux.",
+                    "source_passages": [
+                        "Un parc national est une portion de territoire dans laquelle la faune, la flore et le milieu naturel en général sont protégés des activités humaines."
+                    ]
+                },
+                {
+                    "sentence": "Cette démarche favorise le maintien durable des environnements naturels dans le monde entier.",
+                    "source_passages": [
+                        "Un parc national est une portion de territoire dans laquelle la faune, la flore et le milieu naturel en général sont protégés des activités humaines."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

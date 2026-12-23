@@ -1,0 +1,187 @@
+{
+    "schema_version": 1,
+    "id": "generated-12b12809e2d971db857f",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-7565aa466aacef2182db3e42",
+            "title": "Un décalage de 500 ans entre température et CO₂ révélé par les bulles d’air antarctiques",
+            "body": "Des scientifiques ont analysé les bulles d'air piégées dans la carotte de glace EPICA Dome C, en Antarctique de l’Est, pour étudier le climat des 800 000 dernières années. Ce travail s’appuie sur un nouveau traceur, la composition isotopique de l’azote (δ¹⁵N), qui révèle des informations plus précises sur la température et l’accumulation de neige.\n\nLes résultats montrent qu’à la fin de plusieurs grandes déglaciations, le maximum de CO₂ atmosphérique est survenu environ 500 ans après le pic de température. Cela suggère que les réservoirs naturels de carbone, comme les océans, continuent à réagir au réchauffement initial sur plusieurs siècles. Ces résultats enrichissent la compréhension des interactions naturelles entre température et CO₂, sans remettre en cause le rôle du CO₂ dans le réchauffement actuel d'origine humaine.",
+            "category": "Sciences",
+            "location": "Antarctique de l’Est, Antarctique",
+            "image_description": "Graphique montrant l’évolution synchronisée mais décalée dans le temps des concentrations de CO₂ et des températures à partir de carottes de glace de l’EPICA Dome C en Antarctique.",
+            "image_caption": "Illustration documentaire générale. Image documentaire générale illustrant la corrélation entre les changements de température et de CO₂ mesurés dans les carottes de glace EPICA Dome C, Antarctique.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/7104109264203adb2e1c447995f3a135e53ab2cf8389fc4f6203e7e920da2345.jpg",
+            "image_credit": "National Oceanic and Atmospheric Administration from http://www.ncdc.noaa.gov/paleo/study/6080 and http://www.ncdc.noaa.gov/paleo/study/6091 · https://www.ncdc.noaa.gov/global-warming/temperature-change · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Temperature-change-and-carbon-dioxide-change-measured-from-the-EPICA-Dome-C-ice-core-in-Antarctica-v2.jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-17",
+                    "url": "https://www.cnrs.fr/fr/presse/les-bulles-dair-de-lantarctique-revelent-un-decalage-de-500-ans-entre-les-pics-de"
+                }
+            ],
+            "subject_id": "news-dd32b5b938a28b2bc4e0e2ba281b5c4e",
+            "published_at": "2026-12-23",
+            "country": "Monde",
+            "source_published_at": "2026-12-17"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-922b43002668ce747b9678cd",
+            "title": "Mirabellier : un réglage millimétré à la plantation facilite la fructification",
+            "body": "La réussite de la plantation d’un mirabellier repose sur un ajustement minutieux de sa profondeur dans le sol. Il faut positionner le collet exactement au niveau du sol sans l’enfouir, en laissant environ 10 cm entre le point de greffe — un bourrelet visible sur l'écorce — et la terre. Ce soin évite l’étouffement des racines ou leur dessèchement, deux situations nuisibles à la croissance et à la fructification de l’arbre.\n\nPlanté à la bonne profondeur, dans un sol drainé et exposé au soleil, le mirabellier reprend rapidement et peut produire jusqu’à 100 kg de fruits par an à l’âge adulte. Cette technique simple est particulièrement recommandée aux amateurs qui cultivent ces arbres en racines nues ou en pot.\n\nLe respect de cet écart de 10 cm permet ainsi un équilibre vital favorisant une croissance saine et une fructification précoce du mirabellier.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Mirabelles jaunes en grappes accrochées à une branche de mirabellier.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale de mirabelles sur un arbre prise par Natubico, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/850b9737209848c6db7bce62cc6b061438fbcc10540d6b03e85bbeee6bbc2c76.jpg",
+            "image_credit": "Natubico · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mirabelle_plums_on_tree_2.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-21",
+                    "url": "https://positivr.fr/mirabellier-ce-reglage-de-10-cm-a-la-plantation-qui-declenche-vos-futures-recoltes-de-fruits/"
+                }
+            ],
+            "subject_id": "news-c9a790156118600c088844e9e6b7fccf",
+            "published_at": "2026-12-23",
+            "country": "Monde",
+            "source_published_at": "2026-12-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-e2595c7eecff30e4d821b166",
+            "title": "La taille d’hiver avant janvier : un geste clé pour préserver vos récoltes",
+            "body": "À l'approche de l'hiver, il est conseillé de pratiquer la taille d'hiver sur certaines plantes avant l'arrivée du gel. Pour la vigne, cette opération évite les « pleurs », écoulements qui affaiblissent la plante et favorisent les parasites, tout en concentrant la sève sur les bourgeons porteurs de fruits.\n\nDe même, la taille des pommiers et poiriers en décembre améliore la circulation de l'air et réduit les maladies fongiques, ce qui donne des fruits plus gros et savoureux. Cette période est également propice à l'élagage des arbres caducs, car sans feuilles, on peut mieux repérer le bois mort ou les branches gênantes, facilitant leur suppression.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Vignes avant la taille d’hiver, montrant l’état des ceps avant l’intervention hivernale.",
+            "image_caption": "Photographie documentaire générale : vignes avant taille d’hiver, illustration des pratiques de jardinage hivernal.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/cb69b3a8e7f82cfe18e6cdbb3c787c3113c902a10d08cc9adee179730a28591b.jpg",
+            "image_credit": "Craig Hatfield · Flickr: Vines · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Vines_before_winter_pruning.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-21",
+                    "url": "https://positivr.fr/taille-dhiver-ces-5-plantes-que-vous-devez-absolument-couper-avant-janvier-pour-sauver-vos-recoltes/"
+                }
+            ],
+            "subject_id": "news-68aa631cb065039d64c6eb25b1dcd465",
+            "published_at": "2026-12-23",
+            "country": "Monde",
+            "source_published_at": "2026-12-21"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-abefa2b30d264820d8ab2524",
+            "title": "Artemis II : un retour réussi des astronautes autour de la Lune après plus de 50 ans",
+            "body": "En 2026, la NASA a mené avec succès la mission Artemis II, qui a envoyé des astronautes en orbite lunaire pour la première fois depuis plus de cinq décennies. Cette mission de près de dix jours a permis de tester les systèmes vitaux du vaisseau Orion dans l'espace profond, assurant leur fiabilité pour des missions futures.\n\nLes quatre astronautes ont parcouru environ 695 000 miles, atteignant une distance maximale de 252 756 miles de la Terre, un record surpassant celui d'Apollo 13. Parallèlement, la NASA a lancé le télescope spatial Nancy Grace Roman, déjà actif dans l'étude des mystères cosmiques comme la matière sombre. Ces progrès posent les bases d'une installation humaine durable sur la Lune et des futures missions vers Mars.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Un astronaute de la NASA, Reid Wiseman, lors d'un point presse à Washington, en décembre 2024, à propos de la campagne Artemis.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale : NASA Astronaut and Artemis II commander Reid Wiseman, gives remarks during an update on NASA's Artemis campaign, Thursday, Dec. 5, 2024, at the NASA Headquarters Mary W. Jackson Building in Washington.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/1342de25b803cc431d5852775219431873450d57035686d96e39a20969eadd0b.jpg",
+            "image_credit": "NASA Headquarters / NASA/Bill Ingalls · This image or video was catalogued by NASA Headquarters of the United States National Aeronautics and Space Administration (NASA) under Photo ID: NHQ202412050020. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NASA_Artemis_II_Briefing_(NHQ202412050020).jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-22",
+                    "url": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/"
+                }
+            ],
+            "subject_id": "news-8e794b3c946a1163848cd1e54c2caac3",
+            "published_at": "2026-12-23",
+            "country": "Monde",
+            "source_published_at": "2026-12-22"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-e8ccd8cbf8ffd869d6bcaa4f",
+            "title": "Médecins Sans Frontières mobilise 30 000 intervenants pour soigner dans 70 pays",
+            "body": "Créée il y a 54 ans à Paris, Médecins Sans Frontières (MSF) a étendu son action humanitaire à travers le globe. En 2025, cette organisation médicale privée a rassemblé plus de 30 000 personnes, dont une large part de bénévoles, pour répondre aux besoins sanitaires de populations plongées dans la pauvreté ou les conflits armés.\n\nParmi les clés de ce succès logistique figurent leur capacité à mobiliser rapidement du personnel médical volontaire et à coordonner des missions dans une diversité de contextes difficiles. Cette organisation illustre un modèle d'aide médicale décentralisée et volontaire, fonctionnant en parallèle des structures sanitaires locales. Aujourd’hui, elle agit dans une soixantaine de pays, offrant des soins vitaux souvent introuvables ailleurs.\n\nCes missions témoignent du rôle crucial d’un réseau mondial de professionnels indépendants, capables d’intervenir avec réactivité auprès de populations vulnérables tout en s’adaptant à des conditions spécifiques.",
+            "category": "Initiatives positives",
+            "location": "Paris, France",
+            "image_description": "Un médecin travaille dans un environnement médical de terrain, portant un équipement adapté pour des interventions humanitaires.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale illustrant Médecins Sans Frontières, prise par Flaka Siqeca, libre de droits CC BY-SA 4.0 (Wikimedia Commons).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/1e42da8c4e974f939c6f6cf63151e9f7b852a203c3759f04430dd8be8e5f6cee.jpg",
+            "image_credit": "Flaka Siqeca · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Flaka_Siqeca_-_Doctors_without_Borders.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-22",
+                    "url": "https://www.goodnewsnetwork.org/events061222/"
+                }
+            ],
+            "subject_id": "news-f473944199a45dbff5fc884f83e80dd3",
+            "published_at": "2026-12-23",
+            "country": "France",
+            "source_published_at": "2026-12-22"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-42060afc3a52c3681802be5f",
+            "title": "Le village gaulois d'Astérix, une porte vers la vie en Armorique antique",
+            "body": "Le village d'Astérix et Obélix, bien qu'imaginaire, est situé en Armorique et illustre la vie d’un village gaulois près de la mer. Cette localisation permet aux héros de voyager par voie maritime, soulignant un aspect important des échanges à l’époque. Conçu sans nom précis, ce village incarne le modèle des petites communautés autonomes de l'Antiquité.\n\nLes créateurs, René Goscinny et Albert Uderzo, ont ainsi rendu tangible le cadre de vie des irréductibles Gaulois, sans charge historique précise mais avec une cohérence géographique liée à la Bretagne. Cette simple fiction facilite la compréhension d’un mode de vie ancien souvent méconnu, en lui donnant corps dans un contexte maritime propice aux récits d’aventure.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Photographie intérieure du LWL-Römermuseum à Haltern am See illustrant des artefacts romains.",
+            "image_caption": "Photo documentaire générale montrant des objets romains exposés au musée LWL à Haltern am See, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/7b37d229ba481cc521a1386d514394f4e99d5bdb6abf3de0b9bb5f3128e9d3cd.jpg",
+            "image_credit": "Helfmann · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:RoemermuseumHaltern001.JPG",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village d'Astérix et Obélix",
+                    "url": "https://fr.wikipedia.org/wiki/Village_d%27Ast%C3%A9rix_et_Ob%C3%A9lix"
+                }
+            ],
+            "subject_id": "Q16424889",
+            "published_at": "2026-12-23",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-91fcca3d6e1bb2e5225246ae",
+            "title": "Les parcs nationaux protègent la nature et ses paysages d'origines",
+            "body": "Les parcs nationaux sont des territoires où la nature est protégée des activités humaines afin de conserver la faune, la flore et les milieux naturels dans leur état d'origine. Cette protection s'applique dans de nombreux pays, avec des définitions qui varient mais qui partagent cet objectif commun.\n\nCette idée moderne a été pensée dès le début du XIXe siècle, avec le projet d’un parc préservé où la nature garderait son authenticité. Le parc national de Yellowstone, aux États-Unis, est reconnu comme le premier de ce type, consacré à la fois à la conservation et à une forme de tourisme respectueux.\n\nC’est souvent un détail visible sur le terrain, comme la limitation des interventions humaines, qui permet d’assurer la protection concrète des milieux. Cette démarche favorise le maintien durable des environnements naturels dans le monde entier.",
+            "category": "Voyages et paysages",
+            "location": "Monde",
+            "image_description": "Photographie du parc national Los Cardones en Argentine montrant un paysage désertique avec des cactus gigantesques sous un ciel clair.",
+            "image_caption": "Image documentaire générale du parc national Los Cardones, Argentine, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/b33e0fa68b0ad92b47c7dc90c349ae56ad8084f61107da5318fa2ee8220d7a69.jpg",
+            "image_credit": "Bernard Gagnon · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Los_Cardones_National_Park_02.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national"
+                }
+            ],
+            "subject_id": "Q46169",
+            "published_at": "2026-12-23",
+            "country": "Monde"
+        }
+    ]
+}
