@@ -1,0 +1,127 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-71602a46eb1ca667e7b987a1",
+            "subject_id": "news-35d8f55e5d3abfb55d4e2cd50bc7e3c0",
+            "collected_at": "2026-12-23T15:47:51+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-23",
+                    "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/"
+                }
+            ],
+            "source_sha256": "5bfb91e07214ad2aeab140b7ce4f4be4dcb511f49cbb2a04a6c9b96441f8b44e",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Burbo_Bank_Offshore_Wind_Farm_-_geograph.org.uk_-_4655370.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "ea4f8253cc11959324558758717d3e884775e332",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La mise en service progressive du parc éolien East Anglia Three alimente plus d'un million de foyers britanniques en électricité renouvelable.",
+                "beneficiaries": "Les foyers britanniques bénéficient d'une source d'énergie propre et abondante, tandis que l'économie locale profite de la création d'emplois et de la stimulation des chaînes d'approvisionnement."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le parc éolien offshore East Anglia Three, situé au large des côtes britanniques, a commencé à produire de l'électricité grâce à ses 85 éoliennes, pour un total de 1,2 gigawatt de puissance.",
+                    "source_passages": [
+                        "Home All News Business Largest Wind Farm in the World Starts Powering 1 Million UK Homes East Anglia Three under construction – credit, Masdar The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation."
+                    ]
+                },
+                {
+                    "sentence": "Ce projet, porté par un consortium incluant la société Masdar, atteindra bientôt 95 turbines afin de dépasser les 1,4 gigawatt, ce qui en fera le plus grand parc éolien au monde.",
+                    "source_passages": [
+                        "Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and operational, it will pass Hornsea One to become the largest wind power project on the planet, and capable of powering 1.3 million homes in the country at 1.4GW.",
+                        "Abu Dhabi clean energy firm Masdar partnered with ScottishEnergy on the project, which is just 200 megawatts short of completion."
+                    ]
+                },
+                {
+                    "sentence": "Cette production renouvelable permet d'alimenter plus d'un million de maisons au Royaume-Uni, contribuant ainsi à diversifier le mix énergétique et à réduire la dépendance aux énergies fossiles.",
+                    "source_passages": [
+                        "Home All News Business Largest Wind Farm in the World Starts Powering 1 Million UK Homes East Anglia Three under construction – credit, Masdar The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation.",
+                        "Costing a consortium of energy companies a handsome $5 billion, when all 95 of the planned offshore turbines are assembled and operational, it will pass Hornsea One to become the largest wind power project on the planet, and capable of powering 1.3 million homes in the country at 1.4GW."
+                    ]
+                },
+                {
+                    "sentence": "L'initiative a aussi engendré des emplois locaux et renforcé les liens avec les fournisseurs britanniques, apportant un soutien économique concret dans la région d'East Anglia.",
+                    "source_passages": [
+                        "“This record-breaking project has already had a significant impact on the UK economy, creating jobs and bringing investment into the UK supply chain,” he said."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-fbc7b5c44ea86eae20a70843",
+            "subject_id": "news-3fa614a41117e263632d7db144d3a5cf",
+            "collected_at": "2026-12-23T15:48:08+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-23",
+                    "url": "https://www.goodnewsnetwork.org/events061223/"
+                }
+            ],
+            "source_sha256": "aea9505f4b66be511b553a2589b961473d5a4154960998af6bfeaf4a77ad790d",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:A_kiln_or_furnace_with_fire_heating_coal_in_a_retort_to_the_point_of_decomposition,_the_resulting_gas_passing_through_a_pipe_to_a_system_of_pipes_used_to_illuminate_the_Boulton_and_Watt_LCCN2006691770.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "2eb8f08a74b4a568421694d9a7a0d9fb271800dd",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le chauffage au gaz par conduits d’air, avec plusieurs zones indépendantes, a été inventé en 1919 et permettait un meilleur confort thermique.",
+                "beneficiaries": "Les habitants des maisons et bâtiments équipés de ce système de chauffage central, qui ont pu se chauffer plus facilement sans manipulation de bois ou de feu."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Alice H.",
+                    "source_passages": [
+                        "(1943) And, 107 years ago today, Alice H.",
+                        "Parker was granted a US patent for the gas heating furnace.",
+                        "Unique among inventors of her day, she was an African-American woman—in an era before the Civil Rights or Women’s Suffrage movements."
+                    ]
+                },
+                {
+                    "sentence": "Parker, une inventrice américaine, a déposé en 1919 un brevet pour un système de chauffage central utilisant le gaz naturel.",
+                    "source_passages": [
+                        "(1943) And, 107 years ago today, Alice H.",
+                        "Parker was granted a US patent for the gas heating furnace.",
+                        "Fair use After graduating from the Howard University Academy high school in Washington, DC with honors, she went on to design a furnace that supplied central heating through pipes for homes and entire buildings."
+                    ]
+                },
+                {
+                    "sentence": "Son innovation consistait à distribuer la chaleur par des conduits d’air dans différentes zones d’un bâtiment, avec la possibilité de contrôler indépendamment la température de chaque zone.",
+                    "source_passages": [
+                        "In the early 20th century, natural gas was used for industrial heating applications but no one at the time considered using it as a form of heat for homes and businesses—until Parker.",
+                        "Her unique air duct design included a multiple burner system and allowed for independently controlled zone heating, where the temperature could be moderated in different areas of a building."
+                    ]
+                },
+                {
+                    "sentence": "Ce système représentait une nette amélioration par rapport aux méthodes traditionnelles reposant sur des poêles à bois ou à charbon.",
+                    "source_passages": [
+                        "In the early 20th century, natural gas was used for industrial heating applications but no one at the time considered using it as a form of heat for homes and businesses—until Parker.",
+                        "Her idea, inspired by cold winter winters spent in Morristown, New Jersey, saved people from having to chop wood and maintain stove fires in rooms they wanted warm."
+                    ]
+                },
+                {
+                    "sentence": "Ce procédé, conçu après des hivers rigoureux en Nouvelle-Jersey, rendait le chauffage domestique plus pratique et moins laborieux.",
+                    "source_passages": [
+                        "Her idea, inspired by cold winter winters spent in Morristown, New Jersey, saved people from having to chop wood and maintain stove fires in rooms they wanted warm."
+                    ]
+                },
+                {
+                    "sentence": "Bien que le principe ait été amélioré par la suite avec des dispositifs de sécurité, la base posée par Parker est à l’origine des systèmes modernes de chauffage central.",
+                    "source_passages": [
+                        "Her invention was further improved by others who added needed safety features."
+                    ]
+                },
+                {
+                    "sentence": "L’image illustre une ancienne installation de fourneau à gaz avec réseau de tuyaux distribuant la chaleur, ce qui donne une idée du fonctionnement initial.",
+                    "source_passages": [
+                        "Parker was granted a US patent for the gas heating furnace."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

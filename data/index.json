@@ -1,7 +1,17 @@
 {
     "schema_version": 1,
-    "version": "2026-12-23.12b12809e2d971db",
+    "version": "2026-12-23.714bad95d973b83e",
     "batches": [
+        {
+            "id": "generated-714bad95d973b83e2cfe",
+            "version": "1",
+            "url": "batches/generated-714bad95d973b83e2cfe.v1.json",
+            "count": 2,
+            "locations": [
+                "East Anglia, Royaume-Uni",
+                "Monde"
+            ]
+        },
         {
             "id": "generated-12b12809e2d971db857f",
             "version": "1",

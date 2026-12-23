@@ -746,7 +746,11 @@
         "Q16424889": "decouverte-42060afc3a52c3681802be5f",
         "title:village d astérix et obélix": "decouverte-42060afc3a52c3681802be5f",
         "Q46169": "decouverte-91fcca3d6e1bb2e5225246ae",
-        "title:parc national": "decouverte-91fcca3d6e1bb2e5225246ae"
+        "title:parc national": "decouverte-91fcca3d6e1bb2e5225246ae",
+        "news-35d8f55e5d3abfb55d4e2cd50bc7e3c0": "decouverte-71602a46eb1ca667e7b987a1",
+        "title:largest wind farm in the world starts powering 1 million uk homes": "decouverte-71602a46eb1ca667e7b987a1",
+        "news-3fa614a41117e263632d7db144d3a5cf": "decouverte-fbc7b5c44ea86eae20a70843",
+        "title:good news in history december 23": "decouverte-fbc7b5c44ea86eae20a70843"
     },
     "failed": {
         "caltech names artemis ii commander reid wiseman as nasa jpl deputy": "2026-10-29",
@@ -1350,7 +1354,12 @@
         "nasa looks ahead to moon base mission control": "2026-12-23",
         "nasa sets artemis iii short stack rollout tanking test coverage": "2026-12-23",
         "village planétaire": "2026-12-23",
-        "west village": "2026-12-23"
+        "west village": "2026-12-23",
+        "s étonner avec la science": "2026-12-23",
+        "litchi ne jetez plus le noyau ce geste simple transforme vos déchets en plante tropicale": "2026-12-23",
+        "limaces en décembre cette poudre gratuite protège votre potager": "2026-12-23",
+        "reasons to be cheerful s 2026 annual report": "2026-12-23",
+        "102 year old mimmie has hand stitched about 129 christmas ornaments for her 9 great grandchildren": "2026-12-23"
     },
     "failure_version": "positive-selection-v3"
 }

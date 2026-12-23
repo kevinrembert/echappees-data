@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "id": "generated-714bad95d973b83e2cfe",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-71602a46eb1ca667e7b987a1",
+            "title": "Le parc éolien East Anglia Three fournit de l'électricité à plus d'un million de foyers au Royaume-Uni",
+            "body": "Le parc éolien offshore East Anglia Three, situé au large des côtes britanniques, a commencé à produire de l'électricité grâce à ses 85 éoliennes, pour un total de 1,2 gigawatt de puissance. Ce projet, porté par un consortium incluant la société Masdar, atteindra bientôt 95 turbines afin de dépasser les 1,4 gigawatt, ce qui en fera le plus grand parc éolien au monde.\n\nCette production renouvelable permet d'alimenter plus d'un million de maisons au Royaume-Uni, contribuant ainsi à diversifier le mix énergétique et à réduire la dépendance aux énergies fossiles. L'initiative a aussi engendré des emplois locaux et renforcé les liens avec les fournisseurs britanniques, apportant un soutien économique concret dans la région d'East Anglia.",
+            "category": "Initiatives positives",
+            "location": "East Anglia, Royaume-Uni",
+            "image_description": "Photographie du parc éolien offshore Burbo Bank au Royaume-Uni montrant plusieurs éoliennes en mer par temps clair.",
+            "image_caption": "Illustration documentaire générale. Burbo Bank Offshore Wind Farm - photographie documentaire générale du parc éolien au Royaume-Uni",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/dbb2c0786b26974eb9a20b055ca5d79e4b1e431b659596f4b2c1fb4220afbf7b.jpg",
+            "image_credit": "David Dixon · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Burbo_Bank_Offshore_Wind_Farm_-_geograph.org.uk_-_4655370.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-23",
+                    "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/"
+                }
+            ],
+            "subject_id": "news-35d8f55e5d3abfb55d4e2cd50bc7e3c0",
+            "published_at": "2026-12-23",
+            "country": "Monde",
+            "source_published_at": "2026-12-23"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-fbc7b5c44ea86eae20a70843",
+            "title": "En 1919, Alice H. Parker invente un système de chauffage central au gaz avec zones indépendantes",
+            "body": "Alice H. Parker, une inventrice américaine, a déposé en 1919 un brevet pour un système de chauffage central utilisant le gaz naturel. Son innovation consistait à distribuer la chaleur par des conduits d’air dans différentes zones d’un bâtiment, avec la possibilité de contrôler indépendamment la température de chaque zone. Ce système représentait une nette amélioration par rapport aux méthodes traditionnelles reposant sur des poêles à bois ou à charbon.\n\nCe procédé, conçu après des hivers rigoureux en Nouvelle-Jersey, rendait le chauffage domestique plus pratique et moins laborieux. Bien que le principe ait été amélioré par la suite avec des dispositifs de sécurité, la base posée par Parker est à l’origine des systèmes modernes de chauffage central.\n\nL’image illustre une ancienne installation de fourneau à gaz avec réseau de tuyaux distribuant la chaleur, ce qui donne une idée du fonctionnement initial.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Une gravure sur bois montrant un fourneau ou four chauffant du charbon dans un creuset, avec le gaz résultant circulant dans un réseau de tuyaux pour l’éclairage d’une usine.",
+            "image_caption": "Illustration documentaire générale d’un fourneau à gaz et son réseau de distribution extrait de la bibliothèque du Congrès (1919).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/caec9fd9821b3d182c5fcf14d42ec27f4b26554433f4398ba3ad6abd537b3b96.jpg",
+            "image_credit": "Figuier, Louis, 1819-1894. · Library of Congress Catalog: https://lccn.loc.gov/2006691770 Image download: https://cdn.loc.gov/service/pnp/cph/3c10000/3c10000/3c10300/3c10396v.jpg Original url: https://www.loc.gov/pictures/item/2006691770/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:A_kiln_or_furnace_with_fire_heating_coal_in_a_retort_to_the_point_of_decomposition,_the_resulting_gas_passing_through_a_pipe_to_a_system_of_pipes_used_to_illuminate_the_Boulton_and_Watt_LCCN2006691770.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-23",
+                    "url": "https://www.goodnewsnetwork.org/events061223/"
+                }
+            ],
+            "subject_id": "news-3fa614a41117e263632d7db144d3a5cf",
+            "published_at": "2026-12-23",
+            "country": "Monde",
+            "source_published_at": "2026-12-23"
+        }
+    ]
+}
