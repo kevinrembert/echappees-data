@@ -1,7 +1,16 @@
 {
     "schema_version": 1,
-    "version": "2026-12-24.fe0c590ee668bf14",
+    "version": "2026-12-24.039f7db865f9d41d",
     "batches": [
+        {
+            "id": "generated-039f7db865f9d41dcf20",
+            "version": "1",
+            "url": "batches/generated-039f7db865f9d41dcf20.v1.json",
+            "count": 1,
+            "locations": [
+                "Monde"
+            ]
+        },
         {
             "id": "generated-fe0c590ee668bf1481c6",
             "version": "1",

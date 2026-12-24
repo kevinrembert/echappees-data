@@ -1,0 +1,80 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-02fa1180a3edbe246d79adb2",
+            "subject_id": "news-b3cdc9b93d3edbc08b21346ca2e16e0c",
+            "collected_at": "2026-12-24T15:42:47+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-24",
+                    "url": "https://www.goodnewsnetwork.org/events061224/"
+                }
+            ],
+            "source_sha256": "0fb91f8fb51c51f92260cce9811cba44a667463dcc2515ece1970d44a29b543c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "62efb5f686b1fc31afff6fc8b80656ee85494158",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La première mission habitée à orbiter autour de la Lune a permis d’obtenir une image inédite de la Terre depuis l’espace, contribuant à sensibiliser sur la fragilité de notre planète.",
+                "beneficiaries": "La communauté scientifique, les amateurs d’astronomie et le grand public mondial qui ont bénéficié de cette nouvelle perspective sur la Terre et l’espace."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En 1968, l’équipage d’Apollo 8 a réalisé la première orbite habitée autour de la Lune, ouvrant une nouvelle ère pour l’exploration spatiale.",
+                    "source_passages": [
+                        "Home This Day In History Good News in History, December 24 58 years ago today, the crew of Apollo 8 entered orbit around the Moon, the first humans to do so.",
+                        "While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted “far side” of the Moon, and took the Earthrise picture."
+                    ]
+                },
+                {
+                    "sentence": "Pendant 20 heures, les trois astronautes ont tourné dix fois autour du satellite terrestre, observant notamment la face cachée de la Lune.",
+                    "source_passages": [
+                        "Home This Day In History Good News in History, December 24 58 years ago today, the crew of Apollo 8 entered orbit around the Moon, the first humans to do so.",
+                        "While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted “far side” of the Moon, and took the Earthrise picture."
+                    ]
+                },
+                {
+                    "sentence": "Au cours de cette mission, ils ont capturé la célèbre photo « Earthrise », montrant la Terre se levant au-dessus de l’horizon lunaire.",
+                    "source_passages": [
+                        "While onboard, three astronauts—Frank Borman, Jim Lovell, and William Anders, saw the vaunted “far side” of the Moon, and took the Earthrise picture.",
+                        "READ more about the picture… (1968) Earthrise, taken by Apollo 8 – credit, public domain Nature photographer Galen Rowell described Earthrise as “the most influential environmental photograph ever taken.” In the audio tape from the capsule, Anders can be heard saying “Oh my God!",
+                        "Look at that picture over there!",
+                        "There’s the Earth coming up.",
+                        "You got a color film, Jim?",
+                        "Hand me that roll of color quick, would you…” Lovell opines “Oh man, that’s great!” The first photo was taken in black and white with the Earth appearing along the horizon of the Moon just as a full moon might rise above the horizon.",
+                        "In the second photo, with the barren terrain of the Moon visible in the foreground, three-quarters of the Earth, gleaming blue and green, sits suspended in the void, a shadow covering the bottom quarter."
+                    ]
+                },
+                {
+                    "sentence": "Cette image, considérée comme la plus influente dans le domaine de l’environnement, a offert au monde une vue unique soulignant la beauté et la fragilité de notre planète.",
+                    "source_passages": [
+                        "READ more about the picture… (1968) Earthrise, taken by Apollo 8 – credit, public domain Nature photographer Galen Rowell described Earthrise as “the most influential environmental photograph ever taken.” In the audio tape from the capsule, Anders can be heard saying “Oh my God!"
+                    ]
+                },
+                {
+                    "sentence": "Elle reste une référence pour l’éducation scientifique et environnementale.",
+                    "source_passages": [
+                        "READ more about the picture… (1968) Earthrise, taken by Apollo 8 – credit, public domain Nature photographer Galen Rowell described Earthrise as “the most influential environmental photograph ever taken.” In the audio tape from the capsule, Anders can be heard saying “Oh my God!"
+                    ]
+                },
+                {
+                    "sentence": "Ce voyage a aussi marqué un moment de communication avec les terriens, lors d’une émission télévisée très suivie, où des extraits bibliques ont été lus, renforçant le lien entre cette prouesse technique et des réflexions humaines plus larges.",
+                    "source_passages": [
+                        "The crew orbited the Moon 10 times over the course of 20 hours, during which they made a Christmas Eve television broadcast where they read the first ten verses from the Book of Genesis, which was slightly ironic because the voyage turned Anders into an atheist.",
+                        "At the time, the broadcast was the most watched TV program ever.",
+                        "Just before that, Anders read out a message for the viewers and listeners back home.",
+                        "“We are now approaching lunar sunrise, and for all the people back on Earth, the crew of Apollo 8 has a message that we would like to send to you.” In the beginning God created the heaven and the earth.",
+                        "And the earth was without form, and void; and darkness was upon the face of the deep.",
+                        "And the Spirit of God moved upon the face of the waters.",
+                        "And God said, Let there be light: and there was light.",
+                        "And God saw the light, that it was good: and God divided the light from the darkness."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

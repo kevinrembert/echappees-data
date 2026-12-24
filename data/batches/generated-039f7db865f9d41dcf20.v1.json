@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "id": "generated-039f7db865f9d41dcf20",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-02fa1180a3edbe246d79adb2",
+            "title": "Apollo 8 : une orbite lunaire qui a changé le regard porté sur la Terre",
+            "body": "En 1968, l’équipage d’Apollo 8 a réalisé la première orbite habitée autour de la Lune, ouvrant une nouvelle ère pour l’exploration spatiale. Pendant 20 heures, les trois astronautes ont tourné dix fois autour du satellite terrestre, observant notamment la face cachée de la Lune.\n\nAu cours de cette mission, ils ont capturé la célèbre photo « Earthrise », montrant la Terre se levant au-dessus de l’horizon lunaire. Cette image, considérée comme la plus influente dans le domaine de l’environnement, a offert au monde une vue unique soulignant la beauté et la fragilité de notre planète. Elle reste une référence pour l’éducation scientifique et environnementale.\n\nCe voyage a aussi marqué un moment de communication avec les terriens, lors d’une émission télévisée très suivie, où des extraits bibliques ont été lus, renforçant le lien entre cette prouesse technique et des réflexions humaines plus larges.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Vue de la Terre se levant au-dessus de l’horizon lunaire prise par Apollo 8, montrant une portion de la surface lunaire en premier plan et la Terre en arrière-plan, avec un éclairage partiel dû à un terminator.",
+            "image_caption": "Photographie « Earthrise » prise par l’astronaute Bill Anders lors de la mission Apollo 8, illustration documentaire générale de l’événement.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/f7f12ff3c7fb559d5982174dad4cd39078e8d9bc59c47c0ed066b22da6dad743.jpg",
+            "image_credit": "Apollo 8 crewmember Bill Anders · NASA: old link, new link · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Earth-moon.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-24",
+                    "url": "https://www.goodnewsnetwork.org/events061224/"
+                }
+            ],
+            "subject_id": "news-b3cdc9b93d3edbc08b21346ca2e16e0c",
+            "published_at": "2026-12-24",
+            "country": "Monde",
+            "source_published_at": "2026-12-24"
+        }
+    ]
+}

@@ -758,7 +758,9 @@
         "Q42490": "decouverte-b3b83ea6018c59a15d185c4a",
         "title:astérix": "decouverte-b3b83ea6018c59a15d185c4a",
         "Q1191048": "decouverte-a4de4547e06e53542652ca85",
-        "title:west village": "decouverte-a4de4547e06e53542652ca85"
+        "title:west village": "decouverte-a4de4547e06e53542652ca85",
+        "news-b3cdc9b93d3edbc08b21346ca2e16e0c": "decouverte-02fa1180a3edbe246d79adb2",
+        "title:good news in history december 24": "decouverte-02fa1180a3edbe246d79adb2"
     },
     "failed": {
         "caltech names artemis ii commander reid wiseman as nasa jpl deputy": "2026-10-29",
@@ -1376,7 +1378,10 @@
         "nasa s moonfall lunar drones taking shape at jpl": "2026-12-24",
         "when deaf children meet santa claus they typically get a smile and a thumbs up this santa signed back": "2026-12-24",
         "his grandfather represented mlk now this judge is going viral for freeing a wrongfully convicted man": "2026-12-24",
-        "santa still reaches the most remote places on earth thanks to the longest running humanitarian mission": "2026-12-24"
+        "santa still reaches the most remote places on earth thanks to the longest running humanitarian mission": "2026-12-24",
+        "jardin et voisinage le piège juridique méconnu qui menace vos arbres": "2026-12-24",
+        "three inmates rush into burning home to rescue 2 children and their grandmother": "2026-12-24",
+        "twins born at 23 weeks spend first christmas together after 509 days in the nicu": "2026-12-24"
     },
     "failure_version": "positive-selection-v3"
 }
