@@ -1,7 +1,19 @@
 {
     "schema_version": 1,
-    "version": "2026-12-23.714bad95d973b83e",
+    "version": "2026-12-24.fe0c590ee668bf14",
     "batches": [
+        {
+            "id": "generated-fe0c590ee668bf1481c6",
+            "version": "1",
+            "url": "batches/generated-fe0c590ee668bf1481c6.v1.json",
+            "count": 4,
+            "locations": [
+                "Portugal",
+                "Gale Crater, Mars",
+                "Monde",
+                "Manhattan, États-Unis"
+            ]
+        },
         {
             "id": "generated-714bad95d973b83e2cfe",
             "version": "1",

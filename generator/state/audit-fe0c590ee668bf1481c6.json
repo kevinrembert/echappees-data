@@ -1,0 +1,248 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-a01b9dc5213e50dc565a2a83",
+            "subject_id": "news-43398ad9800508fafad4c8310e529887",
+            "collected_at": "2026-12-24T06:03:13+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-23",
+                    "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/"
+                }
+            ],
+            "source_sha256": "821361dc02795c0e52bca3c1459c28650245f6f221a4d274dff0bfefa25d3318",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Beach_plastic_waste_2.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "40a7076627147aa5334e379d30e9fc33f21cf861",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un homme a collecté environ 1,6 tonne de déchets plastiques et 1,1 million de mégots sur les côtes portugaises en sept ans.",
+                "beneficiaries": "Les plages, la faune marine et les communautés locales du Portugal bénéficient de cette réduction significative de pollution."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Entre 2019 et 2026, Andreas Noe, un voyageur allemand surnommé le Trash Traveller, a parcouru environ 2 350 miles sur les côtes et îles portugaises pour ramasser des déchets marins.",
+                    "source_passages": [
+                        "– credit, The Trash Traveller A nomad’s 7-year journey around Portugal’s coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way.",
+                        "Known as the Trash Traveller and originally from Germany, Andreas Noe began the project in 2019 with a 715-mile trek along Portugal’s mainland coast, collecting trash from beaches and documenting the pollution he encountered.",
+                        "The undertaking later expanded to Madeira, Porto Santo, and all 9 inhabited islands of the Azores, including a final journey of approximately 635 miles across the archipelago this summer."
+                    ]
+                },
+                {
+                    "sentence": "Son action a permis de retirer un total estimé à 1,6 tonne de plastique, dont de nombreuses bouteilles, mégots et objets insolites comme des têtes de poupées.",
+                    "source_passages": [
+                        "– credit, The Trash Traveller A nomad’s 7-year journey around Portugal’s coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way.",
+                        "“Somehow it ended up being a journey about people and a systemic issue we’re having.” Among the most frequently encountered items were plastic water bottles, cigarette butts and discarded toys."
+                    ]
+                },
+                {
+                    "sentence": "Ce projet a aussi révélé la présence de déchets venus de l’autre côté de l’Atlantique, soulignant l’étendue du problème de pollution marine.",
+                    "source_passages": [
+                        "The haul also revealed how far marine pollution can travel.",
+                        "During the Azores leg of the project, Noe found plastic components from lobster traps used by fisheries in the United States and Canada.",
+                        "The small pieces, known as escape vents, can detach from traps and drift across the Atlantic on ocean currents."
+                    ]
+                },
+                {
+                    "sentence": "Au-delà du nettoyage, Andreas a sensibilisé des élèves, chercheurs et habitants locaux qui l’ont accompagné lors de ses collectes.",
+                    "source_passages": [
+                        "The cleanup brought him into contact with schoolchildren, researchers, local residents and environmental organizations, many of whom joined him on beaches to collect debris.",
+                        "Through public participation and social media documentation, the Trash Traveller project aimed not only to remove garbage but also to raise awareness of the scale and sources of plastic pollution affecting Portugal’s marine environment."
+                    ]
+                },
+                {
+                    "sentence": "Il transmet aujourd’hui son expérience par des ateliers et conférences, contribuant ainsi à une meilleure prise de conscience des enjeux liés aux déchets sur le littoral portugais.",
+                    "source_passages": [
+                        "With the sand now out of his shoes, Noe brings the discoveries he made across his long trek directly to companies, schools, and events through hands-on workshops, talks, and creative projects."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-757215a3d764f48b26cb42d0",
+            "subject_id": "news-7980afe341d966dd59aefe79e29639f1",
+            "collected_at": "2026-12-24T06:03:25+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-23",
+                    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+                }
+            ],
+            "source_sha256": "083e88c14f41e2ca6f289b6cb1c7e4674de6640302bc40ce8249d6f589a84533",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:This_view_of_tracks_trailing_NASA%E2%80%99s_Curiosity_rover_was_captured_July_26,_2025,_as_the_rover_simultaneously_relayed_data_to_a_Mars_orbiter_(curiosity-looks-back-toward-its-landing-site).png",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "227bd0aaec538c8495db022d8aff0cb2e146fa3e",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La mission du rover Curiosity sur Mars a atteint une longévité record, dépassant tous les autres engins spatiaux en activité sur une autre planète, avec un total de 5 112 jours martiens d'exploration effective.",
+                "beneficiaries": "Les scientifiques de la NASA et la communauté internationale bénéficient de cette longue collecte de données scientifiques sur Mars qui améliore la connaissance de la planète rouge."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En décembre 2026, le rover Curiosity a établi un nouveau record en fonctionnement continu sur Mars, avec plus de 5 112 jours martiens d'activité, dépassant ainsi la mission précédente détenue par Opportunity.",
+                    "source_passages": [
+                        "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+                        "23, 2026, the 5,112th Martian day, or sol, of the mission."
+                    ]
+                },
+                {
+                    "sentence": "Arrivé en 2012 dans le cratère Gale, Curiosity explore maintenant les contreforts du mont Sharp, analysant des roches et formations géologiques pour comprendre l'histoire climatique et la potentielle habitabilité passée de Mars.",
+                    "source_passages": [
+                        "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+                        "Two years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater."
+                    ]
+                },
+                {
+                    "sentence": "La mission utilise un bras robotique sophistiqué pour prendre des photos assemblées en selfies, qui visent à limiter l'usure des mécanismes tout en offrant un aperçu visuel précieux de l'environnement martien.",
+                    "source_passages": [
+                        "Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm.",
+                        "Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.” The new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec.",
+                        "11 by MAHLI and stitched together on Earth.",
+                        "The arm relies on braking mechanisms to help control its movements, and in recent years, engineers at NASA’s Jet Propulsion Laboratory in Southern California have minimized wear on those brakes by reserving arm movements primarily for science activities.",
+                        "Joseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations."
+                    ]
+                },
+                {
+                    "sentence": "Cette longévité exceptionnelle atteste de la robustesse de l'équipement et permet une collecte de données approfondie sur plusieurs années martiennes.",
+                    "source_passages": [
+                        "Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.",
+                        "“It’s a testament to all the people who built and operated Curiosity that it is still collecting valuable science data, now longer than any other Mars surface mission.” Managed by Caltech in Pasadena, California, JPL built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b3b83ea6018c59a15d185c4a",
+            "subject_id": "Q42490",
+            "collected_at": "2026-12-24T06:04:10+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Astérix",
+                    "url": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix"
+                }
+            ],
+            "source_sha256": "188da4a922e0d0a3110bc3f5a60150fc897d30724fbae0ad66a3f90bc42621b5",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ast%C3%A9rix_%26_Ob%C3%A9lix_Bruxelles_rue_de_la_Buanderie_(cropped).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "33bca113ee7175496cfd8310d3abaad1190616f6",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La série Astérix a atteint un total de 41 tomes publiés, continuant à être produite avec un nouveau scénariste tout en conservant un dessinateur connu.",
+                "beneficiaries": "les lecteurs et fans de la bande dessinée Astérix dans le monde"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis sa création en 1959 par René Goscinny et Albert Uderzo, la série Astérix n'a cessé de s'enrichir.",
+                    "source_passages": [
+                        "Astérix, anciennement Astérix le Gaulois, est une série de bande dessinée française créée le 29 octobre 1959 par le scénariste français René Goscinny et le dessinateur français Albert Uderzo dans le no 1 du journal français Pilote."
+                    ]
+                },
+                {
+                    "sentence": "Après plusieurs changements d'auteurs, la série compte aujourd'hui 41 tomes.",
+                    "source_passages": [
+                        "La série compte 41 tomes depuis octobre 2025.",
+                        "Après la mort de René Goscinny en 1977, Albert Uderzo poursuit seul la série, puis passe la main en 2013 au duo formé de Jean-Yves Ferri (scénario) et de Didier Conrad (dessin).",
+                        "En 2023, la série conserve Didier Conrad comme dessinateur mais c'est Fabcaro qui en assure désormais le scénario."
+                    ]
+                },
+                {
+                    "sentence": "Didier Conrad assure toujours le dessin depuis 2013, tandis que le scénario est désormais écrit par Fabcaro.",
+                    "source_passages": [
+                        "En 2023, la série conserve Didier Conrad comme dessinateur mais c'est Fabcaro qui en assure désormais le scénario.",
+                        "Après la mort de René Goscinny en 1977, Albert Uderzo poursuit seul la série, puis passe la main en 2013 au duo formé de Jean-Yves Ferri (scénario) et de Didier Conrad (dessin)."
+                    ]
+                },
+                {
+                    "sentence": "Cette évolution montre que la série continue d'exister et de se renouveler.",
+                    "source_passages": [
+                        "Après la mort de René Goscinny en 1977, Albert Uderzo poursuit seul la série, puis passe la main en 2013 au duo formé de Jean-Yves Ferri (scénario) et de Didier Conrad (dessin).",
+                        "En 2023, la série conserve Didier Conrad comme dessinateur mais c'est Fabcaro qui en assure désormais le scénario.",
+                        "La série compte 41 tomes depuis octobre 2025."
+                    ]
+                },
+                {
+                    "sentence": "Astérix met en scène les habitants d'un village gaulois résistant à l'envahisseur romain grâce à une potion magique.",
+                    "source_passages": [
+                        "Elle met en scène les habitants d'un petit village gaulois d'Armorique qui, en 50 av.",
+                        "J.-C.",
+                        "(peu après la conquête romaine), poursuivent seuls la lutte contre l'envahisseur grâce à une potion magique inventée par leur druide, boisson qui donne une force surhumaine à quiconque en boit."
+                    ]
+                },
+                {
+                    "sentence": "Le succès durable de la bande dessinée repose sur ses personnages emblématiques, tels que le guerrier Astérix et le livreur de menhirs Obélix.",
+                    "source_passages": [
+                        "Les personnages principaux de la série sont le guerrier Astérix et le livreur de menhirs Obélix, chargés par le village de déjouer les plans des Romains ou d'aller soutenir tout peuple qui a besoin d'aide contre les Romains."
+                    ]
+                },
+                {
+                    "sentence": "Leur univers reste apprécié par des générations de lecteurs dans le monde entier.",
+                    "source_passages": [
+                        "Les personnages principaux de la série sont le guerrier Astérix et le livreur de menhirs Obélix, chargés par le village de déjouer les plans des Romains ou d'aller soutenir tout peuple qui a besoin d'aide contre les Romains."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-a4de4547e06e53542652ca85",
+            "subject_id": "Q1191048",
+            "collected_at": "2026-12-24T06:04:17+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · West Village",
+                    "url": "https://fr.wikipedia.org/wiki/West_Village"
+                }
+            ],
+            "source_sha256": "0a9631545091d987260d836c3d62c1647902eb55e71d1a8b28cdd495ec6b5bac",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:West_Village.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "1b6325aef835b07c0a9921a76e3df2bef23bf021",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le West Village est un quartier de Manhattan reconnu pour son architecture et son ambiance unique, contribuant à la diversité urbaine de New York.",
+                "beneficiaries": "les habitants de Manhattan et les visiteurs du West Village"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le West Village constitue la partie ouest du Greenwich Village, dans l'arrondissement de Manhattan à New York.",
+                    "source_passages": [
+                        "Le West Village correspond à la partie ouest du Greenwich Village situé dans l'arrondissement de Manhattan, à New York."
+                    ]
+                },
+                {
+                    "sentence": "Ce quartier, bien que non officiel, est délimité par la rivière Hudson à l'ouest, la Sixième ou Septième Avenue à l'est, la 14e rue au nord et Houston Street au sud.",
+                    "source_passages": [
+                        "Bien que constituant un quartier informel, le district est couramment délimité par l'Hudson River à l'ouest, la Sixième Avenue ou la Septième Avenue à l'est, la 14e rue au nord, et Houston Street au sud."
+                    ]
+                },
+                {
+                    "sentence": "Son tracé géographique marque une zone urbaine avec une identité propre au sein de Manhattan.",
+                    "source_passages": [
+                        "Le West Village correspond à la partie ouest du Greenwich Village situé dans l'arrondissement de Manhattan, à New York.",
+                        "Bien que constituant un quartier informel, le district est couramment délimité par l'Hudson River à l'ouest, la Sixième Avenue ou la Septième Avenue à l'est, la 14e rue au nord, et Houston Street au sud."
+                    ]
+                },
+                {
+                    "sentence": "Cette configuration permet aux résidents et visiteurs de profiter d'un lieu à la fois accessible et chargé d'histoire, bénéficiant d'une atmosphère différente du reste de la ville.",
+                    "source_passages": [
+                        "Le West Village correspond à la partie ouest du Greenwich Village situé dans l'arrondissement de Manhattan, à New York."
+                    ]
+                },
+                {
+                    "sentence": "Le West Village conserve un charme qui contribue à la richesse architecturale et culturelle de New York, sans être une entité administrative formelle.",
+                    "source_passages": [
+                        "Le West Village correspond à la partie ouest du Greenwich Village situé dans l'arrondissement de Manhattan, à New York."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

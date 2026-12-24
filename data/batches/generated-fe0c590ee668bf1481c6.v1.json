@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "id": "generated-fe0c590ee668bf1481c6",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-a01b9dc5213e50dc565a2a83",
+            "title": "Sept ans de collecte ont retiré plus d’une tonne de plastique des côtes du Portugal",
+            "body": "Entre 2019 et 2026, Andreas Noe, un voyageur allemand surnommé le Trash Traveller, a parcouru environ 2 350 miles sur les côtes et îles portugaises pour ramasser des déchets marins. Son action a permis de retirer un total estimé à 1,6 tonne de plastique, dont de nombreuses bouteilles, mégots et objets insolites comme des têtes de poupées. Ce projet a aussi révélé la présence de déchets venus de l’autre côté de l’Atlantique, soulignant l’étendue du problème de pollution marine.\n\nAu-delà du nettoyage, Andreas a sensibilisé des élèves, chercheurs et habitants locaux qui l’ont accompagné lors de ses collectes. Il transmet aujourd’hui son expérience par des ateliers et conférences, contribuant ainsi à une meilleure prise de conscience des enjeux liés aux déchets sur le littoral portugais.",
+            "category": "Initiatives positives",
+            "location": "Portugal",
+            "image_description": "Un homme ramasse des déchets plastiques sur une plage lors d’un exercice de nettoyage.",
+            "image_caption": "Illustration documentaire générale : collecte de déchets plastiques sur une plage (photo prise au Ghana).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8cfba903ae4a3d8bcc2f4324bc9470d16940906846d745b6405d2fe1ed1f111a.jpg",
+            "image_credit": "Fquasie · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Beach_plastic_waste_2.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-23",
+                    "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/"
+                }
+            ],
+            "subject_id": "news-43398ad9800508fafad4c8310e529887",
+            "published_at": "2026-12-24",
+            "country": "Monde",
+            "source_published_at": "2026-12-23"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-757215a3d764f48b26cb42d0",
+            "title": "Le rover Curiosity de la NASA devient la mission martienne la plus longue en activité",
+            "body": "En décembre 2026, le rover Curiosity a établi un nouveau record en fonctionnement continu sur Mars, avec plus de 5 112 jours martiens d'activité, dépassant ainsi la mission précédente détenue par Opportunity. Arrivé en 2012 dans le cratère Gale, Curiosity explore maintenant les contreforts du mont Sharp, analysant des roches et formations géologiques pour comprendre l'histoire climatique et la potentielle habitabilité passée de Mars.\n\nLa mission utilise un bras robotique sophistiqué pour prendre des photos assemblées en selfies, qui visent à limiter l'usure des mécanismes tout en offrant un aperçu visuel précieux de l'environnement martien. Cette longévité exceptionnelle atteste de la robustesse de l'équipement et permet une collecte de données approfondie sur plusieurs années martiennes.",
+            "category": "Sciences",
+            "location": "Gale Crater, Mars",
+            "image_description": "Vue des traces laissées par le rover Curiosity sur Mars, capturée en juillet 2025. On aperçoit des formations rocheuses et lointainement les reliefs du mont Sharp dans le cratère Gale.",
+            "image_caption": "Vue documentaire des traces du rover Curiosity sur Mars, prise en juillet 2025 - Image NASA/JPL-Caltech - Wikimedia Commons - Illustration générale",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/e86f0cb623c5542ceb7275c257bf37ffead9d967a5fb041a40bd5273afbb6a37.jpg",
+            "image_credit": "NASA/JPL-Caltech · Curiosity Looks Back Toward Its Landing Site · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:This_view_of_tracks_trailing_NASA%E2%80%99s_Curiosity_rover_was_captured_July_26,_2025,_as_the_rover_simultaneously_relayed_data_to_a_Mars_orbiter_(curiosity-looks-back-toward-its-landing-site).png",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-23",
+                    "url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+                }
+            ],
+            "subject_id": "news-7980afe341d966dd59aefe79e29639f1",
+            "published_at": "2026-12-24",
+            "country": "Monde",
+            "source_published_at": "2026-12-23"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-b3b83ea6018c59a15d185c4a",
+            "title": "Astérix poursuit son histoire avec un 41e tome et un nouveau scénariste",
+            "body": "Depuis sa création en 1959 par René Goscinny et Albert Uderzo, la série Astérix n'a cessé de s'enrichir. Après plusieurs changements d'auteurs, la série compte aujourd'hui 41 tomes. Didier Conrad assure toujours le dessin depuis 2013, tandis que le scénario est désormais écrit par Fabcaro. Cette évolution montre que la série continue d'exister et de se renouveler. \n\nAstérix met en scène les habitants d'un village gaulois résistant à l'envahisseur romain grâce à une potion magique. Le succès durable de la bande dessinée repose sur ses personnages emblématiques, tels que le guerrier Astérix et le livreur de menhirs Obélix. Leur univers reste apprécié par des générations de lecteurs dans le monde entier.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Une fresque murale représentant les personnages Astérix et Obélix, situé dans une rue à Bruxelles.",
+            "image_caption": "Image documentaire générale : fresque murale d'Astérix et Obélix à Bruxelles, 33 rue de la Buanderie.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/53681368b2b721ef3176bd829a3c0a0ad4efd5cb2cad7eb5e859c97a7a125bc0.jpg",
+            "image_credit": "Lin Mei · originally posted to Flickr as New without information · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ast%C3%A9rix_%26_Ob%C3%A9lix_Bruxelles_rue_de_la_Buanderie_(cropped).jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Astérix",
+                    "url": "https://fr.wikipedia.org/wiki/Ast%C3%A9rix"
+                }
+            ],
+            "subject_id": "Q42490",
+            "published_at": "2026-12-24",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-a4de4547e06e53542652ca85",
+            "title": "Le West Village, une zone distinctive de Manhattan à New York",
+            "body": "Le West Village constitue la partie ouest du Greenwich Village, dans l'arrondissement de Manhattan à New York. Ce quartier, bien que non officiel, est délimité par la rivière Hudson à l'ouest, la Sixième ou Septième Avenue à l'est, la 14e rue au nord et Houston Street au sud. Son tracé géographique marque une zone urbaine avec une identité propre au sein de Manhattan.\n\nCette configuration permet aux résidents et visiteurs de profiter d'un lieu à la fois accessible et chargé d'histoire, bénéficiant d'une atmosphère différente du reste de la ville. Le West Village conserve un charme qui contribue à la richesse architecturale et culturelle de New York, sans être une entité administrative formelle.",
+            "category": "Villages et villes",
+            "location": "Manhattan, États-Unis",
+            "image_description": "Vue aérienne du West Village à Manhattan, montrant son étendue urbaine et la rivière Hudson à proximité.",
+            "image_caption": "Photographie documentaire générale du West Village, Manhattan, New York.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/a17f0ba42eb4a5557e139f60921ae9982f6d74e9474d2798dc8d68c13bb925e4.jpg",
+            "image_credit": "heathbrandon · https://www.flickr.com/photos/heathbrandon/3616085432/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:West_Village.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · West Village",
+                    "url": "https://fr.wikipedia.org/wiki/West_Village"
+                }
+            ],
+            "subject_id": "Q1191048",
+            "published_at": "2026-12-24",
+            "country": "Monde"
+        }
+    ]
+}
