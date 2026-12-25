@@ -1,0 +1,187 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-a1e08fe2b583a10197a36d5d",
+            "subject_id": "news-909ac2f9fc2d65c675f6658891553db0",
+            "collected_at": "2026-12-25T05:58:34+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-24",
+                    "url": "https://positivr.fr/jardin-et-voisinage-le-piege-juridique-meconnu-qui-menace-vos-arbres/"
+                }
+            ],
+            "source_sha256": "1b858e565999b5d15b0aa838eb6a910e9214f12a2ddfdc8cf2ca5d36bec717c5",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Boundary_stone_against_front_garden_wall_of_%5E18_Burr_Tree_Gardens_-_geograph.org.uk_-_8432370.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "133876267ea42c1c211bb6605d0eb6ec587aec6d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une meilleure connaissance des règles juridiques précises encadrant la plantation d’arbres en bordure de propriété aide à prévenir les litiges entre voisins.",
+                "beneficiaries": "Les propriétaires et jardiniers en France qui souhaitent planter et entretenir des arbres ou haies dans le respect des lois et réglements locaux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En France, la législation impose des distances précises pour planter des arbres en limite de terrain : au moins 2 mètres si la plante dépasse cette hauteur adulte, sinon 0,5 mètre.",
+                    "source_passages": [
+                        "L’article 671 du Code civil, recueil de lois régissant les relations entre particuliers, fixe un seuil binaire basé sur la taille adulte des végétaux : Plus de 2 mètres de hauteur : l’arbre, qu’il s’agisse d’un chêne, d’un pin ou d’un grand fruitier, doit impérativement se situer à au moins 2 mètres de la frontière séparative.",
+                        "2 mètres ou moins : la distance minimale tombe à 0,5 mètre, soit 50 centimètres de la limite officielle.",
+                        "Le calcul s’effectue depuis le centre exact du tronc jusqu’à la borne du terrain, tandis que la hauteur se mesure du sol jusqu’à la cime."
+                    ]
+                },
+                {
+                    "sentence": "Cette mesure, calculée depuis le centre du tronc jusqu’à la limite de propriété, est importante pour prévenir les disputes entre voisins.",
+                    "source_passages": [
+                        "Le calcul s’effectue depuis le centre exact du tronc jusqu’à la borne du terrain, tandis que la hauteur se mesure du sol jusqu’à la cime."
+                    ]
+                },
+                {
+                    "sentence": "Cependant, respecter ces distances ne suffit pas toujours.",
+                    "source_passages": [
+                        "Le piège du trouble anormal de voisinage Respecter scrupuleusement les distances légales ne garantit aucune immunité juridique."
+                    ]
+                },
+                {
+                    "sentence": "Un juge a par exemple ordonné l’élagage et des compensations financières quand un figuier affectait la luminosité d’une fenêtre voisine, illustrant l’application stricte du principe de \"trouble anormal de voisinage\".",
+                    "source_passages": [
+                        "Une affaire rapportée par le quotidien régional Le Courrier de l’Ouest illustre cette sévérité.",
+                        "Le 17 décembre 1999, la Cour d’Appel de Versailles, juridiction chargée de rejuger les affaires civiles en second ressort, a condamné le propriétaire d’un figuier pourtant planté à bonne distance.",
+                        "L’arbre obstruait la lumière et la vue d’une fenêtre de séjour orientée plein sud, provoquant selon les magistrats un « trouble de jouissance très important ».",
+                        "Les juges ont également pointé des « risques de croissance des racines sous le dallage » adjacent, ordonnant l’élagage ainsi que le versement de dommages et intérêts."
+                    ]
+                },
+                {
+                    "sentence": "De plus, les règles municipales et les clauses des lotissements peuvent être plus strictes, soulignant l’intérêt de se renseigner localement avant toute plantation.",
+                    "source_passages": [
+                        "Avant toute plantation, une vérification auprès de la mairie, administration communale de référence, s’impose.",
+                        "Les usages locaux, les arrêtés municipaux ou le Plan Local d’Urbanisme (PLU), document qui organise l’aménagement du territoire d’une commune, dictent fréquemment des contraintes plus sévères.",
+                        "De la même façon, dans une résidence ou un lotissement, le règlement de copropriété, charte fixant les règles de vie collective entre copropriétaires, peut proscrire certaines essences ou plafonner la hauteur des haies."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, mieux connaître ces contraintes juridiques permet aux habitants de préserver leurs espaces verts sans générer de conflits, avec des solutions amiables proposées en cas de litige.",
+                    "source_passages": [
+                        "Lorsque la tension monte et que le dialogue se rompt autour d’un bornage ou d’un élagage, la loi impose de privilégier l’apaisement avant de saisir le tribunal judiciaire, juridiction de droit commun compétente pour les litiges civils.",
+                        "Trois voies amiables s’offrent alors aux parties en conflit : Le conciliateur de justice : un auxiliaire bénévole qui tente de trouver un accord gratuitement."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-1233e825e0725be17f9ec58e",
+            "subject_id": "Q1950423",
+            "collected_at": "2026-12-25T05:59:30+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Slum Village",
+                    "url": "https://fr.wikipedia.org/wiki/Slum_Village"
+                }
+            ],
+            "source_sha256": "2587d2c17e3d639a800b20c37c4d6e6a7bc096a52e50025c87e0ccae37bcc1bf",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Young_RJ_et_T3_(Slum_Village).jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "0cc6ae5376a5d93ffdc9750b0cdc10f2b7c0ebe9",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Slum Village a contribué à la valorisation de la scène hip-hop underground de Détroit en diffusant sa musique depuis les années 1990.",
+                "beneficiaries": "Les amateurs de hip-hop, la scène musicale underground de Détroit et le patrimoine culturel musical local."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Formé en 1991 par trois amis d'enfance à Conant Gardens, Détroit, Slum Village a incarné la richesse et l'authenticité du hip-hop underground local.",
+                    "source_passages": [
+                        "Slum Village est un groupe américain de hip-hop, originaire du quartier Conant Gardens, à Détroit.",
+                        "== Biographie == === Débuts et premiers albums === T3, Baatin et Jay Dee grandissent ensemble dans le quartier de Conant Gardens à Détroit."
+                    ]
+                },
+                {
+                    "sentence": "Le groupe, comprenant initialement T3, Baatin et Jay Dee, a produit un premier album dès la création du groupe, qui a circulé largement dans les milieux indépendants avant sa sortie officielle bien plus tard.",
+                    "source_passages": [
+                        "Slum Village est un groupe américain de hip-hop, originaire du quartier Conant Gardens, à Détroit.",
+                        "Slum Village se forme en 1991, et enregistre la même année son premier opus, Fan-Tas-Tic (Vol.",
+                        "1), qui ne sort réellement qu'en 2005, après avoir largement circulé dans le milieu underground."
+                    ]
+                },
+                {
+                    "sentence": "Cette visibilité a nourri la réputation de Slum Village comme l'un des piliers du hip-hop de Détroit, soutenue par des critiques comme Soren Baker du magazine Times.",
+                    "source_passages": [
+                        "En 2000, Soren Baker du magazine Times considère Slum Village comme « l'un des meilleurs groupes originaires de Détroit »."
+                    ]
+                },
+                {
+                    "sentence": "En intégrant ensuite de nouveaux membres, ils ont continué à consolider l'identité musicale de leur ville.",
+                    "source_passages": [
+                        "Après le départ de Jay Dee en 2002, le rappeur Elzhi rejoint le groupe."
+                    ]
+                },
+                {
+                    "sentence": "Leur parcours illustre un exemple concret de rayonnement culturel durable à partir d'un quartier populaire.",
+                    "source_passages": [
+                        "Slum Village est un groupe américain de hip-hop, originaire du quartier Conant Gardens, à Détroit.",
+                        "Rapidement, ils fondent leur groupe et deviennent populaires auprès de la scène underground de Détroit."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-9474b96bcda151b3c39d0c2a",
+            "subject_id": "Q3559014",
+            "collected_at": "2026-12-25T05:59:42+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village étape",
+                    "url": "https://fr.wikipedia.org/wiki/Village_%C3%A9tape"
+                }
+            ],
+            "source_sha256": "38d3806229a4735163330fb3874a75827951a8d5b3701be1ae6541a78d0c2251",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Vatan_village_%C3%A9tape_A20.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "18c8c04f3a0c0427ef3d9a9f542c906dbf147bae",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Des communes françaises de moins de 5 000 habitants près d’axes routiers nationaux offrent une alternative de qualité aux aires de service grâce au label Village étape.",
+                "beneficiaries": "Les voyageurs en voiture, ainsi que les communes concernées bénéficient d’une meilleure offre de services pour les pauses sur la route."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Introduit en 1992, le label \"Village étape\" distingue des communes françaises de moins de 5 000 habitants situées à proximité immédiate d’axes routiers nationaux, notamment les autoroutes gratuites et routes nationales.",
+                    "source_passages": [
+                        "Village étape est un label officiel français attribué à des communes de moins de 5 000 habitants situées à proximité d'un grand axe routier national, c'est-à-dire autoroutes gratuites ou routes nationales et disposant de tous les commerces et services pour la pause sur la route (hôtel, restaurant, commerces alimentaires, aire de jeux, aire de pique-nique...).",
+                        "== Historique == L'idée du label naît en 1992, quand les acteurs locaux du département de la Haute-Vienne..."
+                    ]
+                },
+                {
+                    "sentence": "Ces villages doivent proposer un panel complet de commerces et services permettant aux automobilistes de faire une pause confortable : hôtels, restaurants, commerces alimentaires, aires de jeux et pique-nique.",
+                    "source_passages": [
+                        "Village étape est un label officiel français attribué à des communes de moins de 5 000 habitants situées à proximité d'un grand axe routier national, c'est-à-dire autoroutes gratuites ou routes nationales et disposant de tous les commerces et services pour la pause sur la route (hôtel, restaurant, commerces alimentaires, aire de jeux, aire de pique-nique...)."
+                    ]
+                },
+                {
+                    "sentence": "Attribué pour cinq ans par le ministère en charge des Transports, ce label est conditionné au respect d’une charte de qualité.",
+                    "source_passages": [
+                        "L'appellation « Village étape » est attribuée par le ministère chargé des Transports et de l'Équipement (actuellement le ministère de la Transition écologique et de la Cohésion des territoires) aux communes ayant déposé un dossier de candidature, répondant aux critères d'admissibilité et respectant une charte de qualité en matière d'équipements, de services et d'accueil.",
+                        "Le label, attribué pour cinq ans, est renouvelable aux mêmes conditions."
+                    ]
+                },
+                {
+                    "sentence": "Il établit ainsi une offre alternative aux traditionnelles aires de service souvent moins intégrées dans la vie locale.",
+                    "source_passages": [
+                        "== Description == Les villages étapes se présentent comme des alternatives aux aires de services."
+                    ]
+                },
+                {
+                    "sentence": "Les villages répartis sur des trajets très fréquentés profitent ainsi d’une visibilité accrue et les automobilistes d’un cadre plus vivant pour leurs haltes.",
+                    "source_passages": [
+                        "Village étape est un label officiel français attribué à des communes de moins de 5 000 habitants situées à proximité d'un grand axe routier national, c'est-à-dire autoroutes gratuites ou routes nationales et disposant de tous les commerces et services pour la pause sur la route (hôtel, restaurant, commerces alimentaires, aire de jeux, aire de pique-nique...)."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

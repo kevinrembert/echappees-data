@@ -1,0 +1,83 @@
+{
+    "schema_version": 1,
+    "id": "generated-fc2a894fab964f5189a5",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-a1e08fe2b583a10197a36d5d",
+            "title": "Jardin et voisinage : comprendre les règles précises pour éviter les conflits liés aux arbres",
+            "body": "En France, la législation impose des distances précises pour planter des arbres en limite de terrain : au moins 2 mètres si la plante dépasse cette hauteur adulte, sinon 0,5 mètre. Cette mesure, calculée depuis le centre du tronc jusqu’à la limite de propriété, est importante pour prévenir les disputes entre voisins.\n\nCependant, respecter ces distances ne suffit pas toujours. Un juge a par exemple ordonné l’élagage et des compensations financières quand un figuier affectait la luminosité d’une fenêtre voisine, illustrant l’application stricte du principe de \"trouble anormal de voisinage\". De plus, les règles municipales et les clauses des lotissements peuvent être plus strictes, soulignant l’intérêt de se renseigner localement avant toute plantation.\n\nAinsi, mieux connaître ces contraintes juridiques permet aux habitants de préserver leurs espaces verts sans générer de conflits, avec des solutions amiables proposées en cas de litige.",
+            "category": "Initiatives positives",
+            "location": "France",
+            "image_description": "Pierre de délimitation contre un mur de jardin dans le quartier Burr Tree Gardens.",
+            "image_caption": "Illustration documentaire générale : pierre de délimitation dans un jardin typique britannique.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/021a47624440578320572b5fa7c9450995a61e0528f2f4d0f9eb326b8aa3bfa1.jpg",
+            "image_credit": "Roger Templeman · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Boundary_stone_against_front_garden_wall_of_%5E18_Burr_Tree_Gardens_-_geograph.org.uk_-_8432370.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-24",
+                    "url": "https://positivr.fr/jardin-et-voisinage-le-piege-juridique-meconnu-qui-menace-vos-arbres/"
+                }
+            ],
+            "subject_id": "news-909ac2f9fc2d65c675f6658891553db0",
+            "published_at": "2026-12-25",
+            "country": "France",
+            "source_published_at": "2026-12-24"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-1233e825e0725be17f9ec58e",
+            "title": "Slum Village, groupe emblématique qui a marqué le hip-hop underground à Détroit",
+            "body": "Formé en 1991 par trois amis d'enfance à Conant Gardens, Détroit, Slum Village a incarné la richesse et l'authenticité du hip-hop underground local. Le groupe, comprenant initialement T3, Baatin et Jay Dee, a produit un premier album dès la création du groupe, qui a circulé largement dans les milieux indépendants avant sa sortie officielle bien plus tard.\n\nCette visibilité a nourri la réputation de Slum Village comme l'un des piliers du hip-hop de Détroit, soutenue par des critiques comme Soren Baker du magazine Times. En intégrant ensuite de nouveaux membres, ils ont continué à consolider l'identité musicale de leur ville. Leur parcours illustre un exemple concret de rayonnement culturel durable à partir d'un quartier populaire.",
+            "category": "Villages et villes",
+            "location": "Détroit, États-Unis",
+            "image_description": "Young RJ et T3 (membres de Slum Village) sur scène au Nouveau Casino à Paris en 2014.",
+            "image_caption": "Photographie documentaire générale de Young RJ et T3 (Slum Village) au Nouveau Casino à Paris, 22 septembre 2014.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/81820f1b0ef79d7291e8074e2367d2ea060ab2f4ed69895d0f9c5889cfa585ef.jpg",
+            "image_credit": "Coup d'Oreille · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Young_RJ_et_T3_(Slum_Village).jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Slum Village",
+                    "url": "https://fr.wikipedia.org/wiki/Slum_Village"
+                }
+            ],
+            "subject_id": "Q1950423",
+            "published_at": "2026-12-25",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-9474b96bcda151b3c39d0c2a",
+            "title": "Le label Village étape : une alternative conviviale aux aires de services sur les routes françaises",
+            "body": "Introduit en 1992, le label \"Village étape\" distingue des communes françaises de moins de 5 000 habitants situées à proximité immédiate d’axes routiers nationaux, notamment les autoroutes gratuites et routes nationales. Ces villages doivent proposer un panel complet de commerces et services permettant aux automobilistes de faire une pause confortable : hôtels, restaurants, commerces alimentaires, aires de jeux et pique-nique.\n\nAttribué pour cinq ans par le ministère en charge des Transports, ce label est conditionné au respect d’une charte de qualité. Il établit ainsi une offre alternative aux traditionnelles aires de service souvent moins intégrées dans la vie locale. Les villages répartis sur des trajets très fréquentés profitent ainsi d’une visibilité accrue et les automobilistes d’un cadre plus vivant pour leurs haltes.",
+            "category": "Villages et villes",
+            "location": "France",
+            "image_description": "Panneau annonçant la commune de Vatan, labellisée Village étape, visible depuis l’autoroute A20.",
+            "image_caption": "Illustration documentaire : panneau routier indiquant le Village étape de Vatan (Indre, France).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/54c9d62df623242d16e109fbda4332b2f1a5342ee6d289deea572e361d300e1a.jpg",
+            "image_credit": "Frédéric de Villamil · Flickr · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Vatan_village_%C3%A9tape_A20.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village étape",
+                    "url": "https://fr.wikipedia.org/wiki/Village_%C3%A9tape"
+                }
+            ],
+            "subject_id": "Q3559014",
+            "published_at": "2026-12-25",
+            "country": "France"
+        }
+    ]
+}

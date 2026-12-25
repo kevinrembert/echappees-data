@@ -1,7 +1,17 @@
 {
     "schema_version": 1,
-    "version": "2026-12-24.039f7db865f9d41d",
+    "version": "2026-12-25.fc2a894fab964f51",
     "batches": [
+        {
+            "id": "generated-fc2a894fab964f5189a5",
+            "version": "1",
+            "url": "batches/generated-fc2a894fab964f5189a5.v1.json",
+            "count": 3,
+            "locations": [
+                "France",
+                "Détroit, États-Unis"
+            ]
+        },
         {
             "id": "generated-039f7db865f9d41dcf20",
             "version": "1",
