@@ -766,7 +766,11 @@
         "Q1950423": "decouverte-1233e825e0725be17f9ec58e",
         "title:slum village": "decouverte-1233e825e0725be17f9ec58e",
         "Q3559014": "decouverte-9474b96bcda151b3c39d0c2a",
-        "title:village étape": "decouverte-9474b96bcda151b3c39d0c2a"
+        "title:village étape": "decouverte-9474b96bcda151b3c39d0c2a",
+        "news-73e07034210f35e35170942f6c292cfe": "decouverte-81065001df4db8ac39e6eedf",
+        "title:cri de la marmotte découvrez le vrai nom de ce son perçant qui résonne en montagne": "decouverte-81065001df4db8ac39e6eedf",
+        "news-00ed16d218f072625a5abe3a7e12199a": "decouverte-574836b802dbf2d346d624e1",
+        "title:good news in history december 25": "decouverte-574836b802dbf2d346d624e1"
     },
     "failed": {
         "caltech names artemis ii commander reid wiseman as nasa jpl deputy": "2026-10-29",
@@ -1390,7 +1394,10 @@
         "twins born at 23 weeks spend first christmas together after 509 days in the nicu": "2026-12-25",
         "araignées avalées en dormant la science démonte ce mythe tenace": "2026-12-25",
         "green thumbed coder builds app for locating nearby ancient trees that are worth a detour": "2026-12-25",
-        "seoul sees return of eurasian otters after 30 years of absence in the han river": "2026-12-25"
+        "seoul sees return of eurasian otters after 30 years of absence in the han river": "2026-12-25",
+        "poêle à bois ou poêle à granulés lequel choisir pour votre logement": "2026-12-25",
+        "17 year old sock kid collects and donates more than 20 000 winter items over 10 years": "2026-12-25",
+        "christmas miracle arrives as viral video helps 81 year old finally retire": "2026-12-25"
     },
     "failure_version": "positive-selection-v3"
 }

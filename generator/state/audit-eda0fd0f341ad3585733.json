@@ -1,0 +1,143 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-81065001df4db8ac39e6eedf",
+            "subject_id": "news-73e07034210f35e35170942f6c292cfe",
+            "collected_at": "2026-12-25T15:43:20+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-25",
+                    "url": "https://positivr.fr/cri-de-la-marmotte-decouvrez-le-vrai-nom-de-ce-son-percant-qui-resonne-en-montagne/"
+                }
+            ],
+            "source_sha256": "9c83a5c549db00cfac325e904264396b920fc3c028e3bda9289ae5a3d7726f9e",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Hoary_marmot_(Marmota_caligata_cascadensis)_juvenile_Whistler.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "3e69db7a540a07f354568a6bafa620dd8f75856c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le sifflement de la marmotte, souvent confondu avec un simple bruit de sifflement, fonctionne comme un véritable langage acoustique, permettant à la colonie de se protéger des prédateurs, de partager des informations ou d’attirer un partenaire.",
+                "beneficiaries": "Les colonies de marmottes vivant en montagne bénéficient de ce système vocal pour coordonner leurs comportements sociaux et assurer leur survie."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En montagne, le cri perçant des marmottes est bien plus qu’un simple sifflement.",
+                    "source_passages": [
+                        "Qui n’a jamais sursauté en pleine ascension alpine face à une sonorité stridente déchirant le calme des sommets ?",
+                        "Derrière cette bande-son estivale se cache l’un des mammifères les plus emblématiques de nos montagnes : la marmotte.",
+                        "Pour désigner le cri de la marmotte, la langue française emploie un mot d’une simplicité déconcertante, partagé avec l’être humain : le sifflement.",
+                        "On dit tout simplement que la marmotte siffle.",
+                        "La fréquence aiguë et perçante produite par ce rongeur sauvage imite à la perfection le sifflement humain."
+                    ]
+                },
+                {
+                    "sentence": "Ce son aigu sert de signal d’alerte contre les prédateurs, avertissant toute la colonie à plusieurs kilomètres.",
+                    "source_passages": [
+                        "Façonné par l’évolution, ce signal acoustique d’une puissance remarquable ricoche sur les parois rocheuses et traverse les vallées, permettant à l’animal d’alerter ses congénères à plusieurs kilomètres de distance, bien avant d’être lui-même aperçu.",
+                        "Loin d’être un simple bruit de fond, ce sifflement haute fréquence constitue un véritable langage de survie, modulé selon les situations : Le signal d’alerte face aux prédateurs : Proie convoitée par les aigles et les renards, la marmotte mise tout sur la solidarité.",
+                        "Dès qu’une sentinelle repère une menace, elle déclenche une alarme stridente pour mettre toute la colonie à l’abri.",
+                        "Fait marquant, le simple randonneur déclenche exactement la même réaction défensive : l’animal siffle en continu jusqu’au départ complet de l’intrus humain."
+                    ]
+                },
+                {
+                    "sentence": "Il évolue selon les circonstances : outres les alarmes, les marmottes échangent aussi grâce à ces vocalises pour partager des zones riches en nourriture et jouent un rôle dans leurs parades nuptiales au printemps.",
+                    "source_passages": [
+                        "Le partage des ressources : Très bavard au sein de son groupe, le rongeur utilise également ses vocalises pour signaler à ses proches la découverte d’une zone riche en nourriture.",
+                        "La séduction printanière : Au printemps, moment décisif pour la pérennité de l’espèce, le sifflement change de registre et s’intègre pleinement à la parade nuptiale, devenant un atout majeur pour attirer un partenaire.",
+                        "Loin d’être un simple bruit de fond, ce sifflement haute fréquence constitue un véritable langage de survie, modulé selon les situations : Le signal d’alerte face aux prédateurs : Proie convoitée par les aigles et les renards, la marmotte mise tout sur la solidarité."
+                    ]
+                },
+                {
+                    "sentence": "Ce comportement vocal est un élément clé de leur vie sociale et de leur survie.",
+                    "source_passages": [
+                        "Loin d’être un simple bruit de fond, ce sifflement haute fréquence constitue un véritable langage de survie, modulé selon les situations : Le signal d’alerte face aux prédateurs : Proie convoitée par les aigles et les renards, la marmotte mise tout sur la solidarité.",
+                        "Dès qu’une sentinelle repère une menace, elle déclenche une alarme stridente pour mettre toute la colonie à l’abri.",
+                        "Le partage des ressources : Très bavard au sein de son groupe, le rongeur utilise également ses vocalises pour signaler à ses proches la découverte d’une zone riche en nourriture.",
+                        "La séduction printanière : Au printemps, moment décisif pour la pérennité de l’espèce, le sifflement change de registre et s’intègre pleinement à la parade nuptiale, devenant un atout majeur pour attirer un partenaire."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, avant l’hibernation, les marmottes se préparent en accumulant des réserves, puis passent plusieurs mois sans vocaliser, enfermées dans leur terrier.",
+                    "source_passages": [
+                        "De la boulimie automnale au silence de l’hibernation Ce concert en altitude obéit toutefois à un calendrier biologique strict.",
+                        "Dès l’arrivée des premiers grands froids, un silence total retombe sur les pentes montagneuses.",
+                        "La raison tient en un mot : l’hibernation.",
+                        "Pour survivre sans s’alimenter durant de longs mois hivernaux, la marmotte opère une métamorphose radicale avant la neige, troquant ses échanges vocaux contre une boulimie frénétique destinée à doubler son poids.",
+                        "Une fois ses réserves constituées, elle s’enferme avec sa famille dans un terrier soigneusement barricadé, plongeant la colonie dans le calme jusqu’au printemps suivant."
+                    ]
+                },
+                {
+                    "sentence": "Les massifs alpins et pyrénéens restent les meilleurs endroits pour écouter ces cris qui rythment la saison estivale en altitude.",
+                    "source_passages": [
+                        "Alpes, Pyrénées : où et quand écouter la marmotte ?",
+                        "Pour les amoureux de nature et de randonnée souhaitant entendre ce fameux « sifflement » en direct, la France offre des territoires d’observation privilégiés.",
+                        "Les massifs des Alpes et des Pyrénées s’imposent comme les destinations incontournables, avec une mention toute particulière pour les spots situés dans le département de l’Isère."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-574836b802dbf2d346d624e1",
+            "subject_id": "news-00ed16d218f072625a5abe3a7e12199a",
+            "collected_at": "2026-12-25T15:43:33+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-25",
+                    "url": "https://www.goodnewsnetwork.org/events061225/"
+                }
+            ],
+            "source_sha256": "b720fa65531ba828851ddb2bebdde4737ff79176fa21bb044c94871915f69de7",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dr._Grulee,_Medical_Chief,_Lyons_American_Red_Cross_office_(cropped).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "dbbc0d1d14fc768764f0b5864270587135291acb",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le Comité de la Croix-Rouge américaine a étendu ses opérations pour fournir des soins médicaux et du soutien aux soldats blessés et démunis durant la Guerre de Sécession, grâce à l'engagement de Clara Barton qui a organisé la collecte et la distribution de fournitures sur le champ de bataille.",
+                "beneficiaries": "Les soldats de l'Union et les soldats confédérés pendant la Guerre de Sécession aux États-Unis."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Clara Barton, née en 1821, a apporté un soutien essentiel aux soldats blessés et dans le besoin pendant la Guerre de Sécession.",
+                    "source_passages": [
+                        "Submitted by Jeff Taylor 104 years ago today, Clara Barton, who founded the American Red Cross, was born in North Oxford, Massachusetts.",
+                        "When Barton was ten years old, she took on the task of nursing her brother back to health after he fell from the roof.",
+                        "Her continued care for David, long after doctors had given up, resulted in his full recovery.",
+                        "In 1861, wanting to serve her country, Clara Barton began providing crucial, personal assistance to the men in uniform that were wounded or impoverished during the Civil War."
+                    ]
+                },
+                {
+                    "sentence": "Elle a organisé la collecte et la distribution de fournitures médicales en utilisant d'abord ses propres quartiers comme entrepôt avant d'obtenir l'autorisation de travailler directement sur le front.",
+                    "source_passages": [
+                        "She would read books to them, write letters to their families for them, and support them, while collecting medical supplies for the Union soldiers.",
+                        "Prior to distributing provisions directly onto the battlefield, Barton used her own living quarters as a storeroom.",
+                        "The following year, Barton finally gained permission to work on the front lines."
+                    ]
+                },
+                {
+                    "sentence": "Son initiative a permis de fournir une aide tant aux soldats de l'Union qu'à ceux des Confédérés, montrant un souci pratique d'efficacité au-delà des divisions du conflit.",
+                    "source_passages": [
+                        "After the First Battle of Bull Run, Barton placed an ad in a newspaper for supplies; the response was a profound influx of donations—and she helped both Union and Confederate soldiers."
+                    ]
+                },
+                {
+                    "sentence": "Son action s'est accompagnée d'une organisation rigoureuse qui a abouti à la création de la branche américaine du Comité international de la Croix-Rouge, dont elle est devenue la première présidente.",
+                    "source_passages": [
+                        "When Barton returned to the US after visiting Switzerland, she inaugurated the the US branch of the Committee of the Red Cross and became its first president."
+                    ]
+                },
+                {
+                    "sentence": "Cette structuration a produit un réseau d'assistance médicale plus organisé et accessible pendant la guerre, améliorant concrètement la prise en charge des blessés.",
+                    "source_passages": [
+                        "After the First Battle of Bull Run, Barton placed an ad in a newspaper for supplies; the response was a profound influx of donations—and she helped both Union and Confederate soldiers.",
+                        "She continued this task over the next four years, and buried 20,000 Union soldiers, marking their graves—and Congress eventually appropriated $15,000 toward her project."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "id": "generated-eda0fd0f341ad3585733",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-81065001df4db8ac39e6eedf",
+            "title": "Le sifflement de la marmotte, un langage complexe au cœur de la vie montagnarde",
+            "body": "En montagne, le cri perçant des marmottes est bien plus qu’un simple sifflement. Ce son aigu sert de signal d’alerte contre les prédateurs, avertissant toute la colonie à plusieurs kilomètres. Il évolue selon les circonstances : outres les alarmes, les marmottes échangent aussi grâce à ces vocalises pour partager des zones riches en nourriture et jouent un rôle dans leurs parades nuptiales au printemps. Ce comportement vocal est un élément clé de leur vie sociale et de leur survie. Par ailleurs, avant l’hibernation, les marmottes se préparent en accumulant des réserves, puis passent plusieurs mois sans vocaliser, enfermées dans leur terrier. Les massifs alpins et pyrénéens restent les meilleurs endroits pour écouter ces cris qui rythment la saison estivale en altitude.",
+            "category": "Initiatives positives",
+            "location": "Alpes, France",
+            "image_description": "Jeune marmotte des montagnes photographiée à Whistler, Canada, illustrant un mammifère proche des marmottes alpines.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale : jeune marmotte (Marmota caligata cascadensis) à Whistler, Canada, illustrant un ron­geur montagnard au cri caractéristique.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/f32effb97e4fd16170eb3e1d8d4e9ca3428c375cdb1d9df192f9e6fc502da7d2.jpg",
+            "image_credit": "Charles J. Sharp · Own work, from Sharp Photography, sharpphotography.co.uk · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Hoary_marmot_(Marmota_caligata_cascadensis)_juvenile_Whistler.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-25",
+                    "url": "https://positivr.fr/cri-de-la-marmotte-decouvrez-le-vrai-nom-de-ce-son-percant-qui-resonne-en-montagne/"
+                }
+            ],
+            "subject_id": "news-73e07034210f35e35170942f6c292cfe",
+            "published_at": "2026-12-25",
+            "country": "France",
+            "source_published_at": "2026-12-25"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-574836b802dbf2d346d624e1",
+            "title": "Clara Barton et l'extension des soins de la Croix-Rouge lors de la Guerre de Sécession",
+            "body": "Clara Barton, née en 1821, a apporté un soutien essentiel aux soldats blessés et dans le besoin pendant la Guerre de Sécession. Elle a organisé la collecte et la distribution de fournitures médicales en utilisant d'abord ses propres quartiers comme entrepôt avant d'obtenir l'autorisation de travailler directement sur le front. Son initiative a permis de fournir une aide tant aux soldats de l'Union qu'à ceux des Confédérés, montrant un souci pratique d'efficacité au-delà des divisions du conflit.\n\nSon action s'est accompagnée d'une organisation rigoureuse qui a abouti à la création de la branche américaine du Comité international de la Croix-Rouge, dont elle est devenue la première présidente. Cette structuration a produit un réseau d'assistance médicale plus organisé et accessible pendant la guerre, améliorant concrètement la prise en charge des blessés.",
+            "category": "Initiatives positives",
+            "location": "North Oxford, Massachusetts, États-Unis",
+            "image_description": "Photographie en noir et blanc prise en avril 1918 montrant Dr. Clifford Grulee, chef médical du bureau de la Croix-Rouge américaine à Lyon, en France.",
+            "image_caption": "Illustration documentaire générale de la Croix-Rouge américaine pendant la Première Guerre mondiale, montrant le Dr. Grulee, chef médical à Lyon, prise en 1918.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/d68e5924659e532a0674a7d85097254946270001b517af1e09ce0dde4e7174f8.jpg",
+            "image_credit": "American Red Cross · Dr. Grulee, Medical Chief, Lyons American Red Cross office · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dr._Grulee,_Medical_Chief,_Lyons_American_Red_Cross_office_(cropped).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-25",
+                    "url": "https://www.goodnewsnetwork.org/events061225/"
+                }
+            ],
+            "subject_id": "news-00ed16d218f072625a5abe3a7e12199a",
+            "published_at": "2026-12-25",
+            "country": "Monde",
+            "source_published_at": "2026-12-25"
+        }
+    ]
+}

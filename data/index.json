@@ -1,7 +1,17 @@
 {
     "schema_version": 1,
-    "version": "2026-12-25.fc2a894fab964f51",
+    "version": "2026-12-25.eda0fd0f341ad358",
     "batches": [
+        {
+            "id": "generated-eda0fd0f341ad3585733",
+            "version": "1",
+            "url": "batches/generated-eda0fd0f341ad3585733.v1.json",
+            "count": 2,
+            "locations": [
+                "Alpes, France",
+                "North Oxford, Massachusetts, États-Unis"
+            ]
+        },
         {
             "id": "generated-fc2a894fab964f5189a5",
             "version": "1",
