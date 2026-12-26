@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "id": "generated-d589c1dd00153d525384",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-23ac8e07b16b6abff294a715",
+            "title": "Dix ans de collecte d’articles d’hiver par un adolescent de Fort Thomas",
+            "body": "À Fort Thomas, dans le Kentucky, Aiden Silverton, surnommé le « Sock Kid », a mobilisé sa communauté pour collecter plus de 20 000 vêtements d’hiver depuis ses sept ans. Son initiative a débuté lorsqu’il a acheté ses premières chaussettes avec ses économies après avoir remarqué un homme sans abri avec un trou à ses pieds.\nAu fil des années, sa collecte annuelle \"Sock it to Winter\" s’est étendue à des bonnets, gants, écharpes et manteaux, aidant aussi bien des soupes populaires locales que des écoles. Cette bilan montre une transformation concrète de la solidarité locale, avec des dons provenant également d’autres États américains et du Royaume-Uni.\nPour sa dixième et dernière campagne, Aiden prévoit de transmettre son expérience pour encourager d’autres à poursuivre ces actions proches de leur terrain.",
+            "category": "Initiatives positives",
+            "location": "Fort Thomas, Kentucky, États-Unis",
+            "image_description": "Photo montrant une remise de vêtements d’hiver par des représentants d’une association à une responsable, illustrant une donation de vêtements pour les personnes dans le besoin.",
+            "image_caption": "Illustration documentaire générale. Remise de vêtements d’hiver à Dhaka (Bangladesh) lors d’une collecte illustrant la solidarité hivernale, photo documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/b05f7ef79efdebc1196b424f91659c3e351336a85e2237ff060e9a3ecccaecfe.jpg",
+            "image_credit": "Press Information Department · pressinform.gov.bd (archive) · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Receives_Winter_Clothing_Donation_From_Bankers_Association_2015-12-09_(PID-0056973).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-25",
+                    "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"
+                }
+            ],
+            "subject_id": "news-c66e9ff80cab6bff1c3024b15f19ca83",
+            "published_at": "2026-12-26",
+            "country": "Monde",
+            "source_published_at": "2026-12-25"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-588bd93d612248850c602574",
+            "title": "Le Bhoutan obtient son statut de pays sans paludisme grâce à une mobilisation de longue haleine",
+            "body": "Le Bhoutan, situé dans l'Himalaya, a été certifié comme exempt de paludisme par l'Organisation mondiale de la santé, un aboutissement après plus de 60 ans de lutte contre cette maladie. Bien que les régions les plus exposées soient les districts subtropicaux du sud, frontaliers de l'Inde, le pays a mené un programme national d'éradication dès 1964, intensifié depuis les années 1990.\n\nGrâce à une stratégie adoptée en 2010, combinée à une collaboration renforcée avec l'Inde depuis 2019, le Bhoutan a augmenté ses capacités de détection et d'intervention rapide. Toute personne entrant dans le pays est soumise à un dépistage, et les cas confirmés bénéficient d'un traitement immédiat, suivi d'un contrôle de l'entourage. Ces mesures ont permis une chute de 95 % des cas entre 2006 et 2012, conduisant à l'élimination de la maladie.",
+            "category": "Initiatives positives",
+            "location": "Bhoutan",
+            "image_description": "Carte du Bhoutan montrant les zones selon la prévalence du paludisme : zones sans paludisme, zones à risque saisonnier et zones endémiques.",
+            "image_caption": "Illustration documentaire générale : carte des prévalences de paludisme au Bhoutan selon une étude de 2012, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/bc7253462d9f673d711a3aa20ec1c9a534f6343b4c6982b7fff65f69a4690b3f.jpg",
+            "image_credit": "Yangzom T, Gueye C, Namgay R, Galappaththy G, Thimasarn K, Gosling R, Murugasampillay S, Dev V · Image file from Yangzom T, Gueye C, Namgay R, Galappaththy G, Thimasarn K, Gosling R, Murugasampillay S, Dev V (2012). \"Malaria control in Bhutan: case study of a country embarking on elimination\". Malaria Journal. DOI:10.1186/1475-2875-11-9. PMID 22230355. PMC: 3278342. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Malaria-control-in-Bhutan-case-study-of-a-country-embarking-on-elimination-1475-2875-11-9-1.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-25",
+                    "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/"
+                }
+            ],
+            "subject_id": "news-a9441ef923644d8b46345571d0275962",
+            "published_at": "2026-12-26",
+            "country": "Monde",
+            "source_published_at": "2026-12-25"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-6782313c7f462841ca34fed8",
+            "title": "Les villages de pêcheurs, des implantations anciennes qui soutiennent l’économie locale autour de la pêche",
+            "body": "Les villages de pêcheurs sont installés à proximité immédiate des zones de pêche, que ce soit en bord de mer, de lacs ou de rivières. Ces localités offrent un refuge naturel pour les embarcations et un accès direct au poisson, ce qui constitue la base de leur économie.\n\nPrésents sur les littoraux mondiaux depuis au moins 9000 av. J.-C., ils maintiennent une activité essentielle pour de nombreuses populations. Par exemple, autour du lac Malawi, chaque village dispose de sa propre plage où les pêcheurs débarquent et partagent leurs prises selon des règles établies, soulignant une organisation locale traditionnelle. Ces implantations illustrent le lien concret entre la géographie, l’économie et les modes de vie de communautés persistantes.",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Une maison de pêcheur traditionnelle à Canet-Plage (France), avec l'Étang de Canet-Saint-Nazaire et le mont Canigou en arrière-plan.",
+            "image_caption": "Photographie documentaire générale d’une maison de pêcheur traditionnelle à Canet-Plage, France.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/73183e5768da471fef4a7752a74421f184f3970cbb3648b033102f45507918d8.jpg",
+            "image_credit": "Palauenc05 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Village_des_pecheurs1.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village de pêcheurs",
+                    "url": "https://fr.wikipedia.org/wiki/Village_de_p%C3%AAcheurs"
+                }
+            ],
+            "subject_id": "Q1317251",
+            "published_at": "2026-12-26",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-981caeb8c20faad9f0a4428f",
+            "title": "Le Village Vanguard, un club de jazz historique de New York",
+            "body": "Implanté dans le quartier de Greenwich Village, le Village Vanguard est un club de jazz fondé en 1935 par Max Gordon. Installé au 178 de la Septième Avenue, ce lieu est réputé pour avoir accueilli de nombreux grands artistes du jazz, parmi lesquels John Coltrane et Bill Evans. \n\nAu fil des décennies, le club a offert aux musiciens un cadre propice à l’expression musicale et a permis l’enregistrement de sessions devenues des références pour le genre. Il concourt ainsi à la conservation et à la vitalité d’une tradition musicale majeure.\n\nLe Village Vanguard conserve son authenticité dans ses locaux historiques, situés dans un ancien bar clandestin. Cette continuité conforte son rôle dans la vie culturelle new-yorkaise et fait vivre un patrimoine sonore reconnu internationalement.",
+            "category": "Villages et villes",
+            "location": "New York, États-Unis",
+            "image_description": "Photo de nuit du Village Vanguard en 1976, montrant la devanture illuminée du club.",
+            "image_caption": "Le Village Vanguard à New York, photo documentaire générale datant de 1976.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/51ac3af23e12f94b27dac06345f14766b29f21383b4e0c1cdc043415528f0068.jpg",
+            "image_credit": "Tom Marcello from Webster, New York, USA · The Village Vanguard at night · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Village_Vanguard_at_night_1976.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village Vanguard",
+                    "url": "https://fr.wikipedia.org/wiki/Village_Vanguard"
+                }
+            ],
+            "subject_id": "Q670623",
+            "published_at": "2026-12-26",
+            "country": "Monde"
+        }
+    ]
+}

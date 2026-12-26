@@ -1,0 +1,260 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-23ac8e07b16b6abff294a715",
+            "subject_id": "news-c66e9ff80cab6bff1c3024b15f19ca83",
+            "collected_at": "2026-12-26T05:52:24+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-25",
+                    "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/"
+                }
+            ],
+            "source_sha256": "b1f36a0e2ab8accb766327ac53d66298873a4cd12c2c154b5289bb4c27faf8fa",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_Receives_Winter_Clothing_Donation_From_Bankers_Association_2015-12-09_(PID-0056973).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "ea10b2f46d4716e5fc70e805cc10a1060e3d2588",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Plus de 20 000 articles d'hiver, notamment des chaussettes, bonnets et manteaux, ont été collectés et distribués à des personnes dans le besoin sur dix ans.",
+                "beneficiaries": "Les personnes sans-abri ou démunies recevant des vêtements chauds dans la région de Fort Thomas, Kentucky, ainsi que dans d'autres régions des États-Unis et même du Royaume-Uni."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À Fort Thomas, dans le Kentucky, Aiden Silverton, surnommé le « Sock Kid », a mobilisé sa communauté pour collecter plus de 20 000 vêtements d’hiver depuis ses sept ans.",
+                    "source_passages": [
+                        "Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000 winter items over the past decade for those in need.",
+                        "That first year brought in 396 pairs of socks."
+                    ]
+                },
+                {
+                    "sentence": "Son initiative a débuté lorsqu’il a acheté ses premières chaussettes avec ses économies après avoir remarqué un homme sans abri avec un trou à ses pieds.",
+                    "source_passages": [
+                        "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock.",
+                        "She suggested he donate, and he spent all $40 of his paper route savings on socks."
+                    ]
+                },
+                {
+                    "sentence": "Au fil des années, sa collecte annuelle \"Sock it to Winter\" s’est étendue à des bonnets, gants, écharpes et manteaux, aidant aussi bien des soupes populaires locales que des écoles.",
+                    "source_passages": [
+                        "By his second drive in 2018, the haul had grown to 1,879 pairs plus hundreds of other winter items.",
+                        "The effort evolved into a yearly “Sock it to Winter” drive, collecting socks, hats, gloves, scarves and coats.",
+                        "His earliest drop-offs went to the Henry Hosea House, a soup kitchen in nearby Newport, and later reached students at Newport Primary and Intermediate Schools, WKRC reported."
+                    ]
+                },
+                {
+                    "sentence": "Cette bilan montre une transformation concrète de la solidarité locale, avec des dons provenant également d’autres États américains et du Royaume-Uni.",
+                    "source_passages": [
+                        "So “the Sock Kid” carried on his mission and donations have since arrived from New York, Kansas, Florida and even from England, according to WKRC.",
+                        "By his second drive in 2018, the haul had grown to 1,879 pairs plus hundreds of other winter items."
+                    ]
+                },
+                {
+                    "sentence": "Pour sa dixième et dernière campagne, Aiden prévoit de transmettre son expérience pour encourager d’autres à poursuivre ces actions proches de leur terrain.",
+                    "source_passages": [
+                        "The Highlands High School senior has decided this 10th drive will be his last, since he doesn’t yet know where college will take him.",
+                        "Silverton told LINK nky he plans to keep serving others, perhaps by helping someone else get an idea off the ground."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-588bd93d612248850c602574",
+            "subject_id": "news-a9441ef923644d8b46345571d0275962",
+            "collected_at": "2026-12-26T05:53:00+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-25",
+                    "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/"
+                }
+            ],
+            "source_sha256": "f07ed4922bf359a17b9fbd15f5c1fa01772ff893e7d3b11ec9a07e88c54f9b9a",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Malaria-control-in-Bhutan-case-study-of-a-country-embarking-on-elimination-1475-2875-11-9-1.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "01e34229f4741f70e8e052947da1f15edde09520",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le Bhoutan a été officiellement reconnu comme pays exempt de paludisme après plus de six décennies d'efforts intensifs.",
+                "beneficiaries": "Les habitants du Bhoutan, en particulier ceux des districts du sud, ont bénéficié de cette éradication du paludisme."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le Bhoutan, situé dans l'Himalaya, a été certifié comme exempt de paludisme par l'Organisation mondiale de la santé, un aboutissement après plus de 60 ans de lutte contre cette maladie.",
+                    "source_passages": [
+                        "Home All News Health Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work."
+                    ]
+                },
+                {
+                    "sentence": "Bien que les régions les plus exposées soient les districts subtropicaux du sud, frontaliers de l'Inde, le pays a mené un programme national d'éradication dès 1964, intensifié depuis les années 1990.",
+                    "source_passages": [
+                        "One might not imagine the country with the highest-average elevation on Earth to be at much of a risk for malaria, but it was once a major public health problem in Bhutan, The country launched its National Malaria Eradication Program in 1964, but early efforts were ineffectual.",
+                        "At the height of its malaria burden in 1994, the kingdom recorded some 40,000 cases, primarily in the subtropical southern districts bordering India.",
+                        "Despite setbacks and a resurgence of malaria in subsequent decades, Bhutan intensified its efforts to control the disease from the mid-1990s."
+                    ]
+                },
+                {
+                    "sentence": "Grâce à une stratégie adoptée en 2010, combinée à une collaboration renforcée avec l'Inde depuis 2019, le Bhoutan a augmenté ses capacités de détection et d'intervention rapide.",
+                    "source_passages": [
+                        "Following the adoption of a national malaria elimination strategy in 2010, the country strengthened its capacity to detect, investigate, and respond to individual malaria cases, particularly through enhanced community participation.",
+                        "Since 2019, Bhutan has closely collaborated with India to reduce the risk of malaria transmission across their shared border."
+                    ]
+                },
+                {
+                    "sentence": "Toute personne entrant dans le pays est soumise à un dépistage, et les cas confirmés bénéficient d'un traitement immédiat, suivi d'un contrôle de l'entourage.",
+                    "source_passages": [
+                        "Through a public–private partnership involving the health, labor, and security sectors, all foreign workers are required to undergo malaria screening at border entry points.",
+                        "Bhutan’s detection system enables rapid action when a malaria case is confirmed.",
+                        "Free treatment is initiated on the day of diagnosis, while house-to-house screening in the surrounding area begins within 24–48 hours, and most case and focus investigations are completed within one to three days."
+                    ]
+                },
+                {
+                    "sentence": "Ces mesures ont permis une chute de 95 % des cas entre 2006 et 2012, conduisant à l'élimination de la maladie.",
+                    "source_passages": [
+                        "As a result of these efforts, malaria cases fell by more than 95% between 2006 and 2012."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-6782313c7f462841ca34fed8",
+            "subject_id": "Q1317251",
+            "collected_at": "2026-12-26T05:53:12+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village de pêcheurs",
+                    "url": "https://fr.wikipedia.org/wiki/Village_de_p%C3%AAcheurs"
+                }
+            ],
+            "source_sha256": "73ac7f6a0e82e78bd73c48bc0693a5bc7753ee5c0b1ae99d5dde2ea267a72c6b",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Village_des_pecheurs1.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "ce4aff2feed014ab68339108f3b411ee3e57ae15",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les villages de pêcheurs, présents depuis le Néolithique, continuent de structurer localement l’économie côtière en tirant parti des zones de pêche proches.",
+                "beneficiaries": "Les communautés côtières et lacustres qui vivent de la pêche et maintiennent des traditions économiques anciennes."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les villages de pêcheurs sont installés à proximité immédiate des zones de pêche, que ce soit en bord de mer, de lacs ou de rivières.",
+                    "source_passages": [
+                        "Un village de pêcheurs est une localité (bourg, village…) située à proximité d'une zone de pêche (poissons ou fruits de mer), qui constitue le fondement de son économie."
+                    ]
+                },
+                {
+                    "sentence": "Ces localités offrent un refuge naturel pour les embarcations et un accès direct au poisson, ce qui constitue la base de leur économie.",
+                    "source_passages": [
+                        "== Caractéristiques == Les villages côtiers de pêcheurs sont souvent isolés et situés près d'un port naturel qui fournit un refuge pour une flottille de bateaux de pêche.",
+                        "Le village propose une place sûre pour le débarquement du poisson et la mise en sécurité des embarcations lorsqu'elles ne sont pas utilisées."
+                    ]
+                },
+                {
+                    "sentence": "Présents sur les littoraux mondiaux depuis au moins 9000 av.",
+                    "source_passages": [
+                        "Les villages de pêcheurs existent au moins depuis le Néolithique (env.",
+                        "9000 av.",
+                        "J.-C.) sur les côtes, les rives des lacs et les berges des cours d'eau."
+                    ]
+                },
+                {
+                    "sentence": "J.-C., ils maintiennent une activité essentielle pour de nombreuses populations.",
+                    "source_passages": [
+                        "Un village de pêcheurs est une localité (bourg, village…) située à proximité d'une zone de pêche (poissons ou fruits de mer), qui constitue le fondement de son économie.",
+                        "En 2014, le poisson représentait « près de 17 % des apports protéiques mondiaux — pouvant aller jusqu'à 70 % dans certains pays côtiers et insulaires »."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, autour du lac Malawi, chaque village dispose de sa propre plage où les pêcheurs débarquent et partagent leurs prises selon des règles établies, soulignant une organisation locale traditionnelle.",
+                    "source_passages": [
+                        "Les villages de pêcheurs opèrent souvent depuis une plage, en particulier au bord des lacs.",
+                        "Ainsi, autour du lac Malawi, chaque village dispose de sa propre plage.",
+                        "Si un pêcheur d'un autre village débarque du poisson sur une plage, il doit en céder une partie au chef de village."
+                    ]
+                },
+                {
+                    "sentence": "Ces implantations illustrent le lien concret entre la géographie, l’économie et les modes de vie de communautés persistantes.",
+                    "source_passages": [
+                        "Un village de pêcheurs est une localité (bourg, village…) située à proximité d'une zone de pêche (poissons ou fruits de mer), qui constitue le fondement de son économie.",
+                        "== Caractéristiques == Les villages côtiers de pêcheurs sont souvent isolés et situés près d'un port naturel qui fournit un refuge pour une flottille de bateaux de pêche.",
+                        "Le village propose une place sûre pour le débarquement du poisson et la mise en sécurité des embarcations lorsqu'elles ne sont pas utilisées.",
+                        "Les villages de pêcheurs opèrent souvent depuis une plage, en particulier au bord des lacs.",
+                        "Ainsi, autour du lac Malawi, chaque village dispose de sa propre plage.",
+                        "Si un pêcheur d'un autre village débarque du poisson sur une plage, il doit en céder une partie au chef de village."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-981caeb8c20faad9f0a4428f",
+            "subject_id": "Q670623",
+            "collected_at": "2026-12-26T05:53:19+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village Vanguard",
+                    "url": "https://fr.wikipedia.org/wiki/Village_Vanguard"
+                }
+            ],
+            "source_sha256": "1525203a11233dad068f4cbf32483c39dea8547b9d5e0ec5c62407c5d2275323",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:The_Village_Vanguard_at_night_1976.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "4c6c8e76eb9a8887238a40ea2c36e03cde381f07",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le Village Vanguard continue d’offrir un espace dédié à la musique jazz authentique depuis 1935.",
+                "beneficiaries": "Les musiciens de jazz et les amateurs de musique présents à New York bénéficient de ce lieu mythique."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Implanté dans le quartier de Greenwich Village, le Village Vanguard est un club de jazz fondé en 1935 par Max Gordon.",
+                    "source_passages": [
+                        "Le Village Vanguard est un célèbre club de jazz de New York aux États-Unis situé au 178 de la Septième Avenue (au niveau de la 11e rue) dans le quartier de Greenwich Village.",
+                        "== Historique == === Débuts === Le cabaret Vanguard (L'Avant-garde) ouvre le 26 février 1934 à l'angle de Charles Street et Greenwich Avenue.",
+                        "Son propriétaire, Max Gordon, souhaite consacrer ce lieu à la poésie et aux artistes, ainsi qu'à des concerts."
+                    ]
+                },
+                {
+                    "sentence": "Installé au 178 de la Septième Avenue, ce lieu est réputé pour avoir accueilli de nombreux grands artistes du jazz, parmi lesquels John Coltrane et Bill Evans.",
+                    "source_passages": [
+                        "Le Village Vanguard est un célèbre club de jazz de New York aux États-Unis situé au 178 de la Septième Avenue (au niveau de la 11e rue) dans le quartier de Greenwich Village.",
+                        "Il est fondé en 1935 par Max Gordon et accueillera les plus grands jazzmen, d'Albert Nicholas à Wynton Marsalis en passant par Sonny Rollins, John Coltrane, Dexter Gordon, Bill Evans, etc., certains y enregistreront des sessions qui ont marqué l'histoire du jazz .",
+                        "Il cherche un nouveau lieu et loue pour 85 dollars par mois le Golden Triangle, un ancien bar clandestin au 178 de la Septième Avenue qui doit son nom..."
+                    ]
+                },
+                {
+                    "sentence": "Au fil des décennies, le club a offert aux musiciens un cadre propice à l’expression musicale et a permis l’enregistrement de sessions devenues des références pour le genre.",
+                    "source_passages": [
+                        "Il est fondé en 1935 par Max Gordon et accueillera les plus grands jazzmen, d'Albert Nicholas à Wynton Marsalis en passant par Sonny Rollins, John Coltrane, Dexter Gordon, Bill Evans, etc., certains y enregistreront des sessions qui ont marqué l'histoire du jazz ."
+                    ]
+                },
+                {
+                    "sentence": "Il concourt ainsi à la conservation et à la vitalité d’une tradition musicale majeure.",
+                    "source_passages": [
+                        "Il est fondé en 1935 par Max Gordon et accueillera les plus grands jazzmen, d'Albert Nicholas à Wynton Marsalis en passant par Sonny Rollins, John Coltrane, Dexter Gordon, Bill Evans, etc., certains y enregistreront des sessions qui ont marqué l'histoire du jazz ."
+                    ]
+                },
+                {
+                    "sentence": "Le Village Vanguard conserve son authenticité dans ses locaux historiques, situés dans un ancien bar clandestin.",
+                    "source_passages": [
+                        "Le Village Vanguard est un célèbre club de jazz de New York aux États-Unis situé au 178 de la Septième Avenue (au niveau de la 11e rue) dans le quartier de Greenwich Village.",
+                        "Il cherche un nouveau lieu et loue pour 85 dollars par mois le Golden Triangle, un ancien bar clandestin au 178 de la Septième Avenue qui doit son nom..."
+                    ]
+                },
+                {
+                    "sentence": "Cette continuité conforte son rôle dans la vie culturelle new-yorkaise et fait vivre un patrimoine sonore reconnu internationalement.",
+                    "source_passages": [
+                        "Il est fondé en 1935 par Max Gordon et accueillera les plus grands jazzmen, d'Albert Nicholas à Wynton Marsalis en passant par Sonny Rollins, John Coltrane, Dexter Gordon, Bill Evans, etc., certains y enregistreront des sessions qui ont marqué l'histoire du jazz ."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

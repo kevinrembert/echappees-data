@@ -1,7 +1,19 @@
 {
     "schema_version": 1,
-    "version": "2026-12-25.eda0fd0f341ad358",
+    "version": "2026-12-26.d589c1dd00153d52",
     "batches": [
+        {
+            "id": "generated-d589c1dd00153d525384",
+            "version": "1",
+            "url": "batches/generated-d589c1dd00153d525384.v1.json",
+            "count": 4,
+            "locations": [
+                "Fort Thomas, Kentucky, États-Unis",
+                "Bhoutan",
+                "Monde",
+                "New York, États-Unis"
+            ]
+        },
         {
             "id": "generated-eda0fd0f341ad3585733",
             "version": "1",
