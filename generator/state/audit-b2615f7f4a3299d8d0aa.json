@@ -1,0 +1,140 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-26f13aee5eb29cb9095afde1",
+            "subject_id": "news-e9e0ab83e803f9a4367bde444138a00b",
+            "collected_at": "2026-12-26T14:54:22+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-26",
+                    "url": "https://positivr.fr/sommeil-en-couple-cette-methode-nordique-transforme-vos-nuits-et-sauve-votre-relation/"
+                }
+            ],
+            "source_sha256": "ab098b10d563df7e637ecf08360605970e48b7d7e3693415017c7f7b61c108d8",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bedroom_large_double_bed.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "749d9122c09e52f53c20adc6bc7cae30a9b16f3f",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L’adoption de la méthode de sommeil scandinave, consistant à utiliser deux couettes séparées sur un même lit double, a permis d’améliorer la qualité du repos chez les couples.",
+                "beneficiaries": "Les couples partageant un lit double qui souffraient de perturbations nocturnes liées au partage d’une seule couette."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Dans de nombreux foyers, partager une seule couette perturbe le sommeil des couples à cause des tiraillements ou d’une température inadéquate pour l’un des partenaires.",
+                    "source_passages": [
+                        "Partager sa vie implique-t-il forcément de sacrifier ses nuits ?",
+                        "Ronflements sonores, agitation constante, tiraillements incessants pour récupérer un bout de tissu : la chambre à coucher prend parfois des allures de zone de conflit.",
+                        "Chacun dispose de son propre cocon, mettant fin aux réveils brutaux causés par un partenaire qui tire tout le drap vers lui en plein rêve."
+                    ]
+                },
+                {
+                    "sentence": "La « méthode de sommeil scandinave », déjà pratiquée en Suède et Norvège, utilise deux couettes individuelles sur un même lit double.",
+                    "source_passages": [
+                        "Pourtant, une solution venue du froid bouleverse aujourd’hui les habitudes des dormeurs à travers le monde : la « Scandinavian sleep method ».",
+                        "Deux couettes individuelles pour réconcilier intimité et autonomie Pour désamorcer cette bombe à retardement, les pays nordiques appliquent depuis longtemps une règle d’une simplicité désarmante : abandonner la grande couverture commune au profit de deux couettes séparées sur un même lit double.",
+                        "Cette habitude culturelle, désormais baptisée méthode de sommeil scandinave, s’attaque simultanément aux deux fléaux majeurs des nuits à deux."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, chacun dispose de sa couverture, ce qui évite les conflits nocturnes liés au partage du linge et permet une régulation thermique personnalisée.",
+                    "source_passages": [
+                        "Cette habitude culturelle, désormais baptisée méthode de sommeil scandinave, s’attaque simultanément aux deux fléaux majeurs des nuits à deux.",
+                        "Premièrement, elle abolit définitivement le partage forcé du linge de lit.",
+                        "Chacun dispose de son propre cocon, mettant fin aux réveils brutaux causés par un partenaire qui tire tout le drap vers lui en plein rêve.",
+                        "Deuxièmement, ce dispositif offre une régulation thermique sur mesure.",
+                        "Un dormeur frileux peut désormais s’envelopper sous un garnissage épais et isolant, tandis que son compagnon opte pour une version légère et respirante, sans que l’un n’impose sa température idéale à l’autre."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche améliore notablement la récupération nocturne, comme de nombreux témoignages en ligne l’ont démontré.",
+                    "source_passages": [
+                        "Photo : Shutterstock Le lit conjugal, théâtre invisible des tensions quotidiennes Le repos nocturne constitue l’un des socles essentiels de notre équilibre physique et psychologique.",
+                        "Paradoxalement, dès lors qu’il se partage à deux, cet espace censé incarner la sérénité devient un véritable foyer de discorde.",
+                        "Ces micro-réveils répétés ne sont jamais sans conséquence.",
+                        "Une récupération altérée dégrade immédiatement l’humeur, diminue l’efficacité professionnelle et fragilise la santé sur le long terme.",
+                        "De nombreux internautes témoignent d’une amélioration spectaculaire de leur récupération, certains assurant même que ce simple changement matériel a littéralement « sauvé leur relation »."
+                    ]
+                },
+                {
+                    "sentence": "Son rayonnement s’est accéléré grâce à une vidéo virale d’une créatrice de contenu suédoise, sensibilisant les couples du monde entier à ce changement simple qui préserve la proximité tout en respectant les besoins individuels.",
+                    "source_passages": [
+                        "Comment une créatrice de contenu suédoise a conquis la planète Longtemps cantonnée aux habitudes domestiques de la Suède et de la Norvège, cette pratique a récemment connu un rayonnement international fulgurant grâce aux plateformes numériques.",
+                        "L’élément déclencheur de cet engouement porte un nom : Cecilia Blomdahl.",
+                        "Cette créatrice de contenu originaire de Suède, qui réside en Norvège, s’est imposée comme l’ambassadrice involontaire de cette révolution nocturne.",
+                        "À travers une vidéo publiée sur le réseau social TikTok, l’influenceuse a exposé les bénéfices concrets de cette organisation, affirmant avec conviction qu’elle ne pourrait plus jamais revenir en arrière.",
+                        "Visionnée plus d’un million de fois, sa séquence a libéré la parole d’une multitude d’utilisateurs confrontés aux mêmes tourments nocturnes.",
+                        "Dans les commentaires, l’adhésion est massive et enthousiaste.",
+                        "De nombreux internautes témoignent d’une amélioration spectaculaire de leur récupération, certains assurant même que ce simple changement matériel a littéralement « sauvé leur relation »."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-addc3b803e96f04cdc3d8b12",
+            "subject_id": "news-cc4d479f50b511b5aa02200c54dcef7f",
+            "collected_at": "2026-12-26T14:54:32+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-26",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026"
+                }
+            ],
+            "source_sha256": "124a0bf3728c8fc3af87d6805d1a7c3196019b8bf38ebb89532303182dedadd3",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:L_is_for_Literacy._USAID_distributes_8_million_leveled_reading_books_to_help_schools_build_a_lasting_culture_of_reading._As_a_result,_19_districts_cities_receive_literacy_awards_from_the_Ministry_of_Education_and_Culture._(34506830322).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "1737814626b836bb95a9fa0c6f52a841b94afb85",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le taux d'alphabétisation mondial a considérablement augmenté au cours des deux derniers siècles, passant d'environ 10 % à près de 90 % de la population âgée de plus de 15 ans capable de lire et écrire.",
+                "beneficiaries": "Plus de cinq milliards de personnes dans le monde bénéficient aujourd'hui d'une meilleure alphabétisation, comparé à moins de 100 millions au début du 19e siècle."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Au cours des deux derniers siècles, l'alphabétisation a connu une croissance notable à l’échelle mondiale.",
+                    "source_passages": [
+                        "His “miraculous” recovery is a reminder of what compassion and commitment can make possible.→ Read more ​‍In the last two centuries, literacy rates have skyrocketed globallyIn 1820, about 1 in 10 people over the age of 15 could read and write — today, it’s nearly 9 in 10.",
+                        "More than 5 billion people today can read and write — whereas fewer than 100 million people could two centuries ago.Widespread literacy is also a more recent achievement, with rates starting to increase most dramatically in the last 70 years, since the 1950s.While this is important progress to celebrate, it also indicates more work to be done, as many children around the world still do not attend school.→ Read more‍Authorities across 139 countries seized more than 60,000 wildlife specimens in a single monthFor nearly a decade, an annual, month-long global operation has rescued animals from illegal wildlife trafficking."
+                    ]
+                },
+                {
+                    "sentence": "En 1820, seule une personne sur dix âgée de plus de 15 ans savait lire et écrire.",
+                    "source_passages": [
+                        "His “miraculous” recovery is a reminder of what compassion and commitment can make possible.→ Read more ​‍In the last two centuries, literacy rates have skyrocketed globallyIn 1820, about 1 in 10 people over the age of 15 could read and write — today, it’s nearly 9 in 10."
+                    ]
+                },
+                {
+                    "sentence": "Aujourd'hui, ce chiffre atteint près de neuf personnes sur dix.",
+                    "source_passages": [
+                        "His “miraculous” recovery is a reminder of what compassion and commitment can make possible.→ Read more ​‍In the last two centuries, literacy rates have skyrocketed globallyIn 1820, about 1 in 10 people over the age of 15 could read and write — today, it’s nearly 9 in 10."
+                    ]
+                },
+                {
+                    "sentence": "Cette évolution s’est surtout accentuée depuis les années 1950 avec l'expansion de l'éducation dans de nombreux pays.",
+                    "source_passages": [
+                        "His “miraculous” recovery is a reminder of what compassion and commitment can make possible.→ Read more ​‍In the last two centuries, literacy rates have skyrocketed globallyIn 1820, about 1 in 10 people over the age of 15 could read and write — today, it’s nearly 9 in 10.",
+                        "More than 5 billion people today can read and write — whereas fewer than 100 million people could two centuries ago.Widespread literacy is also a more recent achievement, with rates starting to increase most dramatically in the last 70 years, since the 1950s.While this is important progress to celebrate, it also indicates more work to be done, as many children around the world still do not attend school.→ Read more‍Authorities across 139 countries seized more than 60,000 wildlife specimens in a single monthFor nearly a decade, an annual, month-long global operation has rescued animals from illegal wildlife trafficking."
+                    ]
+                },
+                {
+                    "sentence": "Ce progrès a permis à plus de 5 milliards de personnes d’accéder aux compétences fondamentales de lecture et d’écriture, un bond considérable par rapport aux moins de 100 millions il y a deux cents ans.",
+                    "source_passages": [
+                        "His “miraculous” recovery is a reminder of what compassion and commitment can make possible.→ Read more ​‍In the last two centuries, literacy rates have skyrocketed globallyIn 1820, about 1 in 10 people over the age of 15 could read and write — today, it’s nearly 9 in 10.",
+                        "More than 5 billion people today can read and write — whereas fewer than 100 million people could two centuries ago.Widespread literacy is also a more recent achievement, with rates starting to increase most dramatically in the last 70 years, since the 1950s.While this is important progress to celebrate, it also indicates more work to be done, as many children around the world still do not attend school.→ Read more‍Authorities across 139 countries seized more than 60,000 wildlife specimens in a single monthFor nearly a decade, an annual, month-long global operation has rescued animals from illegal wildlife trafficking."
+                    ]
+                },
+                {
+                    "sentence": "Malgré cette avancée, un travail reste à faire, car de nombreux enfants continuent de ne pas fréquenter l’école, ce qui freine l’élimination complète de l’analphabétisme.",
+                    "source_passages": [
+                        "More than 5 billion people today can read and write — whereas fewer than 100 million people could two centuries ago.Widespread literacy is also a more recent achievement, with rates starting to increase most dramatically in the last 70 years, since the 1950s.While this is important progress to celebrate, it also indicates more work to be done, as many children around the world still do not attend school.→ Read more‍Authorities across 139 countries seized more than 60,000 wildlife specimens in a single monthFor nearly a decade, an annual, month-long global operation has rescued animals from illegal wildlife trafficking."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

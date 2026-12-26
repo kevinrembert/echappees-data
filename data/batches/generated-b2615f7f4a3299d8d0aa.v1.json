@@ -1,0 +1,59 @@
+{
+    "schema_version": 1,
+    "id": "generated-b2615f7f4a3299d8d0aa",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-26f13aee5eb29cb9095afde1",
+            "title": "Le double linge de lit nordique améliore le sommeil des couples et leur relation",
+            "body": "Dans de nombreux foyers, partager une seule couette perturbe le sommeil des couples à cause des tiraillements ou d’une température inadéquate pour l’un des partenaires. La « méthode de sommeil scandinave », déjà pratiquée en Suède et Norvège, utilise deux couettes individuelles sur un même lit double. Ainsi, chacun dispose de sa couverture, ce qui évite les conflits nocturnes liés au partage du linge et permet une régulation thermique personnalisée.\n\nCette approche améliore notablement la récupération nocturne, comme de nombreux témoignages en ligne l’ont démontré. Son rayonnement s’est accéléré grâce à une vidéo virale d’une créatrice de contenu suédoise, sensibilisant les couples du monde entier à ce changement simple qui préserve la proximité tout en respectant les besoins individuels.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Chambre à coucher avec un grand lit double",
+            "image_caption": "Illustration documentaire générale d’une chambre avec lit double, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/91bfbb12a3546b9e24560b80cb4623ba0fc51aa133f859fff903726d04d0418e.jpg",
+            "image_credit": "IFERREIRO · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Bedroom_large_double_bed.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-26",
+                    "url": "https://positivr.fr/sommeil-en-couple-cette-methode-nordique-transforme-vos-nuits-et-sauve-votre-relation/"
+                }
+            ],
+            "subject_id": "news-e9e0ab83e803f9a4367bde444138a00b",
+            "published_at": "2026-12-26",
+            "country": "Monde",
+            "source_published_at": "2026-12-26"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-addc3b803e96f04cdc3d8b12",
+            "title": "L’alphabétisation mondiale : un taux en forte progression sur deux siècles",
+            "body": "Au cours des deux derniers siècles, l'alphabétisation a connu une croissance notable à l’échelle mondiale. En 1820, seule une personne sur dix âgée de plus de 15 ans savait lire et écrire. Aujourd'hui, ce chiffre atteint près de neuf personnes sur dix. Cette évolution s’est surtout accentuée depuis les années 1950 avec l'expansion de l'éducation dans de nombreux pays.\n\nCe progrès a permis à plus de 5 milliards de personnes d’accéder aux compétences fondamentales de lecture et d’écriture, un bond considérable par rapport aux moins de 100 millions il y a deux cents ans. Malgré cette avancée, un travail reste à faire, car de nombreux enfants continuent de ne pas fréquenter l’école, ce qui freine l’élimination complète de l’analphabétisme.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Distribution de 8 millions de livres de lecture aux écoles en Indonésie pour encourager la culture de la lecture.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale montrant la distribution de livres pour booster l'alphabétisation en Indonésie, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5ae93f74246fe8412c9d4cc6c2d908a3b2e914d9c61e35fc8135fb884054219a.jpg",
+            "image_credit": "USAID Indonesia · L is for Literacy. USAID distributes 8 million leveled reading books to help schools build a lasting culture of reading. As a result, 19 districts/cities receive literacy awards from the Ministry of Education and Culture. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:L_is_for_Literacy._USAID_distributes_8_million_leveled_reading_books_to_help_schools_build_a_lasting_culture_of_reading._As_a_result,_19_districts_cities_receive_literacy_awards_from_the_Ministry_of_Education_and_Culture._(34506830322).jpg",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-26",
+                    "url": "https://www.goodgoodgood.co/articles/good-news-this-week-december-26-2026"
+                }
+            ],
+            "subject_id": "news-cc4d479f50b511b5aa02200c54dcef7f",
+            "published_at": "2026-12-26",
+            "country": "Monde",
+            "source_published_at": "2026-12-26"
+        }
+    ]
+}
