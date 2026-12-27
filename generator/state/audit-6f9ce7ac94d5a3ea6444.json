@@ -1,0 +1,101 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-71273ed6e013cb653e14ad0f",
+            "subject_id": "news-5b12ecd4f078e9552658cf1f2b21ebde",
+            "collected_at": "2026-12-27T15:20:25+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-27",
+                    "url": "https://positivr.fr/plantes-dinterieur-increvables-ces-6-especes-survivent-meme-aux-pires-oublis/"
+                }
+            ],
+            "source_sha256": "81fa8bc956b7db84176ade9f5505ae16cb8b1cddd66e8dee692b9cea270cdf19",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Man_examines_succulent_plants_while_shopping_at_a_modern_indoor_garden_center.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "b2ebb2c465498a100dd46b0059ecbb0cfa5d6adb",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Certaines plantes d’intérieur ont démontré une grande résistance en survivant à de longs oublis d’arrosage tout en continuant d’assainir l’air ambiant et d’embellir les espaces de vie, même dans des conditions de faible luminosité ou de soins limités.",
+                "beneficiaries": "Les citadins et personnes ayant peu de temps ou d’expérience pour entretenir des plantes, ainsi que leurs intérieurs désormais végétalisés et mieux oxygénés."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Maintenir une plante vivante chez soi n’est pas toujours simple face aux emplois du temps surchargés.",
+                    "source_passages": [
+                        "Entre les agendas surchargés, les déplacements professionnels à répétition et une fâcheuse tendance à oublier l’arrosoir, maintenir une plante en vie relève parfois du miracle pour une large majorité de Français dépourvus de la main verte."
+                    ]
+                },
+                {
+                    "sentence": "Pourtant, plusieurs espèces ont prouvé qu’elles pouvaient survivre même avec des arrosages espacés, peu ou pas d’engrais, et résister aux zones sombres de l’appartement.",
+                    "source_passages": [
+                        "Entre les agendas surchargés, les déplacements professionnels à répétition et une fâcheuse tendance à oublier l’arrosoir, maintenir une plante en vie relève parfois du miracle pour une large majorité de Français dépourvus de la main verte.",
+                        "C’est le cas de l’Aloe vera, véritable chameau du monde végétal.",
+                        "Ses feuilles charnues stockent l’eau pour affronter de longues sécheresses.",
+                        "Un apport d’eau tous les quinze jours suffit en temps normal, et un seul arrosage mensuel convient durant l’hiver.",
+                        "Comme le résume TF1 sur son site internet : « Elle ne se taille pas, elle n’a pas besoin d’être brumisée, se moque de l’engrais et se rempote tous les deux ans.",
+                        "Dans un registre tout aussi robuste mais encore plus adaptable à la luminosité, le Zamioculcas Zamiifolia, surnommé « plante ZZ », séduit par son feuillage tropical brillant et contemporain.",
+                        "Sa force ?",
+                        "Il prospère aussi bien en pleine lumière que dans les coins sombres d’un appartement.",
+                        "Parfaitement adapté aux rythmes de vie effrénés, il tolère aisément les oublis, se contentant d’un arrosage hebdomadaire, sans engrais, avec un rempotage tous les deux ou trois ans seulement.",
+                        "Si l’obscurité totale de votre logement condamne habituellement vos achats en jardinerie, tournez-vous vers l’Aspidistra.",
+                        "Longtemps oubliée, cette espèce ancienne au feuillage coriace revient en force.",
+                        "Véritable force de la nature, elle encaisse le manque criant de lumière et les arrosages très espacés sans faillir, s’intégrant aussi bien dans les décors classiques que modernes."
+                    ]
+                },
+                {
+                    "sentence": "L’Aloe vera, par exemple, stocke l’eau dans ses feuilles charnues et demande un arrosage rare, tout en produisant un gel aux vertus apaisantes.",
+                    "source_passages": [
+                        "C’est le cas de l’Aloe vera, véritable chameau du monde végétal.",
+                        "Ses feuilles charnues stockent l’eau pour affronter de longues sécheresses.",
+                        "Un apport d’eau tous les quinze jours suffit en temps normal, et un seul arrosage mensuel convient durant l’hiver.",
+                        "Installée au soleil, cette plante offre en prime un gel interne aux vertus médicinales reconnues pour apaiser les irritations de la peau."
+                    ]
+                },
+                {
+                    "sentence": "Le Zamioculcas zamiifolia, ou plante ZZ, s’adapte à la lumière comme à l’obscurité et pousse avec un arrosage hebdomadaire léger.",
+                    "source_passages": [
+                        "Dans un registre tout aussi robuste mais encore plus adaptable à la luminosité, le Zamioculcas Zamiifolia, surnommé « plante ZZ », séduit par son feuillage tropical brillant et contemporain.",
+                        "Sa force ?",
+                        "Il prospère aussi bien en pleine lumière que dans les coins sombres d’un appartement.",
+                        "Parfaitement adapté aux rythmes de vie effrénés, il tolère aisément les oublis, se contentant d’un arrosage hebdomadaire, sans engrais, avec un rempotage tous les deux ou trois ans seulement."
+                    ]
+                },
+                {
+                    "sentence": "L’Aspidistra tolère l’obscurité et les faibles soins sans faillir.",
+                    "source_passages": [
+                        "Si l’obscurité totale de votre logement condamne habituellement vos achats en jardinerie, tournez-vous vers l’Aspidistra.",
+                        "Longtemps oubliée, cette espèce ancienne au feuillage coriace revient en force.",
+                        "Véritable force de la nature, elle encaisse le manque criant de lumière et les arrosages très espacés sans faillir, s’intégrant aussi bien dans les décors classiques que modernes."
+                    ]
+                },
+                {
+                    "sentence": "En outre, la Sansevière améliore la qualité de l’air intérieur la nuit en rejetant de l’oxygène, et la plante araignée filtre efficacement le monoxyde de carbone.",
+                    "source_passages": [
+                        "La Sansevière en est l’exemple le plus frappant.",
+                        "Aussi à l’aise à l’ombre qu’au soleil, cette plante tropicale ne demande à boire que lorsque sa terre est intégralement sèche et ne réclame aucune taille, comme le souligne également TF1.",
+                        "Mais son atout majeur se révèle la nuit : contrairement à la majorité des végétaux, elle absorbe le dioxyde de carbone et rejette de l’oxygène dans l’obscurité.",
+                        "Cette particularité biologique en fait la candidate idéale pour purger l’air d’une chambre à coucher.",
+                        "Pour les foyers urbains exposés à la pollution intérieure, la plante araignée s’impose comme un poumon vert indispensable.",
+                        "Conseillée aux débutants et aux jardiniers assumant « la flemme », elle déploie de longues feuilles fines et légères.",
+                        "Placée près d’une fenêtre sans soleil brûlant direct, elle exige uniquement un arrosage tous les dix jours, en prenant garde à ne pas la noyer.",
+                        "En échange, elle capte efficacement le monoxyde de carbone présent dans la pièce."
+                    ]
+                },
+                {
+                    "sentence": "Enfin, le Piléa, avec son feuillage rond, est très apprécié pour sa facilité d’entretien et son esthétisme, à condition d’éviter le soleil direct.",
+                    "source_passages": [
+                        "Enfin, les amateurs de tendances décoratives trouveront leur bonheur avec le Piléa.",
+                        "Surnommée « plante à monnaie chinoise » en raison de ses feuilles parfaitement rondes évoquant des pièces, cette espèce jouit d’une immense popularité.",
+                        "Le site spécialisé Maisons et Travaux la décrit ainsi comme une plante « facile à vivre et qui demande très peu d’entretien.",
+                        "À placer tout de même dans un endroit lumineux ».",
+                        "La seule précaution consiste à lui éviter les rayons directs du soleil afin de ne pas faire jaunir son feuillage."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

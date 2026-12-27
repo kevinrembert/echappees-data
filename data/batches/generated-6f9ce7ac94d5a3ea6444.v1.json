@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "id": "generated-6f9ce7ac94d5a3ea6444",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-71273ed6e013cb653e14ad0f",
+            "title": "Six plantes d’intérieur robustes qui tiennent la distance avec peu d’entretien",
+            "body": "Maintenir une plante vivante chez soi n’est pas toujours simple face aux emplois du temps surchargés. Pourtant, plusieurs espèces ont prouvé qu’elles pouvaient survivre même avec des arrosages espacés, peu ou pas d’engrais, et résister aux zones sombres de l’appartement. L’Aloe vera, par exemple, stocke l’eau dans ses feuilles charnues et demande un arrosage rare, tout en produisant un gel aux vertus apaisantes.\n\nLe Zamioculcas zamiifolia, ou plante ZZ, s’adapte à la lumière comme à l’obscurité et pousse avec un arrosage hebdomadaire léger. L’Aspidistra tolère l’obscurité et les faibles soins sans faillir. En outre, la Sansevière améliore la qualité de l’air intérieur la nuit en rejetant de l’oxygène, et la plante araignée filtre efficacement le monoxyde de carbone. Enfin, le Piléa, avec son feuillage rond, est très apprécié pour sa facilité d’entretien et son esthétisme, à condition d’éviter le soleil direct.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Homme examine des plantes succulentes dans un centre de jardinage intérieur moderne",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale illustrant des plantes succulentes en centre de jardinage intérieur moderne",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5075fc3a538d509753f78e9f1fdddfe3343f375d92c7c01df0280f02feabe83c.jpg",
+            "image_credit": "Shixart1985 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Man_examines_succulent_plants_while_shopping_at_a_modern_indoor_garden_center.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-27",
+                    "url": "https://positivr.fr/plantes-dinterieur-increvables-ces-6-especes-survivent-meme-aux-pires-oublis/"
+                }
+            ],
+            "subject_id": "news-5b12ecd4f078e9552658cf1f2b21ebde",
+            "published_at": "2026-12-27",
+            "country": "Monde",
+            "source_published_at": "2026-12-27"
+        }
+    ]
+}
