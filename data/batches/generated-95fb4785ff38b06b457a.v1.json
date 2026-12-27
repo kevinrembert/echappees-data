@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-95fb4785ff38b06b457a",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-2bb0f9ceefac69fef5e93f2b",
+            "title": "Vincent Laudet prend la tête du CNRS Biologie pour renforcer l'approche interdisciplinaire",
+            "body": "À partir de janvier 2027, Vincent Laudet devient directeur de CNRS Biologie. Ce biologiste évolutionniste spécialisé dans l’intégration de la génomique, endocrinologie et écologie dirigera la stratégie scientifique de l’institut. Sa carrière porte sur la compréhension des grandes transitions du vivant, en particulier via des modèles comme les poissons-clowns, permettant d’étudier comment écologie et développement influencent l’évolution. En combinant sciences médicales et environnementales, il ouvre des perspectives pour une biologie décloisonnée.\n\nDirecteur d’équipes internationales et expérimentées, il contribue aussi à structurer des collectifs interdisciplinaires et à développer des partenariats entre l’Europe et l’Asie. Sa nomination est un gage d’une orientation scientifique qui marie recherche fondamentale et approche environnementale plus intégrée.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Rachel Carson conduisant des recherches en biologie marine avec Bob Hines en 1952 dans l’Atlantique.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale sur la biologie marine : Rachel Carson mène une recherche avec Bob Hines, U.S. Fish and Wildlife Service, 1952, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/92a76c6202e4904350b0c6ceff67255b43b9984a0d89e78e2f4838b59cb63d68.jpg",
+            "image_credit": "U.S. Fish and Wildlife Service · This image originates from the National Digital Library of the United States Fish and Wildlife Service at this page This tag does not indicate the copyright status of the attached work. A normal copyright tag is still required. See Commons:Licensing.See Category:Images from the United States Fish and Wildlife Service. · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Rachel_Carson_Conducts_Marine_Biology_Research_with_Bob_Hines.jpg",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-02",
+                    "url": "https://www.cnrs.fr/fr/presse/vincent-laudet-nomme-directeur-de-cnrs-biologie"
+                }
+            ],
+            "subject_id": "news-7351da6363423904fcce4e255c93a557",
+            "published_at": "2026-12-27",
+            "country": "Monde",
+            "source_published_at": "2026-12-02"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-39b5be3e109bab378c47daec",
+            "title": "Un ancien ouvrier couronné champion du monde de billard après avoir investi sa cagnotte de loterie dans une table",
+            "body": "Il y a seize ans, Neil Jones, modestement doté de moins de 20 dollars en poche, a investi ses gains de la loterie nationale britannique dans une table de billard. Cette décision a lancé un long parcours de pratique assidue, qui l'a mené de compétitions locales au titre mondial. En 2026, à 62 ans, il a remporté les championnats du monde WPA Blackball en Afrique du Sud.\n\nEn plus de son exploit individuel, Neil a capté l'attention en dirigeant l'équipe anglaise en catégorie Over-50s aux championnats d'Europe, décrochant le bronze. Cette réussite est attribuée à des heures d'entraînement hebdomadaires et à une progression patiente, s’appuyant sur un accès direct à un équipement de qualité dans son foyer. Ce parcours illustre une amélioration concrète dans la vie de ce sportif amateur et offre un exemple de développement personnel grâce à un loisir accessible.",
+            "category": "Initiatives positives",
+            "location": "Stoke-on-Trent, Royaume-Uni",
+            "image_description": "Une main saisit la queue de billard colorée au-dessus d'une table bleue, éclairée dans une ambiance tamisée de club nocturne.",
+            "image_caption": "Photographie d’illustration montrant une queue de billard tenue au-dessus d’une table dans un lieu de jeu, image documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/ea03ee5ff27a4f975f17ca8c09d0ec61f3d91f5fe559b6857198e9e82bc2f1fb.jpg",
+            "image_credit": "PattayaPatrol · Flickr · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:DFC_0932_A_close-up_of_a_person_holding_a_colorful_pool_cue_over_a_blue_billiards_table_lit_by_cool_club_lighting.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-26",
+                    "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/"
+                }
+            ],
+            "subject_id": "news-33dade407d17ff0a47d785ef7dc64dd5",
+            "published_at": "2026-12-27",
+            "country": "Monde",
+            "source_published_at": "2026-12-26"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-ae2a920cc77b82e2b958d715",
+            "title": "Le fromage à pâte dure : une consommation modérée bénéfique pour la santé cardiovasculaire",
+            "body": "Une équipe de chercheurs de l'université d'État de Pennsylvanie a analysé plus de cinquante études concernant l'impact des fromages à pâte dure de lait de vache sur les maladies cardiovasculaires et métaboliques. Contrairement aux idées reçues, la consommation de ces fromages en quantité modérée, environ 40 grammes par jour, ne semble pas augmenter le risque de maladies cardiaques ou de diabète. \n\nLes protéines, le calcium et le magnésium contenus dans ces fromages favorisent la vasodilatation, diminuant la pression artérielle, tandis que certains lipides spécifiques ont un effet anti-inflammatoire. Ces effets résultent de la complexité de la matrice du fromage, qui modifie l'impact des graisses saturées et du sodium comparé à d'autres aliments. Par ailleurs, il a été noté que le fromage fondu ne présente pas les mêmes bienfaits, probablement en raison de modifications nutritionnelles liées à la fonte.",
+            "category": "Initiatives positives",
+            "location": "Pennsylvanie, États-Unis",
+            "image_description": "Fromages à pâte semi-dure exposés sur un marché",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale montrant des fromages à pâte semi-dure exposés sur un marché.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/07ce4f5fb42f91dcff1b303b9714f97f9c54f7aaf020330a489d41bc2c1a1d80.jpg",
+            "image_credit": "Wilfredo Rodríguez (Wilfredor) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Semi-hard_Cheese_Market.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-26",
+                    "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/"
+                }
+            ],
+            "subject_id": "news-711642d03fff8ac4ff94545553e8a30c",
+            "published_at": "2026-12-27",
+            "country": "Monde",
+            "source_published_at": "2026-12-26"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-76687fd45270996c7ff8cc8c",
+            "title": "Disney Village rassemble boutiques et restaurants autour des parcs Disneyland Paris",
+            "body": "Depuis son ouverture en 1992, Disney Village est un lieu central pour les visiteurs de Disneyland Paris. Conçu à l'origine par l’architecte Frank Gehry, ce quartier commercial a évolué en intégrant diverses boutiques, restaurants et lieux de divertissement adaptés à tous les âges.\n\nInstallé entre les deux parcs à thème et plusieurs hôtels, Disney Village facilite l’accès aux loisirs en dehors des attractions principales. Ses bâtiments à l’apparence singulière, avec des matériaux tels que l’aluminium et un ciel étoilé simulé par un maillage, abritent notamment des enseignes internationales et des restaurants thématiques, contribuant à la diversité de l’offre.\n\nLa modification des toits de bleu et noir à rouge et noir symbolise cette évolution continue sans rupture radicale avec le cadre initial. Ce site polyvalent est un rendez-vous fréquenté des touristes et des locaux à Chessy, France.",
+            "category": "Villages et villes",
+            "location": "Chessy, France",
+            "image_description": "Vue générale de Disney Village montrant ses bâtiments et son environnement.",
+            "image_caption": "Photographie documentaire générale de Disney Village, zone commerciale et de loisirs près de Disneyland Paris.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8512b587e6f12d1bdea3f554b88c7ea4385313a72f0b0221f26e1477b17d01be.jpg",
+            "image_credit": "Sean MacEntee from Monaghan, Ireland · Disney Village · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Disney_Village_(5977556439).jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Disney Village",
+                    "url": "https://fr.wikipedia.org/wiki/Disney_Village"
+                }
+            ],
+            "subject_id": "Q2262535",
+            "published_at": "2026-12-27",
+            "country": "France"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-b792d95d00f76292cfb74280",
+            "title": "Yellowstone, un parc national exemplaire pour la conservation des milieux naturels et la biodiversité",
+            "body": "Le parc national de Yellowstone, fondé en 1872, est reconnu comme le premier parc national au monde, s'étendant sur près de 9 000 km² principalement dans le Wyoming. Cette vaste réserve protège un important ensemble géothermique, abritant les deux tiers des geysers mondiaux dont le célèbre Old Faithful.\n\nAu-delà de ses phénomènes naturels, Yellowstone conserve une faune abondante et variée, avec entre autres des ours noirs, grizzlys, loups, bisons et wapitis. Cette protection permanente permet à ces espèces de vivre dans un habitat quasi naturel, contribuant à la biodiversité et à l'équilibre écologique régional.\n\nCette conservation active a lieu sur un territoire proche de la taille d'un département français, assurant la pérennité de paysages remarquables et d'écosystèmes riches et complexes.",
+            "category": "Voyages et paysages",
+            "location": "Yellowstone, Wyoming, États-Unis",
+            "image_description": "La Grand Prismatic Spring, une source chaude emblématique du parc national de Yellowstone",
+            "image_caption": "Photographie documentaire générale de la Grand Prismatic Spring à Yellowstone, illustrant la richesse géothermique du parc.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/918ec7bc3af9f79f75e16295330d32349d6c137e99a44b51e9ae0a5084c20443.jpg",
+            "image_credit": "James St. John from Newark, Ohio · Flickr · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_2013.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national de Yellowstone",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Yellowstone"
+                }
+            ],
+            "subject_id": "Q351",
+            "published_at": "2026-12-27",
+            "country": "Monde"
+        }
+    ]
+}

@@ -1,0 +1,324 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-2bb0f9ceefac69fef5e93f2b",
+            "subject_id": "news-7351da6363423904fcce4e255c93a557",
+            "collected_at": "2026-12-27T05:43:20+00:00",
+            "sources": [
+                {
+                    "label": "CNRS · presse · publié le 2026-12-02",
+                    "url": "https://www.cnrs.fr/fr/presse/vincent-laudet-nomme-directeur-de-cnrs-biologie"
+                }
+            ],
+            "source_sha256": "bfb4f49e2ee99f1c34cdec4adde08e3e207b1e514f4c22de25d570c2f0e85850",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Rachel_Carson_Conducts_Marine_Biology_Research_with_Bob_Hines.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "7d48f44261ae901a27a8817d3886c13433d844c8",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La nomination de Vincent Laudet comme directeur de CNRS Biologie promet une impulsion renouvelée dans la stratégie scientifique, notamment par son expertise en biologie évolutive, développementale et marine.",
+                "beneficiaries": "La communauté scientifique internationale et les recherches interdisciplinaires en biologie bénéficient de cette nouvelle direction."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À partir de janvier 2027, Vincent Laudet devient directeur de CNRS Biologie.",
+                    "source_passages": [
+                        "@ Jeffery Prine, OIST -A +A Contact(s) Priscilla Dacher Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Télécharger le communiqué de presse (642.12 Ko) Biologie Vincent Laudet nommé directeur de CNRS Biologie Paris, 02 décembre 2026 Institutionnel -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Thierry Dauxois, président-directeur général du CNRS, nomme Vincent Laudet, directeur de CNRS Biologie, à compter du 1er janvier 2027."
+                    ]
+                },
+                {
+                    "sentence": "Ce biologiste évolutionniste spécialisé dans l’intégration de la génomique, endocrinologie et écologie dirigera la stratégie scientifique de l’institut.",
+                    "source_passages": [
+                        "Aujourd’hui professeur de sciences marine à l'Okinawa Institute of Science and Technology (OIST) au Japon et actuel directeur du laboratoire de recherche international EARLY (IRL CNRS / OIST), il est également chercheur conjoint à l’académie Sinica à Taïwan.Biologiste évolutionniste et développemental de renommée internationale, Vincent Laudet a consacré plus de trois décennies à comprendre comment les grandes transitions du vivant émergent de l'articulation entre évolution, développement, endocrinologie et plus récemment écologie.",
+                        "Il décloisonne ainsi la biologie contemporaine en mêlant les apports des sciences de la santé et ceux des sciences de l'environnement et de l'écologie.",
+                        "Ses travaux ont profondément renouvelé notre compréhension de l'origine et de l'évolution des systèmes hormonaux qui régulent le développement, la physiologie et de nombreuses fonctions essentielles à la santé humaine."
+                    ]
+                },
+                {
+                    "sentence": "Sa carrière porte sur la compréhension des grandes transitions du vivant, en particulier via des modèles comme les poissons-clowns, permettant d’étudier comment écologie et développement influencent l’évolution.",
+                    "source_passages": [
+                        "Aujourd’hui professeur de sciences marine à l'Okinawa Institute of Science and Technology (OIST) au Japon et actuel directeur du laboratoire de recherche international EARLY (IRL CNRS / OIST), il est également chercheur conjoint à l’académie Sinica à Taïwan.Biologiste évolutionniste et développemental de renommée internationale, Vincent Laudet a consacré plus de trois décennies à comprendre comment les grandes transitions du vivant émergent de l'articulation entre évolution, développement, endocrinologie et plus récemment écologie.",
+                        "Il décloisonne ainsi la biologie contemporaine en mêlant les apports des sciences de la santé et ceux des sciences de l'environnement et de l'écologie.",
+                        "Depuis une quinzaine d'années, il a étendu cette démarche aux poissons coralliens, et en particulier aux poissons-clowns, qu’il développe comme modèles pour mieux comprendre comment l’écologie et le développement contrôlent ensemble la diversification évolutive des organismes vivants."
+                    ]
+                },
+                {
+                    "sentence": "En combinant sciences médicales et environnementales, il ouvre des perspectives pour une biologie décloisonnée.",
+                    "source_passages": [
+                        "Il décloisonne ainsi la biologie contemporaine en mêlant les apports des sciences de la santé et ceux des sciences de l'environnement et de l'écologie.",
+                        "Ses travaux ont profondément renouvelé notre compréhension de l'origine et de l'évolution des systèmes hormonaux qui régulent le développement, la physiologie et de nombreuses fonctions essentielles à la santé humaine.",
+                        "Depuis une quinzaine d'années, il a étendu cette démarche aux poissons coralliens, et en particulier aux poissons-clowns, qu’il développe comme modèles pour mieux comprendre comment l’écologie et le développement contrôlent ensemble la diversification évolutive des organismes vivants."
+                    ]
+                },
+                {
+                    "sentence": "Directeur d’équipes internationales et expérimentées, il contribue aussi à structurer des collectifs interdisciplinaires et à développer des partenariats entre l’Europe et l’Asie.",
+                    "source_passages": [
+                        "Il a notamment démontré le rôle central des hormones thyroïdiennes dans la métamorphose et la coloration de ces poissons, identifié les bases moléculaires de leur symbiose avec les anémones de mer, et développé une approche de biosurveillance moléculaire de la santé des écosystèmes marins.Son parcours témoigne également d'une solide expérience de la direction d'institutions scientifiques, de la structuration de collectifs de recherche interdisciplinaires et du développement de partenariats internationaux, notamment entre l'Europe et l'Asie.Au-delà de ses contributions scientifiques, il a joué un rôle structurant dans la recherche internationale en fédérant des communautés interdisciplinaires et en formant plusieurs générations de chercheurs, dont onze ont aujourd’hui créé leur propre équipe en Europe, en Amérique du Nord ou en Australie.© Jeffery Prine, OIST Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Télécharger le communiqué de presse (642.12 Ko) Contact Priscilla Dacher Presse CNRS 4): y{n||nIlw{|7o{ Autres communiqués 2026-12-02"
+                    ]
+                },
+                {
+                    "sentence": "Sa nomination est un gage d’une orientation scientifique qui marie recherche fondamentale et approche environnementale plus intégrée.",
+                    "source_passages": [
+                        "@ Jeffery Prine, OIST -A +A Contact(s) Priscilla Dacher Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Imprimer Imprimer la page Télécharger le communiqué de presse (642.12 Ko) Biologie Vincent Laudet nommé directeur de CNRS Biologie Paris, 02 décembre 2026 Institutionnel -A +A Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Thierry Dauxois, président-directeur général du CNRS, nomme Vincent Laudet, directeur de CNRS Biologie, à compter du 1er janvier 2027.",
+                        "Aujourd’hui professeur de sciences marine à l'Okinawa Institute of Science and Technology (OIST) au Japon et actuel directeur du laboratoire de recherche international EARLY (IRL CNRS / OIST), il est également chercheur conjoint à l’académie Sinica à Taïwan.Biologiste évolutionniste et développemental de renommée internationale, Vincent Laudet a consacré plus de trois décennies à comprendre comment les grandes transitions du vivant émergent de l'articulation entre évolution, développement, endocrinologie et plus récemment écologie.",
+                        "Il a notamment démontré le rôle central des hormones thyroïdiennes dans la métamorphose et la coloration de ces poissons, identifié les bases moléculaires de leur symbiose avec les anémones de mer, et développé une approche de biosurveillance moléculaire de la santé des écosystèmes marins.Son parcours témoigne également d'une solide expérience de la direction d'institutions scientifiques, de la structuration de collectifs de recherche interdisciplinaires et du développement de partenariats internationaux, notamment entre l'Europe et l'Asie.Au-delà de ses contributions scientifiques, il a joué un rôle structurant dans la recherche internationale en fédérant des communautés interdisciplinaires et en formant plusieurs générations de chercheurs, dont onze ont aujourd’hui créé leur propre équipe en Europe, en Amérique du Nord ou en Australie.© Jeffery Prine, OIST Partager ce contenu Share on BlueskyPartager sur TwitterShare on LinkedinPartager sur FacebookSend by mailCopier le lien de la page Télécharger le communiqué de presse (642.12 Ko) Contact Priscilla Dacher Presse CNRS 4): y{n||nIlw{|7o{ Autres communiqués 2026-12-02"
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-39b5be3e109bab378c47daec",
+            "subject_id": "news-33dade407d17ff0a47d785ef7dc64dd5",
+            "collected_at": "2026-12-27T05:44:00+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-26",
+                    "url": "https://www.goodnewsnetwork.org/he-bought-a-pool-table-after-winning-the-lottery-now-hes-a-world-champion/"
+                }
+            ],
+            "source_sha256": "0ed0dc669a194a7fd20759559425b0a6742460bdbc6e6c11a97dff70e322ef98",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:DFC_0932_A_close-up_of_a_person_holding_a_colorful_pool_cue_over_a_blue_billiards_table_lit_by_cool_club_lighting.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "dff22bbf19cc183ec3c26266affed8dede0562e6",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Neil Jones a remporté le championnat du monde de billard Blackball, fruit d'une pratique régulière et d'un investissement personnel depuis son achat d'une table de billard il y a 16 ans.",
+                "beneficiaries": "Neil Jones et l'équipe anglaise de billard Over-50s Masters, ainsi que la communauté sportive locale."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Il y a seize ans, Neil Jones, modestement doté de moins de 20 dollars en poche, a investi ses gains de la loterie nationale britannique dans une table de billard.",
+                    "source_passages": [
+                        "The 62-year-old former tradesman had less than $20 in his pocket when he and partner won 2.4 million in the UK National Lottery 16 years ago.",
+                        "“We didn’t start off very well because the tables cost us, it was like playing on glass,” explained the shark who plays both in team competition and singles.” Neil Jones with medals – by Tom Maddick / SWNS MORE LOTTERY GOOD NEWS: • Town Devastated by Wildfires Wins Half-a-Billion Christmas Lottery: ‘Something that has fallen from the heavens’ • ‘God is blessing me so I can bless others’ Woman Donates Lottery Winnings to Charities Reflecting on his life-changing lottery win, Neil told SWNS news, “If it wasn’t for the Lotto win, none of this would have happened."
+                    ]
+                },
+                {
+                    "sentence": "Cette décision a lancé un long parcours de pratique assidue, qui l'a mené de compétitions locales au titre mondial.",
+                    "source_passages": [
+                        "Neil’s first major purchase after scooping up the jackpot was a pool table and, with constant practice, he began competing at the county level before being asked to try out for England’s team in 2021.",
+                        "“We didn’t start off very well because the tables cost us, it was like playing on glass,” explained the shark who plays both in team competition and singles.” Neil Jones with medals – by Tom Maddick / SWNS MORE LOTTERY GOOD NEWS: • Town Devastated by Wildfires Wins Half-a-Billion Christmas Lottery: ‘Something that has fallen from the heavens’ • ‘God is blessing me so I can bless others’ Woman Donates Lottery Winnings to Charities Reflecting on his life-changing lottery win, Neil told SWNS news, “If it wasn’t for the Lotto win, none of this would have happened."
+                    ]
+                },
+                {
+                    "sentence": "En 2026, à 62 ans, il a remporté les championnats du monde WPA Blackball en Afrique du Sud.",
+                    "source_passages": [
+                        "Neil Jones won the WPA Blackball World Finals in South Africa on October 28.",
+                        "2026-12-26"
+                    ]
+                },
+                {
+                    "sentence": "En plus de son exploit individuel, Neil a capté l'attention en dirigeant l'équipe anglaise en catégorie Over-50s aux championnats d'Europe, décrochant le bronze.",
+                    "source_passages": [
+                        "He went on to captain England’s B1 team that won the bronze in the over-50s Masters category at the European Blackball Championships in 2023."
+                    ]
+                },
+                {
+                    "sentence": "Cette réussite est attribuée à des heures d'entraînement hebdomadaires et à une progression patiente, s’appuyant sur un accès direct à un équipement de qualité dans son foyer.",
+                    "source_passages": [
+                        "Now Neil, who spends 10 hours a week honing his skills, has struck gold and been crowned a world champion.",
+                        "“We didn’t start off very well because the tables cost us, it was like playing on glass,” explained the shark who plays both in team competition and singles.” Neil Jones with medals – by Tom Maddick / SWNS MORE LOTTERY GOOD NEWS: • Town Devastated by Wildfires Wins Half-a-Billion Christmas Lottery: ‘Something that has fallen from the heavens’ • ‘God is blessing me so I can bless others’ Woman Donates Lottery Winnings to Charities Reflecting on his life-changing lottery win, Neil told SWNS news, “If it wasn’t for the Lotto win, none of this would have happened."
+                    ]
+                },
+                {
+                    "sentence": "Ce parcours illustre une amélioration concrète dans la vie de ce sportif amateur et offre un exemple de développement personnel grâce à un loisir accessible.",
+                    "source_passages": [
+                        "“We didn’t start off very well because the tables cost us, it was like playing on glass,” explained the shark who plays both in team competition and singles.” Neil Jones with medals – by Tom Maddick / SWNS MORE LOTTERY GOOD NEWS: • Town Devastated by Wildfires Wins Half-a-Billion Christmas Lottery: ‘Something that has fallen from the heavens’ • ‘God is blessing me so I can bless others’ Woman Donates Lottery Winnings to Charities Reflecting on his life-changing lottery win, Neil told SWNS news, “If it wasn’t for the Lotto win, none of this would have happened.",
+                        "“The win gave me the time to practice, and that pool table has taken me all the way to a world title."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-ae2a920cc77b82e2b958d715",
+            "subject_id": "news-711642d03fff8ac4ff94545553e8a30c",
+            "collected_at": "2026-12-27T05:44:32+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-26",
+                    "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/"
+                }
+            ],
+            "source_sha256": "3b2b282c3cf232c277fd37b14761d46b943a163c2b291ecdd6bbe84388cd27a7",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Semi-hard_Cheese_Market.jpg",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "original_sha1": "3ecfc4059d5b6a791456dce7ffdfe152d4b12eab",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une revue de plus de 50 études scientifiques a montré que manger modérément des fromages à pâte dure de lait de vache ne favorise pas les maladies cardiovasculaires ou le diabète.",
+                "beneficiaries": "Les personnes incluant des fromages à pâte dure dans leur alimentation, sans dépasser environ 40 grammes par jour."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une équipe de chercheurs de l'université d'État de Pennsylvanie a analysé plus de cinquante études concernant l'impact des fromages à pâte dure de lait de vache sur les maladies cardiovasculaires et métaboliques.",
+                    "source_passages": [
+                        "The team from Pennsylvania State University reviewed more than 50 scientific studies on how consuming hard cheeses influences cardiovascular or metabolic diseases for the study, which they published in the journal Critical Reviews in Food Science and Nutrition."
+                    ]
+                },
+                {
+                    "sentence": "Contrairement aux idées reçues, la consommation de ces fromages en quantité modérée, environ 40 grammes par jour, ne semble pas augmenter le risque de maladies cardiaques ou de diabète.",
+                    "source_passages": [
+                        "But a review of dozens of previous studies concluded that hard cheeses made with cow’s milk don’t contribute to the risk of heart disease or diabetes—as long as you don’t eat too much.",
+                        "The review concluded that daily consumption of no more than 1.4 ounces (40 grams) of unmelted cheese made of cow’s milk isn’t harmful—and one ounce each day does not increase the risk of heart disease or diabetes."
+                    ]
+                },
+                {
+                    "sentence": "Les protéines, le calcium et le magnésium contenus dans ces fromages favorisent la vasodilatation, diminuant la pression artérielle, tandis que certains lipides spécifiques ont un effet anti-inflammatoire.",
+                    "source_passages": [
+                        "MORE CHEESE RESEARCH: • Cheese May Help Stave Off Dementia Suggests Study of 27k People Followed Over 25 Years • The Benefits of Full-Fat Dairy Documented in Study Without Cholesterol Rise or Weight Gain The reviewers found that the proteins in hard cheese promote the widening of blood vessels, which can improve circulation and reduce blood pressure.",
+                        "The magnesium and calcium in cheese also promote vascular health.",
+                        "The specific fats in cheeses have an anti-inflammatory effect that can be good for heart health, according to the review."
+                    ]
+                },
+                {
+                    "sentence": "Ces effets résultent de la complexité de la matrice du fromage, qui modifie l'impact des graisses saturées et du sodium comparé à d'autres aliments.",
+                    "source_passages": [
+                        "“We cannot judge hard cheeses based solely on a nutritional facts label,” said co-author Professor Lacy Alexander.",
+                        "“They interact with our bodies in more nuanced ways.” “Milk is a biological fluid with a unique mix of microbes and nutrients.",
+                        "Cheese processing also introduces fermented compounds that affect our bodies and physiology.",
+                        "“In this complex configuration—known as the cheese matrix—the effects of saturated fats appear to be diminished, and the effects of excess sodium appear to be overridden.” Processed cheese products, such as ‘American singles‘, were not studied and would provide a completely different outcomes compared to real cheese."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, il a été noté que le fromage fondu ne présente pas les mêmes bienfaits, probablement en raison de modifications nutritionnelles liées à la fonte.",
+                    "source_passages": [
+                        "One study in the review indicated that melting cheese changes the nutritional composition and makes it less healthy to consume.",
+                        "“In this complex configuration—known as the cheese matrix—the effects of saturated fats appear to be diminished, and the effects of excess sodium appear to be overridden.” Processed cheese products, such as ‘American singles‘, were not studied and would provide a completely different outcomes compared to real cheese."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-76687fd45270996c7ff8cc8c",
+            "subject_id": "Q2262535",
+            "collected_at": "2026-12-27T05:44:53+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Disney Village",
+                    "url": "https://fr.wikipedia.org/wiki/Disney_Village"
+                }
+            ],
+            "source_sha256": "d4f22445110e4385c77f5218632c96c7dfc0d88643c37bf8be44fb2f51c742bb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Disney_Village_(5977556439).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "8af95f7048e636f1bbcdb5751101f75b5ec54717",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Disney Village offre un espace commercial et de divertissements accessible au grand public autour des parcs de Disneyland Paris.",
+                "beneficiaries": "Les visiteurs de Disneyland Paris et les habitants des environs qui peuvent profiter de boutiques, restaurants et animations variées."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis son ouverture en 1992, Disney Village est un lieu central pour les visiteurs de Disneyland Paris.",
+                    "source_passages": [
+                        "L'ensemble ouvrit en avril 1992.",
+                        "Disney Village, anciennement Festival Disney, est une zone commerciale et de divertissements située au cœur de Disneyland Paris, dans des édifices conçus à l'origine par l'architecte Frank Gehry mais depuis la zone a évolué, s'éloignant du thème original."
+                    ]
+                },
+                {
+                    "sentence": "Conçu à l'origine par l’architecte Frank Gehry, ce quartier commercial a évolué en intégrant diverses boutiques, restaurants et lieux de divertissement adaptés à tous les âges.",
+                    "source_passages": [
+                        "== L'histoire et le concept == Frank Gehry a d'abord conçu les bâtiments du centre de divertissements, puis Disney chercha des utilisations aux espaces créés.",
+                        "Disney Village accueille de nombreuses boutiques, des restaurants et quelques divertissements.",
+                        "Par la suite, Disney ajouta plusieurs restaurants et divertissements, et effectua divers changements.",
+                        "Par exemple, les toits des bâtiments, qui étaient au début bleus et noirs, furent remplacés par du rouge et du noir."
+                    ]
+                },
+                {
+                    "sentence": "Installé entre les deux parcs à thème et plusieurs hôtels, Disney Village facilite l’accès aux loisirs en dehors des attractions principales.",
+                    "source_passages": [
+                        "Cette zone est placée entre, d'un côté, les deux parcs à thèmes, parc Disneyland et Disney Adventure World, les gares de TGV, RER et de bus ainsi que le Disneyland Hôtel ; de l'autre le lac Disney et cinq hôtels Disney."
+                    ]
+                },
+                {
+                    "sentence": "Ses bâtiments à l’apparence singulière, avec des matériaux tels que l’aluminium et un ciel étoilé simulé par un maillage, abritent notamment des enseignes internationales et des restaurants thématiques, contribuant à la diversité de l’offre.",
+                    "source_passages": [
+                        "Ce sont des formes brutes avec des matières comme l'aluminium.",
+                        "Des tours métalliques supportent un maillage simulant un ciel étoilé.",
+                        "Disney Village accueille de nombreuses boutiques, des restaurants et quelques divertissements."
+                    ]
+                },
+                {
+                    "sentence": "La modification des toits de bleu et noir à rouge et noir symbolise cette évolution continue sans rupture radicale avec le cadre initial.",
+                    "source_passages": [
+                        "Par exemple, les toits des bâtiments, qui étaient au début bleus et noirs, furent remplacés par du rouge et du noir.",
+                        "Par la suite, Disney ajouta plusieurs restaurants et divertissements, et effectua divers changements."
+                    ]
+                },
+                {
+                    "sentence": "Ce site polyvalent est un rendez-vous fréquenté des touristes et des locaux à Chessy, France.",
+                    "source_passages": [
+                        "Cette zone est placée entre, d'un côté, les deux parcs à thèmes, parc Disneyland et Disney Adventure World, les gares de TGV, RER et de bus ainsi que le Disneyland Hôtel ; de l'autre le lac Disney et cinq hôtels Disney."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b792d95d00f76292cfb74280",
+            "subject_id": "Q351",
+            "collected_at": "2026-12-27T05:45:08+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national de Yellowstone",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Yellowstone"
+                }
+            ],
+            "source_sha256": "41097650ba8d4563273ba207af47d2feae4aa75d0bd45cf168c97b64a0121d0e",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring_2013.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "42e17332f628fa0e5cdfd323803f784fb6f43e63",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création et la protection continue du parc national de Yellowstone permet la conservation d'écosystèmes majeurs et de phénomènes géothermiques uniques, favorisant la préservation de nombreuses espèces animales sauvages.",
+                "beneficiaries": "Les écosystèmes de la caldeira de Yellowstone, les geysers et sources chaudes, ainsi que les espèces comme les ours noirs, grizzlys, loups, bisons et wapitis."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le parc national de Yellowstone, fondé en 1872, est reconnu comme le premier parc national au monde, s'étendant sur près de 9 000 km² principalement dans le Wyoming.",
+                    "source_passages": [
+                        "Le parc national de Yellowstone (en anglais : Yellowstone National Park) est un parc national des États-Unis, ainsi qu'un site du patrimoine mondial protégé par l'UNESCO, à cheval sur trois États : au nord-ouest du Wyoming (pour 96 % de sa surface) et, marginalement, au sud-est de l'Idaho (en bordure de la forêt nationale de Caribou-Targhee) et au sud-ouest du Montana (adjacent à la forêt nationale de Gallatin).",
+                        "Créé le 1er mars 1872 par le président républicain Ulysses S.",
+                        "Grant, Yellowstone est le plus ancien parc national du monde.",
+                        "Il s'étend sur 8 983 km2 (898 300 hectares), soit une superficie à peine moins importante que celle du département de la Dordogne."
+                    ]
+                },
+                {
+                    "sentence": "Cette vaste réserve protège un important ensemble géothermique, abritant les deux tiers des geysers mondiaux dont le célèbre Old Faithful.",
+                    "source_passages": [
+                        "La caldeira de Yellowstone est célèbre pour ses phénomènes géothermiques ; elle contient deux tiers des geysers de la planète et de nombreuses sources chaudes.",
+                        "L'une des figures emblématiques du parc est le geyser Old Faithful."
+                    ]
+                },
+                {
+                    "sentence": "Au-delà de ses phénomènes naturels, Yellowstone conserve une faune abondante et variée, avec entre autres des ours noirs, grizzlys, loups, bisons et wapitis.",
+                    "source_passages": [
+                        "Le parc abrite aussi de nombreux grands mammifères, comme des ours noirs, des grizzlys, des coyotes, des loups, des orignaux, des cerfs ou encore des troupeaux sauvages de bisons et de wapitis..."
+                    ]
+                },
+                {
+                    "sentence": "Cette protection permanente permet à ces espèces de vivre dans un habitat quasi naturel, contribuant à la biodiversité et à l'équilibre écologique régional.",
+                    "source_passages": [
+                        "Le parc abrite aussi de nombreux grands mammifères, comme des ours noirs, des grizzlys, des coyotes, des loups, des orignaux, des cerfs ou encore des troupeaux sauvages de bisons et de wapitis..."
+                    ]
+                },
+                {
+                    "sentence": "Cette conservation active a lieu sur un territoire proche de la taille d'un département français, assurant la pérennité de paysages remarquables et d'écosystèmes riches et complexes.",
+                    "source_passages": [
+                        "Il s'étend sur 8 983 km2 (898 300 hectares), soit une superficie à peine moins importante que celle du département de la Dordogne."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
