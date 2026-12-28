@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "id": "generated-50c455cc861c35deb2d1",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-95212dbafbb07b5fe61212d1",
+            "title": "Record historique du bénévolat formel aux États-Unis en 2025",
+            "body": "Une étude menée sur deux ans a révélé que 83,8 millions d'Américains ont consacré du temps à des activités bénévoles au sein d'organisations en 2025, un sommet jamais enregistré. Cette mobilisation représente près d’un tiers de la population, active dans des secteurs variés comme les banques alimentaires, les écoles ou encore les hôpitaux.\n\nCes bénévoles ont apporté 5,5 milliards d'heures de service, estimées à 198 milliards de dollars en valeur économique. Par ailleurs, plus de 143 millions de citoyens ont aidé de manière informelle leurs proches en réalisant des tâches quotidiennes. Le bénévolat formel et informel se combine ainsi pour soutenir efficacement les communautés américaines.",
+            "category": "Initiatives positives",
+            "location": "États-Unis",
+            "image_description": "Fatima Qasmi, aumônier communautaire, reconnue pour son service dédié au bénévolat pour l’unité et l’humanité, plaque bleue inaugurée à Waltham Forest en mars 2023.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale illustrant l’engagement bénévole, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/c8462f4455d40283af4cd66296b7da8ddf750a1e7fe98544421f88a1c81f92d9.jpg",
+            "image_credit": "Spudgun67 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fatima_Qasmi_Community_Chaplain_Dedicated_service_to_volunteering_for_unity_and_humanity.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-28",
+                    "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/"
+                }
+            ],
+            "subject_id": "news-4dfd41c7405dac3edb7b1fd2ca6ade29",
+            "published_at": "2026-12-28",
+            "country": "Monde",
+            "source_published_at": "2026-12-28"
+        }
+    ]
+}

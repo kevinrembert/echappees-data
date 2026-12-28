@@ -1,0 +1,60 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-95212dbafbb07b5fe61212d1",
+            "subject_id": "news-4dfd41c7405dac3edb7b1fd2ca6ade29",
+            "collected_at": "2026-12-28T19:00:32+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-28",
+                    "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/"
+                }
+            ],
+            "source_sha256": "32bbd6054d64daeec5b5a6d210cfc67d1a2e49b60544c93ce15d5fcbcf635b15",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fatima_Qasmi_Community_Chaplain_Dedicated_service_to_volunteering_for_unity_and_humanity.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "22e0d74da37f7ba7b26d77dd90465b5e068cc111",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le taux de bénévolat formel aux États-Unis a atteint un record historique en 2025, avec près d'un Américain sur trois impliqué.",
+                "beneficiaries": "Plus de 83 millions de personnes impliquées dans des organisations ainsi que les communautés locales ayant bénéficié de ces actions."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Une étude menée sur deux ans a révélé que 83,8 millions d'Américains ont consacré du temps à des activités bénévoles au sein d'organisations en 2025, un sommet jamais enregistré.",
+                    "source_passages": [
+                        "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s recorded history."
+                    ]
+                },
+                {
+                    "sentence": "Cette mobilisation représente près d’un tiers de la population, active dans des secteurs variés comme les banques alimentaires, les écoles ou encore les hôpitaux.",
+                    "source_passages": [
+                        "Nearly 1 in 3 Americans gave their time to help others, whether at food banks, schools, hospitals, shelters, or the countless local organizations that rely on volunteers to keep their doors open."
+                    ]
+                },
+                {
+                    "sentence": "Ces bénévoles ont apporté 5,5 milliards d'heures de service, estimées à 198 milliards de dollars en valeur économique.",
+                    "source_passages": [
+                        "Together, they contributed 5.5 billion hours of service, with an estimated economic value of $198.1 billion."
+                    ]
+                },
+                {
+                    "sentence": "Par ailleurs, plus de 143 millions de citoyens ont aidé de manière informelle leurs proches en réalisant des tâches quotidiennes.",
+                    "source_passages": [
+                        "Another 143.7 million Americans—more than half the population—helped their neighbors informally, doing things like running errands, looking after children, and lending a hand with everyday tasks, reports AmeriCorps, the federal agency for national service and volunteerism."
+                    ]
+                },
+                {
+                    "sentence": "Le bénévolat formel et informel se combine ainsi pour soutenir efficacement les communautés américaines.",
+                    "source_passages": [
+                        "Nearly 1 in 3 Americans gave their time to help others, whether at food banks, schools, hospitals, shelters, or the countless local organizations that rely on volunteers to keep their doors open.",
+                        "Another 143.7 million Americans—more than half the population—helped their neighbors informally, doing things like running errands, looking after children, and lending a hand with everyday tasks, reports AmeriCorps, the federal agency for national service and volunteerism."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
