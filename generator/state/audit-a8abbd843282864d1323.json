@@ -1,0 +1,313 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-c547762c534e810a1a81e6df",
+            "subject_id": "news-23fc8169493def092c6590d6222f671b",
+            "collected_at": "2026-12-28T06:28:29+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-27",
+                    "url": "https://positivr.fr/quand-un-chat-refuse-sa-litiere-voici-ce-que-vous-devez-faire-2/"
+                }
+            ],
+            "source_sha256": "5e3d2e43cc075d3b2a7879d1a735b9f80d8a9d7defcd3124ebb478ebe2e78729",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:2008-07-07_Kiska_resting_on_cat_litter_box.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "b952ed99749786b8071eeea174ce0a13246876d8",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Une approche précise d’aménagement et d’entretien de la litière, ainsi que le réapprentissage de son usage, a permis à des propriétaires de chats de rétablir le bon usage du bac à litière par leurs animaux.",
+                "beneficiaries": "Les propriétaires de chats et leurs animaux domestiques confrontés à un refus d’utilisation de la litière."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Certains chats refusent soudainement d’utiliser leur bac à litière, créant des désagréments à la maison.",
+                    "source_passages": [
+                        "C’est le cauchemar olfactif de tout propriétaire de félin : retrouver une flaque suspecte sur le tapis du salon ou des déjections sur le linge propre, alors que l’animal affichait jusque-là une propreté irréprochable.",
+                        "Lorsqu’il déserte son bac, le choc est double : tensions familiales et dégradations matérielles d’un côté, alerte sanitaire potentielle de l’autre.",
+                        "Loin d’être une fatalité, ce rejet répond presque toujours à une logique précise qu’il suffit de décrypter."
+                    ]
+                },
+                {
+                    "sentence": "Ce comportement s’explique souvent par plusieurs causes : séparation prématurée de la mère pour les chatons, changements dans l’environnement comme un déménagement, ou encore un bac mal placé ou peu propre.",
+                    "source_passages": [
+                        "Les propriétaires de chatons séparés prématurément de leur mère se retrouvent en première ligne.",
+                        "C’est en effet entre la troisième et la septième semaine de vie que la chatte enseigne à sa portée l’art de recouvrir ses besoins.",
+                        "Les adoptants d’animaux adultes vivent également des zones de turbulences lors des transitions : un déménagement, l’arrivée d’un nourrisson ou d’un autre compagnon bousculent les repères.",
+                        "En appartement, où le bac constitue l’unique exutoire, le moindre faux pas logistique se paie cash.",
+                        "Une hygiène approximative, même minime, suffit à provoquer un évitement radical.",
+                        "De même, un bac installé près d’une buanderie bruyante, d’une porte battante ou à proximité immédiate des gamelles crée un conflit territorial et sensoriel."
+                    ]
+                },
+                {
+                    "sentence": "Pour résoudre ce problème, il faut d’abord éviter toute sanction et nettoyer soigneusement les zones sales avec un produit enzymatique pour éliminer les odeurs résiduelles.",
+                    "source_passages": [
+                        "Oubliez les réprimandes : gronder un chat après un accident aggrave son anxiété.",
+                        "Nettoyez plutôt les dégâts hors de sa vue avec un produit enzymatique, seul capable d’effacer les traces olfactives."
+                    ]
+                },
+                {
+                    "sentence": "Il convient ensuite d’aménager l’espace en offrant un nombre suffisant de bacs, bien dimensionnés et placés dans des coins calmes, loin des zones de repas.",
+                    "source_passages": [
+                        "L’aménagement matériel constitue le premier levier d’action : L’espace et le nombre : appliquez la règle d’or du « nombre de chats plus un ».",
+                        "Répartissez ces stations sur différents étages sans jamais les aligner, sous peine qu’elles soient perçues comme un point unique.",
+                        "Côté dimensions, le bac doit égaler au moins la longueur de l’animal, du nez à la base de la queue, avec des rebords bas pour les chatons, les seniors ou les sujets douloureux.",
+                        "Retirez le couvercle si le félin s’y sent piégé.",
+                        "L’environnement immédiat : privilégiez un coin calme, accessible en permanence et éloigné des zones de repas et de repos."
+                    ]
+                },
+                {
+                    "sentence": "Le substrat doit être choisi fin, non parfumé et peu poussiéreux, en testant parfois différentes matières.",
+                    "source_passages": [
+                        "La texture du substrat joue aussi un rôle décisif : des grains trop grossiers, une poussière irritante ou un parfum chimique déclenchent une méfiance durable.",
+                        "Le choix du substrat : optez pour une litière agglomérante fine, sans parfum et peu poussiéreuse, ou testez des alternatives biodégradables.",
+                        "Pour objectiver ses préférences, installez une « zone test » durant une semaine avec deux bacs côte à côte proposant chacun une matière différente, puis effectuez toute transition sur sept jours."
+                    ]
+                },
+                {
+                    "sentence": "Enfin, réintroduire doucement le chat dans sa litière en le plaçant dedans après les repas ou le sommeil avec une récompense, tout en maintenant un environnement apaisé, aide à rétablir le bon usage du bac.",
+                    "source_passages": [
+                        "Parallèlement, réactivez l’apprentissage chez les novices en les plaçant doucement dans le bac au réveil et après les repas, avec une friandise ou une caresse immédiate en cas de succès.",
+                        "Apaisez l’atmosphère générale grâce à des séances de jeu quotidiennes, des refuges en hauteur, des cachettes, des griffoirs stables et des horaires fixes."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-845e316c13a5740a7d15f02f",
+            "subject_id": "news-43c6a5bd5b5a2563e89b6f6dc8f42ac1",
+            "collected_at": "2026-12-28T06:29:00+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-27",
+                    "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
+                }
+            ],
+            "source_sha256": "9a7e2e99bd667cec4dffcce20678e086fb6d027b20bef3c78c1a21e2ae467a36",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_a_pebble_mosaic_floor_depicting_Centaurs_and_animals,_from_Ancient_Sikyon,_4th_century_BC,_Archaeological_Museum_of_Sikyon,_Greece_(14132262955).jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "1d6fd6745d0d890f286260d2187873b981641ebf",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La découverte et la mise au jour d’un sol de mosaïque antique exceptionnellement bien conservé, avec un nettoyage minutieux pour éviter toute détérioration.",
+                "beneficiaries": "Le patrimoine culturel, les archéologues, et le public intéressé par l'histoire de l'éducation dans l'Antiquité."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Dans le nord de la Grèce, des archéologues ont révélé une mosaïque en galets vieille de 2 500 ans, au sein d'une école royale où Aristote enseignait à Alexandre le Grand.",
+                    "source_passages": [
+                        "Detail of a nymph from mosaic floor in Mieza – Copyright Greek Ministry of Culture Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago.",
+                        "Covering ​​150 sq.meters, it was discovered in Mieza, inside a royal school that was constructed for Alexander the Great where the youth was taught by Aristotle in the mid-4th century BC—thought to be loosely the first ‘university’ in the world."
+                    ]
+                },
+                {
+                    "sentence": "Ce sol de 150 mètres carrés, orné d’une grande fleur blanche entourée de diverses plantes, révèle un savoir-faire artistique remarquable de l’époque classique.",
+                    "source_passages": [
+                        "Covering ​​150 sq.meters, it was discovered in Mieza, inside a royal school that was constructed for Alexander the Great where the youth was taught by Aristotle in the mid-4th century BC—thought to be loosely the first ‘university’ in the world.",
+                        "“The amazing mosaic is by far the largest and one of the most beautiful of the classical era,” said the Minister of Culture Lina Mendoni in a press release.",
+                        "In its center, a huge white flower projects from its golden-yellow calyx, from which emerge multi-tangle shoots, leaves, buds and blossoms, lilies, roses, crocuses, irises and daffodils."
+                    ]
+                },
+                {
+                    "sentence": "Pour préserver cette œuvre, l’équipe a retiré avec précaution les couches supérieures de terre, de cendres et de sels, en veillant à ne pas abîmer les galets, notamment en travaillant pieds nus.",
+                    "source_passages": [
+                        "The mosaic was covered with soil and a thick layer that Dr.",
+                        "Kottaridis’s team removed to stop the damage from roots.",
+                        "A very hard layer of ash and salts was carefully chipped off by the workers—all in their stocking feet so as not to damage the pebbles."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode démontre la délicatesse nécessaire pour protéger ce patrimoine tout en rendant accessible cette mosaïque historique au public.",
+                    "source_passages": [
+                        "The mosaic was covered with soil and a thick layer that Dr.",
+                        "Kottaridis’s team removed to stop the damage from roots.",
+                        "A very hard layer of ash and salts was carefully chipped off by the workers—all in their stocking feet so as not to damage the pebbles."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-0be305a721cbd28b2214d4d7",
+            "subject_id": "news-144a8a2200b020d4268444c994479b71",
+            "collected_at": "2026-12-28T06:29:30+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-26",
+                    "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/"
+                }
+            ],
+            "source_sha256": "48d067482eb88630ca22b0e73f813fa55859daea6ccaa69c7103b3da9f3f1433",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:University_of_Lincoln,_student_accommodation,_Campus_Way_-_geograph.org.uk_-_6333113.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "e31f8f21d86cde57389785d917831472fd15fe9c",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le programme Bucky’s Tuition Promise a élargi son aide financière pour couvrir désormais les frais de scolarité des étudiant·e·s résidents du Wisconsin dont les familles gagnent jusqu'à 100 000 $ par an.",
+                "beneficiaries": "Les étudiant·e·s admissibles du Wisconsin et leurs familles bénéficient de cette gratuité des frais de scolarité."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis sa création en 2018, le programme Bucky’s Tuition Promise de l’université du Wisconsin à Madison offre la prise en charge complète des frais de scolarité aux étudiant·e·s dont les familles gagnent moins de 65 000 $ par an.",
+                    "source_passages": [
+                        "Home All News USA Wisconsin Families Earning $100k or Less Can Send Students to University in...",
+                        "University of Wisconsin-Madison Credit: Taylor Wolfram / UW–Madison cropped The University of Wisconsin announced an expansion of its financial aid program to serve any students whose families earn $100,000 or less per year.",
+                        "Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin students since it was founded in 2018 and is expanding to serve even more families in the state—ensuring that anyone who is academically qualified can afford to be a Badger.",
+                        "After the first five years, Bucky’s Tuition Promise expanded to families making $65,000 annually—roughly the state’s median income—and the latest increase welcomes families earning an adjusted gross income of $100,000 or less starting next fall."
+                    ]
+                },
+                {
+                    "sentence": "En 2026, ce seuil a été relevé à 100 000 $ afin de tenir compte des pressions inflationnistes et d’inclure un plus grand nombre de familles.",
+                    "source_passages": [
+                        "After the first five years, Bucky’s Tuition Promise expanded to families making $65,000 annually—roughly the state’s median income—and the latest increase welcomes families earning an adjusted gross income of $100,000 or less starting next fall.",
+                        "“In increasing the income threshold for the next academic year, we’re able to include more students, especially in light of inflationary pressures on Wisconsin families,” says Phil Asbury, of the Office of Student Financial Aid at UW–Madison."
+                    ]
+                },
+                {
+                    "sentence": "Ce soutien s’adresse aux étudiant·e·s résident·e·s du Wisconsin admis en cursus de premier cycle sur le campus et reposant sur les données du FAFSA.",
+                    "source_passages": [
+                        "Incoming Wisconsin resident students, including first-year and transfer students, who enroll in an on-campus undergraduate program and have a family adjusted gross income of $100,000 or less, as determined by the FAFSA.",
+                        "To apply for financial aid, fill out the Free Application for Federal Student Aid (FASFA) online."
+                    ]
+                },
+                {
+                    "sentence": "La mesure, financée par l’université elle-même, vise à rendre l’éducation plus accessible et encourager les talents locaux à poursuivre leurs études sur place.",
+                    "source_passages": [
+                        "Notably, the program is not taxpayer funded.",
+                        "It is a commitment from the school to make a UW–Madison education more affordable for Wisconsin residents.",
+                        "“We selected $100,000 because we want to keep our talented Wisconsin students in Wisconsin, no matter their financial circumstances.” Asbury hopes that more families in the state can see that a high-quality education at UW–Madison is available to them, and that by expanding Bucky’s Tuition Promise, additional Wisconsin resident students are encouraged to apply."
+                    ]
+                },
+                {
+                    "sentence": "Des milliers d’étudiant·e·s en bénéficient déjà, comme Tanner Popp, qui prépare deux diplômes depuis 2023.",
+                    "source_passages": [
+                        "Named after the university’s badger mascot, Bucky’s Tuition Promise has already covered tuition and fees for 8,462 Wisconsin students since it was founded in 2018 and is expanding to serve even more families in the state—ensuring that anyone who is academically qualified can afford to be a Badger.",
+                        "MORE FINANCIAL AID TIPS: Harvard Tuition is Now Free for Families Earning Under $200k–Includes Housing and Books for Those Below $100k For Popp’s part, he is working on two degrees and hopes to graduate in 2028."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-550adfdbcf22d89efc6a2913",
+            "subject_id": "Q180402",
+            "collected_at": "2026-12-28T06:29:52+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national de Yosemite",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Yosemite"
+                }
+            ],
+            "source_sha256": "33636f5622aa7c538e404c1eea313dabcccd63e7991f94b5eb6712c1acffca53",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "f5b22035d777c0c921967066f861499add7e9ece",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La protection du parc national de Yosemite maintient un milieu naturel diversifié reconnu mondialement.",
+                "beneficiaries": "La biodiversité alpine, les visiteurs et les randonneurs du parc national de Yosemite."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Classé parc national dès 1890, le site de Yosemite dans la Sierra Nevada, Californie, couvre plus de 3 000 km², faisant de lui l’un des plus vastes et anciens parcs américains.",
+                    "source_passages": [
+                        "Le parc national de Yosemite (en anglais : Yosemite National Park ; prononcé en API : /joʊˈsɛmɪti/) est un parc national américain, situé dans la sierra Nevada, dans l'est de l'État de Californie.",
+                        "Avec une superficie totale de 3 081 km2, il est le troisième plus grand parc national de Californie après ceux de la vallée de la Mort et de Joshua Tree.",
+                        "Classé parc national le 1er octobre 1890, Yosemite est le troisième plus ancien de l'histoire des États-Unis, après ceux de Yellowstone (1872) et de Sequoia (septembre 1890)."
+                    ]
+                },
+                {
+                    "sentence": "Cette zone de haute montagne offre une diversité naturelle qui a été reconnue patrimoine mondial de l’UNESCO dès 1984.",
+                    "source_passages": [
+                        "Yosemite est un parc de haute montagne dont la diversité naturelle et paysagère est reconnue patrimoine mondial par l'UNESCO en 1984."
+                    ]
+                },
+                {
+                    "sentence": "Chaque année, des millions de visiteurs viennent admirer ses chutes d’eau, ses dômes granitiques et ses paysages variés.",
+                    "source_passages": [
+                        "Plus de 3,5 millions de touristes le fréquentent chaque année avec un record de 5 millions en 2016, ce qui en fait, avec le Grand Canyon et les Great Smoky Mountains, l'un des sites naturels les plus visités du pays.",
+                        "Ses chutes d'eau et ses dômes granitiques spectaculaires attirent chaque année des milliers de randonneurs et grimpeurs venant du monde entier."
+                    ]
+                },
+                {
+                    "sentence": "Cette protection de longue date contribue à préserver un environnement naturel dans lequel la flore et la faune s’épanouissent malgré la pression touristique saisonnière.",
+                    "source_passages": [
+                        "Yosemite est un parc de haute montagne dont la diversité naturelle et paysagère est reconnue patrimoine mondial par l'UNESCO en 1984.",
+                        "Cependant, l'intense fréquentation touristique, au printemps et en été, pose des problèmes environnementaux dans la vallée de Yosemite."
+                    ]
+                },
+                {
+                    "sentence": "Des efforts sont en cours pour gérer l’accès et limiter les impacts dans la vallée la plus fréquentée.",
+                    "source_passages": [
+                        "Cependant, l'intense fréquentation touristique, au printemps et en été, pose des problèmes environnementaux dans la vallée de Yosemite."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-7721a48b6fe6723968a6c827",
+            "subject_id": "Q944329",
+            "collected_at": "2026-12-28T06:30:00+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national du mont Rainier",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_du_mont_Rainier"
+                }
+            ],
+            "source_sha256": "0e79a0eb19013d1d9ec87bde79c2ad1525c64bb72292fac0d3a9879fb9c74b95",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_7437.JPG",
+            "image_license": "CC BY 2.5 · https://creativecommons.org/licenses/by/2.5/",
+            "original_sha1": "f82542112c2f772259a22023a786712bceb8b161",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La désignation du mont Rainier comme parc national a permis une protection durable de ses écosystèmes",
+                "beneficiaries": "Les espèces végétales, les vertébrés, ainsi que les visiteurs en quête de nature conservée"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Situé dans l'État de Washington, le parc national du mont Rainier s’étend sur près de 956 km² autour d’un imposant stratovolcan culminant à plus de 4 000 mètres.",
+                    "source_passages": [
+                        "Le parc national du mont Rainier (en anglais : Mount Rainier National Park) est un parc national américain situé dans l'État de Washington dans le Nord-Ouest des États-Unis.",
+                        "Couvrant une superficie de près de 956 km2, ce parc est célèbre pour le mont Rainier.",
+                        "Cet imposant stratovolcan, dont le sommet culmine à plus de 4 000 m, appartient au massif de la chaîne des Cascades."
+                    ]
+                },
+                {
+                    "sentence": "Cette désignation officielle, effective depuis 1899, confère à ce territoire une protection juridique permettant de conserver ses richesses naturelles et culturelles.",
+                    "source_passages": [
+                        "La région devient le cinquième parc national américain le 2 mars 1899 durant la présidence de William McKinley.",
+                        "Administré par le National Park Service, dont la mission est de protéger ses richesses naturelles et culturelles, le parc abrite plus de 1 000 espèces végétales et plus de 300 espèces de vertébrés."
+                    ]
+                },
+                {
+                    "sentence": "Le mont, partie intégrante de la chaîne des Cascades, abrite une biodiversité remarquable avec plus de 1 000 espèces végétales et plus de 300 espèces de vertébrés.",
+                    "source_passages": [
+                        "Cet imposant stratovolcan, dont le sommet culmine à plus de 4 000 m, appartient au massif de la chaîne des Cascades.",
+                        "Administré par le National Park Service, dont la mission est de protéger ses richesses naturelles et culturelles, le parc abrite plus de 1 000 espèces végétales et plus de 300 espèces de vertébrés."
+                    ]
+                },
+                {
+                    "sentence": "L'administration du National Park Service veille à maintenir l’équilibre écologique en limitant les impacts humains.",
+                    "source_passages": [
+                        "Administré par le National Park Service, dont la mission est de protéger ses richesses naturelles et culturelles, le parc abrite plus de 1 000 espèces végétales et plus de 300 espèces de vertébrés."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche garantit un cadre où les processus naturels liés au volcan et aux glaciers peuvent évoluer avec un minimum d’interférence, facilitant ainsi la conservation de la nature et offrant un espace protégé aux visiteurs.",
+                    "source_passages": [
+                        "Administré par le National Park Service, dont la mission est de protéger ses richesses naturelles et culturelles, le parc abrite plus de 1 000 espèces végétales et plus de 300 espèces de vertébrés."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

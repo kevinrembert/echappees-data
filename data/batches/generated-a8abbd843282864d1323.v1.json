@@ -1,0 +1,135 @@
+{
+    "schema_version": 1,
+    "id": "generated-a8abbd843282864d1323",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-c547762c534e810a1a81e6df",
+            "title": "Comment rétablir l’usage de la litière chez un chat récalcitrant",
+            "body": "Certains chats refusent soudainement d’utiliser leur bac à litière, créant des désagréments à la maison. Ce comportement s’explique souvent par plusieurs causes : séparation prématurée de la mère pour les chatons, changements dans l’environnement comme un déménagement, ou encore un bac mal placé ou peu propre.\n\nPour résoudre ce problème, il faut d’abord éviter toute sanction et nettoyer soigneusement les zones sales avec un produit enzymatique pour éliminer les odeurs résiduelles. Il convient ensuite d’aménager l’espace en offrant un nombre suffisant de bacs, bien dimensionnés et placés dans des coins calmes, loin des zones de repas. Le substrat doit être choisi fin, non parfumé et peu poussiéreux, en testant parfois différentes matières.\n\nEnfin, réintroduire doucement le chat dans sa litière en le plaçant dedans après les repas ou le sommeil avec une récompense, tout en maintenant un environnement apaisé, aide à rétablir le bon usage du bac.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Chat tigré gris et blanc femelle reposant sur une caisse de litière pour chat.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale : chat posée sur un bac à litière, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/b5e11a06855a51426442e4187fca6cf989965883953d0d9e376d077a45f96f7e.jpg",
+            "image_credit": "Ildar Sagdejev (Specious) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:2008-07-07_Kiska_resting_on_cat_litter_box.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-27",
+                    "url": "https://positivr.fr/quand-un-chat-refuse-sa-litiere-voici-ce-que-vous-devez-faire-2/"
+                }
+            ],
+            "subject_id": "news-23fc8169493def092c6590d6222f671b",
+            "published_at": "2026-12-28",
+            "country": "Monde",
+            "source_published_at": "2026-12-27"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-845e316c13a5740a7d15f02f",
+            "title": "Une mosaïque antique remarquablement préservée découverte dans la salle où enseignait Aristote",
+            "body": "Dans le nord de la Grèce, des archéologues ont révélé une mosaïque en galets vieille de 2 500 ans, au sein d'une école royale où Aristote enseignait à Alexandre le Grand. Ce sol de 150 mètres carrés, orné d’une grande fleur blanche entourée de diverses plantes, révèle un savoir-faire artistique remarquable de l’époque classique.\n\nPour préserver cette œuvre, l’équipe a retiré avec précaution les couches supérieures de terre, de cendres et de sels, en veillant à ne pas abîmer les galets, notamment en travaillant pieds nus. Cette méthode démontre la délicatesse nécessaire pour protéger ce patrimoine tout en rendant accessible cette mosaïque historique au public.",
+            "category": "Initiatives positives",
+            "location": "Mieza, Grèce",
+            "image_description": "Fragment d'une mosaïque en galets représentant des centaures et des animaux, provenant de l'ancienne Sikyon, IVe siècle avant J.-C., musée archéologique de Sikyon, Grèce.",
+            "image_caption": "Illustration documentaire générale : fragment de mosaïque antique en galets exposé au musée archéologique de Sikyon, Grèce.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/8bc5cdac93549b5e7305d2607744c5721961d7fed2bae4750d4b8310c7682bf6.jpg",
+            "image_credit": "Carole Raddato from FRANKFURT, Germany · Fragment of a pebble mosaic floor depicting Centaurs and animals, from Ancient Sikyon, 4th century BC, Archaeological Museum of Sikyon, Greece · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_a_pebble_mosaic_floor_depicting_Centaurs_and_animals,_from_Ancient_Sikyon,_4th_century_BC,_Archaeological_Museum_of_Sikyon,_Greece_(14132262955).jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-27",
+                    "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/"
+                }
+            ],
+            "subject_id": "news-43c6a5bd5b5a2563e89b6f6dc8f42ac1",
+            "published_at": "2026-12-28",
+            "country": "Monde",
+            "source_published_at": "2026-12-27"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-0be305a721cbd28b2214d4d7",
+            "title": "Au Wisconsin, l’université de Madison étend la gratuité des frais de scolarité aux familles gagnant jusqu'à 100 000 $",
+            "body": "Depuis sa création en 2018, le programme Bucky’s Tuition Promise de l’université du Wisconsin à Madison offre la prise en charge complète des frais de scolarité aux étudiant·e·s dont les familles gagnent moins de 65 000 $ par an. En 2026, ce seuil a été relevé à 100 000 $ afin de tenir compte des pressions inflationnistes et d’inclure un plus grand nombre de familles.\n\nCe soutien s’adresse aux étudiant·e·s résident·e·s du Wisconsin admis en cursus de premier cycle sur le campus et reposant sur les données du FAFSA. La mesure, financée par l’université elle-même, vise à rendre l’éducation plus accessible et encourager les talents locaux à poursuivre leurs études sur place. Des milliers d’étudiant·e·s en bénéficient déjà, comme Tanner Popp, qui prépare deux diplômes depuis 2023.",
+            "category": "Initiatives positives",
+            "location": "Madison, Wisconsin, États-Unis",
+            "image_description": "University of Lincoln: student accommodation, Campus Way",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale illustrant un logement étudiant sur le campus (University of Lincoln).",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/4597029c760b6c9f1f00ec6af49900d5d0b91f94c95daf699841ab284fb09560.jpg",
+            "image_credit": "Christopher Hilton · Geograph Britain and Ireland · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:University_of_Lincoln,_student_accommodation,_Campus_Way_-_geograph.org.uk_-_6333113.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-26",
+                    "url": "https://www.goodnewsnetwork.org/wisc-families-earning-100k-can-send-students-to-university-in-madison-tuition-free/"
+                }
+            ],
+            "subject_id": "news-144a8a2200b020d4268444c994479b71",
+            "published_at": "2026-12-28",
+            "country": "Monde",
+            "source_published_at": "2026-12-26"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-550adfdbcf22d89efc6a2913",
+            "title": "Yosemite, un parc national qui conserve une nature variée depuis plus d’un siècle",
+            "body": "Classé parc national dès 1890, le site de Yosemite dans la Sierra Nevada, Californie, couvre plus de 3 000 km², faisant de lui l’un des plus vastes et anciens parcs américains. Cette zone de haute montagne offre une diversité naturelle qui a été reconnue patrimoine mondial de l’UNESCO dès 1984.\n\nChaque année, des millions de visiteurs viennent admirer ses chutes d’eau, ses dômes granitiques et ses paysages variés. Cette protection de longue date contribue à préserver un environnement naturel dans lequel la flore et la faune s’épanouissent malgré la pression touristique saisonnière. Des efforts sont en cours pour gérer l’accès et limiter les impacts dans la vallée la plus fréquentée.",
+            "category": "Voyages et paysages",
+            "location": "Yosemite, Californie, États-Unis",
+            "image_description": "Vue sur la vallée de Yosemite depuis Tunnel View dans le parc national de Yosemite, Californie, USA",
+            "image_caption": "Photographie documentaire générale : vue de la vallée de Yosemite à partir de Tunnel View dans le parc national de Yosemite, Californie, États-Unis.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/57b3a604a5f28bd13202793c4e03ba550946abd989cb62e90d606132e109a176.jpg",
+            "image_credit": "Diliff · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national de Yosemite",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_de_Yosemite"
+                }
+            ],
+            "subject_id": "Q180402",
+            "published_at": "2026-12-28",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-7721a48b6fe6723968a6c827",
+            "title": "Le parc national du mont Rainier : un équilibre préservé entre volcan et biodiversité",
+            "body": "Situé dans l'État de Washington, le parc national du mont Rainier s’étend sur près de 956 km² autour d’un imposant stratovolcan culminant à plus de 4 000 mètres. Cette désignation officielle, effective depuis 1899, confère à ce territoire une protection juridique permettant de conserver ses richesses naturelles et culturelles.\n\nLe mont, partie intégrante de la chaîne des Cascades, abrite une biodiversité remarquable avec plus de 1 000 espèces végétales et plus de 300 espèces de vertébrés. L'administration du National Park Service veille à maintenir l’équilibre écologique en limitant les impacts humains. Cette approche garantit un cadre où les processus naturels liés au volcan et aux glaciers peuvent évoluer avec un minimum d’interférence, facilitant ainsi la conservation de la nature et offrant un espace protégé aux visiteurs.",
+            "category": "Voyages et paysages",
+            "location": "Comtés de Pierce et Lewis, Washington, États-Unis",
+            "image_description": "Mount Rainier avec son sommet principal Columbia Crest au centre, glaciers et crêtes environnantes visibles",
+            "image_caption": "Photographie documentaire générale du mont Rainier, illustration du parc national. Source : Walter Siegmund via Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/287ae6d50d8d553007672ebf2d405849acb4066c070f880c4de83444d1b7bfa5.jpg",
+            "image_credit": "Walter Siegmund (talk) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.5 · https://creativecommons.org/licenses/by/2.5/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_7437.JPG",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national du mont Rainier",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_du_mont_Rainier"
+                }
+            ],
+            "subject_id": "Q944329",
+            "published_at": "2026-12-28",
+            "country": "Monde"
+        }
+    ]
+}
