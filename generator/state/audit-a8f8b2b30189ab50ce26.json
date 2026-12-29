@@ -1,0 +1,277 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-394bec836a6c0db58d138599",
+            "subject_id": "news-ab5f27a03f9aee4f985fc220cca33cf6",
+            "collected_at": "2026-12-29T07:04:08+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-29",
+                    "url": "https://positivr.fr/potager-dhiver-en-pot-ces-5-legumes-revelent-comment-recolter-frais-sur-un-simple-balcon/"
+                }
+            ],
+            "source_sha256": "4ab3995de0c9efa05f9d9848e87325034c9bf3cda892758069eee0ac97db6fd7",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Morecambe_Winter_Gardens_from_balcony_-_2017-06-18.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "7bd5d5aa4d8d14cedd5c0d8df5283e1ea24664e1",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Il est désormais possible de cultiver un potager d’hiver sur un balcon ou un rebord de fenêtre, avec plusieurs légumes adaptés à la saison froide.",
+                "beneficiaries": "Les amateurs de jardinage urbain, notamment ceux ne disposant pas d’espace de jardin en pleine terre, peuvent récolter des légumes frais en hiver."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À l’approche de l’hiver, plusieurs légumes poussent efficacement sur un simple balcon ou rebord de fenêtre, tant que ces espaces bénéficient d’une bonne exposition lumineuse (plein sud ou ouest).",
+                    "source_passages": [
+                        "À l’aube de l’hiver, alors que la plupart des espaces verts entrent en dormance, une poignée de végétaux résilients prouvent qu’il est tout à fait possible de produire sa propre verdure fraîche sans posséder le moindre mètre carré de pleine terre.",
+                        "Un simple rebord de fenêtre ou un balcon urbain suffit amplement pour lancer un micro-potager hivernal.",
+                        "Les variétés à feuilles tolèrent parfaitement la fraîcheur ambiante, pourvu qu’elles bénéficient d’une exposition quotidienne de quelques heures au soleil.",
+                        "Pour maximiser leurs chances de succès, les jardiniers urbains doivent privilégier un balcon dégagé ou le rebord d’une fenêtre orientée plein sud ou plein ouest."
+                    ]
+                },
+                {
+                    "sentence": "Le thermomètre n’est pas l’obstacle majeur, mais la luminosité et l’arrosage sont à gérer avec précaution pour éviter l’asphyxie des racines.",
+                    "source_passages": [
+                        "Photo : Shutterstock Le vrai ennemi des cultures hivernales n’est pas celui que l’on croit Contrairement aux idées reçues, le thermomètre n’est pas le principal frein à la croissance végétale durant la saison froide.",
+                        "En réalité, c’est le déficit de luminosité qui ralentit le développement des plantes cultivées en contenants.",
+                        "L’autre piège fatal réside dans la gestion de l’eau.",
+                        "Appliquer les mêmes réflexes d’arrosage qu’en période estivale s’avère désastreux : le froid limite drastiquement l’évaporation, transformant rapidement un substrat trop humide en un milieu asphyxiant qui fait pourrir le système racinaire.",
+                        "La règle d’or tient en un geste simple : tester la terre du bout du doigt et n’apporter de l’eau que lorsque la surface est parfaitement sèche."
+                    ]
+                },
+                {
+                    "sentence": "Cinq espèces sont recommandées pour démarrer un potager hivernal : fenugrec, épinard, coriandre, ail vert, et tomate cerise naine maintenue à l’intérieur, ce dernier nécessitant un éclairage spécifique.",
+                    "source_passages": [
+                        "Cinq champions de la croissance express à adopter dès maintenant Pour débuter sans s’encombrer d’un équipement coûteux, il est conseillé de se limiter au départ à trois ou quatre contenants avant d’élargir progressivement sa collection au gré des réussites.",
+                        "Cinq espèces se distinguent par leur facilité de culture et leur rapidité d’exécution : Le fenugrec : C’est le sprinter incontesté du potager d’hiver.",
+                        "Ses graines germent en quelques jours à peine, offrant de jeunes pousses prêtes à être coupées au bout de deux à trois semaines.",
+                        "L’épinard : Particulièrement friand des ambiances fraîches, ce légume-feuille permet une première cueillette feuille à feuille environ cinq semaines après le semis.",
+                        "La coriandre : Souvent capricieuse sous la chaleur estivale qui la pousse à monter prématurément en graines, cette aromatique s’épanouit nettement mieux dans la fraîcheur hivernale.",
+                        "L’ail vert : Ultra-simple à mettre en œuvre, il suffit d’enfoncer directement des gousses dans le terreau.",
+                        "Ses tiges vertes se cisèlent ensuite exactement comme de la ciboulette, bien avant l’éventuelle formation des bulbes.",
+                        "La tomate cerise naine : Plus exigeante, elle reste néanmoins accessible en plein hiver à condition de la maintenir à l’intérieur, derrière une vitre très lumineuse, idéalement soutenue par l’éclairage d’une lampe horticole."
+                    ]
+                },
+                {
+                    "sentence": "Pour protéger les plantes du gel, il convient de regrouper les pots contre un mur abrité, de les surélever du sol et de recouvrir d’un voile d’hivernage lorsque les nuits deviennent négatives.",
+                    "source_passages": [
+                        "Isoler et drainer : le bouclier indispensable contre le gel En jardinière ou en pot, le volume de terre restreint expose beaucoup plus vite les racines aux morsures du gel qu’en pleine terre.",
+                        "Pour préserver la motte sur un balcon, quelques aménagements stratégiques s’imposent : rassembler les contenants contre un mur abrité des courants d’air, les surélever à l’aide de cales pour couper le contact direct avec le sol glacé, et déployer un voile d’hivernage dès que les prévisions météorologiques annoncent des nuits négatives."
+                    ]
+                },
+                {
+                    "sentence": "Un bon drainage du terreau est aussi essentiel pour limiter l’humidité excessive.",
+                    "source_passages": [
+                        "Côté contenant, le drainage demeure non négociable.",
+                        "L’utilisation de pots percés, garnis d’un terreau léger enrichi en compost et posés sur des soucoupes systématiquement vidées après chaque apport d’eau, prévient tout engorgement."
+                    ]
+                },
+                {
+                    "sentence": "Cette approche offre aux jardiniers urbains une production continue de verdure fraîche, même en hiver.",
+                    "source_passages": [
+                        "Une aubaine pour les néophytes comme pour les amateurs en manque de chlorophylle, qui peuvent obtenir leurs premières récoltes en quelques semaines seulement.",
+                        "Cinq champions de la croissance express à adopter dès maintenant Pour débuter sans s’encombrer d’un équipement coûteux, il est conseillé de se limiter au départ à trois ou quatre contenants avant d’élargir progressivement sa collection au gré des réussites."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-8476089176e2871db8cf49b6",
+            "subject_id": "news-6b31610d3e952e31480ffd7011f38809",
+            "collected_at": "2026-12-29T07:04:35+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-27",
+                    "url": "https://positivr.fr/chaussures-a-la-maison-les-dangers-caches-sous-vos-semelles/"
+                }
+            ],
+            "source_sha256": "a4a3eb2a366755a11c5287bc843c886c2218f487cc32e89e06b21f975771d9c8",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sakuragaoka_High_School_students%27_indoor_shoes_(1).JPG",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "original_sha1": "1386f5f3151a0fbaf5ada0ce7264434366a48e1d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le rite de se déchausser à l'entrée prévient la contamination bactérienne et chimique dans le logement et limite l'usure des sols.",
+                "beneficiaries": "Les habitants des logements, en particulier les jeunes enfants et les personnes immunodéprimées, ainsi que les revêtements de sol de la maison."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Des recherches récentes des universités américaines d'Arizona et Baylor montrent que les chaussures d’extérieur transportent en moyenne plus de 400 000 bactéries et des polluants chimiques issus des trottoirs et chaussées.",
+                    "source_passages": [
+                        "421 000 bactéries : l’alerte chiffrée de la recherche Pour mesurer l’ampleur réelle de ce phénomène, il convient de se pencher sur les travaux menés par l’Université de l’Arizona, une institution académique américaine reconnue.",
+                        "Les chercheurs de cette université ont analysé la flore microbienne présente sous nos pieds et livré un bilan édifiant : une seule paire de chaussures abrite en moyenne 421 000 bactéries, réparties en neuf souches distinctes.",
+                        "Parmi ces micro-organismes capables de survivre plusieurs jours sur vos tapis et parquets, trois agents pathogènes majeurs inquiètent particulièrement les scientifiques : Escherichia coli : cette bactérie bien connue est fréquemment responsable d’infections intestinales sévères.",
+                        "Klebsiella pneumoniae : redoutée en milieu médical, elle provoque des infections urinaires ainsi que des affections respiratoires.",
+                        "Serratia ficaria : bien que moins célèbre auprès du grand public, cette bactérie peut engendrer divers troubles respiratoires.",
+                        "Une seconde enquête scientifique, conduite cette fois par l’Université Baylor — un établissement d’enseignement supérieur et de recherche situé au Texas —, révèle une pollution chimique tout aussi préoccupante.",
+                        "L’asphalte qui recouvre nos routes et nos trottoirs libère des particules toxiques composées de bitume, de goudron et de granulats.",
+                        "En piétinant ces revêtements urbains, vos semelles collectent ces résidus nocifs avant de les disséminer dans l’air ambiant et sur le sol de votre habitation.",
+                        "D’après les spécialistes de l’Université Baylor, une exposition répétée et prolongée à ces substances chimiques pourrait accroître le risque de développer certains cancers."
+                    ]
+                },
+                {
+                    "sentence": "En conservant ses chaussures à l'intérieur, on disperse ces substances sur le sol du logement, ce qui expose particulièrement les jeunes enfants et les personnes au système immunitaire fragilisé.",
+                    "source_passages": [
+                        "En traversant votre salon sans retirer vos souliers, vous transférez directement ce cocktail biologique sur vos propres surfaces de vie.",
+                        "Cette contamination domestique concerne l’ensemble des occupants d’un foyer, mais elle représente un danger critique pour deux catégories de personnes particulièrement vulnérables : les jeunes enfants, qui passent le plus clair de leur temps à jouer à même le sol, et les individus présentant un système immunitaire affaibli."
+                    ]
+                },
+                {
+                    "sentence": "Se déchausser dès l'entrée diminue ces risques sanitaires en limitant la contamination microbienne et chimique dans l'habitat.",
+                    "source_passages": [
+                        "Loin de relever d’une simple coquetterie domestique ou d’une tradition culturelle, le fait de se déchausser dès l’entrée s’impose aujourd’hui comme une nécessité absolue, validée par la recherche scientifique.",
+                        "Cette contamination domestique concerne l’ensemble des occupants d’un foyer, mais elle représente un danger critique pour deux catégories de personnes particulièrement vulnérables : les jeunes enfants, qui passent le plus clair de leur temps à jouer à même le sol, et les individus présentant un système immunitaire affaibli.",
+                        "Des polluants chimiques potentiellement cancérigènes Le péril ne s’arrête malheureusement pas aux agents infectieux.",
+                        "D’après les spécialistes de l’Université Baylor, une exposition répétée et prolongée à ces substances chimiques pourrait accroître le risque de développer certains cancers."
+                    ]
+                },
+                {
+                    "sentence": "Ce geste protège aussi les revêtements intérieurs : parquets, moquettes ou jonc de mer s'usent moins vite, car l'absence de chaussures réduit l'abrasion mécanique causée par les semelles rigides et les talons.",
+                    "source_passages": [
+                        "Sur le plan matériel, les revêtements de sol — qu’il s’agisse de parquet massif, de jonc de mer ou de moquette épaisse — subissent une abrasion mécanique constante.",
+                        "Les semelles rigides des baskets et, plus encore, la pression exercée par les talons aiguilles, génèrent des micro-rayures et accélèrent la dégradation de vos surfaces."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, cette simple habitude préserve autant la santé des occupants que l'état du logement au quotidien.",
+                    "source_passages": [
+                        "Préserver son patrimoine et libérer son corps Au-delà des impératifs de santé publique, abandonner ses chaussures sur le pas de la porte offre des bénéfices immédiats pour votre logement et votre équilibre physique.",
+                        "Se déchausser permet ainsi de réaliser des économies substantielles sur l’entretien et la rénovation de votre habitat.",
+                        "Sur le plan physiologique, ce rituel offre un soulagement salutaire à votre organisme."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-61fc68799c7d11188b31f575",
+            "subject_id": "Q274131",
+            "collected_at": "2026-12-29T07:05:37+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national des Everglades",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_des_Everglades"
+                }
+            ],
+            "source_sha256": "669378269aeba1d7eb4750c0fcdf87a16a2275dbbcfdee7b20c9e4ee6931a0e4",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Everglades_National_Park_31_ao%C3%BBt.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "11a0ca66becf4d06b1d4b79bd87476ef19a52e8e",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le parc national des Everglades protège 36 espèces menacées et préserve un large écosystème de zones humides et de mangroves.",
+                "beneficiaries": "les espèces menacées telles que la panthère de Floride, le crocodile américain, le lamantin des Caraïbes, les limicoles tropicaux et l'écosystème naturel des Everglades"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le parc national des Everglades, situé en Floride, conserve aujourd’hui environ un quart de la zone marécageuse originelle de cette vaste région humide.",
+                    "source_passages": [
+                        "Le parc national des Everglades, situé en Floride, aux États-Unis, s'étend sur les comtés de Miami-Dade, Monroe et de Collier.",
+                        "Ce parc national renferme le plus vaste milieu naturel humide du pays, et englobe 25 % de la région marécageuse originelle des Everglades."
+                    ]
+                },
+                {
+                    "sentence": "Sa création visait essentiellement à protéger un écosystème fragile, ce qui le différencie des autres parcs centrés sur la valeur géographique.",
+                    "source_passages": [
+                        "Contrairement à la plupart des autres parcs nationaux des États-Unis, celui des Everglades a plus été créé pour protéger un écosystème fragile que pour des raisons géographiques: 36 espèces considérées comme menacées vivent dans le parc, dont la panthère de Floride, le crocodile américain et le lamantin des Caraïbes."
+                    ]
+                },
+                {
+                    "sentence": "Ce territoire abrite 36 espèces menacées, dont la panthère de Floride et le lamantin des Caraïbes, ainsi que le plus grand système de mangroves des États-Unis.",
+                    "source_passages": [
+                        "Contrairement à la plupart des autres parcs nationaux des États-Unis, celui des Everglades a plus été créé pour protéger un écosystème fragile que pour des raisons géographiques: 36 espèces considérées comme menacées vivent dans le parc, dont la panthère de Floride, le crocodile américain et le lamantin des Caraïbes.",
+                        "Le parc est également la principale zone de reproduction des limicoles tropicaux d'Amérique du Nord, et contient le plus grand écosystème de mangrove..."
+                    ]
+                },
+                {
+                    "sentence": "En plus, il constitue un site majeur de reproduction pour plusieurs limicoles tropicaux.",
+                    "source_passages": [
+                        "Le parc est également la principale zone de reproduction des limicoles tropicaux d'Amérique du Nord, et contient le plus grand écosystème de mangrove..."
+                    ]
+                },
+                {
+                    "sentence": "Ces résultats montrent une stabilisation et une protection concrète de la biodiversité locale, fruit de mesures de gestion appliquées depuis la création du parc.",
+                    "source_passages": [
+                        "Contrairement à la plupart des autres parcs nationaux des États-Unis, celui des Everglades a plus été créé pour protéger un écosystème fragile que pour des raisons géographiques: 36 espèces considérées comme menacées vivent dans le parc, dont la panthère de Floride, le crocodile américain et le lamantin des Caraïbes.",
+                        "Le parc est également la principale zone de reproduction des limicoles tropicaux d'Amérique du Nord, et contient le plus grand écosystème de mangrove..."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-1033bcb8d6ce42f747c9d2f8",
+            "subject_id": "Q5408678",
+            "collected_at": "2026-12-29T07:05:58+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Liste des parcs nationaux des États-Unis",
+                    "url": "https://fr.wikipedia.org/wiki/Liste_des_parcs_nationaux_des_%C3%89tats-Unis"
+                }
+            ],
+            "source_sha256": "3007e06ab2de97794bb94f0f7ecdbbfdafa295f715e35025269443e7578006f4",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Death_Valley_blooms_(8645184594).jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "19990405d47e6c72779dfe7df97f3ba1b5918d94",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les parcs nationaux des États-Unis protègent de vastes milieux naturels variés sur leurs grands territoires, assurant la conservation de paysages, d'espèces sauvages et d'éléments historiques.",
+                "beneficiaries": "La biodiversité locale, les milieux naturels, ainsi que les visiteurs qui bénéficient de ces espaces préservés."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Les États-Unis comptent 64 parcs nationaux administrés par le National Park Service depuis la création de cette agence en 1916.",
+                    "source_passages": [
+                        "Les parcs nationaux des États-Unis, au nombre de 64, sont gérés par le National Park Service (NPS), une agence du département de l'Intérieur des États-Unis.",
+                        "La loi fédérale de 1916 crée le National Park Service afin de « conserver les paysages et les objets naturels et historiques et la vie sauvage qui s'y trouvent, ainsi que de permettre d'en profiter d'une manière qui les préserve dans le même état pour les générations futures »."
+                    ]
+                },
+                {
+                    "sentence": "Ces espaces protégés couvrent de grandes surfaces où se côtoient paysages, faune et patrimoine historique.",
+                    "source_passages": [
+                        "Les parcs nationaux sont, en général, constitués de milieux naturels très variés, situés sur de grandes superficies."
+                    ]
+                },
+                {
+                    "sentence": "Souvent instaurés d'abord comme monuments nationaux, ils obtiennent ensuite un statut légal plus fort pour garantir la préservation des milieux et objets naturels.",
+                    "source_passages": [
+                        "Un grand nombre de parcs ont été d'abord protégés en tant que monuments nationaux par le président des États-Unis grâce à l’Antiquities Act, avant de recevoir du Congrès le statut de parc national."
+                    ]
+                },
+                {
+                    "sentence": "Cette protection est encadrée par des lois fédérales dont l'objectif est aussi d'offrir un accès au public tout en maintenant l'état originel pour les générations futures.",
+                    "source_passages": [
+                        "La loi fédérale de 1916 crée le National Park Service afin de « conserver les paysages et les objets naturels et historiques et la vie sauvage qui s'y trouvent, ainsi que de permettre d'en profiter d'une manière qui les préserve dans le même état pour les générations futures »."
+                    ]
+                },
+                {
+                    "sentence": "Parmi les exemples fondateurs figurent Yellowstone, Sequoia et Yosemite.",
+                    "source_passages": [
+                        "Le premier parc national en date, Yellowstone, fut créé en 1872, par un décret signé du président Ulysses S.",
+                        "Grant ; suivirent la création des parcs de Sequoia et de Yosemite en 1890."
+                    ]
+                },
+                {
+                    "sentence": "Certains parcs sont liés à des réserves naturelles (National Preserves) qui complètent la protection globale des territoires.",
+                    "source_passages": [
+                        "Sept parcs nationaux (dont six en Alaska) sont associés à une National Preserve."
+                    ]
+                },
+                {
+                    "sentence": "La variété écologique et la dimension de ces espaces expliquent leur rôle clé dans la conservation à long terme.",
+                    "source_passages": [
+                        "Les parcs nationaux sont, en général, constitués de milieux naturels très variés, situés sur de grandes superficies.",
+                        "Un grand nombre de parcs ont été d'abord protégés en tant que monuments nationaux par le président des États-Unis grâce à l’Antiquities Act, avant de recevoir du Congrès le statut de parc national."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

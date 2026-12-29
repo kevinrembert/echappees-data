@@ -1,7 +1,17 @@
 {
     "schema_version": 1,
-    "version": "2026-12-28.50c455cc861c35de",
+    "version": "2026-12-29.a8f8b2b30189ab50",
     "batches": [
+        {
+            "id": "generated-a8f8b2b30189ab50ce26",
+            "version": "1",
+            "url": "batches/generated-a8f8b2b30189ab50ce26.v1.json",
+            "count": 4,
+            "locations": [
+                "Monde",
+                "Miami-Dade, Floride, États-Unis"
+            ]
+        },
         {
             "id": "generated-50c455cc861c35deb2d1",
             "version": "1",

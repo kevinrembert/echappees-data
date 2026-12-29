@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "id": "generated-a8f8b2b30189ab50ce26",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-394bec836a6c0db58d138599",
+            "title": "Cultiver un potager d’hiver sur son balcon avec cinq légumes adaptés",
+            "body": "À l’approche de l’hiver, plusieurs légumes poussent efficacement sur un simple balcon ou rebord de fenêtre, tant que ces espaces bénéficient d’une bonne exposition lumineuse (plein sud ou ouest). Le thermomètre n’est pas l’obstacle majeur, mais la luminosité et l’arrosage sont à gérer avec précaution pour éviter l’asphyxie des racines. Cinq espèces sont recommandées pour démarrer un potager hivernal : fenugrec, épinard, coriandre, ail vert, et tomate cerise naine maintenue à l’intérieur, ce dernier nécessitant un éclairage spécifique.\n\nPour protéger les plantes du gel, il convient de regrouper les pots contre un mur abrité, de les surélever du sol et de recouvrir d’un voile d’hivernage lorsque les nuits deviennent négatives. Un bon drainage du terreau est aussi essentiel pour limiter l’humidité excessive. Cette approche offre aux jardiniers urbains une production continue de verdure fraîche, même en hiver.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Vue depuis un balcon sur les Winter Gardens de Morecambe en 2017",
+            "image_caption": "Photographie documentaire générale : vue des Winter Gardens à Morecambe prise depuis un balcon en 2017, illustration pour un potager d’hiver en pot.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/7d6dd383f8e4697e259fdd3051b57416da3ad4574ab23ad1bae37ccd2349fdf4.jpg",
+            "image_credit": "The wub · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Morecambe_Winter_Gardens_from_balcony_-_2017-06-18.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-29",
+                    "url": "https://positivr.fr/potager-dhiver-en-pot-ces-5-legumes-revelent-comment-recolter-frais-sur-un-simple-balcon/"
+                }
+            ],
+            "subject_id": "news-ab5f27a03f9aee4f985fc220cca33cf6",
+            "published_at": "2026-12-29",
+            "country": "Monde",
+            "source_published_at": "2026-12-29"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-8476089176e2871db8cf49b6",
+            "title": "Se déchausser dès l'entrée réduit la contamination domestique et protège les sols",
+            "body": "Des recherches récentes des universités américaines d'Arizona et Baylor montrent que les chaussures d’extérieur transportent en moyenne plus de 400 000 bactéries et des polluants chimiques issus des trottoirs et chaussées. En conservant ses chaussures à l'intérieur, on disperse ces substances sur le sol du logement, ce qui expose particulièrement les jeunes enfants et les personnes au système immunitaire fragilisé. \n\nSe déchausser dès l'entrée diminue ces risques sanitaires en limitant la contamination microbienne et chimique dans l'habitat. Ce geste protège aussi les revêtements intérieurs : parquets, moquettes ou jonc de mer s'usent moins vite, car l'absence de chaussures réduit l'abrasion mécanique causée par les semelles rigides et les talons. \n\nAinsi, cette simple habitude préserve autant la santé des occupants que l'état du logement au quotidien.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Photographie montrant des chaussures d'intérieur rangées alignées, illustration d'une pratique de déchaussage.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale illustrant des chaussures d'intérieur utilisées à l'école Sakuragaoka. Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/dc559a828b93dec10a81975a3fbc461339443429a2249d029cf36eb8a7df0052.jpg",
+            "image_credit": "Tokumeigakarinoaoshima · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Sakuragaoka_High_School_students%27_indoor_shoes_(1).JPG",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-27",
+                    "url": "https://positivr.fr/chaussures-a-la-maison-les-dangers-caches-sous-vos-semelles/"
+                }
+            ],
+            "subject_id": "news-6b31610d3e952e31480ffd7011f38809",
+            "published_at": "2026-12-29",
+            "country": "Monde",
+            "source_published_at": "2026-12-27"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-61fc68799c7d11188b31f575",
+            "title": "La conservation des Everglades préserve un écosystème unique et plusieurs espèces menacées",
+            "body": "Le parc national des Everglades, situé en Floride, conserve aujourd’hui environ un quart de la zone marécageuse originelle de cette vaste région humide. Sa création visait essentiellement à protéger un écosystème fragile, ce qui le différencie des autres parcs centrés sur la valeur géographique. \n\nCe territoire abrite 36 espèces menacées, dont la panthère de Floride et le lamantin des Caraïbes, ainsi que le plus grand système de mangroves des États-Unis. En plus, il constitue un site majeur de reproduction pour plusieurs limicoles tropicaux. Ces résultats montrent une stabilisation et une protection concrète de la biodiversité locale, fruit de mesures de gestion appliquées depuis la création du parc.",
+            "category": "Voyages et paysages",
+            "location": "Miami-Dade, Floride, États-Unis",
+            "image_description": "Vue générale aérienne du parc national des Everglades",
+            "image_caption": "Photo documentaire générale du parc national des Everglades montrant ses zones humides (Totenkopf, Wikimedia Commons)",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/ea309c9a015ca8b51e81a6ac1778651a2586ff4eec739add1db6107545aac398.jpg",
+            "image_credit": "Totenkopf · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Everglades_National_Park_31_ao%C3%BBt.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national des Everglades",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_des_Everglades"
+                }
+            ],
+            "subject_id": "Q274131",
+            "published_at": "2026-12-29",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-1033bcb8d6ce42f747c9d2f8",
+            "title": "Les parcs nationaux américains assurent la conservation de milieux naturels diversifiés",
+            "body": "Les États-Unis comptent 64 parcs nationaux administrés par le National Park Service depuis la création de cette agence en 1916. Ces espaces protégés couvrent de grandes surfaces où se côtoient paysages, faune et patrimoine historique. \n\nSouvent instaurés d'abord comme monuments nationaux, ils obtiennent ensuite un statut légal plus fort pour garantir la préservation des milieux et objets naturels. Cette protection est encadrée par des lois fédérales dont l'objectif est aussi d'offrir un accès au public tout en maintenant l'état originel pour les générations futures.\n\nParmi les exemples fondateurs figurent Yellowstone, Sequoia et Yosemite. Certains parcs sont liés à des réserves naturelles (National Preserves) qui complètent la protection globale des territoires. La variété écologique et la dimension de ces espaces expliquent leur rôle clé dans la conservation à long terme.",
+            "category": "Voyages et paysages",
+            "location": "Monde",
+            "image_description": "Fleurs sauvages en fleur dans la Vallée de la Mort, un parc national américain.",
+            "image_caption": "Photo documentaire générale d'un printemps fleuri dans la Vallée de la Mort, un parc national des États-Unis.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/32ecbde0ab8859d7d775465a2aef2395e968e984b78359af701d02696f602b48.jpg",
+            "image_credit": "Murray Foubister · https://www.flickr.com/photos/mfoubister/8645184594/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Death_Valley_blooms_(8645184594).jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Liste des parcs nationaux des États-Unis",
+                    "url": "https://fr.wikipedia.org/wiki/Liste_des_parcs_nationaux_des_%C3%89tats-Unis"
+                }
+            ],
+            "subject_id": "Q5408678",
+            "published_at": "2026-12-29",
+            "country": "Monde"
+        }
+    ]
+}
