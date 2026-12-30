@@ -1,7 +1,20 @@
 {
     "schema_version": 1,
-    "version": "2026-12-29.a8f8b2b30189ab50",
+    "version": "2026-12-30.e51996590c0523f9",
     "batches": [
+        {
+            "id": "generated-e51996590c0523f9efd1",
+            "version": "1",
+            "url": "batches/generated-e51996590c0523f9efd1.v1.json",
+            "count": 5,
+            "locations": [
+                "Monde",
+                "Antalya, Turquie",
+                "San Luis Obispo, États-Unis",
+                "Marseille, France",
+                "Caquetá et Guaviare, Colombie"
+            ]
+        },
         {
             "id": "generated-a8f8b2b30189ab50ce26",
             "version": "1",

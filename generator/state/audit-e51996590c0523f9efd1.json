@@ -1,0 +1,313 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-1c1a000608103b2d8405036c",
+            "subject_id": "news-6c4ac5c8f11fe56038f722c6ac369c4d",
+            "collected_at": "2026-12-30T06:22:41+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-29",
+                    "url": "https://positivr.fr/mites-alimentaires-et-textiles-ce-fruit-dautomne-gratuit-va-les-chasser-illico/"
+                }
+            ],
+            "source_sha256": "663192121bb4c3b40542631ca428f2960066cf1cf106e061eae589aa9256a4aa",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Horse_Chestnut_leaf_miner_is_the_larvae_of_the_moth_Cameraria_ohridella_(52292094400).jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "4c64278f3eb058dee17fcbb4a67846dd9de0b7ba",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les marrons d’Inde, récoltés en automne, sont utilisés comme répulsifs naturels efficaces contre les mites alimentaires et textiles dans les foyers.",
+                "beneficiaries": "Les habitants qui souhaitent protéger leurs provisions et vêtements sans recourir à des produits chimiques coûteux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En automne, les mites peuvent envahir les garde-manger et placards à vêtements, dégradant aliments et textiles.",
+                    "source_passages": [
+                        "L’automne s’installe, incitant chacun à réorganiser ses rangements et à inspecter l’état de ses provisions comme de ses réserves textiles.",
+                        "C’est souvent à cet instant précis que le piège se referme : de discrets cocons soyeux collés au plafond d’un meuble, des paquets de farine contaminés ou une maille de laine perforée d’orifices minuscules.",
+                        "Les mites, qu’elles colonisent les garde-manger pour dévorer féculents et céréales ou qu’elles s’en prennent aux fibres nobles d’un dressing, constituent une source d’angoisse majeure pour les foyers."
+                    ]
+                },
+                {
+                    "sentence": "Pour éviter les pièges chimiques onéreux et potentiellement polluants, il est possible d’utiliser les marrons d’Inde tombés en forêt.",
+                    "source_passages": [
+                        "Heureusement, une réponse ancestrale, écologique et entièrement gratuite se trouve en réalité sous les pas des promeneurs.",
+                        "Le marron : une arme fatale offerte par la nature Pourquoi débourser des sommes inconsidérées quand la forêt produit le répulsif ultime ?",
+                        "Lors des sorties forestières de saison, ramasser quelques spécimens tombés des arbres permet de constituer un bouclier biologique redoutable.",
+                        "Le trésor en question n’est autre que le marron d’Inde."
+                    ]
+                },
+                {
+                    "sentence": "Ces fruits contiennent des molécules répulsives, comme la saponine, que les mites évitent, interrompant leur cycle de ponte.",
+                    "source_passages": [
+                        "Le trésor en question n’est autre que le marron d’Inde.",
+                        "Si son parfum demeure quasi imperceptible pour l’odorat humain, il libère des molécules aromatiques et de la saponine dont l’émanation s’avère insupportable pour les insectes ravageurs.",
+                        "Cette action mécanique naturelle a d’ailleurs été mise en lumière par la section jardinage du journal Le Monde, qui atteste formellement de son efficacité préventive : « Le marron est parfait pour repousser les mites grâce à l’odeur qu’il dégage, qui les éloigne.",
+                        "» Les insectes adultes refusent de s’aventurer dans un environnement saturé par ces effluves boisés, ce qui bloque immédiatement la ponte et brise net le cycle de prolifération dans la maison."
+                    ]
+                },
+                {
+                    "sentence": "Pour en profiter, il faut retirer la bogue, vérifier l’état de l’écorce, puis disposer les marrons sur des coupelles aux endroits fréquentés par les mites (tiroirs, placards).",
+                    "source_passages": [
+                        "Préparation et déploiement stratégique du remède Pour tirer le meilleur parti de cette ressource végétale, quelques règles élémentaires s’imposent dès le retour de cueillette.",
+                        "Commencez par débarrasser le fruit de sa bogue piquante, puis examinez attentivement l’écorce brune pour vérifier qu’aucun ver ou parasite externe n’y a élu domicile.",
+                        "La méthodologie d’entretien est ensuite très précise.",
+                        "Comme le recommande expressément le média spécialisé Le Journal des Femmes, publication de référence dédiée à l’art de vivre et à l’aménagement intérieur, il convient de nettoyer soigneusement chaque pièce à l’aide d’un chiffon propre et sec afin d’éliminer la terre et l’humidité sans altérer les principes actifs de la coque.",
+                        "Disposez ensuite vos marrons sur de petites coupelles aux endroits stratégiques : au fond des tiroirs à épices, à proximité des boîtes de conservation hermétiques, ou encore glissés directement dans les poches des pardessus suspendus."
+                    ]
+                },
+                {
+                    "sentence": "Ils doivent être remplacés dès qu’ils sèchent afin de rester efficaces.",
+                    "source_passages": [
+                        "Pour maximiser la barrière répulsive, veillez à remplacer les fruits dès qu’ils se déshydratent et durcissent excessivement, signe que leur potentiel odorant s’estompe."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode procure une solution naturelle et économique pour réduire les infestations dans la maison.",
+                    "source_passages": [
+                        "Heureusement, une réponse ancestrale, écologique et entièrement gratuite se trouve en réalité sous les pas des promeneurs.",
+                        "Le marron : une arme fatale offerte par la nature Pourquoi débourser des sommes inconsidérées quand la forêt produit le répulsif ultime ?",
+                        "La méthodologie d’entretien est ensuite très précise.",
+                        "Disposez ensuite vos marrons sur de petites coupelles aux endroits stratégiques : au fond des tiroirs à épices, à proximité des boîtes de conservation hermétiques, ou encore glissés directement dans les poches des pardessus suspendus."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-74ed5c2ab3cef540f0f1b8f0",
+            "subject_id": "news-01733e69ea2847a027738dba9785a3e6",
+            "collected_at": "2026-12-30T06:23:12+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-28",
+                    "url": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/"
+                }
+            ],
+            "source_sha256": "f79296f3c03b2f2f73e2271414c6d840272ee19d2be9ddae296bd881935be248",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Engaging_Discussions_on_Artemis_Era_of_Lunar_Exploration_at_San_Diego_Comic-Con_2024_(jsc2024e055757).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "50041bea41b7f37aa62c2164669eaa60d3d06b51",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les pays signataires des Artemis Accords ont commencé à appliquer concrètement leurs principes sur la base lunaire prévue, notamment en partageant des données scientifiques, en améliorant l'interopérabilité des équipements et en réduisant les débris spatiaux autour de la Lune.",
+                "beneficiaries": "Les nations signataires des Artemis Accords et la communauté internationale engagée dans l'exploration spatiale lunaire bénéficient de cette coopération accrue et de la meilleure organisation des activités lunaires."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "En 2026, une quarantaine de pays ont activement mis en œuvre les dix principes des Artemis Accords sur la future base lunaire conçue par la NASA.",
+                    "source_passages": [
+                        "In 2026, NASA gave each of its Artemis Accords partners the opportunity to put the 10 principles into practice on its Moon Base, including through scientific data sharing, interoperability, and debris mitigation on and around the Moon."
+                    ]
+                },
+                {
+                    "sentence": "Cette collaboration se traduit par le partage de données scientifiques, le développement de normes techniques pour garantir l'interopérabilité des équipements et des actions pour limiter les débris spatiaux en orbite lunaire.",
+                    "source_passages": [
+                        "In 2026, NASA gave each of its Artemis Accords partners the opportunity to put the 10 principles into practice on its Moon Base, including through scientific data sharing, interoperability, and debris mitigation on and around the Moon.",
+                        "“The Artemis Accords are moving from principles into practice at exactly the moment we need them most,” said NASA Deputy Administrator Matt Anderson.",
+                        "That means turning shared commitments into real capability through interoperability, scientific data sharing, debris mitigation, and the technical standards that will allow us to operate together safely and effectively.” In March, NASA announced its Moon Base plans at its Ignition event and invited all Artemis Accords signatories to participate.",
+                        "Participants reviewed planned lunar landing and orbiting missions and took part in technical discussions and a tabletop exercise focused on noninterference, interoperability, scientific data sharing, and orbital debris mitigation."
+                    ]
+                },
+                {
+                    "sentence": "Parallèlement, ces nations ont organisé des ateliers et formations pour faciliter la coordination des missions lunaires, incluant des discussions techniques sur la non-interférence et la transparence.",
+                    "source_passages": [
+                        "Department of State and 30 countries gathered in Lima, Peru, for the fourth annual Artemis Accords workshop, the first held in South America.",
+                        "NASA built on that work through a two-part virtual open-science workshop series that began July 28 and concluded Sept.",
+                        "The agency also opened specialized training for Artemis Accords nations on designing biological investigations for spaceflight.",
+                        "The Spaceflight Technology, Applications, and Research training covers topics such as plant growth, human health in microgravity, flight hardware, and research platforms."
+                    ]
+                },
+                {
+                    "sentence": "Ainsi, les accords sont passés d'une simple déclaration d'intention à des actions concrètes qui renforcent la coopération internationale dans l'exploration de la Lune.",
+                    "source_passages": [
+                        "“The Artemis Accords are moving from principles into practice at exactly the moment we need them most,” said NASA Deputy Administrator Matt Anderson.",
+                        "More than 40 ministers and space agency leaders reviewed progress, adopted recommendations to mitigate debris in lunar orbit and on the lunar surface, and discussed ways to expand participation by nations with emerging space capabilities.",
+                        "The recommendations have been posted to NASA’s website and will be shared with the United Nations Committee on the Peaceful Uses of Outer Space, reaffirming the signatories’ commitment to transparency."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-dd50b4b6eb0af92e9493d2f4",
+            "subject_id": "news-1614abfeca0ae68225f7b53aa9f67473",
+            "collected_at": "2026-12-30T06:23:53+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-28",
+                    "url": "https://www.goodgoodgood.co/articles/chinese-noodle-house-mahjong-club"
+                }
+            ],
+            "source_sha256": "0f26cfa5183dda6542b38d96ede8f406950eca67986a1611c759503893b195ba",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Advertisement_of_a_Mahjong_club_for_the_elderly_in_Okinawa_2015.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "6a3b713629adbb07157c0ee7c20e248f8f471dd6",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La transformation d'une maison de nouilles traditionnelle en un club social dédié au mahjong a permis de maintenir un lieu de rassemblement dynamique dans le Chinatown de San Luis Obispo.",
+                "beneficiaries": "La communauté locale de San Luis Obispo, notamment les amateurs de mahjong et les habitants cherchant un espace social convivial."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À San Luis Obispo en Californie, Mee Heng Low, restaurant chinois de nouilles apprécié depuis près de cent ans, a fermé ses portes en août 2026.",
+                    "source_passages": [
+                        "It was revived as a mahjong clubGood NewsPeopleHelpersFood & FarmingIn San Luis Obispo’s Chinatown in California, Mee Heng Low was a beloved noodle house in the community for nearly a century.Meghan CookSenior Writer at Good Good GoodPublished:December 28, 2026ShareCourtesy of Ashley LudaescherFor 99 years, Mee Heng Low was a beloved fixture in San Luis Obispo’s Chinatown in California.",
+                        "The Chinese noodle house had been founded and operated by the Gin family for generations, until they announced its permanent closure in August 2026.For a decade, twins Amber Karson and Emily Butler have lived across the street from Mee Heng Low, enjoying its delicious menu offerings, like chop suey, dumplings, and twice-cooked pork.The exterior of Mee Heng Low."
+                    ]
+                },
+                {
+                    "sentence": "Deux voisines, Amber Karson et Emily Butler, ont alors repris ce lieu historique afin d'en faire un club de mahjong, favorisant un nouvel espace de rencontres.",
+                    "source_passages": [
+                        "“When Russell Kwong closed the noodle house after his family’s 17-year run, we shared in the community’s sadness.”That’s when they asked themselves if there was something they could do to help, to ensure that Mee Heng Low “remained a vibrant gathering place” in historic Chinatown — especially ahead of its 100-year anniversary in 2027.Courtesy of Ashley LudaescherSo they reached out to the Gin family to purchase the building.",
+                        "Three months later, on November 21, the historic institution reopened as the “Mee Heng Low Social Club,” a mahjong club where locals gather over glasses of wine and a rotating menu curated by guest chefs.“Having the Gin family’s blessing to take Mee Heng Low into its next chapter means a great deal to us,” Karson said."
+                    ]
+                },
+                {
+                    "sentence": "Réouvert en novembre 2026 sous le nom de Mee Heng Low Social Club, cet établissement accueille une communauté locale de joueurs réguliers et propose un menu tournant avec des chefs invités, tout en préparant la réintroduction progressive de recettes traditionnelles.",
+                    "source_passages": [
+                        "Three months later, on November 21, the historic institution reopened as the “Mee Heng Low Social Club,” a mahjong club where locals gather over glasses of wine and a rotating menu curated by guest chefs.“Having the Gin family’s blessing to take Mee Heng Low into its next chapter means a great deal to us,” Karson said.",
+                        "“These buildings hold generations of family stories, and we know that kind of trust is something you earn.”Courtesy of Ashley Ludaescher“We’re grateful for the opportunity to care for this place, to learn from the people who know its history best, and to carry those stories forward as Mee Heng Low begins its next chapter.”Prior to opening the social club, Karson and Butler had helped establish a local mahjong community that was over 100 members strong.",
+                        "“Learning that mahjong was also part of the Gin family’s own traditions made the connection to Mee Heng Low even more meaningful.”Karson said that it was important to keep the authenticity of the original noodle house alive as well.“As we approach the 100-year anniversary in 2027, we’re especially excited to collaborate with the family to bring some of their beloved recipes back to Mee Heng Low,” Karson said."
+                    ]
+                },
+                {
+                    "sentence": "Le maintien du signe néon d'origine souligne le respect du passé tout en initiant une nouvelle dynamique culturelle et sociale dans ce quartier.",
+                    "source_passages": [
+                        "“Mahjong may be what first brings people through our doors, but we hope it’s just the beginning of what they discover here.”Courtesy of Ashley LudaescherAnd outside its freshly renovated doors, Mee Heng Low’s original neon sign still glows.“Having the opportunity to work with the Gin family and build upon the legacy of those who came before us is something we’re incredibly grateful for,” Karson said."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-c1e31e4e307ba44454eb9b6c",
+            "subject_id": "Q2600427",
+            "collected_at": "2026-12-30T06:24:25+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national des Calanques",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_des_Calanques"
+                }
+            ],
+            "source_sha256": "c86fc55dacc297ab36aed81944de4346d98c763356294464466ddec3e3386282",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Vue_depuis_le_col_de_la_Candelle.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "61ff1c1b065ffe89fd7d02cc957f210433d03607",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création du parc national des Calanques en 2012 a protégé largement des espaces marins et terrestres adjacents, maintenant des écosystèmes préservés malgré une fréquentation importante.",
+                "beneficiaries": "les espèces vivantes des falaises, criques, îlots et milieux marins du massif littoral entre Marseille, Cassis et La Ciotat"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Créé en 2012, le parc national des Calanques s’étend le long du littoral entre Marseille, Cassis et La Ciotat, incluant des falaises calcaires, criques et îlots.",
+                    "source_passages": [
+                        "Créé en 2012, il est le premier parc national périurbain d'Europe à la fois terrestre et marin.",
+                        "Il est situé dans le département des Bouches-du-Rhône, au cœur de la métropole d'Aix-Marseille-Provence et constitue un des attraits touristiques majeurs de la région."
+                    ]
+                },
+                {
+                    "sentence": "Ce parc périurbain protège à la fois des milieux terrestres et marins, permettant de préserver plusieurs écosystèmes malgré la proximité de la métropole d’Aix-Marseille.",
+                    "source_passages": [
+                        "Le parc national des Calanques est un parc national français, s'étendant le long du littoral des falaises Soubeyranes et des calanques de Marseille et Cassis, protégeant très largement les espaces marins et terrestres adjacents.",
+                        "Créé en 2012, il est le premier parc national périurbain d'Europe à la fois terrestre et marin.",
+                        "Il s'étend sur un massif littoral constitué de falaises calcaires et de poudingue, de criques et d'îlots qui constituent des écosystèmes relativement préservés pour de nombreuses espèces vivantes.",
+                        "Il est situé dans le département des Bouches-du-Rhône, au cœur de la métropole d'Aix-Marseille-Provence et constitue un des attraits touristiques majeurs de la région."
+                    ]
+                },
+                {
+                    "sentence": "Depuis plus d’un siècle, le site accueille pêcheurs, randonneurs, grimpeurs et plongeurs.",
+                    "source_passages": [
+                        "Depuis plus d'un siècle, le site est fréquenté par de nombreux usagers dans un cadre professionnel ou touristique et sportif : pêcheurs, chasseurs, promeneurs, randonneurs, grimpeurs, plongeurs et, plus récemment, traileurs."
+                    ]
+                },
+                {
+                    "sentence": "La mise en place du parc national encadre désormais la fréquentation et assure la conservation des espaces naturels.",
+                    "source_passages": [
+                        "Le parc national des Calanques est un parc national français, s'étendant le long du littoral des falaises Soubeyranes et des calanques de Marseille et Cassis, protégeant très largement les espaces marins et terrestres adjacents.",
+                        "Créé en 2012, il est le premier parc national périurbain d'Europe à la fois terrestre et marin.",
+                        "Il s'étend sur un massif littoral constitué de falaises calcaires et de poudingue, de criques et d'îlots qui constituent des écosystèmes relativement préservés pour de nombreuses espèces vivantes."
+                    ]
+                },
+                {
+                    "sentence": "Le massif, dont le mont Carpiagne culmine à 645 mètres, est ainsi reconnu pour sa richesse naturelle et sa diversité d’habitats.",
+                    "source_passages": [
+                        "Le plus haut sommet du parc national des Calanques est le mont Carpiagne (645 m) au cœur du massif de Saint-Cyr.",
+                        "Il s'étend sur un massif littoral constitué de falaises calcaires et de poudingue, de criques et d'îlots qui constituent des écosystèmes relativement préservés pour de nombreuses espèces vivantes."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-c61c936b3a456c417a121d33",
+            "subject_id": "Q2603196",
+            "collected_at": "2026-12-30T06:24:43+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national naturel de la Serranía de Chiribiquete",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_naturel_de_la_Serran%C3%ADa_de_Chiribiquete"
+                }
+            ],
+            "source_sha256": "016f71fd3bf241b1bf10a5e058e5ad55c9924ec7152e8997e6e953d996fd024f",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Chiribiquete_view.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "498b2438488d77ba0cd9852e7f8956127a3a488a",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La protection et la conservation du parc national naturel de la Serranía de Chiribiquete maintiennent un écosystème unique de plateaux et plaines gréseuses dans l'Amazonie colombienne.",
+                "beneficiaries": "la biodiversité locale, les formations géologiques et les milieux naturels préservés de la région"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Situé dans les départements de Caquetá et Guaviare, le parc national naturel de la Serranía de Chiribiquete englobe un territoire aux formes géologiques contrastées.",
+                    "source_passages": [
+                        "Le parc national naturel de la Serranía de Chiribiquete est un parc national situé dans les départements de Caquetá et Guaviare, en Colombie."
+                    ]
+                },
+                {
+                    "sentence": "Il se compose d'une vaste plaine vallonnée et de plateaux stratifiés de grès pouvant dépasser 500 mètres d'altitude.",
+                    "source_passages": [
+                        "== Géographie == Le territoire présente deux configurations très tranchées : une plaine légèrement vallonnée d'une part, des plateaux aux lisières découpées dépassant 500 m d'altitude d'autre part.",
+                        "Les plateaux, appelés « cerros » ou « mesas » dans la toponymie locale, sont d'imposants édifices stratifiés de grès, coiffés d'un sommet assez bombé et encadrés de parois verticales."
+                    ]
+                },
+                {
+                    "sentence": "Ces plateaux, appelés « mesas », présentent des parois verticales et des terrasses étagées.",
+                    "source_passages": [
+                        "Les plateaux, appelés « cerros » ou « mesas » dans la toponymie locale, sont d'imposants édifices stratifiés de grès, coiffés d'un sommet assez bombé et encadrés de parois verticales.",
+                        "Bien souvent, les couches rocheuses superposées dessinent des terrasses étagées."
+                    ]
+                },
+                {
+                    "sentence": "La plaine comprend des zones de collines drainées de façon dense et des surfaces planes d’érosion taillées dans des strates gréseuses.",
+                    "source_passages": [
+                        "L'une, à l'ouest de la sierra, se compose de collines aux facettes adoucies, drainées de façon dense selon un réseau ramifié de type dendritique.",
+                        "Ce second faciès correspond vraisemblablement à des surfaces d'érosion taillées dans les strates gréseuses de la formation Araracuara."
+                    ]
+                },
+                {
+                    "sentence": "Cette protection assure la préservation d’un milieu naturel rare et complexe, dont la géographie marquée joue un rôle important pour la biodiversité locale ainsi que pour la qualité des sols et des eaux.",
+                    "source_passages": [
+                        "== Géographie == Le territoire présente deux configurations très tranchées : une plaine légèrement vallonnée d'une part, des plateaux aux lisières découpées dépassant 500 m d'altitude d'autre part.",
+                        "L'autre est plane et laisse l'eau s'écouler difficilement en surface ; elle n'est rompue qu'occasionnellement par de longues fissures."
+                    ]
+                },
+                {
+                    "sentence": "Le parc contribue à préserver ces paysages remarquables dans un environnement resté largement intact.",
+                    "source_passages": [
+                        "Le parc national naturel de la Serranía de Chiribiquete est un parc national situé dans les départements de Caquetá et Guaviare, en Colombie."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
