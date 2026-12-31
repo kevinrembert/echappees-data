@@ -1,0 +1,62 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-76e85d02c7bef34c165a066e",
+            "subject_id": "Q3553027",
+            "collected_at": "2026-12-31T16:24:49+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · VVF Villages",
+                    "url": "https://fr.wikipedia.org/wiki/VVF_Villages"
+                }
+            ],
+            "source_sha256": "825caba3d1fbc93fd8cdf648aff6a6dc9689dfe1b76238f3715059b7579ba6b1",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Panorama_de_VVF_%C3%A0_Plaine.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "c444787a300e8c5bb789a0acaf85e29bb2cf3a4b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le modèle de villages de vacances VVF propose un tourisme familial accessible et adapté à tous en associant hébergement public et animations locales.",
+                "beneficiaries": "Les familles françaises et les territoires ruraux bénéficiant du développement touristique inclusif de VVF Villages."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "VVF Villages, association française reconnue d'utilité publique, développe un concept de tourisme familial intégrant hébergement en villégiature et animations locales.",
+                    "source_passages": [
+                        "VVF Villages (anciennement Villages Vacances Familles ou VVF) est une association française parapublique de tourisme qui a créé un concept en France de tourisme familial reposant sur le principe de l'hôtellerie et des résidences locatives en village de vacances en y associant des animations en lien avec le territoire et des services clubs à destination des enfants.",
+                        "VVF Villages porte les mêmes missions que l'association historique VVF, le développement économique des territoires et l'accessibilité des vacances et des loisirs au plus grand nombre."
+                    ]
+                },
+                {
+                    "sentence": "Ce modèle repose sur des équipements publics ou de comités sociaux d'entreprise, offrant aux familles un accès facilité aux vacances.",
+                    "source_passages": [
+                        "VVF Villages (anciennement Villages Vacances Familles ou VVF) est une association française parapublique de tourisme qui a créé un concept en France de tourisme familial reposant sur le principe de l'hôtellerie et des résidences locatives en village de vacances en y associant des animations en lien avec le territoire et des services clubs à destination des enfants.",
+                        "L'ensemble de ses équipements sont des équipements de propriété publique ou de comité social d'entreprise."
+                    ]
+                },
+                {
+                    "sentence": "Cette organisation à mission soutient aussi le développement économique des zones rurales en valorisant leur patrimoine et leurs savoir-faire.",
+                    "source_passages": [
+                        "VVF Villages porte les mêmes missions que l'association historique VVF, le développement économique des territoires et l'accessibilité des vacances et des loisirs au plus grand nombre."
+                    ]
+                },
+                {
+                    "sentence": "Les clubs enfants et activités proposées facilitent l'accueil des familles, tandis que la gouvernance associe collectivités locales et structures engagées dans l'intérêt public.",
+                    "source_passages": [
+                        "VVF Villages (anciennement Villages Vacances Familles ou VVF) est une association française parapublique de tourisme qui a créé un concept en France de tourisme familial reposant sur le principe de l'hôtellerie et des résidences locatives en village de vacances en y associant des animations en lien avec le territoire et des services clubs à destination des enfants.",
+                        "Sa gouvernance est désintéressée et constituée des collectivités locales propriétaires, des fédérations sportives bénéficiaires, des structures favorisant l'aide au départ en vacances et de personnalités qualifiées engagées dans l'intérêt public de la mission historique de..."
+                    ]
+                },
+                {
+                    "sentence": "Par exemple, le centre de vacances VVF de Plaine, en Alsace, illustre ce dispositif, avec des infrastructures intégrées à leur territoire, visibles depuis les sentiers de randonnée avoisinants.",
+                    "source_passages": [
+                        "VVF Villages (anciennement Villages Vacances Familles ou VVF) est une association française parapublique de tourisme qui a créé un concept en France de tourisme familial reposant sur le principe de l'hôtellerie et des résidences locatives en village de vacances en y associant des animations en lien avec le territoire et des services clubs à destination des enfants."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

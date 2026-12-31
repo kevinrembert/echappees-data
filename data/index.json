@@ -1,7 +1,16 @@
 {
     "schema_version": 1,
-    "version": "2026-12-31.226c545663a1b122",
+    "version": "2026-12-31.74aabc8a4f586a01",
     "batches": [
+        {
+            "id": "generated-74aabc8a4f586a01a803",
+            "version": "1",
+            "url": "batches/generated-74aabc8a4f586a01a803.v1.json",
+            "count": 1,
+            "locations": [
+                "Plaine, Bas-Rhin, France"
+            ]
+        },
         {
             "id": "generated-226c545663a1b122424b",
             "version": "1",

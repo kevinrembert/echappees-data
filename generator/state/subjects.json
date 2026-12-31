@@ -836,7 +836,9 @@
         "news-1f647ed66fa38037af81ee69340efc44": "decouverte-9305f683c1a95a410921e8fb",
         "title:good news in history december 29": "decouverte-9305f683c1a95a410921e8fb",
         "Q24451": "decouverte-5d9715f5c50c330dec28b52c",
-        "title:parc national kruger": "decouverte-5d9715f5c50c330dec28b52c"
+        "title:parc national kruger": "decouverte-5d9715f5c50c330dec28b52c",
+        "Q3553027": "decouverte-76e85d02c7bef34c165a066e",
+        "title:vvf villages": "decouverte-76e85d02c7bef34c165a066e"
     },
     "failed": {
         "caltech names artemis ii commander reid wiseman as nasa jpl deputy": "2026-10-29",
@@ -1524,7 +1526,14 @@
         "nasa s artemis iii short stack tanking test countdown explained": "2026-12-31",
         "tb 26 11 woven fabric for use in a high oxygen environment": "2026-12-31",
         "parc national du serengeti": "2026-12-31",
-        "parc national des écrins": "2026-12-31"
+        "parc national des écrins": "2026-12-31",
+        "taille des rosiers osez couper court cet hiver pour déclencher une explosion de fleurs": "2026-12-31",
+        "the year in cheer": "2026-12-31",
+        "artemis iii sls short stack rolls out": "2026-12-31",
+        "trees are absorbing 25 more carbon now than a century ago 100 year analysis shows": "2026-12-31",
+        "lost in the woods a hansel and gretel trail of hotdogs brought a woman s beloved dog home": "2026-12-31",
+        "the year people showed up 10 stories of kindness from 2026": "2026-12-31",
+        "good news in history december 31": "2026-12-31"
     },
     "failure_version": "positive-selection-v3"
 }

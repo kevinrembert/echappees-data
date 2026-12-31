@@ -1,0 +1,32 @@
+{
+    "schema_version": 1,
+    "id": "generated-74aabc8a4f586a01a803",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-76e85d02c7bef34c165a066e",
+            "title": "VVF Villages : un modèle de vacances familiales accessible et en lien avec les territoires",
+            "body": "VVF Villages, association française reconnue d'utilité publique, développe un concept de tourisme familial intégrant hébergement en villégiature et animations locales. Ce modèle repose sur des équipements publics ou de comités sociaux d'entreprise, offrant aux familles un accès facilité aux vacances.\n\nCette organisation à mission soutient aussi le développement économique des zones rurales en valorisant leur patrimoine et leurs savoir-faire. Les clubs enfants et activités proposées facilitent l'accueil des familles, tandis que la gouvernance associe collectivités locales et structures engagées dans l'intérêt public.\n\nPar exemple, le centre de vacances VVF de Plaine, en Alsace, illustre ce dispositif, avec des infrastructures intégrées à leur territoire, visibles depuis les sentiers de randonnée avoisinants.",
+            "category": "Villages et villes",
+            "location": "Plaine, Bas-Rhin, France",
+            "image_description": "Panorama de centre de vacances VVF de Plaine (67 Alsace) prise depuis les piste de randonnées",
+            "image_caption": "Photographie documentaire générale du centre de vacances VVF à Plaine, Alsace",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/25ec4d7a3c16d3e6c771e83be698eb79a0a868c1f0227e6d3b5afe3196ee113e.jpg",
+            "image_credit": "Lybil · Oeuvre personnel · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Panorama_de_VVF_%C3%A0_Plaine.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · VVF Villages",
+                    "url": "https://fr.wikipedia.org/wiki/VVF_Villages"
+                }
+            ],
+            "subject_id": "Q3553027",
+            "published_at": "2026-12-31",
+            "country": "France"
+        }
+    ]
+}
