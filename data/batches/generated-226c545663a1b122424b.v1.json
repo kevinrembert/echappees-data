@@ -1,0 +1,162 @@
+{
+    "schema_version": 1,
+    "id": "generated-226c545663a1b122424b",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-4d2d7738d4e15415b2fb0ec3",
+            "title": "Planter framboisiers, groseilliers et cassissiers en janvier pour booster la récolte estivale",
+            "body": "Bien que l’hiver soit une période de dormance pour les plantes, intégrer la plantation des framboisiers « Heritage », groseilliers « Jonker van Tets » et cassissiers « Noir de Bourgogne » dès janvier offre un avantage notable. Ces arbustes à racines nues bénéficient du sommeil végétatif pour s’implanter sans concurrence des mauvaises herbes ni stress thermique, ce qui favorise un développement racinaire optimal.\n\nAu printemps, la montée de sève concentre l’énergie sur ces jeunes racines, préparant ainsi une croissance vigoureuse et une fructification précoce. Pour garantir une plantation réussie, il est conseillé de choisir un emplacement à exposition mi-ombragée, de bien espacer les plants, de préparer légèrement le sol et d’assurer un drainage adapté. Ce mode culturel procure un gain de plusieurs semaines sur le cycle naturel, améliorant ainsi la productivité des jardins amateurs.",
+            "category": "Initiatives positives",
+            "location": "France",
+            "image_description": "Illustration ancienne montrant divers fruits rouges et autres fruits de dessert, dont groseilles, framboises et cassis sur plusieurs branches.",
+            "image_caption": "Illustration documentaire générale de fruits rouges et autres fruits de dessert, Wikimedia Commons, photo non liée directement à la plantation décrite.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/ebea3ba1707c38fbcadf315485f607361161db56b0cd71ff399a8fe2c419e7b6.jpg",
+            "image_credit": "Free Public Domain Illustrations by rawpixel · https://www.flickr.com/photos/153584064@N07/50440713647/ · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dessert_Fruit-_Apricots,_White_Cherries,_Black_Cherries,_White,_Black_and_Red_Currants,_Melon,_Strawberries,_Raspberries,_Black_Diamond_Plums,_Greengages,_and_Victoria_Plums_from_Mrs._Beeton%26_-39;s_Book_of_Household_Management._Digitall.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-31",
+                    "url": "https://positivr.fr/fruits-rouges-plantez-ces-3-arbustes-des-janvier-pour-exploser-vos-recoltes-cet-ete/"
+                }
+            ],
+            "subject_id": "news-e0393b3cce3647949f9f2b5834a55977",
+            "published_at": "2026-12-31",
+            "country": "France",
+            "source_published_at": "2026-12-31"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-e8ca9842088fd737f7021372",
+            "title": "La femelle du chevreuil s’appelle la chevrette, pas la biche",
+            "body": "Communément appelée « biche » par erreur, la femelle du chevreuil porte en réalité le nom spécifique de chevrette. Cette précision distingue clairement le chevreuil du cerf élaphe, dont la femelle est bien la biche. Cette distinction n’est pas qu’un détail lexical mais a des implications concrètes en matière de gestion de la faune sauvage et d’application des règles de chasse.\n\nLa chevrette se différencie notamment du mâle, le brocard, par l’absence de bois et par des caractéristiques physiques comme le motif en forme de haricot blanc sous la queue. Comprendre et utiliser ce terme exact permet aux observateurs et gestionnaires de mieux identifier les animaux, d’adapter les pratiques de conservation et de respecter les plafonds légaux fixés pour chaque espèce.",
+            "category": "Initiatives positives",
+            "location": "Monde",
+            "image_description": "Femme chevreuil photographiée en lisière de forêt à Black Down, New Forest, au coucher du soleil avec une lumière dorée sur la lande.",
+            "image_caption": "Illustration documentaire générale : femelle de chevreuil (chevrette) observée au Black Down, New Forest. Photo Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/86a23d5037374dd479f9c65b7bd988e915b3cbfdf26e38c3711b9762d59e5c7e.jpg",
+            "image_credit": "Jim Champion · From geograph.org.uk · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Female_roe_deer,_Black_Down,_New_Forest_-_geograph.org.uk_-_184367.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-30",
+                    "url": "https://positivr.fr/femelle-du-chevreuil-oubliez-la-biche-decouvrez-le-vrai-nom-de-cet-animal-fascinant/"
+                }
+            ],
+            "subject_id": "news-78658733732eefa34adb05d40ddde106",
+            "published_at": "2026-12-31",
+            "country": "Monde",
+            "source_published_at": "2026-12-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-32d89c946f85b3d94935a892",
+            "title": "Bois de chauffage : l'Office National des Forêts facilite l'accès à un combustible durable et tracé",
+            "body": "Pour mieux répondre aux besoins des foyers français chauffés au bois, l'Office National des Forêts a renforcé son offre en commercialisant auprès des particuliers les résidus issus de ses coupes d'entretien. Ce bois, disponible en bûches, granulés ou plaquettes, bénéficie d'un taux d'humidité faible garantissant un bon pouvoir calorifique. L'ONF assure aussi une traçabilité rigoureuse attestant que le bois provient d'une gestion forestière durable. Pour simplifier l'accès, les utilisateurs peuvent soit retirer leur commande dans un centre de stockage proche, soit demander une livraison à domicile.\n\nCette initiative permet ainsi d'éviter les coûts élevés et les contraintes logistiques des grandes surfaces ou les incertitudes du marché entre particuliers, tout en participant à une filière responsable. Le choix de la longueur des bûches, adapté à l'âtre, reste un détail important pour l'efficacité et la manipulation du bois.",
+            "category": "Initiatives positives",
+            "location": "France",
+            "image_description": "Des bûches de bois en cours de coupe dans une forêt en France, photographiées en 1919 dans l’Argonne.",
+            "image_caption": "Illustration documentaire générale : coupe de bûches destinées au chauffage, forêt d’Argonne, Grandpré, France, 1919.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/257144bb6de85790132222f9ca837f4e6125bdfc992fc84e7c753cb79849e919.jpg",
+            "image_credit": "National Museum of the U.S. Navy · Lot-8302-7 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Logs_being_cut_into_firewood_by_German_prisoners_in_the_Argonne_Forest,_Grandpre,_France,_1919_(32140190352).jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-30",
+                    "url": "https://positivr.fr/bois-de-chauffage-comment-denicher-les-meilleures-buches-pas-cheres/"
+                }
+            ],
+            "subject_id": "news-78d34ca2607bf2c33912a8c81f5996c2",
+            "published_at": "2026-12-31",
+            "country": "France",
+            "source_published_at": "2026-12-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-ad4309344ed82d167e806d7b",
+            "title": "Récompenses 2026 du Centre d'Ingénierie et de Sécurité de la NASA pour des progrès techniques concrets",
+            "body": "Le Centre d'Ingénierie et de Sécurité de la NASA (NESC) a remis ses honneurs à plusieurs ingénieurs en reconnaissance de leurs réalisations techniques récentes. Ces distinctions couvrent des travaux divers, tels que l'amélioration des analyses de désintégration orbitale, le développement d'outils pour les prédictions de rentrée atmosphérique, ainsi que l'évaluation rigoureuse des interactions mécaniques lors des opérations d’amarrage.\n\nParmi les domaines concernés, figurent aussi les essais poussés sur la résistance des combinaisons spatiales et l'optimisation des processus liés à la contamination et à la planification des missions. Ces efforts contribuent à la sûreté et au succès des programmes d'exploration, notamment ceux en soutien des missions Artemis vers la Lune.",
+            "category": "Sciences",
+            "location": "Monde",
+            "image_description": "Une photographie d'un trophée remis pour l'excellence en ingénierie des systèmes à la NASA.",
+            "image_caption": "Illustration documentaire générale. Photo documentaire générale : trophée d’ingénierie des systèmes attribué par la NASA.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/119d5fc9533f7c4513cfb0433f33cb3fbc23852dd338c97e4ed7b00607c5d795.jpg",
+            "image_credit": "Teamvyoma · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NASA_Systems_Engineering_Award.jpg",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-30",
+                    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+                }
+            ],
+            "subject_id": "news-ef13f578d656179c02b6dd72bb00d74c",
+            "published_at": "2026-12-31",
+            "country": "Monde",
+            "source_published_at": "2026-12-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-9305f683c1a95a410921e8fb",
+            "title": "En 1930, la première traversée intégrale du Mississippi à la nage",
+            "body": "Fred P. Newton a franchi à la nage la totalité du Mississippi, sur environ 1 826 miles, entre Ford Dam, dans le Minnesota, et La Nouvelle-Orléans, un parcours évoquant la multiplicité des paysages du fleuve.\n\nIl a tenu environ six mois dans l’eau, totalisant 742 heures, et a protégé son corps du froid avec une couche de graisse d’axe. Cet effort physique extrême marque une étape dans l’histoire de la natation de longue distance, confirmant la curiosité humaine pour des défis liés à la nature et aux milieux aquatiques.\n\nCe parcours historique illustre l’endurance et l’imagination pour explorer des environnements naturels vastes, une inspiration pour les sportifs et amateurs d’expéditions aquatiques.",
+            "category": "Initiatives positives",
+            "location": "Mississippi River, États-Unis",
+            "image_description": "Un groupe de garçons se déshabillent pour nager nus dans la rivière Mississippi.",
+            "image_caption": "Illustration documentaire générale. Photo Wikimedia documentaire générale illustrant la baignade dans le Mississippi, sans lien direct avec l'exploit de Fred P. Newton.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/bcade056761e7c69cfdbc8fc39b9d684c07cb67e293bbd23f44dba40ac16cce4.jpg",
+            "image_credit": "Gerhard Gesell · Wisconsin Historical Society · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:A_group_of_boys_take_off_their_clothes_for_nude_swimming_in_the_Mississippi_River.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-29",
+                    "url": "https://www.goodnewsnetwork.org/events061229/"
+                }
+            ],
+            "subject_id": "news-1f647ed66fa38037af81ee69340efc44",
+            "published_at": "2026-12-31",
+            "country": "Monde",
+            "source_published_at": "2026-12-29"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-5d9715f5c50c330dec28b52c",
+            "title": "Le parc national Kruger, pilier d'un vaste parc transfrontalier pour une gestion renforcée de la biodiversité",
+            "body": "Le parc national Kruger, couvrant près de 20 000 km² dans le nord-est de l'Afrique du Sud, fait désormais partie du Grand Limpopo, un parc transfrontalier. Cette vaste zone protégée associe le Kruger à des réserves voisines au Zimbabwe et au Mozambique. Cette coopération régionale permet une gestion unifiée des habitats et des espèces sur un territoire plus étendu, ce qui renforce la conservation de la biodiversité.\n\nLe Kruger, reconnu comme réserve de biosphère par l'Unesco en 2001, s'étend sur une large zone de bas Veld oriental, avec des paysages variés qui abritent une riche faune africaine. La continuité entre ces parcs nationaux favorise notamment la libre circulation des grands mammifères entre les pays, contribuant à leur sauvegarde durable.",
+            "category": "Voyages et paysages",
+            "location": "Kruger National Park, Afrique du Sud",
+            "image_description": "Paysage de fin d'hiver dans le sud du parc Kruger, montrant des arbres caduques sans feuilles au premier plan et une colline granitique à l'arrière-plan.",
+            "image_caption": "Photo documentaire générale de paysages dans le parc Kruger, Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/555de22bcd8a72944a79a42607d98e8b288a795cd1825c90a36f180382075bd0.jpg",
+            "image_credit": "Amada44 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Landscape_kruger-park.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national Kruger",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_Kruger"
+                }
+            ],
+            "subject_id": "Q24451",
+            "published_at": "2026-12-31",
+            "country": "Monde"
+        }
+    ]
+}

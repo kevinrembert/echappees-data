@@ -1,0 +1,373 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-4d2d7738d4e15415b2fb0ec3",
+            "subject_id": "news-e0393b3cce3647949f9f2b5834a55977",
+            "collected_at": "2026-12-31T06:18:42+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-31",
+                    "url": "https://positivr.fr/fruits-rouges-plantez-ces-3-arbustes-des-janvier-pour-exploser-vos-recoltes-cet-ete/"
+                }
+            ],
+            "source_sha256": "a6c52f1c8f4fa71781817bf373bb05f3238ffd95958cf14d97c323df9be93cb2",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dessert_Fruit-_Apricots,_White_Cherries,_Black_Cherries,_White,_Black_and_Red_Currants,_Melon,_Strawberries,_Raspberries,_Black_Diamond_Plums,_Greengages,_and_Victoria_Plums_from_Mrs._Beeton%26_-39;s_Book_of_Household_Management._Digitall.jpg",
+            "image_license": "CC BY 2.0 · https://creativecommons.org/licenses/by/2.0/",
+            "original_sha1": "069855ef61f85e4facbad81a4760a36227616c33",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La plantation hivernale en janvier de trois arbustes fruitiers spécifiques permet une reprise rapide, un enracinement efficace et une récolte plus abondante et précoce dès l'été.",
+                "beneficiaries": "les jardiniers amateurs qui plantent des framboisiers « Heritage », groseilliers « Jonker van Tets » et cassissiers « Noir de Bourgogne »"
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Bien que l’hiver soit une période de dormance pour les plantes, intégrer la plantation des framboisiers « Heritage », groseilliers « Jonker van Tets » et cassissiers « Noir de Bourgogne » dès janvier offre un avantage notable.",
+                    "source_passages": [
+                        "Pour obtenir des cueillettes abondantes et savoureuses dès cet été, il faut agir sans attendre : les jardiniers les plus avertis le savent, le succès des petits fruits se décide dès le début du mois de janvier.",
+                        "En janvier, les végétaux traversent une phase de dormance hivernale.",
+                        "Ce sommeil profond permet aux jeunes plants de prendre place au jardin sans subir le stress thermique de la sécheresse ni la concurrence agressive des mauvaises herbes, encore endormies."
+                    ]
+                },
+                {
+                    "sentence": "Ces arbustes à racines nues bénéficient du sommeil végétatif pour s’implanter sans concurrence des mauvaises herbes ni stress thermique, ce qui favorise un développement racinaire optimal.",
+                    "source_passages": [
+                        "En janvier, les végétaux traversent une phase de dormance hivernale.",
+                        "Ce sommeil profond permet aux jeunes plants de prendre place au jardin sans subir le stress thermique de la sécheresse ni la concurrence agressive des mauvaises herbes, encore endormies."
+                    ]
+                },
+                {
+                    "sentence": "Au printemps, la montée de sève concentre l’énergie sur ces jeunes racines, préparant ainsi une croissance vigoureuse et une fructification précoce.",
+                    "source_passages": [
+                        "Le bénéfice se révèle dès les premiers redoux de février et mars.",
+                        "Toute la montée de sève s’oriente alors exclusivement vers le développement du système racinaire et des futures pousses.",
+                        "À l’inverse d’une installation printanière, où le végétal doit simultanément s’enraciner et lutter contre la chaleur, la mise en terre hivernale assure une « reprise fulgurante » et offre plusieurs semaines d’avance sur le cycle naturel."
+                    ]
+                },
+                {
+                    "sentence": "Pour garantir une plantation réussie, il est conseillé de choisir un emplacement à exposition mi-ombragée, de bien espacer les plants, de préparer légèrement le sol et d’assurer un drainage adapté.",
+                    "source_passages": [
+                        "Les règles d’or d’une plantation sans fausse note La réussite de ces trois fruitiers repose sur une préparation minutieuse du terrain.",
+                        "Choisissez un emplacement bénéficiant d’une exposition ensoleillée à mi-ombre, un équilibre indispensable, notamment dans les régions chaudes, pour mûrir les baies sans assécher le sol.",
+                        "L’organisation spatiale joue également un rôle clé.",
+                        "Regroupez framboisiers, groseilliers et cassissiers dans une même zone afin d’attirer les insectes pollinisateurs, essentiels à la formation des fruits, tout en freinant la propagation des maladies.",
+                        "Veillez à espacer chaque pied de 60 centimètres et à ménager un passage de 1,2 mètre entre les rangs.",
+                        "Côté terre, travaillez le sol « en douceur » : un bêchage sur 20 à 30 centimètres de profondeur suffit, enrichi de compost mûr ou de fumier décomposé.",
+                        "Si votre terrain retient trop l’humidité, déposez du gravier ou du sable au fond du trou — creusé deux fois plus large que le système racinaire — pour garantir un bon drainage.",
+                        "Avant la mise en terre, réhydratez les racines dans l’eau pendant une heure.",
+                        "Installez ensuite l’arbuste en l’orientant vers le nord pour guider sa croissance vers la lumière.",
+                        "Point de vigilance absolu : le collet, zone de jonction entre les racines et la tige, doit impérativement affleurer au niveau du sol sous peine de voir la plante pourrir.",
+                        "Rebouchez, tassez légèrement et arrosez généreusement."
+                    ]
+                },
+                {
+                    "sentence": "Ce mode culturel procure un gain de plusieurs semaines sur le cycle naturel, améliorant ainsi la productivité des jardins amateurs.",
+                    "source_passages": [
+                        "À l’inverse d’une installation printanière, où le végétal doit simultanément s’enraciner et lutter contre la chaleur, la mise en terre hivernale assure une « reprise fulgurante » et offre plusieurs semaines d’avance sur le cycle naturel.",
+                        "Le trio gagnant à installer sans attendre Pour transformer un simple coin de terre en verger productif, trois variétés spécifiques sortent du lot : Le Framboisier ‘Heritage’ : Véritable référence pour les jardiniers débutants, ce fruitier remontant et gourmand brille par sa grande robustesse.",
+                        "Peu exigeant, il pardonne aisément les erreurs de culture tout en garantissant une production généreuse sur une très longue période.",
+                        "Le Groseillier ‘Jonker van Tets’ : C’est l’allié idéal pour jardiner l’esprit tranquille.",
+                        "Particulièrement précoce et très résistant face aux maladies, cet arbuste offre de belles grappes rouges croquantes dès l’arrivée des premiers rayons chauds.",
+                        "Le Cassis ‘Noir de Bourgogne’ : Incontournable pour les adeptes de cuisine maison, ce cassissier produit des baies très aromatiques, indispensables pour réussir des gelées et des confitures parfumées."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-e8ca9842088fd737f7021372",
+            "subject_id": "news-78658733732eefa34adb05d40ddde106",
+            "collected_at": "2026-12-31T06:18:56+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-30",
+                    "url": "https://positivr.fr/femelle-du-chevreuil-oubliez-la-biche-decouvrez-le-vrai-nom-de-cet-animal-fascinant/"
+                }
+            ],
+            "source_sha256": "e41994e0b2e46cef3388373f24f418f072bcafc6551ad9f22dc9729c827605e6",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Female_roe_deer,_Black_Down,_New_Forest_-_geograph.org.uk_-_184367.jpg",
+            "image_license": "CC BY-SA 2.0 · https://creativecommons.org/licenses/by-sa/2.0/",
+            "original_sha1": "c5f3da970a0865f4676a673da9928009a3e1cf7b",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La reconnaissance correcte du nom de la femelle du chevreuil, appelée chevrette, remplace l'usage erroné du terme biche, améliorant ainsi la connaissance naturaliste et la gestion environnementale.",
+                "beneficiaries": "Les promeneurs, naturalistes et gestionnaires de la faune sauvage bénéficient d'une meilleure distinction des espèces et d'une compréhension plus précise des réglementations."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Communément appelée « biche » par erreur, la femelle du chevreuil porte en réalité le nom spécifique de chevrette.",
+                    "source_passages": [
+                        "», la réponse « La biche » fuse avec assurance, alors qu’elle est totalement inexacte.",
+                        "La femelle du chevreuil (Capreolus capreolus), quant à elle, porte un nom bien spécifique : la chevrette."
+                    ]
+                },
+                {
+                    "sentence": "Cette précision distingue clairement le chevreuil du cerf élaphe, dont la femelle est bien la biche.",
+                    "source_passages": [
+                        "La biche désigne exclusivement la femelle du cerf élaphe (Cervus elaphus), le géant de nos forêts.",
+                        "La femelle du chevreuil (Capreolus capreolus), quant à elle, porte un nom bien spécifique : la chevrette."
+                    ]
+                },
+                {
+                    "sentence": "Cette distinction n’est pas qu’un détail lexical mais a des implications concrètes en matière de gestion de la faune sauvage et d’application des règles de chasse.",
+                    "source_passages": [
+                        "Pourtant, cette certitude populaire repose sur une erreur biologique tenace.",
+                        "Pourquoi bien nommer cet animal protège nos écosystèmes Corriger cette erreur de vocabulaire dépasse largement le simple purisme linguistique : c’est un véritable enjeu de gestion environnementale et de préservation de la faune sauvage.",
+                        "Comme le rappellent les spécialistes de la nature, amalgamer le cerf et le chevreuil fausse la compréhension des réglementations cynégétiques."
+                    ]
+                },
+                {
+                    "sentence": "La chevrette se différencie notamment du mâle, le brocard, par l’absence de bois et par des caractéristiques physiques comme le motif en forme de haricot blanc sous la queue.",
+                    "source_passages": [
+                        "Le premier indice saute aux yeux : contrairement au brocard, la chevrette ne porte jamais de bois.",
+                        "L’arrière-train : c’est le critère le plus fiable pour les observateurs avertis.",
+                        "Cette tache blanche située juste sous la queue dessine la forme d’un haricot chez la chevrette, alors qu’elle se présente sous une forme ouverte ou inversée chez le mâle."
+                    ]
+                },
+                {
+                    "sentence": "Comprendre et utiliser ce terme exact permet aux observateurs et gestionnaires de mieux identifier les animaux, d’adapter les pratiques de conservation et de respecter les plafonds légaux fixés pour chaque espèce.",
+                    "source_passages": [
+                        "Pourquoi bien nommer cet animal protège nos écosystèmes Corriger cette erreur de vocabulaire dépasse largement le simple purisme linguistique : c’est un véritable enjeu de gestion environnementale et de préservation de la faune sauvage.",
+                        "Comme le rappellent les spécialistes de la nature, amalgamer le cerf et le chevreuil fausse la compréhension des réglementations cynégétiques."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-32d89c946f85b3d94935a892",
+            "subject_id": "news-78d34ca2607bf2c33912a8c81f5996c2",
+            "collected_at": "2026-12-31T06:19:10+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-30",
+                    "url": "https://positivr.fr/bois-de-chauffage-comment-denicher-les-meilleures-buches-pas-cheres/"
+                }
+            ],
+            "source_sha256": "4727285090dd2cd83129545d6e478a622387394ca3e98395f09a5f0c92442a3f",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Logs_being_cut_into_firewood_by_German_prisoners_in_the_Argonne_Forest,_Grandpre,_France,_1919_(32140190352).jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "6f505dc7deba80b20472eaecf34b1947d316b5ee",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "L'Office National des Forêts (ONF) propose désormais aux particuliers la vente de bois de chauffage issu de ses coupes d'entretien, garantissant une qualité optimale et une traçabilité environnementale.",
+                "beneficiaries": "Les particuliers propriétaires de poêles ou cheminées cherchant un bois de chauffage économique, écologique et de qualité."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Pour mieux répondre aux besoins des foyers français chauffés au bois, l'Office National des Forêts a renforcé son offre en commercialisant auprès des particuliers les résidus issus de ses coupes d'entretien.",
+                    "source_passages": [
+                        "L’Office National des Forêts : le pari de la traçabilité Souvent méconnu du grand public pour cet usage domestique, l’Office National des Forêts (ONF) constitue pourtant une piste privilégiée.",
+                        "Cet établissement public français, chargé de la gestion durable et de l’entretien des forêts publiques, valorise les « chutes » issues de ses coupes d’entretien en les commercialisant auprès des particuliers sous forme de bûches, de granulés ou de plaquettes."
+                    ]
+                },
+                {
+                    "sentence": "Ce bois, disponible en bûches, granulés ou plaquettes, bénéficie d'un taux d'humidité faible garantissant un bon pouvoir calorifique.",
+                    "source_passages": [
+                        "S’approvisionner auprès de l’ONF offre une double garantie : une qualité de séchage optimale et une traçabilité environnementale irréprochable, respectant les normes écologiques les plus strictes."
+                    ]
+                },
+                {
+                    "sentence": "L'ONF assure aussi une traçabilité rigoureuse attestant que le bois provient d'une gestion forestière durable.",
+                    "source_passages": [
+                        "S’approvisionner auprès de l’ONF offre une double garantie : une qualité de séchage optimale et une traçabilité environnementale irréprochable, respectant les normes écologiques les plus strictes."
+                    ]
+                },
+                {
+                    "sentence": "Pour simplifier l'accès, les utilisateurs peuvent soit retirer leur commande dans un centre de stockage proche, soit demander une livraison à domicile.",
+                    "source_passages": [
+                        "Sur le plan pratique, l’institution s’adapte aux contraintes des ménages en proposant au choix le retrait direct dans le centre de stockage le plus proche ou la livraison à domicile."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative permet ainsi d'éviter les coûts élevés et les contraintes logistiques des grandes surfaces ou les incertitudes du marché entre particuliers, tout en participant à une filière responsable.",
+                    "source_passages": [
+                        "L’Office National des Forêts : le pari de la traçabilité Souvent méconnu du grand public pour cet usage domestique, l’Office National des Forêts (ONF) constitue pourtant une piste privilégiée.",
+                        "Cet établissement public français, chargé de la gestion durable et de l’entretien des forêts publiques, valorise les « chutes » issues de ses coupes d’entretien en les commercialisant auprès des particuliers sous forme de bûches, de granulés ou de plaquettes.",
+                        "Sur le plan pratique, l’institution s’adapte aux contraintes des ménages en proposant au choix le retrait direct dans le centre de stockage le plus proche ou la livraison à domicile."
+                    ]
+                },
+                {
+                    "sentence": "Le choix de la longueur des bûches, adapté à l'âtre, reste un détail important pour l'efficacité et la manipulation du bois.",
+                    "source_passages": [
+                        "Autre paramètre technique décisif : la longueur de coupe."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-ad4309344ed82d167e806d7b",
+            "subject_id": "news-ef13f578d656179c02b6dd72bb00d74c",
+            "collected_at": "2026-12-31T06:19:42+00:00",
+            "sources": [
+                {
+                    "label": "NASA · publié le 2026-12-30",
+                    "url": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/"
+                }
+            ],
+            "source_sha256": "b9ff16a9e3c071c1c7cad4ddc71f120e2cc699277ed913a46ae2049f1ba48a0c",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:NASA_Systems_Engineering_Award.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "0ea4f7d5a7bc2e047d8aebca455f6450e7c7ae02",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "De nombreux ingénieurs de la NASA ont été récompensés pour leurs réalisations concrètes dans divers domaines techniques comme la sécurité spatiale, la modélisation des systèmes d'exploration, et les tests de matériaux.",
+                "beneficiaries": "Les équipes de la NASA et les programmes spatiaux, notamment les missions d'exploration lunaire Artemis, bénéficient directement de ces avancées techniques."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le Centre d'Ingénierie et de Sécurité de la NASA (NESC) a remis ses honneurs à plusieurs ingénieurs en reconnaissance de leurs réalisations techniques récentes.",
+                    "source_passages": [
+                        "NASA Engineering and Safety Center (NESC) portraits and Honor Awards Ceremony photos."
+                    ]
+                },
+                {
+                    "sentence": "Ces distinctions couvrent des travaux divers, tels que l'amélioration des analyses de désintégration orbitale, le développement d'outils pour les prédictions de rentrée atmosphérique, ainsi que l'évaluation rigoureuse des interactions mécaniques lors des opérations d’amarrage.",
+                    "source_passages": [
+                        "Aguilar In recognition of outstanding innovation in orbital decay analysis and development of tools that reduce uncertainty in reentry predictions.",
+                        "Bell In recognition of engineering excellence for modeling and evaluation of docking loads associated with Human Landing System low-g propellant motion.",
+                        "Bontempo In recognition of outstanding engineering rigor contributing to Commercial Crew’s VRIO Anomaly and vital support to the Science Mission Directorate SwiftLY Link Spacecraft."
+                    ]
+                },
+                {
+                    "sentence": "Parmi les domaines concernés, figurent aussi les essais poussés sur la résistance des combinaisons spatiales et l'optimisation des processus liés à la contamination et à la planification des missions.",
+                    "source_passages": [
+                        "Andrew Funk In recognition of exceptional technical rigor in spacesuit abrasion and cut resistance testing; and successfully integrating NASA standards into ASTM specification.",
+                        "Reidy In recognition of engineering excellence in advancing NASA contamination‑control and thermal‑chemistry testing, ensuring high‑quality data for mission success.",
+                        "Freeman In recognition of advancing mission assessment efficiency, data-driven decision-making, disposal planning, and agency priorities through exceptional technical excellence."
+                    ]
+                },
+                {
+                    "sentence": "Ces efforts contribuent à la sûreté et au succès des programmes d'exploration, notamment ceux en soutien des missions Artemis vers la Lune.",
+                    "source_passages": [
+                        "Tartabini In recognition of exemplary technical leadership of the Exploration Systems Modeling and Simulation Assessment in support of the Artemis Program."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-9305f683c1a95a410921e8fb",
+            "subject_id": "news-1f647ed66fa38037af81ee69340efc44",
+            "collected_at": "2026-12-31T06:20:18+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-29",
+                    "url": "https://www.goodnewsnetwork.org/events061229/"
+                }
+            ],
+            "source_sha256": "8f978c365fea20f60293d321ff0966726fd17070f45cbbc5f1de8b518b026376",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:A_group_of_boys_take_off_their_clothes_for_nude_swimming_in_the_Mississippi_River.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "2dadbef0143777b19d81e8232a36c622c4fb2b74",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un homme a accompli la première traversée complète de la rivière Mississippi à la nage, un exploit sportif remarquable de longue durée.",
+                "beneficiaries": "Fred P. Newton, puis historiquement les amateurs d'exploits sportifs et de natation de longue distance."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Fred P.",
+                    "source_passages": [
+                        "Newton became the first person to swim the length of the mighty Mississippi River."
+                    ]
+                },
+                {
+                    "sentence": "Newton a franchi à la nage la totalité du Mississippi, sur environ 1 826 miles, entre Ford Dam, dans le Minnesota, et La Nouvelle-Orléans, un parcours évoquant la multiplicité des paysages du fleuve.",
+                    "source_passages": [
+                        "Newton became the first person to swim the length of the mighty Mississippi River.",
+                        "The 1,826-mile swim broke a record for the longest ever.",
+                        "It took him about six months to finish his journey from Ford Dam, near Minneapolis, Minnesota, to New Orleans."
+                    ]
+                },
+                {
+                    "sentence": "Il a tenu environ six mois dans l’eau, totalisant 742 heures, et a protégé son corps du froid avec une couche de graisse d’axe.",
+                    "source_passages": [
+                        "It took him about six months to finish his journey from Ford Dam, near Minneapolis, Minnesota, to New Orleans.",
+                        "The Depression-era salesman from Clinton, Oklahoma, was in the water for 742 hours and protected his body from the cold by a layer of axle grease."
+                    ]
+                },
+                {
+                    "sentence": "Cet effort physique extrême marque une étape dans l’histoire de la natation de longue distance, confirmant la curiosité humaine pour des défis liés à la nature et aux milieux aquatiques.",
+                    "source_passages": [
+                        "Newton became the first person to swim the length of the mighty Mississippi River.",
+                        "The 1,826-mile swim broke a record for the longest ever.",
+                        "It took him about six months to finish his journey from Ford Dam, near Minneapolis, Minnesota, to New Orleans."
+                    ]
+                },
+                {
+                    "sentence": "Ce parcours historique illustre l’endurance et l’imagination pour explorer des environnements naturels vastes, une inspiration pour les sportifs et amateurs d’expéditions aquatiques.",
+                    "source_passages": [
+                        "Newton became the first person to swim the length of the mighty Mississippi River.",
+                        "The 1,826-mile swim broke a record for the longest ever.",
+                        "It took him about six months to finish his journey from Ford Dam, near Minneapolis, Minnesota, to New Orleans."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-5d9715f5c50c330dec28b52c",
+            "subject_id": "Q24451",
+            "collected_at": "2026-12-31T06:21:22+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national Kruger",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_Kruger"
+                }
+            ],
+            "source_sha256": "e178de55e0b1dd21e104879dc72fbe15158e66fffda00bb2897e8fbcc5a7ba27",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Landscape_kruger-park.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "1c423c3cdfd9c2533298000f814ddd224efe5041",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le parc national Kruger est désormais intégré au Grand Limpopo, un parc transfrontalier qui regroupe des réserves d'Afrique du Sud, du Zimbabwe et du Mozambique, favorisant la protection étendue de la biodiversité.",
+                "beneficiaries": "La faune sauvage et les écosystèmes de la région du Grand Limpopo bénéficient d'une gestion coordonnée et d'une conservation mieux assurée grâce à cette intégration."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le parc national Kruger, couvrant près de 20 000 km² dans le nord-est de l'Afrique du Sud, fait désormais partie du Grand Limpopo, un parc transfrontalier.",
+                    "source_passages": [
+                        "Il couvre près de 20 000 km2, est long de 350 km du nord au sud et large de 60 km d'est en ouest, ce qui rend sa taille comparable à celle de la Slovénie, du Koweït ou à celle du pays de Galles.",
+                        "Le parc Kruger est situé dans le nord-est du pays, dans l'est de l'ancien Transvaal (actuels Mpumalanga et Limpopo).",
+                        "Le parc Kruger est aujourd'hui regroupé avec le parc national Gonarezhou au Zimbabwe et avec le parc national du Limpopo au Mozambique dans le grand parc transfrontalier du Grand Limpopo."
+                    ]
+                },
+                {
+                    "sentence": "Cette vaste zone protégée associe le Kruger à des réserves voisines au Zimbabwe et au Mozambique.",
+                    "source_passages": [
+                        "Le parc Kruger est aujourd'hui regroupé avec le parc national Gonarezhou au Zimbabwe et avec le parc national du Limpopo au Mozambique dans le grand parc transfrontalier du Grand Limpopo."
+                    ]
+                },
+                {
+                    "sentence": "Cette coopération régionale permet une gestion unifiée des habitats et des espèces sur un territoire plus étendu, ce qui renforce la conservation de la biodiversité.",
+                    "source_passages": [
+                        "Le parc Kruger est aujourd'hui regroupé avec le parc national Gonarezhou au Zimbabwe et avec le parc national du Limpopo au Mozambique dans le grand parc transfrontalier du Grand Limpopo."
+                    ]
+                },
+                {
+                    "sentence": "Le Kruger, reconnu comme réserve de biosphère par l'Unesco en 2001, s'étend sur une large zone de bas Veld oriental, avec des paysages variés qui abritent une riche faune africaine.",
+                    "source_passages": [
+                        "Le parc Kruger est situé dans le nord-est du pays, dans l'est de l'ancien Transvaal (actuels Mpumalanga et Limpopo).",
+                        "Il a été également reconnu en tant que réserve de biosphère par l'Unesco en 2001."
+                    ]
+                },
+                {
+                    "sentence": "La continuité entre ces parcs nationaux favorise notamment la libre circulation des grands mammifères entre les pays, contribuant à leur sauvegarde durable.",
+                    "source_passages": [
+                        "Le parc Kruger est aujourd'hui regroupé avec le parc national Gonarezhou au Zimbabwe et avec le parc national du Limpopo au Mozambique dans le grand parc transfrontalier du Grand Limpopo."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

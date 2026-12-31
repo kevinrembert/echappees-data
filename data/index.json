@@ -1,7 +1,19 @@
 {
     "schema_version": 1,
-    "version": "2026-12-30.e51996590c0523f9",
+    "version": "2026-12-31.226c545663a1b122",
     "batches": [
+        {
+            "id": "generated-226c545663a1b122424b",
+            "version": "1",
+            "url": "batches/generated-226c545663a1b122424b.v1.json",
+            "count": 6,
+            "locations": [
+                "France",
+                "Monde",
+                "Mississippi River, États-Unis",
+                "Kruger National Park, Afrique du Sud"
+            ]
+        },
         {
             "id": "generated-e51996590c0523f9efd1",
             "version": "1",
