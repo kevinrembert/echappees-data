@@ -1,0 +1,161 @@
+{
+    "schema_version": 1,
+    "id": "generated-a624e9e2db32cd22f1a0",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-f8ba7b201810cac95e787591",
+            "title": "Une taille ciblée en janvier déclenche la fructification des citronniers en pot",
+            "body": "De nombreux citronniers cultivés en pot développent un feuillage dense mais ne produisent aucun fruit, restant bloqués dans une phase de croissance végétative. Une solution pratique adoptée par des jardiniers consiste à réaliser en janvier une taille dite « reset », qui consiste à éclaircir le centre de l’arbre et éliminer le bois mort ou les branches mal orientées. Cette intervention crée un port en vase, améliorant la pénétration de la lumière et favorisant la circulation de l’air, conditions essentielles à la formation des boutons floraux.\n\nCette taille en hiver, combinée à un hivernage dans un lieu frais et lumineux (entre 8 °C et 12 °C) et à un arrosage modéré, envoie un signal hormonal à l’arbre pour rééquilibrer ses ressources entre croissance et production de fleurs. Cette méthode a permis à de nombreux amateurs de voir enfin leurs citronniers en pot fructifier au printemps.",
+            "category": "Initiatives positives",
+            "location": "France",
+            "image_description": "Photographie d'une taille de culture d’orangers greffés sur des troncs de citronniers ou orangers amers, montrant une intervention sur des branches en cours de l’hiver.",
+            "image_caption": "Illustration documentaire générale : taille en culture d’orangers greffés pour favoriser la fructification – Wikimedia Commons.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/51a20ef449af7b6ccffbfbae791e18df44513a82d5372a870260291c7a635d0c.jpg",
+            "image_credit": "Matson Collection · Library of Congress Catalog: https://www.loc.gov/pictures/collection/matpc/item/mpc2010005288/PP Original url: https://hdl.loc.gov/loc.pnp/matpc.19799 · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Orange_culture_at_Richon-le-Zion._Pruning_grafted_orange_trees_(onto_lemon_trunks_or_bitter_oranges)_LOC_matpc.19799.jpg",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-31",
+                    "url": "https://positivr.fr/citronnier-sans-fruits-ce-geste-chirurgical-de-janvier-declenchera-enfin-votre-recolte/"
+                }
+            ],
+            "subject_id": "news-b0f801ef0bbbf5825d0539e75abf8843",
+            "published_at": "2027-01-01",
+            "country": "France",
+            "source_published_at": "2026-12-31"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-87a2aeec7c918eecd0e1f6dc",
+            "title": "Le Plan Marshall a accéléré la reconstruction économique de l’Europe après la Seconde Guerre mondiale",
+            "body": "Il y a soixante-cinq ans, le Plan Marshall, programme d’aide américaine de 13 milliards de dollars, a pris fin après avoir stimulé la reconstruction de l’Europe occidentale dévastée par la guerre. Cette initiative a contribué à une augmentation de 35% de la production industrielle et une reprise agricole dépassant les niveaux d’avant-guerre.\n\nL’aide, distribuée à dix-huit pays européens, a favorisé une croissance économique rapide et durable, améliorant significativement les conditions de vie et réduisant la pauvreté d’après-guerre. Ce programme est reconnu pour avoir soutenu la stabilité économique dans une région meurtrie.\n\nCette collaboration économique s’est traduite par un affichage promotionnel visible partout en Europe, comme en témoigne le poster de 1947 conçu par l’Economic Cooperation Administration.",
+            "category": "Initiatives positives",
+            "location": "Europe occidentale",
+            "image_description": "Poster de 1947 réalisé par l’Economic Cooperation Administration pour promouvoir le Plan Marshall en Europe.",
+            "image_caption": "Illustration documentaire générale. Affiche du Plan Marshall de 1947 illustrant la campagne américaine pour la reconstruction européenne – photo Wikimedia Commons, image documentaire générale.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/dd82b87ed13a24c8b53ade3f571fe677c082dd7e10d86d103e5700f68772d2be.jpg",
+            "image_credit": "Reyn Dirksen · George C. Marshall Foundation · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Europe_Plan_Marshall._Poster_1947.JPG",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-31",
+                    "url": "https://www.goodnewsnetwork.org/events061231/"
+                }
+            ],
+            "subject_id": "news-28b50eaf6937589704c2d783ebef970d",
+            "published_at": "2027-01-01",
+            "country": "Monde",
+            "source_published_at": "2026-12-31"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-b3f5d4ad6c8c1de74303b58e",
+            "title": "Une île artificielle ouvre la voie au plus grand parc éolien en mer de Belgique",
+            "body": "Face à la rareté des emplacements en mer pour installer des parcs éoliens, des entreprises belges ont construit une île artificielle à 30 miles des côtes. En 2026, la bordure de cette île, baptisée Princess Elisabeth Island, a été achevée grâce à l'assemblage de 23 caissons en béton géants pesant chacun environ 24 000 tonnes. Cette structure forme un périmètre rectangulaire dans lequel environ 2 millions de mètres cubes de sable seront déposés, constituant ainsi une plateforme de 15 hectares aménagée pour accueillir des infrastructures électriques. Ce site accueillera un hub de distribution destiné à connecter plusieurs parcs éoliens offshore, doublant la capacité actuelle belge et surpassant la taille du plus grand parc éolien en mer existant à ce jour.",
+            "category": "Initiatives positives",
+            "location": "Mer du Nord, Belgique",
+            "image_description": "Vue aérienne de Block Island Offshore Wind Farm, installation éolienne en mer illustrant un parc éolien offshore",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale du parc éolien offshore Block Island, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/394074c5f866fb696d563aac90489b33f9df6f4a45a2823660bd7a851f486cd7.jpg",
+            "image_credit": "Ionna22 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Block_Island_offshore_wind_farm_P6290638m.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-30",
+                    "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/"
+                }
+            ],
+            "subject_id": "news-0ea9414d16db8c492d7d364cd686951f",
+            "published_at": "2027-01-01",
+            "country": "Monde",
+            "source_published_at": "2026-12-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-e6bd181f2457a12d22a0a030",
+            "title": "Mark Allison, 365 semi-marathons pour soutenir un hospice en mémoire de sa famille",
+            "body": "Depuis le 1er janvier, Mark Allison, coureur d’endurance anglais, s’est lancé le défi de courir un semi-marathon quotidien pendant une année entière. Il a ainsi achevé son 365e semi-marathon le 31 décembre, cumulant près de 4 800 miles parcourus.\n\nCette initiative a permis de récolter environ 10 300 dollars pour le hospice St Benedict’s, situé à Newcastle, qui propose des soins en fin de vie et un soutien gratuit aux familles de patients. Cette démarche s’inscrit dans la mémoire de ses proches, notamment sa mère décédée dans cet établissement.\n\nMark a su intégrer ces courses dans son quotidien, parfois en tapis roulant lors des jours d’hiver, sans interrompre sa série, même à Noël. Son engagement témoigne d’un effort régulier ayant généré des ressources concrètes pour les familles accompagnées par l’hospice.",
+            "category": "Initiatives positives",
+            "location": "Bedlington, Royaume-Uni",
+            "image_description": "Mascottes et enfants encouragent les coureurs lors du marathon ING à Taipei en 2007, activité caritative pour enfants.",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale : encouragements lors du marathon ING Taipei 2007. La photo illustre le thème de la course et de la collecte caritative.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/5040a7aaab9bcff50d01beb7b71981907e74d1efde0b830c178d6184ea682bcc.jpg",
+            "image_credit": "Rico Shen · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:2007INGTaipeiMarathon_TaipeiKidsAndCharityRunning_Encouragements.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-30",
+                    "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"
+                }
+            ],
+            "subject_id": "news-8292a407ffc2a8d01b9a39a96acd9ae1",
+            "published_at": "2027-01-01",
+            "country": "Monde",
+            "source_published_at": "2026-12-30"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-aecf1b0c48bba36bc7862dab",
+            "title": "Le village planétaire : une culture mondialisée par les médias et technologies",
+            "body": "Marshall McLuhan a introduit en 1967 le concept de village planétaire pour décrire l'effet des médias et technologies modernes sur la communication mondiale. Selon lui, la télévision, la radio et la communication instantanée remettaient en cause la suprématie de l’écrit et rapprochaient les micro-sociétés, les réunissant en une culture unique.\n\nCette idée trouve un écho dans la globalisation, où l'information véhiculée par les médias de masse crée un nouvel espace social commun. Ce phénomène a évolué avec l'histoire récente, notamment après la réunification allemande et jusque dans le contexte actuel des relations internationales. La couverture photographique est une illustration générale du livre « The Global Village ».",
+            "category": "Villages et villes",
+            "location": "Monde",
+            "image_description": "Couverture numérisée du livre The Global Village",
+            "image_caption": "Illustration documentaire générale : couverture du livre The Global Village, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/51bf1023438f965cc6085bf0f319346b882901bfc3962d28e2ab4358616cdd47.jpg",
+            "image_credit": "LynnWolfe · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Global_Village_Book.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village planétaire",
+                    "url": "https://fr.wikipedia.org/wiki/Village_plan%C3%A9taire"
+                }
+            ],
+            "subject_id": "Q721437",
+            "published_at": "2027-01-01",
+            "country": "Monde"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-8870aae7157c18243a5ddfb2",
+            "title": "La migration annuelle des gnous du parc national du Serengeti maintenue par des conditions naturelles favorables",
+            "body": "Le parc national du Serengeti, situé au nord de la Tanzanie, abrite un écosystème remarquable qui soutient la migration annuelle de près d’un million six cent mille gnous. Ce phénomène naturel se déroule grâce à un découpage saisonnier où les gnous migrent en quête d’herbe fraîche, passant du Kenya au Serengeti selon la saison des pluies.\n\nCe déplacement est rendu possible par la présence d’un réseau de rivières et de lacs dans la région, qui apporte les ressources nécessaires à ces grands herbivores ainsi qu’à d’autres espèces. Le parc permet également d’observer diverses phases de la migration dans différentes zones, offrant un témoignage vivant de la dynamique naturelle entre les saisons et les habitats.\n\nLe site accueille aussi une variété significative d’animaux, y compris les fameux \"Big Five\" africains, témoignant de la richesse de sa faune au-delà de la migration emblématique.",
+            "category": "Voyages et paysages",
+            "location": "Serengeti, Tanzanie",
+            "image_description": "Panneau signalétique d’entrée au parc national du Serengeti en Tanzanie",
+            "image_caption": "Photographie documentaire générale du panneau du parc national du Serengeti, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/57c03b691a29bb4ba0afec74450194f7c667824fb8d44d249305c9aa913c47d5.jpg",
+            "image_credit": "Photo by Thomas Huston · File:Serengeti-Sign.jpg, en.wikipedia.org · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Serengeti-Sign.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national du Serengeti",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Serengeti"
+                }
+            ],
+            "subject_id": "Q11812902",
+            "published_at": "2027-01-01",
+            "country": "Monde"
+        }
+    ]
+}

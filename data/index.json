@@ -1,7 +1,21 @@
 {
     "schema_version": 1,
-    "version": "2026-12-31.74aabc8a4f586a01",
+    "version": "2027-01-01.a624e9e2db32cd22",
     "batches": [
+        {
+            "id": "generated-a624e9e2db32cd22f1a0",
+            "version": "1",
+            "url": "batches/generated-a624e9e2db32cd22f1a0.v1.json",
+            "count": 6,
+            "locations": [
+                "France",
+                "Europe occidentale",
+                "Mer du Nord, Belgique",
+                "Bedlington, Royaume-Uni",
+                "Monde",
+                "Serengeti, Tanzanie"
+            ]
+        },
         {
             "id": "generated-74aabc8a4f586a01a803",
             "version": "1",

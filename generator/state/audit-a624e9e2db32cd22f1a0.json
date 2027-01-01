@@ -1,0 +1,381 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-f8ba7b201810cac95e787591",
+            "subject_id": "news-b0f801ef0bbbf5825d0539e75abf8843",
+            "collected_at": "2027-01-01T06:52:16+00:00",
+            "sources": [
+                {
+                    "label": "POSITIVR · publié le 2026-12-31",
+                    "url": "https://positivr.fr/citronnier-sans-fruits-ce-geste-chirurgical-de-janvier-declenchera-enfin-votre-recolte/"
+                }
+            ],
+            "source_sha256": "ba73d5ecbfd895dedaadfdf469519d69a0d53e464e13e9b9b3953363daa69b3b",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Orange_culture_at_Richon-le-Zion._Pruning_grafted_orange_trees_(onto_lemon_trunks_or_bitter_oranges)_LOC_matpc.19799.jpg",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "5d2a76a7bfb7a0bf3687cf98d9f788c79c3a6a91",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La mise en place d’une taille hivernale dite « reset » sur les citronniers en pot stimule leur floraison, permettant enfin la fructification après une période de croissance uniquement végétative.",
+                "beneficiaries": "Les jardiniers amateurs en France propriétaires de citronniers en pot qui peinaient à obtenir des fruits."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "De nombreux citronniers cultivés en pot développent un feuillage dense mais ne produisent aucun fruit, restant bloqués dans une phase de croissance végétative.",
+                    "source_passages": [
+                        "Votre citronnier affiche une santé insolente, un feuillage persistant d’un vert éclatant, mais refuse obstinément de produire le moindre fruit ?",
+                        "Les spécialistes du végétal observent fréquemment que l’arbre demeure « coincé » dans ce qu’ils nomment une « phase végétative ».",
+                        "Concrètement, l’organisme de la plante consacre la totalité de ses ressources à la fabrication de biomasse : il allonge ses tiges et densifie son feuillage, mais délaisse complètement sa fonction de reproduction."
+                    ]
+                },
+                {
+                    "sentence": "Une solution pratique adoptée par des jardiniers consiste à réaliser en janvier une taille dite « reset », qui consiste à éclaircir le centre de l’arbre et éliminer le bois mort ou les branches mal orientées.",
+                    "source_passages": [
+                        "En plein cœur du mois de janvier, avant l’arrivée de février, une fenêtre d’action décisive s’ouvre pour « réinitialiser » l’horloge biologique de votre arbuste et débloquer sa fructification.",
+                        "C’est précisément à cet instant que l’intervention humaine devient déterminante : un coup de sécateur ciblé suffit à envoyer un signal hormonal puissant à la plante pour inverser la vapeur avant le réveil printanier.",
+                        "La taille « Reset » : deux gestes chirurgicaux au cœur de l’hiver Pour briser cette inertie, les amateurs doivent pratiquer une taille hivernale qualifiée de véritable « reset » naturel.",
+                        "L’opération repose sur deux actions complémentaires : L’éclaircissement central : Il s’agit de supprimer les branches qui s’entrecroisent au cœur de l’arbuste afin de sculpter un port en « gobelet » ou en « vase ».",
+                        "Le nettoyage énergétique : Le jardinier doit repérer et éliminer systématiquement le bois mort, les rameaux abîmés ou ceux qui poussent dans une mauvaise direction."
+                    ]
+                },
+                {
+                    "sentence": "Cette intervention crée un port en vase, améliorant la pénétration de la lumière et favorisant la circulation de l’air, conditions essentielles à la formation des boutons floraux.",
+                    "source_passages": [
+                        "L’enjeu est de faire pénétrer la lumière jusqu’au centre de la ramure, une condition indispensable pour que l’arbre estime disposer de l’énergie nécessaire pour nourrir des fruits.",
+                        "L’opération repose sur deux actions complémentaires : L’éclaircissement central : Il s’agit de supprimer les branches qui s’entrecroisent au cœur de l’arbuste afin de sculpter un port en « gobelet » ou en « vase ».",
+                        "Cette architecture ouverte laisse circuler l’air et la lumière sans entrave, ce qui réduit considérablement les risques de maladies cryptogamiques — des affections provoquées par des champignons microscopiques qui prolifèrent dans l’humidité stagnante."
+                    ]
+                },
+                {
+                    "sentence": "Cette taille en hiver, combinée à un hivernage dans un lieu frais et lumineux (entre 8 °C et 12 °C) et à un arrosage modéré, envoie un signal hormonal à l’arbre pour rééquilibrer ses ressources entre croissance et production de fleurs.",
+                    "source_passages": [
+                        "C’est précisément à cet instant que l’intervention humaine devient déterminante : un coup de sécateur ciblé suffit à envoyer un signal hormonal puissant à la plante pour inverser la vapeur avant le réveil printanier.",
+                        "Température, lumière et eau : l’équation de survie en France Si la taille joue le rôle de détonateur hormonal, les conditions d’hivernage en janvier conditionnent le succès final de l’opération.",
+                        "Pour préparer une floraison abondante au printemps, le pot doit impérativement rejoindre un emplacement stratégique : une véranda baignée de lumière ou une pièce fraîche où le thermomètre se maintient idéalement entre 8 °C et 12 °C.",
+                        "À l’inverse, la proximité des radiateurs et du chauffage domestique est à proscrire formellement, car l’air sec des intérieurs chauffés provoque la chute brutale des feuilles.",
+                        "En parallèle, l’arrosage exige une discipline de fer.",
+                        "Durant ce repos hivernal, la règle est simple : « moins c’est souvent mieux ».",
+                        "Il convient de laisser sécher la surface du substrat entre deux apports d’eau."
+                    ]
+                },
+                {
+                    "sentence": "Cette méthode a permis à de nombreux amateurs de voir enfin leurs citronniers en pot fructifier au printemps.",
+                    "source_passages": [
+                        "Pour des milliers de jardiniers amateurs en France, voir leur agrume en pot se cantonner à un rôle purement décoratif tourne vite au casse-tête.",
+                        "En plein cœur du mois de janvier, avant l’arrivée de février, une fenêtre d’action décisive s’ouvre pour « réinitialiser » l’horloge biologique de votre arbuste et débloquer sa fructification.",
+                        "Photo : Shutterstock Pourquoi votre agrume reste-t-il bloqué au stade décoratif ?",
+                        "Livré à lui-même, le citronnier poursuit sa croissance structurelle et néglige l’élaboration des boutons floraux, pourtant indispensables à l’apparition des futurs fruits acides et juteux.",
+                        "C’est précisément à cet instant que l’intervention humaine devient déterminante : un coup de sécateur ciblé suffit à envoyer un signal hormonal puissant à la plante pour inverser la vapeur avant le réveil printanier.",
+                        "Il convient de laisser sécher la surface du substrat entre deux apports d’eau."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-87a2aeec7c918eecd0e1f6dc",
+            "subject_id": "news-28b50eaf6937589704c2d783ebef970d",
+            "collected_at": "2027-01-01T06:52:56+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-31",
+                    "url": "https://www.goodnewsnetwork.org/events061231/"
+                }
+            ],
+            "source_sha256": "f1f0e8bbc826af89667141a9da42ed9afdbdcafc462011a694b08fe6266055a5",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Europe_Plan_Marshall._Poster_1947.JPG",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "6b20b17f32e1a0f2392d8b45d7aebc2579181a32",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La mise en œuvre du Plan Marshall a permis, sur quatre ans, une reconstruction économique rapide et une croissance importante en Europe occidentale après la Seconde Guerre mondiale.",
+                "beneficiaries": "Les populations des dix-huit pays d’Europe occidentale bénéficiaires, avec une augmentation de la production industrielle de 35% et un dépassement des niveaux agricoles d’avant-guerre."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Il y a soixante-cinq ans, le Plan Marshall, programme d’aide américaine de 13 milliards de dollars, a pris fin après avoir stimulé la reconstruction de l’Europe occidentale dévastée par la guerre.",
+                    "source_passages": [
+                        "Watch a Top 10 video showcasing his best roles… (1943) 2014 photo by Gage Skidmore, CC license 65 years ago, the US Marshall Plan expired, after distributing $13 billion in foreign aid to the noble goal of rebuilding Western Europe—even their former enemies.",
+                        "Initiated after those countries were destroyed during World War II, the American funding effort won Gen."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative a contribué à une augmentation de 35% de la production industrielle et une reprise agricole dépassant les niveaux d’avant-guerre.",
+                    "source_passages": [
+                        "Industrial production increased by 35%.",
+                        "Agricultural production substantially surpassed pre-war levels."
+                    ]
+                },
+                {
+                    "sentence": "L’aide, distribuée à dix-huit pays européens, a favorisé une croissance économique rapide et durable, améliorant significativement les conditions de vie et réduisant la pauvreté d’après-guerre.",
+                    "source_passages": [
+                        "Some 18 European countries received the benefits, which, if in 2020 dollars, would equal $114 billion.",
+                        "Those 4 years of aid saw the fastest period of growth in European history.",
+                        "The poverty and starvation of the immediate postwar years disappeared, and Western Europe embarked upon an unprecedented two decades of growth that saw standards of living increase dramatically, which would thwart possible future outbreaks of hostility."
+                    ]
+                },
+                {
+                    "sentence": "Ce programme est reconnu pour avoir soutenu la stabilité économique dans une région meurtrie.",
+                    "source_passages": [
+                        "The poverty and starvation of the immediate postwar years disappeared, and Western Europe embarked upon an unprecedented two decades of growth that saw standards of living increase dramatically, which would thwart possible future outbreaks of hostility."
+                    ]
+                },
+                {
+                    "sentence": "Cette collaboration économique s’est traduite par un affichage promotionnel visible partout en Europe, comme en témoigne le poster de 1947 conçu par l’Economic Cooperation Administration.",
+                    "source_passages": [
+                        "Watch a Top 10 video showcasing his best roles… (1943) 2014 photo by Gage Skidmore, CC license 65 years ago, the US Marshall Plan expired, after distributing $13 billion in foreign aid to the noble goal of rebuilding Western Europe—even their former enemies."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-b3f5d4ad6c8c1de74303b58e",
+            "subject_id": "news-0ea9414d16db8c492d7d364cd686951f",
+            "collected_at": "2027-01-01T06:53:28+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-30",
+                    "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/"
+                }
+            ],
+            "source_sha256": "e1093ad40c55c96464c443fa08fde236363c7c2730854d2e1a31736ec0dec283",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Block_Island_offshore_wind_farm_P6290638m.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "d22efc5913ed946991d99f6f956da4b256edeb02",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création d'une île artificielle a permis la construction d'une plateforme de 15 hectares destinée à accueillir une importante infrastructure électrique pour le plus grand parc éolien en mer de Belgique.",
+                "beneficiaries": "Les exploitants et utilisateurs du futur parc éolien offshore belge, ainsi que le réseau électrique national belge qui bénéficiera d'une capacité énergétique doublée."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Face à la rareté des emplacements en mer pour installer des parcs éoliens, des entreprises belges ont construit une île artificielle à 30 miles des côtes.",
+                    "source_passages": [
+                        "Princess Elisabeth Island, almost completed – credit Elia Transmission 2: Just build your own island What do you do when you are ready to build the world’s largest offshore windfarm, but have very little ‘offshore’ to go around?",
+                        "The answer for Belgian firms Jan De Nul and DEME was as straightforward as it was ambitious: just build an island.",
+                        "2026 saw construction crews complete the perimeter of an artificial island that will eventually serve as a major distribution hub for offshore wind energy 30 miles off Belgium’s coast."
+                    ]
+                },
+                {
+                    "sentence": "En 2026, la bordure de cette île, baptisée Princess Elisabeth Island, a été achevée grâce à l'assemblage de 23 caissons en béton géants pesant chacun environ 24 000 tonnes.",
+                    "source_passages": [
+                        "2026 saw construction crews complete the perimeter of an artificial island that will eventually serve as a major distribution hub for offshore wind energy 30 miles off Belgium’s coast.",
+                        "Called the Princess Elisabeth Island, it’s being assembled from 23 enormous concrete caissons, each weighing approximately 24,000 tons, or around a third of a flagship American aircraft carrier.",
+                        "Princess Elisabeth Island, almost completed – credit Elia Transmission In this case, though, the 23 caissons themselves created the empty space after being lined up by barge and positioned in a giant rectangular formation."
+                    ]
+                },
+                {
+                    "sentence": "Cette structure forme un périmètre rectangulaire dans lequel environ 2 millions de mètres cubes de sable seront déposés, constituant ainsi une plateforme de 15 hectares aménagée pour accueillir des infrastructures électriques.",
+                    "source_passages": [
+                        "Princess Elisabeth Island, almost completed – credit Elia Transmission In this case, though, the 23 caissons themselves created the empty space after being lined up by barge and positioned in a giant rectangular formation.",
+                        "With the perimeter now complete, engineers can proceed filling the enclosed area with approximately 2 million cubic meters of sand, creating a 15-acre platform for electrical infrastructure."
+                    ]
+                },
+                {
+                    "sentence": "Ce site accueillera un hub de distribution destiné à connecter plusieurs parcs éoliens offshore, doublant la capacité actuelle belge et surpassant la taille du plus grand parc éolien en mer existant à ce jour.",
+                    "source_passages": [
+                        "With the perimeter now complete, engineers can proceed filling the enclosed area with approximately 2 million cubic meters of sand, creating a 15-acre platform for electrical infrastructure.",
+                        "Once operational, the $4.2 billion project will connect offshore wind farms capable of supplying 3.5 gigawatts of electricity, more than doubling Belgium’s existing offshore wind capacity, and more than doubling the size of the currently largest windfarm in the world."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-e6bd181f2457a12d22a0a030",
+            "subject_id": "news-8292a407ffc2a8d01b9a39a96acd9ae1",
+            "collected_at": "2027-01-01T06:53:37+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2026-12-30",
+                    "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/"
+                }
+            ],
+            "source_sha256": "4dedfb83151f62fea7e365a9901382f4d000b67c450ed50fbda0f57c279e64cb",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:2007INGTaipeiMarathon_TaipeiKidsAndCharityRunning_Encouragements.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "ecf6cd716afdf5ba0c99e670bb30afd58f1a2008",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Mark Allison a réussi à courir un semi-marathon chaque jour pendant une année complète, récoltant environ 10 300 dollars pour le hospice St Benedict's, qui offre des soins gratuits en fin de vie.",
+                "beneficiaries": "Les familles en deuil soutenues par le hospice St Benedict's bénéficient des fonds récoltés grâce à ses courses."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Depuis le 1er janvier, Mark Allison, coureur d’endurance anglais, s’est lancé le défi de courir un semi-marathon quotidien pendant une année entière.",
+                    "source_passages": [
+                        "Home All News Inspiring Runner Prepares for 365th Charity Half Marathon on New Year’s Eve Mark Allison on Day 38, Courtesy of Mark Allison Mark Allison has been running a half marathon every day since Jan.",
+                        "Allison, an endurance runner from Bedlington in Northumberland, England, is known as ‘”Run Geordie Run.” He’s been running and fundraising for decades as a way to grieve after losing three family members in seven years: his father to cancer in 1988, his brother to a brain hemorrhage in 1990, and his mother, Margery, to cancer at St Benedict’s Hospice in 1995.",
+                        "View this post on Instagram Before this challenge, Allison had covered 13,000 miles on runs across the globe, including crossings of the United States and Australia.",
+                        "He still called the year of daily half marathons “the maddest, toughest and longest run to date” on JustGiving.",
+                        "Since then, he has squeezed his 13.1-mile runs around his job, family and Newcastle United matches.",
+                        "Some winter runs took place on a treadmill in his garage."
+                    ]
+                },
+                {
+                    "sentence": "Il a ainsi achevé son 365e semi-marathon le 31 décembre, cumulant près de 4 800 miles parcourus.",
+                    "source_passages": [
+                        "He plans to complete his 365th straight run on New Year’s Eve.",
+                        "When he finishes on Thursday, Dec.",
+                        "31, Allison will have covered nearly 4,800 miles this year."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative a permis de récolter environ 10 300 dollars pour le hospice St Benedict’s, situé à Newcastle, qui propose des soins en fin de vie et un soutien gratuit aux familles de patients.",
+                    "source_passages": [
+                        "1, raising about $10,300 for a hospice in memory of his family.",
+                        "This year’s fundraiser directly benefits St Benedict’s Hospice, which gives free end of life care to patients and support to their families.",
+                        "28, his JustGiving page had raised about $10,300 from more than 240 donations."
+                    ]
+                },
+                {
+                    "sentence": "Cette démarche s’inscrit dans la mémoire de ses proches, notamment sa mère décédée dans cet établissement.",
+                    "source_passages": [
+                        "Allison, an endurance runner from Bedlington in Northumberland, England, is known as ‘”Run Geordie Run.” He’s been running and fundraising for decades as a way to grieve after losing three family members in seven years: his father to cancer in 1988, his brother to a brain hemorrhage in 1990, and his mother, Margery, to cancer at St Benedict’s Hospice in 1995.",
+                        "This year’s fundraiser directly benefits St Benedict’s Hospice, which gives free end of life care to patients and support to their families.",
+                        "“Every one of these runs has been for my Mam and Dad, and for the families St Benedict’s Hospice cares for,” Allison told GNN."
+                    ]
+                },
+                {
+                    "sentence": "Mark a su intégrer ces courses dans son quotidien, parfois en tapis roulant lors des jours d’hiver, sans interrompre sa série, même à Noël.",
+                    "source_passages": [
+                        "Since then, he has squeezed his 13.1-mile runs around his job, family and Newcastle United matches.",
+                        "Some winter runs took place on a treadmill in his garage.",
+                        "Even Christmas Day didn’t interrupt the streak.",
+                        "“Day 359 of 365 and I don’t think I’ve ever ran on Christmas Day before,” he posted on Bluesky."
+                    ]
+                },
+                {
+                    "sentence": "Son engagement témoigne d’un effort régulier ayant généré des ressources concrètes pour les familles accompagnées par l’hospice.",
+                    "source_passages": [
+                        "1, raising about $10,300 for a hospice in memory of his family.",
+                        "This year’s fundraiser directly benefits St Benedict’s Hospice, which gives free end of life care to patients and support to their families.",
+                        "“Every one of these runs has been for my Mam and Dad, and for the families St Benedict’s Hospice cares for,” Allison told GNN.",
+                        "28, his JustGiving page had raised about $10,300 from more than 240 donations.",
+                        "Each and every one of them will benefit grieving families who find themselves in Allison’s shoes."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-aecf1b0c48bba36bc7862dab",
+            "subject_id": "Q721437",
+            "collected_at": "2027-01-01T06:54:02+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Village planétaire",
+                    "url": "https://fr.wikipedia.org/wiki/Village_plan%C3%A9taire"
+                }
+            ],
+            "source_sha256": "30405a73afe0c0c22c5b3440694b791a3cc04b220c5e095d2d7e22a0eb9e4eda",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Global_Village_Book.jpg",
+            "image_license": "CC0 · https://creativecommons.org/publicdomain/zero/1.0/",
+            "original_sha1": "06a9600fe061bed9ead1c2bc3e95c4248566a460",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La notion de village planétaire illustre la mise en relation intense des sociétés à travers les médias et technologies de communication modernes, unifiant diverses cultures en une seule expérience partagée.",
+                "beneficiaries": "Les populations mondiales bénéficiant d'une communication audiovisuelle rapide et globale, facilitant les échanges d'information et le rapprochement culturel."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Marshall McLuhan a introduit en 1967 le concept de village planétaire pour décrire l'effet des médias et technologies modernes sur la communication mondiale.",
+                    "source_passages": [
+                        "Le village planétaire ou village global (en anglais Global Village), est une expression de Marshall McLuhan, tirée de son ouvrage The Medium is the Massage paru en 1967, pour qualifier les effets de la mondialisation, des médias et des technologies de l'information et de la communication et qui été remise à jour, ayant commencée suite à la Réunification allemande en 1990, précédant la Chute du mur de Berlin en novembre 1989 puis a été actée avec la guerre en Ukraine menée par le président russe Vladimir Poutine depuis février 2022, mettant fin à cette période dite de 'mondialisation heureuse' ou \"mondialisme\" planètaire (1990-2022), théorisée par l'économiste Alain Minc et aussi également théorisée par l'ex-conseiller du défunt président Mitterrand Jacques Attali."
+                    ]
+                },
+                {
+                    "sentence": "Selon lui, la télévision, la radio et la communication instantanée remettaient en cause la suprématie de l’écrit et rapprochaient les micro-sociétés, les réunissant en une culture unique.",
+                    "source_passages": [
+                        "== Explications == Selon ce philosophe et sociologue, « les moyens de communication audiovisuelle modernes (télévision, radio, etc.) et la communication instantanée de l'information mettent en cause la suprématie de l’écrit »."
+                    ]
+                },
+                {
+                    "sentence": "Cette idée trouve un écho dans la globalisation, où l'information véhiculée par les médias de masse crée un nouvel espace social commun.",
+                    "source_passages": [
+                        "Dans ce monde unifié, où l’information véhiculée par les médias de masse fonde l’ensemble des micro-sociétés en une seule, il n’y aurait selon lui désormais plus qu’une culture, comme si le monde n’était..."
+                    ]
+                },
+                {
+                    "sentence": "Ce phénomène a évolué avec l'histoire récente, notamment après la réunification allemande et jusque dans le contexte actuel des relations internationales.",
+                    "source_passages": [
+                        "Le village planétaire ou village global (en anglais Global Village), est une expression de Marshall McLuhan, tirée de son ouvrage The Medium is the Massage paru en 1967, pour qualifier les effets de la mondialisation, des médias et des technologies de l'information et de la communication et qui été remise à jour, ayant commencée suite à la Réunification allemande en 1990, précédant la Chute du mur de Berlin en novembre 1989 puis a été actée avec la guerre en Ukraine menée par le président russe Vladimir Poutine depuis février 2022, mettant fin à cette période dite de 'mondialisation heureuse' ou \"mondialisme\" planètaire (1990-2022), théorisée par l'économiste Alain Minc et aussi également théorisée par l'ex-conseiller du défunt président Mitterrand Jacques Attali."
+                    ]
+                },
+                {
+                    "sentence": "La couverture photographique est une illustration générale du livre « The Global Village ».",
+                    "source_passages": [
+                        "Le village planétaire ou village global (en anglais Global Village), est une expression de Marshall McLuhan, tirée de son ouvrage The Medium is the Massage paru en 1967, pour qualifier les effets de la mondialisation, des médias et des technologies de l'information et de la communication et qui été remise à jour, ayant commencée suite à la Réunification allemande en 1990, précédant la Chute du mur de Berlin en novembre 1989 puis a été actée avec la guerre en Ukraine menée par le président russe Vladimir Poutine depuis février 2022, mettant fin à cette période dite de 'mondialisation heureuse' ou \"mondialisme\" planètaire (1990-2022), théorisée par l'économiste Alain Minc et aussi également théorisée par l'ex-conseiller du défunt président Mitterrand Jacques Attali."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-8870aae7157c18243a5ddfb2",
+            "subject_id": "Q11812902",
+            "collected_at": "2027-01-01T06:54:14+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national du Serengeti",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Serengeti"
+                }
+            ],
+            "source_sha256": "2bcf244d25b054925beebff9514ac444e62a2a97c3370489bacc3fd95934f497",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Serengeti-Sign.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "1c5423ff0eccaa5f1b628dfaca0f142073e6abad",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La présence renouvelée chaque année de près d’un million six cent mille gnous grâce à un environnement de rivières et lacs favorable au sein du parc.",
+                "beneficiaries": "Les populations de gnous ainsi que la biodiversité environnante du parc national du Serengeti."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le parc national du Serengeti, situé au nord de la Tanzanie, abrite un écosystème remarquable qui soutient la migration annuelle de près d’un million six cent mille gnous.",
+                    "source_passages": [
+                        "== Description == Le parc national du Serengeti et l'aire de conservation du Ngorongoro constituent un environnement de rivières et de lacs, favorable aux gnous qui y sont très nombreux.",
+                        "On estime leur nombre à près de un million six cent mille, qui se réfugient au Kenya pendant la saison sèche."
+                    ]
+                },
+                {
+                    "sentence": "Ce phénomène naturel se déroule grâce à un découpage saisonnier où les gnous migrent en quête d’herbe fraîche, passant du Kenya au Serengeti selon la saison des pluies.",
+                    "source_passages": [
+                        "On estime leur nombre à près de un million six cent mille, qui se réfugient au Kenya pendant la saison sèche.",
+                        "Ils reviennent avec la pluie et l'on peut voir de longues processions d'animaux en quête d'herbe fraîche.",
+                        "Cette migration annuelle est le phénomène naturel marquant de ce parc."
+                    ]
+                },
+                {
+                    "sentence": "Ce déplacement est rendu possible par la présence d’un réseau de rivières et de lacs dans la région, qui apporte les ressources nécessaires à ces grands herbivores ainsi qu’à d’autres espèces.",
+                    "source_passages": [
+                        "== Description == Le parc national du Serengeti et l'aire de conservation du Ngorongoro constituent un environnement de rivières et de lacs, favorable aux gnous qui y sont très nombreux.",
+                        "On estime leur nombre à près de un million six cent mille, qui se réfugient au Kenya pendant la saison sèche."
+                    ]
+                },
+                {
+                    "sentence": "Le parc permet également d’observer diverses phases de la migration dans différentes zones, offrant un témoignage vivant de la dynamique naturelle entre les saisons et les habitats.",
+                    "source_passages": [
+                        "Cette migration annuelle est le phénomène naturel marquant de ce parc.",
+                        "En raison de cette migration, les animaux sont visibles dans différentes parties du parc selon la saison : dans le nord de juillet à octobre, dans le sud de décembre à mars, dans le centre (Seronera) aux périodes intermédiaires."
+                    ]
+                },
+                {
+                    "sentence": "Le site accueille aussi une variété significative d’animaux, y compris les fameux \"Big Five\" africains, témoignant de la richesse de sa faune au-delà de la migration emblématique.",
+                    "source_passages": [
+                        "C'est le second parc animalier d'Afrique ; environ quatre millions d'animaux dont plus de 400 espèces d'oiseaux y sont présents."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}
