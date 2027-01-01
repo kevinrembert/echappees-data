@@ -1,0 +1,33 @@
+{
+    "schema_version": 1,
+    "id": "generated-1b38b17e1ea65e64cb78",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-4dd166e7548c6dc670563994",
+            "title": "À Bell Buckle, un adolescent redonne vie à un orgue d’église centenaire",
+            "body": "À Bell Buckle, Tennessee, un élève de 16 ans a restauré un orgue d’église datant de 1887, qui n’avait pas sonné depuis 2019. Dominic Botea, d'abord musicien pianiste, s’est autoformé à cet instrument après un concert à Bucarest, puis a décidé d’essayer de réparer l’orgue abandonné dans sa ville. Grâce à ses recherches et à l’aide d’un artisan local, ils ont identifié un problème avec les cordes et procédé à leur remplacement sur place.\n\nCe travail a permis d’effectuer une première prestation lors d’un service dominical, touchant plusieurs paroissiens qui avaient manqué la sonorité de cet orgue au cours des dernières années. Dominic collabore désormais avec un camarade pour réintégrer régulièrement l’orgue dans les offices, espérant que d’autres découvrent cet instrument.",
+            "category": "Initiatives positives",
+            "location": "Bell Buckle, Tennessee, États-Unis",
+            "image_description": "Plaque commémorative dédiée à la restauration d’un orgue dans l’église Onehunga Cooperating Church à Auckland.",
+            "image_caption": "Photographie documentaire générale d'une plaque signalant la restauration d’un orgue d’église, illustration pour un article sur la réparation d’un orgue ancien.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/7b9e5c63de7ee10553b58e0be0e5383956e03cc28acf6267518435e73930d693.jpg",
+            "image_credit": "Bjankuloski06 · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Organ_restoration_plaque,_Onehunga_Cooperating_Church.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2027-01-01",
+                    "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/"
+                }
+            ],
+            "subject_id": "news-fd2bfb2c57cf7d1006246eb942370106",
+            "published_at": "2027-01-01",
+            "country": "Monde",
+            "source_published_at": "2027-01-01"
+        }
+    ]
+}

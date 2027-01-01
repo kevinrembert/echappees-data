@@ -1,0 +1,73 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-4dd166e7548c6dc670563994",
+            "subject_id": "news-fd2bfb2c57cf7d1006246eb942370106",
+            "collected_at": "2027-01-01T16:41:12+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2027-01-01",
+                    "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/"
+                }
+            ],
+            "source_sha256": "8ab1eab78bba13390443ad67f25c362dcfe668fccbc2750e0ccd60fa375c0323",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Organ_restoration_plaque,_Onehunga_Cooperating_Church.jpg",
+            "image_license": "CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/",
+            "original_sha1": "25ecc7c4aece7d786cbc1946ebf36a6edd6c1197",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Un jeune passionné a remis en état un orgue d’église vieux de 136 ans, rendant à la communauté locale la musique organique absente depuis plusieurs années.",
+                "beneficiaries": "les membres de la congrégation de l’église méthodiste unie de Bell Buckle ainsi que les amateurs de musique d'orgue de la région."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "À Bell Buckle, Tennessee, un élève de 16 ans a restauré un orgue d’église datant de 1887, qui n’avait pas sonné depuis 2019.",
+                    "source_passages": [
+                        "Home All News Arts & Leisure Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services.",
+                        "The 136-year-old instrument had last been played during a service in 2019."
+                    ]
+                },
+                {
+                    "sentence": "Dominic Botea, d'abord musicien pianiste, s’est autoformé à cet instrument après un concert à Bucarest, puis a décidé d’essayer de réparer l’orgue abandonné dans sa ville.",
+                    "source_passages": [
+                        "Dominic Botea wasn’t pawing around in guts of Bell Buckle United Methodist Church’s broken organ because he was hired to fix it, but rather because he had fallen in love with the grand instruments and taught himself how to play.",
+                        "The project began in July, when Botea saw an organ performance during a concert in Bucharest, Romania.",
+                        "Already a pianist, he was intrigued enough to try learning the instrument himself.",
+                        "At his boarding school in the town of Bell Buckle, he discovered that the nearby church had an organ of its own."
+                    ]
+                },
+                {
+                    "sentence": "Grâce à ses recherches et à l’aide d’un artisan local, ils ont identifié un problème avec les cordes et procédé à leur remplacement sur place.",
+                    "source_passages": [
+                        "After several unsuccessful attempts, he sought help through his school and the church.",
+                        "That brought him into contact with Jeff Milnar, a professional organ repair specialist and craftsman from nearby Eagleville.",
+                        "Diagnosing the problem proved the trickiest part, requiring an abundance of patience for a student “itching to play.” THE ENTHUSIASM OF YOUTH: Teens Recycle Old Pickleballs and Tennis Balls to Avert Millions From Landfills –And You Can Help Eventually, they discovered that the problem was not the bellows, as initially suspected, but the strings.",
+                        "Fortunately, he had the materials he needed in his van and was able to restring the organ on the spot."
+                    ]
+                },
+                {
+                    "sentence": "Ce travail a permis d’effectuer une première prestation lors d’un service dominical, touchant plusieurs paroissiens qui avaient manqué la sonorité de cet orgue au cours des dernières années.",
+                    "source_passages": [
+                        "After he and a local craftsman eventually brought it back into working order, Botea had the honor of playing it for the first time during a Sunday service.",
+                        "The sound moved several members of the congregation to tears, the Tennessean first reported.",
+                        "Botea sat down to play as soon as it was working, and the following day he performed a selection during the church’s Sunday service.",
+                        "For the congregation, it was a welcome return.",
+                        "The organ’s music had been closely associated with church life for generations, and its revival carried particular significance for members who remembered hearing it regularly.",
+                        "Several were visibly moved as the notes filled the sanctuary."
+                    ]
+                },
+                {
+                    "sentence": "Dominic collabore désormais avec un camarade pour réintégrer régulièrement l’orgue dans les offices, espérant que d’autres découvrent cet instrument.",
+                    "source_passages": [
+                        "MUSIC LOVERS: After Stranger Gives Boy a Piano, a ‘Mozart Level’ Is Revealed in Spite of Autism Botea is now working with a fellow student to help bring organ music back into the church’s services on a regular basis.",
+                        "He also hopes the experience will encourage others to take up the instrument.",
+                        "“I’m hoping to inspire new organists and am so excited to share this instrument with anyone with a musical passion,” he said."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

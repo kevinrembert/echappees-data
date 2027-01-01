@@ -1,7 +1,16 @@
 {
     "schema_version": 1,
-    "version": "2027-01-01.a624e9e2db32cd22",
+    "version": "2027-01-01.1b38b17e1ea65e64",
     "batches": [
+        {
+            "id": "generated-1b38b17e1ea65e64cb78",
+            "version": "1",
+            "url": "batches/generated-1b38b17e1ea65e64cb78.v1.json",
+            "count": 1,
+            "locations": [
+                "Bell Buckle, Tennessee, États-Unis"
+            ]
+        },
         {
             "id": "generated-a624e9e2db32cd22f1a0",
             "version": "1",
