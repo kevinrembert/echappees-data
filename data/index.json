@@ -1,7 +1,19 @@
 {
     "schema_version": 1,
-    "version": "2027-01-01.1b38b17e1ea65e64",
+    "version": "2027-01-02.c7f56790eb94ad13",
     "batches": [
+        {
+            "id": "generated-c7f56790eb94ad130bdd",
+            "version": "1",
+            "url": "batches/generated-c7f56790eb94ad130bdd.v1.json",
+            "count": 4,
+            "locations": [
+                "Somerset, Angleterre",
+                "Frederick, Maryland, États-Unis",
+                "Alpes-Maritimes et Alpes-de-Haute-Provence, France",
+                "Isère et Hautes-Alpes, France"
+            ]
+        },
         {
             "id": "generated-1b38b17e1ea65e64cb78",
             "version": "1",

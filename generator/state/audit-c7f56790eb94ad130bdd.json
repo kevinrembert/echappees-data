@@ -1,0 +1,242 @@
+{
+    "schema_version": 1,
+    "articles": [
+        {
+            "id": "decouverte-cc52d2537aaafaf3df55f742",
+            "subject_id": "news-4528e5139381379d8623f5892e9a008a",
+            "collected_at": "2027-01-02T06:09:43+00:00",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2027-01-01",
+                    "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/"
+                }
+            ],
+            "source_sha256": "ef0d7bde3464a26c68d54d487b137264e276c20736b8df096545d0198a36f399",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:European_Wildcat_Nationalpark_Bayerischer_Wald_02.jpg",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "d3d144f0c38bf36ade0d6e45c4cab90aa288c4f0",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Les chats sauvages européens ont reconquis leur capacité à se reproduire dans la nature en Angleterre, pour la première fois depuis plus d’un siècle.",
+                "beneficiaries": "Les chats sauvages européens relâchés dans les bois de Somerset et les milieux naturels locaux."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Après la réintroduction de 36 chats sauvages européens dans des bois de Somerset en 2025, des petits ont été photographiés, attestant d'une reproduction effective dans la nature anglaise pour la première fois depuis un siècle.",
+                    "source_passages": [
+                        "A European wildcat kitten in Rodnei, Romania – credit, Lucian via Unsplash European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last year.",
+                        "The young cats were spotted by trail cameras in the Forest of Selwood, where the population appears to be thriving and spreading naturally."
+                    ]
+                },
+                {
+                    "sentence": "Ces félins se sont étendus vers le sud du comté et jusqu’au Wiltshire, indiquant une colonisation progressive.",
+                    "source_passages": [
+                        "Since the releases began in late 2025, the animals have expanded across south Somerset, with sightings also reported in neighboring Wiltshire."
+                    ]
+                },
+                {
+                    "sentence": "Pour préserver leur identité génétique face aux croisements avec les chats domestiques, les gestionnaires tiennent un registre généalogique.",
+                    "source_passages": [
+                        "There is another potential complication: European wildcats can interbreed with domestic cats, and conservationists worry that this could gradually dilute the genetic identity of the returning population.",
+                        "he project is maintaining a studbook to preserve genetic diversity, and its manager, Derek Gow, says the animals’ preference for woodland habitat should help keep them apart from domestic and feral cats, which tend to occupy the edges of such areas."
+                    ]
+                },
+                {
+                    "sentence": "Leur préférence pour les habitats forestiers limite également la rencontre avec les chats domestiques qui fréquentent plutôt les lisières.",
+                    "source_passages": [
+                        "he project is maintaining a studbook to preserve genetic diversity, and its manager, Derek Gow, says the animals’ preference for woodland habitat should help keep them apart from domestic and feral cats, which tend to occupy the edges of such areas."
+                    ]
+                },
+                {
+                    "sentence": "La vaccination des animaux contre les maladies félines courantes accompagne ce programme de réintroduction.",
+                    "source_passages": [
+                        "MORE ON WILDCATS: 19 Wildcats Set to Bring Back Scottish Highland Species – They’re Thriving in a Reintroduction Program The released animals have also been vaccinated against common feline diseases, while Natural England, the government’s conservation watchdog, is monitoring their dispersal."
+                    ]
+                },
+                {
+                    "sentence": "Ce projet illustre comment la gestion ciblée des habitats et des populations permet la restauration d’espèces disparues localement, en évitant la dilution génétique et en favorisant la survie naturelle dans un environnement adapté.",
+                    "source_passages": [
+                        "There is another potential complication: European wildcats can interbreed with domestic cats, and conservationists worry that this could gradually dilute the genetic identity of the returning population.",
+                        "he project is maintaining a studbook to preserve genetic diversity, and its manager, Derek Gow, says the animals’ preference for woodland habitat should help keep them apart from domestic and feral cats, which tend to occupy the edges of such areas.",
+                        "MORE ON WILDCATS: 19 Wildcats Set to Bring Back Scottish Highland Species – They’re Thriving in a Reintroduction Program The released animals have also been vaccinated against common feline diseases, while Natural England, the government’s conservation watchdog, is monitoring their dispersal.",
+                        "“The wildcats are surviving, they are breeding, and it’s looking encouraging at this stage,” Gow said."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-759dd76b45db54c402d5d570",
+            "subject_id": "news-6fce98a4af641aab2372cc79258276fa",
+            "collected_at": "2027-01-02T06:10:16+00:00",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-23",
+                    "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland"
+                }
+            ],
+            "source_sha256": "5716a1911d78b217d4848e7c194a5bd3a6635296820599d306928cd4d3889ae2",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ase-AMERICAN_SIGN_LANGUAGE.png",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "original_sha1": "92a437270bdf1c723f1eaadc9456873ea5943101",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Lors d'une fête de fin d'année au Maryland Deaf Community Center, des enfants sourds ont pu communiquer directement avec un Père Noël utilisant la langue des signes américaine, rendant les échanges plus authentiques et accessibles.",
+                "beneficiaries": "Enfants sourds et leurs familles fréquentant le Maryland Deaf Community Center à Frederick."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Le 20 décembre 2026, plus de 75 enfants sourds ont assisté à une fête organisée par le Maryland Deaf Community Center à Frederick.",
+                    "source_passages": [
+                        "There were so many smiles in the room, and kids kept coming back for second visits with ‘Deaf Santa,’ which is perfectly alright with us.”Courtesy of MDCC YouthIn total, over 75 children attended the event at the Maryland Deaf Community Center, which opened its doors in August.",
+                        "This Santa signed backGood NewsPeopleDisabilityThe Maryland Deaf Community Center opened in August 2026, and it’s already proved to be a foundational part of the community for Deaf families in Frederick.Meghan CookSenior Writer at Good Good GoodPublished:December 23, 2026Updated:ShareCourtesy of MDCC YouthOn December 20, in Frederick, Maryland, Deaf children at the Maryland Deaf Community Center got a chance to meet Santa Claus."
+                    ]
+                },
+                {
+                    "sentence": "À la différence des traditionnelles rencontres où les enfants sourds communiquent avec un Père Noël via des interprètes ou des gestes limités, ici le Père Noël et la Mère Noël étaient sourds et signaient directement avec les enfants.",
+                    "source_passages": [
+                        "At malls and Holiday events, many of the children are used to getting a thumbs-up and a picture, or speaking to Santa with the help of an interpreter.But this time, when they told Santa what they wanted, he signed back.“When we first announced the holiday party, we got many people asking us whether we’d have a Santa or not,” Anthony Mowl, a volunteer on the Youth Programs Committee at the Maryland Deaf Community Center, told Good Good Good.Mowl was introduced to Christopher McQuaid, who works at the Maryland School for the Deaf.",
+                        "He and his wife — who dressed up as Mrs.",
+                        "Claus — are both Deaf.Courtesy of MDCC Youth“It was an easy yes for both of us,” Mowl said."
+                    ]
+                },
+                {
+                    "sentence": "Cette initiative a permis un véritable échange, les enfants pouvant exprimer leurs souhaits en langue des signes et recevoir une réponse compréhensible de Santa.",
+                    "source_passages": [
+                        "At malls and Holiday events, many of the children are used to getting a thumbs-up and a picture, or speaking to Santa with the help of an interpreter.But this time, when they told Santa what they wanted, he signed back.“When we first announced the holiday party, we got many people asking us whether we’d have a Santa or not,” Anthony Mowl, a volunteer on the Youth Programs Committee at the Maryland Deaf Community Center, told Good Good Good.Mowl was introduced to Christopher McQuaid, who works at the Maryland School for the Deaf.",
+                        "“I could immediately see he was the guy for the job.”At the event, the most popular requests were for Pokémon cards, Mario games, and Barbie dolls — as well as a few asks for cats and dogs.“‘Deaf Santa’ reminds children that his magic is toys and avoids putting parents in a compromising position,” Mowl said, adding that Santa exchanged “his fair share” of winks with parents.For many of the children, the event marked the first time that they had been able to hold a real conversation with Santa.“For a parent, it’s everything,” Mowl said."
+                    ]
+                },
+                {
+                    "sentence": "Cette démarche a renforcé le sentiment d'appartenance à la communauté sourde, tout en facilitant une interaction plus personnelle et moins frustrante.",
+                    "source_passages": [
+                        "“I could immediately see he was the guy for the job.”At the event, the most popular requests were for Pokémon cards, Mario games, and Barbie dolls — as well as a few asks for cats and dogs.“‘Deaf Santa’ reminds children that his magic is toys and avoids putting parents in a compromising position,” Mowl said, adding that Santa exchanged “his fair share” of winks with parents.For many of the children, the event marked the first time that they had been able to hold a real conversation with Santa.“For a parent, it’s everything,” Mowl said.",
+                        "“Visits to Santa Claus are an opportunity for parents to see what their kids really want, and to see how they interact with others.",
+                        "Most visits with Santa fall flat, except for those where communication is actually possible."
+                    ]
+                },
+                {
+                    "sentence": "Le centre, ouvert en août 2026, prévoit d'autres événements adaptés, comme des soirées pour adolescents sourds et des animations familiales, contribuant à créer un réseau social durable pour les familles sourdes de la région.",
+                    "source_passages": [
+                        "There were so many smiles in the room, and kids kept coming back for second visits with ‘Deaf Santa,’ which is perfectly alright with us.”Courtesy of MDCC YouthIn total, over 75 children attended the event at the Maryland Deaf Community Center, which opened its doors in August.",
+                        "Mowl said that families already have future events to look forward to, including a New Year’s Eve party, a Deaf Teens Night Out, and a Valentine’s Day Dance.“Some of our big ideas include hosting a professional magic show with a Deaf magician, a car show for the loudest cars, and a family camping weekend,” Mowl said."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-faaea27a79008170faf8855b",
+            "subject_id": "Q1535042",
+            "collected_at": "2027-01-02T06:11:08+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national du Mercantour",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Mercantour"
+                }
+            ],
+            "source_sha256": "d2fe46d7ff906e6cd5a4e5698ddbb94eb925bd11e5e35fef321cc008d6c91589",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Lac-trecolpas_mont-pelago.JPG",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "original_sha1": "ad123cfc0277c30036f2b1f62d4e64c23914c35d",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "Le parc national du Mercantour conserve une large diversité de paysages montagneux très contrastés, mêlant des influences alpines et méditerranéennes.",
+                "beneficiaries": "Les espèces animales et végétales locales ainsi que les visiteurs du parc bénéficient de cette conservation."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Situé entre les Alpes-Maritimes et les Alpes-de-Haute-Provence, le parc national du Mercantour protège une nature alpine renforcée par un climat méditerranéen proche.",
+                    "source_passages": [
+                        "Il est situé à cheval entre les départements des Alpes-Maritimes et des Alpes-de-Haute-Provence.",
+                        "Il est plus particulièrement connu pour être l'un des plus sauvages de France, et l'un des plus variés en termes de paysages, abritant des contrastes très marqués : sa situation géographique très particulière, à proximité de la Côte d'Azur, apporte des touches méditerranéennes à ces montagnes alpines."
+                    ]
+                },
+                {
+                    "sentence": "Ce mélange crée une grande diversité de milieux naturels, avec des variations importantes de paysages.",
+                    "source_passages": [
+                        "Il est plus particulièrement connu pour être l'un des plus sauvages de France, et l'un des plus variés en termes de paysages, abritant des contrastes très marqués : sa situation géographique très particulière, à proximité de la Côte d'Azur, apporte des touches méditerranéennes à ces montagnes alpines."
+                    ]
+                },
+                {
+                    "sentence": "Cette sauvegarde de la biodiversité profite à de nombreuses espèces, dont le loup, revenu naturellement en France depuis l’Italie en 1992.",
+                    "source_passages": [
+                        "C'est là que le loup a naturellement fait son retour en France en 1992 depuis l'Italie."
+                    ]
+                },
+                {
+                    "sentence": "Le parc a été classé en aire protégée depuis le milieu du XXe siècle, garantissant la préservation de ses richesses naturelles.",
+                    "source_passages": [
+                        "== Histoire == Afin de protéger la faune, les territoires centraux du massif du Mercantour ont d'abord été classés réserve royale de chasse en 1859 par le roi Victor-Emmanuel II, puis réserve de chasse en 1946 par arrêté préfectoral et réserve en 1953 par arrêté ministériel."
+                    ]
+                },
+                {
+                    "sentence": "Au cœur du Mercantour, on trouve des lacs et des sommets emblématiques, comme le lac de Trécolpas sous le mont Pélago (2768 m).",
+                    "source_passages": [
+                        "Le parc national du Mercantour est un des onze parcs nationaux de France."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        },
+        {
+            "id": "decouverte-7648d5973799eb28118f52fe",
+            "subject_id": "Q476446",
+            "collected_at": "2027-01-02T06:11:15+00:00",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national des Écrins",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_des_%C3%89crins"
+                }
+            ],
+            "source_sha256": "048e604e5420c106cbfea27de4710a06c7543c87da2131514a10239d43364b53",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dreamy_wake_up,_Plateau_d%27Emparis.jpg",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "original_sha1": "39f16b033955befbeeb85b2020dcf5e6a86eb1a3",
+            "model": "gpt-4.1-mini",
+            "review": "automated-approved",
+            "positive_change": {
+                "result": "La création du parc national des Écrins a permis de protéger une grande étendue alpine sur plusieurs communes, assurant la conservation d'écosystèmes variés et de sommets emblématiques, comme la barre des Écrins.",
+                "beneficiaries": "La faune, la flore, les paysages naturels des Alpes ainsi que les habitants des communes voisines bénéficient de cette protection."
+            },
+            "fact_checks": [
+                {
+                    "sentence": "Établi en 1973 après une préfiguration dès 1913, le parc national des Écrins conserve une vaste portion du massif des Écrins dans les Alpes françaises.",
+                    "source_passages": [
+                        "Le parc national des Écrins est un parc national français créé en 1973, après avoir été préfiguré dès 1913.",
+                        "Il est situé dans les Alpes, s'étendant sur une grande partie du massif des Écrins avec pour sommet éponyme la barre des Écrins culminant à 4 102 m d'altitude."
+                    ]
+                },
+                {
+                    "sentence": "Il s'étend sur des communes de l'Isère et des Hautes-Alpes, incluant la barre des Écrins, sommet culminant à 4 102 m.",
+                    "source_passages": [
+                        "Il est situé dans les Alpes, s'étendant sur une grande partie du massif des Écrins avec pour sommet éponyme la barre des Écrins culminant à 4 102 m d'altitude.",
+                        "Il se situe sur des communes de deux départements : l'Isère (région Auvergne-Rhône-Alpes) et les Hautes-Alpes (région Provence-Alpes-Côte d'Azur) et chevauche la limite entre Alpes du Nord et Alpes du Sud en France, formée par la ligne de partage des eaux entre le bassin hydrographique de l'Isère et celui de la Durance."
+                    ]
+                },
+                {
+                    "sentence": "Ce parc national est reconnu comme une aire protégée de catégorie II par l'UICN, garantissant strictement la préservation naturelle.",
+                    "source_passages": [
+                        "Son cœur est classé comme aire protégée de catégorie II par la Commission mondiale des aires protégées de l'Union internationale pour la conservation de la nature (UICN, principale organisation non gouvernementale mondiale consacrée à la conservation de la nature), tandis que son aire optimale d'adhésion est classée de catégorie V."
+                    ]
+                },
+                {
+                    "sentence": "Cette classification protège la biodiversité et les paysages alpins, mêlant milieux montagnards et zones glaciaires, tout en permettant une gestion équilibrée et durable des espaces.",
+                    "source_passages": [
+                        "Son cœur est classé comme aire protégée de catégorie II par la Commission mondiale des aires protégées de l'Union internationale pour la conservation de la nature (UICN, principale organisation non gouvernementale mondiale consacrée à la conservation de la nature), tandis que son aire optimale d'adhésion est classée de catégorie V."
+                    ]
+                },
+                {
+                    "sentence": "Le parc illustre ainsi comment une protection officielle soutient l’équilibre fragile des écosystèmes alpins.",
+                    "source_passages": [
+                        "Son cœur est classé comme aire protégée de catégorie II par la Commission mondiale des aires protégées de l'Union internationale pour la conservation de la nature (UICN, principale organisation non gouvernementale mondiale consacrée à la conservation de la nature), tandis que son aire optimale d'adhésion est classée de catégorie V."
+                    ]
+                }
+            ],
+            "modifications": "Redimensionnement proportionnel à 1280 px maximum et JPEG qualité 82."
+        }
+    ]
+}

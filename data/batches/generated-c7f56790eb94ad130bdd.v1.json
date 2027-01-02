@@ -1,0 +1,109 @@
+{
+    "schema_version": 1,
+    "id": "generated-c7f56790eb94ad130bdd",
+    "version": "1",
+    "articles": [
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-cc52d2537aaafaf3df55f742",
+            "title": "Le retour de la reproduction des chats sauvages européens en Angleterre après plus de 100 ans",
+            "body": "Après la réintroduction de 36 chats sauvages européens dans des bois de Somerset en 2025, des petits ont été photographiés, attestant d'une reproduction effective dans la nature anglaise pour la première fois depuis un siècle. Ces félins se sont étendus vers le sud du comté et jusqu’au Wiltshire, indiquant une colonisation progressive.\n\nPour préserver leur identité génétique face aux croisements avec les chats domestiques, les gestionnaires tiennent un registre généalogique. Leur préférence pour les habitats forestiers limite également la rencontre avec les chats domestiques qui fréquentent plutôt les lisières. La vaccination des animaux contre les maladies félines courantes accompagne ce programme de réintroduction.\n\nCe projet illustre comment la gestion ciblée des habitats et des populations permet la restauration d’espèces disparues localement, en évitant la dilution génétique et en favorisant la survie naturelle dans un environnement adapté.",
+            "category": "Initiatives positives",
+            "location": "Somerset, Angleterre",
+            "image_description": "Chat sauvage européen dans un enclos extérieur au parc national de la Forêt bavaroise",
+            "image_caption": "Illustration documentaire générale. Photographie documentaire générale d’un chat sauvage européen en parc naturel – Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/47a2d3314b3b4776610e92e13d59d8a4fe41c4ab1527c75cb3e4e4b0fc579715.jpg",
+            "image_credit": "Aconcagua (talk) · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:European_Wildcat_Nationalpark_Bayerischer_Wald_02.jpg",
+            "sources": [
+                {
+                    "label": "Good News Network · publié le 2027-01-01",
+                    "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/"
+                }
+            ],
+            "subject_id": "news-4528e5139381379d8623f5892e9a008a",
+            "published_at": "2027-01-02",
+            "country": "Monde",
+            "source_published_at": "2027-01-01"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "recent",
+            "editorial_batch": "daily",
+            "id": "decouverte-759dd76b45db54c402d5d570",
+            "title": "Un Père Noël signe pour les enfants sourds au Maryland Deaf Community Center",
+            "body": "Le 20 décembre 2026, plus de 75 enfants sourds ont assisté à une fête organisée par le Maryland Deaf Community Center à Frederick. À la différence des traditionnelles rencontres où les enfants sourds communiquent avec un Père Noël via des interprètes ou des gestes limités, ici le Père Noël et la Mère Noël étaient sourds et signaient directement avec les enfants. Cette initiative a permis un véritable échange, les enfants pouvant exprimer leurs souhaits en langue des signes et recevoir une réponse compréhensible de Santa.\n\nCette démarche a renforcé le sentiment d'appartenance à la communauté sourde, tout en facilitant une interaction plus personnelle et moins frustrante. Le centre, ouvert en août 2026, prévoit d'autres événements adaptés, comme des soirées pour adolescents sourds et des animations familiales, contribuant à créer un réseau social durable pour les familles sourdes de la région.",
+            "category": "Initiatives positives",
+            "location": "Frederick, Maryland, États-Unis",
+            "image_description": "Représentation en écriture SignWriting de la langue des signes américaine (ASL).",
+            "image_caption": "Illustration documentaire générale de la langue des signes américaine, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/37637363b80553708bfdd5a802b2ea72bee1f292b0611c4031d6c4ae80a6141f.jpg",
+            "image_credit": "User:Mike.lifeguard · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "Public domain · https://commons.wikimedia.org/wiki/Commons:Public_domain",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Ase-AMERICAN_SIGN_LANGUAGE.png",
+            "sources": [
+                {
+                    "label": "Good Good Good · publié le 2026-12-23",
+                    "url": "https://www.goodgoodgood.co/articles/deaf-santa-claus-frederick-maryland"
+                }
+            ],
+            "subject_id": "news-6fce98a4af641aab2372cc79258276fa",
+            "published_at": "2027-01-02",
+            "country": "Monde",
+            "source_published_at": "2026-12-23"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-faaea27a79008170faf8855b",
+            "title": "Le Mercantour, parc national aux paysages variés entre Alpes et Méditerranée",
+            "body": "Situé entre les Alpes-Maritimes et les Alpes-de-Haute-Provence, le parc national du Mercantour protège une nature alpine renforcée par un climat méditerranéen proche. Ce mélange crée une grande diversité de milieux naturels, avec des variations importantes de paysages.\n\nCette sauvegarde de la biodiversité profite à de nombreuses espèces, dont le loup, revenu naturellement en France depuis l’Italie en 1992. Le parc a été classé en aire protégée depuis le milieu du XXe siècle, garantissant la préservation de ses richesses naturelles.\n\nAu cœur du Mercantour, on trouve des lacs et des sommets emblématiques, comme le lac de Trécolpas sous le mont Pélago (2768 m).",
+            "category": "Voyages et paysages",
+            "location": "Alpes-Maritimes et Alpes-de-Haute-Provence, France",
+            "image_description": "Le lac de Trécolpas et le mont Pélago (2768 m) dans le parc national du Mercantour, Alpes-Maritimes, France.",
+            "image_caption": "Photographie documentaire générale montrant le lac de Trécolpas et le mont Pélago dans le parc national du Mercantour.",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/077b5cff9e068d415f63f66bfc638b9fb7821873c9a8d8242e79b01c30db76cb.jpg",
+            "image_credit": "Kaelkael · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Lac-trecolpas_mont-pelago.JPG",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national du Mercantour",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_du_Mercantour"
+                }
+            ],
+            "subject_id": "Q1535042",
+            "published_at": "2027-01-02",
+            "country": "France"
+        },
+        {
+            "editorial_policy": "positive-v2",
+            "editorial_kind": "evergreen",
+            "editorial_batch": "daily",
+            "id": "decouverte-7648d5973799eb28118f52fe",
+            "title": "Le parc national des Écrins : un massif alpin protégé depuis 1973",
+            "body": "Établi en 1973 après une préfiguration dès 1913, le parc national des Écrins conserve une vaste portion du massif des Écrins dans les Alpes françaises. Il s'étend sur des communes de l'Isère et des Hautes-Alpes, incluant la barre des Écrins, sommet culminant à 4 102 m.\n\nCe parc national est reconnu comme une aire protégée de catégorie II par l'UICN, garantissant strictement la préservation naturelle. Cette classification protège la biodiversité et les paysages alpins, mêlant milieux montagnards et zones glaciaires, tout en permettant une gestion équilibrée et durable des espaces. Le parc illustre ainsi comment une protection officielle soutient l’équilibre fragile des écosystèmes alpins.",
+            "category": "Voyages et paysages",
+            "location": "Isère et Hautes-Alpes, France",
+            "image_description": "Lac Noir sur le Plateau d'Emparis au sein du parc national des Écrins",
+            "image_caption": "Photographie documentaire générale illustrant un paysage du parc national des Écrins, Wikimedia Commons",
+            "image_url": "https://kevinrembert.github.io/echappees-data/data/images/generated/4dea66011ffd087551c52e3fb65250d43ebd9be9584fcc2937f07cb8db757cb0.jpg",
+            "image_credit": "Nuno Alves · Own work · Wikimedia Commons · Version mobile redimensionnée/compressée",
+            "image_license": "CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+            "image_source_url": "https://commons.wikimedia.org/wiki/File:Dreamy_wake_up,_Plateau_d%27Emparis.jpg",
+            "sources": [
+                {
+                    "label": "Wikipédia · Parc national des Écrins",
+                    "url": "https://fr.wikipedia.org/wiki/Parc_national_des_%C3%89crins"
+                }
+            ],
+            "subject_id": "Q476446",
+            "published_at": "2027-01-02",
+            "country": "France"
+        }
+    ]
+}
